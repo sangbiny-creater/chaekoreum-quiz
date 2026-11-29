@@ -6,8 +6,13 @@
  "lang": "ko",
  "grade": "g12",
  "cover": "covers/bmx1wlo26rg9ff.jpg",
- "count": 44,
+ "count": 48,
  "chapters": [
+  {
+   "no": 1,
+   "title": "웬디네 가족",
+   "count": 4
+  },
   {
    "no": 2,
    "title": "피터 팬의 그림자",
@@ -66,6 +71,58 @@
  ],
  "updatedAt": 1795988136267,
  "questions": [
+  {
+   "id": "xpp1q1",
+   "chapter": 1,
+   "no": 1,
+   "question": "웬디네 가족이 살던 도시는 어디인가요?",
+   "choices": [
+    "뉴욕",
+    "런던",
+    "서울",
+    "파리"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "xpp1q2",
+   "chapter": 1,
+   "no": 2,
+   "question": "웬디네 집에서 아이들을 돌보던 유모 나나는 어떤 동물이었나요?",
+   "choices": [
+    "고양이",
+    "곰",
+    "개",
+    "양"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "xpp1q3",
+   "chapter": 1,
+   "no": 3,
+   "question": "웬디와 동생들이 잠자리에서 즐겨 이야기하던 꿈과 모험의 나라는 어디인가요?",
+   "choices": [
+    "보물섬",
+    "원더랜드",
+    "네버랜드",
+    "요정마을"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "xpp1q4",
+   "chapter": 1,
+   "no": 4,
+   "question": "어느 날 아침 달링 부인이 아이들 방 창문 아래에서 발견한 것은 무엇인가요?",
+   "choices": [
+    "꽃잎",
+    "발자국",
+    "깃털",
+    "나뭇잎"
+   ],
+   "answer": 3
+  },
   {
    "id": "xmx2cw81sg0oq0",
    "chapter": 2,

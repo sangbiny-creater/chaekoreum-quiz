@@ -61,8 +61,13 @@
    "lang": "ko",
    "grade": "g12",
    "cover": "covers/bmx1wlo26rg9ff.jpg",
-   "count": 44,
+   "count": 48,
    "chapters": [
+    {
+     "no": 1,
+     "title": "웬디네 가족",
+     "count": 4
+    },
     {
      "no": 2,
      "title": "피터 팬의 그림자",
