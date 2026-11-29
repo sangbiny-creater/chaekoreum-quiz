@@ -139,7 +139,7 @@ function playView(){
       answered ? h("div",{class:"fb "+(isRight?"good":"bad"),role:"status"},
         h("b",null, isRight ? pickCheer() : "아쉬워요!"),
         isRight ? null : h("div",null,`정답은 ${NUMS[rightPos]} ${q.choices[q.answer]}`),
-        !isRight && q.hint ? h("div",{class:"hint"},`책 ${q.hint} 쪽을 다시 읽어 보세요.`) : null) : null,
+        !isRight && q.hint ? h("div",{class:"hint"},`책 ${q.hint.replace(/^p\./,"")}쪽을 다시 읽어 보세요.`) : null) : null,
       answered ? h("button",{class:"btn sun next",type:"button",id:"nextBtn",onclick:next}, p.i+1<total ? "다음 문제" : "결과 보기") : null)));
   if (answered) document.getElementById("nextBtn").focus({preventScroll:true});
 }
@@ -182,7 +182,7 @@ function resultView(){
       h("button",{class:"btn",type:"button",onclick:()=>startPlay(p.book.id, p.part)},"처음부터 다시"),
       h("a",{class:"btn primary",href:bookHref},"다른 챕터 풀기")),
     p.wrong.length ? h("div",{class:"review"}, h("h2",null,"틀린 문제 살펴보기"),
-      p.wrong.map(q=>h("div",{class:"rv"}, h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`), q.hint ? h("div",{class:"h"},`책 ${q.hint}`) : null))) : null));
+      p.wrong.map(q=>h("div",{class:"rv"}, h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`), q.hint ? h("div",{class:"h"},`책 ${q.hint.replace(/^p\./,"")}쪽`) : null))) : null));
 }
 
 route();
