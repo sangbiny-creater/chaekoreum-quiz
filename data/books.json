@@ -1,0 +1,57 @@
+{
+ "books": [
+  {
+   "id": "bmomgone2019",
+   "title": "엄마가 사라진 날",
+   "author": "고정욱 글, 이예숙 그림",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmomgone2019.jpg",
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이상하고도 무서운 병",
+     "count": 4
+    },
+    {
+     "no": 2,
+     "title": "엄마가 진짜 사라졌다",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "절대 면회 금지!",
+     "count": 4
+    },
+    {
+     "no": 4,
+     "title": "모든 것이 엉망진창",
+     "count": 4
+    },
+    {
+     "no": 5,
+     "title": "엄마 찾아 삼만 리",
+     "count": 4
+    },
+    {
+     "no": 6,
+     "title": "엄마를 구하자!",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "검은 바이러스 꼼짝 마!",
+     "count": 4
+    },
+    {
+     "no": 8,
+     "title": "엄마아!",
+     "count": 4
+    }
+   ],
+   "updatedAt": 1795960386817
+  }
+ ]
+}

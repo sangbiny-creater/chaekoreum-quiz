@@ -1,0 +1,503 @@
+{
+ "id": "bmomgone2019",
+ "title": "엄마가 사라진 날",
+ "author": "고정욱 글, 이예숙 그림",
+ "publisher": "한솔수북",
+ "lang": "ko",
+ "grade": "g12",
+ "cover": "covers/bmomgone2019.jpg",
+ "count": 32,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "이상하고도 무서운 병",
+   "count": 4
+  },
+  {
+   "no": 2,
+   "title": "엄마가 진짜 사라졌다",
+   "count": 4
+  },
+  {
+   "no": 3,
+   "title": "절대 면회 금지!",
+   "count": 4
+  },
+  {
+   "no": 4,
+   "title": "모든 것이 엉망진창",
+   "count": 4
+  },
+  {
+   "no": 5,
+   "title": "엄마 찾아 삼만 리",
+   "count": 4
+  },
+  {
+   "no": 6,
+   "title": "엄마를 구하자!",
+   "count": 4
+  },
+  {
+   "no": 7,
+   "title": "검은 바이러스 꼼짝 마!",
+   "count": 4
+  },
+  {
+   "no": 8,
+   "title": "엄마아!",
+   "count": 4
+  }
+ ],
+ "updatedAt": 1795960386817,
+ "questions": [
+  {
+   "id": "xmx1wfha8cqhpy",
+   "chapter": 1,
+   "no": 1,
+   "question": "미국 농장에서 옥수수를 따다가 갑자기 웃기 시작한 사람은 누구인가요?",
+   "choices": [
+    "김복녀 아줌마",
+    "민지 엄마",
+    "에일린 아줌마",
+    "메이링 아줌마"
+   ],
+   "answer": 2,
+   "hint": "p.9"
+  },
+  {
+   "id": "xmx1wfha8a6amh",
+   "chapter": 1,
+   "no": 2,
+   "question": "베트남 시장에서 과일을 팔던 메이링 아줌마는 무엇을 타고 있었나요?",
+   "choices": [
+    "작은 배",
+    "자전거",
+    "수레",
+    "오토바이"
+   ],
+   "answer": 0,
+   "hint": "p.9"
+  },
+  {
+   "id": "xmx1wfha9mu9he",
+   "chapter": 1,
+   "no": 3,
+   "question": "한국 식당에서 김복녀 아줌마는 무엇을 하고 있었나요?",
+   "choices": [
+    "요리",
+    "설거지",
+    "빨래",
+    "청소"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfha9n8iko",
+   "chapter": 1,
+   "no": 4,
+   "question": "상진이의 엄마는 몇 층 베란다에서 상진이에게 외쳤나요?",
+   "choices": [
+    "오 층",
+    "칠 층",
+    "십 층",
+    "삼 층"
+   ],
+   "answer": 1,
+   "hint": "p.13"
+  },
+  {
+   "id": "xmx1wfjp8d1o2o",
+   "chapter": 2,
+   "no": 1,
+   "question": "상진이가 학교에서 친구들과 무엇을 날리며 놀았나요?",
+   "choices": [
+    "드론",
+    "연",
+    "풍선",
+    "종이비행기"
+   ],
+   "answer": 0,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfjp8rg8z5",
+   "chapter": 2,
+   "no": 2,
+   "question": "상진이가 학교 미끄럼틀에 두고 온 물건은 무엇인가요?",
+   "choices": [
+    "잠바",
+    "모자",
+    "가방",
+    "신발주머니"
+   ],
+   "answer": 0,
+   "hint": "p.15"
+  },
+  {
+   "id": "xmx1wfjp8pswoc",
+   "chapter": 2,
+   "no": 3,
+   "question": "상진이가 엄마를 찾아낸 곳은 어디인가요?",
+   "choices": [
+    "놀이터",
+    "엘리베이터",
+    "옥상",
+    "지하 주차장"
+   ],
+   "answer": 3,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfjp9wh34y",
+   "chapter": 2,
+   "no": 4,
+   "question": "엄마를 병원으로 데려간 것은 무엇인가요?",
+   "choices": [
+    "구급차",
+    "택시",
+    "소방차",
+    "경찰차"
+   ],
+   "answer": 0,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfm7ktfvn0",
+   "chapter": 3,
+   "no": 1,
+   "question": "상진이와 아빠가 엄마를 보러 간 곳은 어디인가요?",
+   "choices": [
+    "사랑 병원",
+    "하나 병원",
+    "온누리 병원",
+    "새싹 병원"
+   ],
+   "answer": 2,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfm7ki4cun",
+   "chapter": 3,
+   "no": 2,
+   "question": "병원에서 엄마의 모습을 볼 수 있는 유일한 방법은 무엇이었나요?",
+   "choices": [
+    "유리창",
+    "편지",
+    "CCTV",
+    "전화"
+   ],
+   "answer": 2,
+   "hint": "p.21"
+  },
+  {
+   "id": "xmx1wfm7ltk4dn",
+   "chapter": 3,
+   "no": 3,
+   "question": "경비 아저씨는 웃다가 정신을 잃은 환자가 갑자기 무엇이 된다고 했나요?",
+   "choices": [
+    "물방울",
+    "돌멩이",
+    "미생물",
+    "꽃"
+   ],
+   "answer": 2,
+   "hint": "p.22"
+  },
+  {
+   "id": "xmx1wfm7lpxd7d",
+   "chapter": 3,
+   "no": 4,
+   "question": "다음 날 상진이와 민지가 병원에 갔을 때, 병원 둘레에는 무엇이 쳐져 있었나요?",
+   "choices": [
+    "꽃 울타리",
+    "커다란 장벽",
+    "높은 나무",
+    "하얀 천막"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfotjw49s4",
+   "chapter": 4,
+   "no": 1,
+   "question": "상진이가 민지네 집에 갔을 때 민지는 무슨 일을 하고 있었나요?",
+   "choices": [
+    "게임",
+    "청소",
+    "요리",
+    "숙제"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfotj36x6t",
+   "chapter": 4,
+   "no": 2,
+   "question": "상진이와 민지가 집을 정리한 뒤 부엌에서 함께 한 일은 무엇인가요?",
+   "choices": [
+    "요리",
+    "설거지",
+    "숙제",
+    "빨래"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfotjakkfo",
+   "chapter": 4,
+   "no": 3,
+   "question": "아이스크림을 사러 간 슈퍼마켓의 주인 아주머니와 종업원들은 무슨 병에 걸렸나요?",
+   "choices": [
+    "배탈",
+    "눈병",
+    "감기",
+    "웃음병"
+   ],
+   "answer": 3,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfotjh71mk",
+   "chapter": 4,
+   "no": 4,
+   "question": "민지에게 전화를 걸어 큰 소리로 어디냐고 물은 사람은 누구인가요?",
+   "choices": [
+    "민지 아빠",
+    "경비 아저씨",
+    "민지 엄마",
+    "상진이 아빠"
+   ],
+   "answer": 0,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfr6r7h9xu",
+   "chapter": 5,
+   "no": 1,
+   "question": "상진이와 민지가 엄마를 보러 간 요양원은 어느 산 아래에 있나요?",
+   "choices": [
+    "관악산",
+    "북한산",
+    "설악산",
+    "남산"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfr6rvpzsi",
+   "chapter": 5,
+   "no": 2,
+   "question": "요양원 문을 지키고 있던 사람들은 누구인가요?",
+   "choices": [
+    "소방관",
+    "의사",
+    "군인",
+    "경찰"
+   ],
+   "answer": 2,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfr6sq73k9",
+   "chapter": 5,
+   "no": 3,
+   "question": "상진이가 가방에서 꺼내 보여 준 물건은 무엇인가요?",
+   "choices": [
+    "미니 드론",
+    "무전기",
+    "망원경",
+    "스마트폰"
+   ],
+   "answer": 0,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfr6snhcs9",
+   "chapter": 5,
+   "no": 4,
+   "question": "드론 화면에서 상진이가 가장 먼저 찾아낸 사람은 누구의 엄마인가요?",
+   "choices": [
+    "상진이 엄마",
+    "민지 엄마",
+    "에일린 아줌마",
+    "김복녀 아줌마"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wftwgge6kn",
+   "chapter": 6,
+   "no": 1,
+   "question": "상진이가 웃음병을 고칠 방법을 물어보려고 메일을 보낸 외계인 친구의 이름은 무엇인가요?",
+   "choices": [
+    "우주돌이",
+    "뽀로롱",
+    "메이링",
+    "깐따라"
+   ],
+   "answer": 3,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wftwgx2f1o",
+   "chapter": 6,
+   "no": 2,
+   "question": "깐따라가 알려 준 소독약을 만들려면 알코올과 화강암 가루 말고 어떤 풀의 즙이 필요했나요?",
+   "choices": [
+    "쑥",
+    "애기똥풀",
+    "강아지풀",
+    "민들레"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wftwhagzuw",
+   "chapter": 6,
+   "no": 3,
+   "question": "다음 날 아이들이 소독약을 뿌리려고 버스를 타고 간 곳은 어디인가요?",
+   "choices": [
+    "온누리 병원",
+    "북한산 요양원",
+    "학교 운동장",
+    "국립과학원"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wftwhej8ec",
+   "chapter": 6,
+   "no": 4,
+   "question": "아이들이 소독약을 뿌리려고 하늘에 띄운 것은 무엇인가요?",
+   "choices": [
+    "연",
+    "비행기",
+    "드론",
+    "풍선"
+   ],
+   "answer": 2,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfwso9w7b0",
+   "chapter": 7,
+   "no": 1,
+   "question": "상진이와 친구들은 소독약 일로 어디로 끌려갔나요?",
+   "choices": [
+    "학교 교무실",
+    "경찰서",
+    "온누리 병원",
+    "국립과학원"
+   ],
+   "answer": 3,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfwspa0rff",
+   "chapter": 7,
+   "no": 2,
+   "question": "소독약에 들어 있어서 웃음병에 잘 듣는다고 한 노란 액체가 나오는 풀은 무엇인가요?",
+   "choices": [
+    "쑥",
+    "해바라기",
+    "애기똥풀",
+    "민들레"
+   ],
+   "answer": 2,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfwspfpmzd",
+   "chapter": 7,
+   "no": 3,
+   "question": "깐따라가 검은 연기의 정체라고 말한 것은 어느 행성의 외계인인가요?",
+   "choices": [
+    "행성 999",
+    "행성 2784",
+    "행성 1004",
+    "행성 5050"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfwsp1qquz",
+   "chapter": 7,
+   "no": 4,
+   "question": "상진이가 민지네 집에 갈 때 쓰고 간 것은 무엇인가요?",
+   "choices": [
+    "마스크",
+    "방독면",
+    "헬멧",
+    "수경"
+   ],
+   "answer": 1,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfz4dw1qly",
+   "chapter": 8,
+   "no": 1,
+   "question": "깐따라의 우주선은 어디에 내려앉았나요?",
+   "choices": [
+    "북한산 꼭대기",
+    "아파트 옥상",
+    "바닷가",
+    "학교 운동장"
+   ],
+   "answer": 3,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfz4d5yulr",
+   "chapter": 8,
+   "no": 2,
+   "question": "깐따라가 민지와 상진이에게 누구를 데리고 왔다고 소개했나요?",
+   "choices": [
+    "우주 경찰",
+    "강아지",
+    "자기 아이들",
+    "자기 엄마"
+   ],
+   "answer": 2,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfz4ds6gyg",
+   "chapter": 8,
+   "no": 3,
+   "question": "깐따라는 누구에게 감사장을 받았나요?",
+   "choices": [
+    "대통령",
+    "교장 선생님",
+    "유엔 사무총장",
+    "국립과학원장"
+   ],
+   "answer": 2,
+   "hint": ""
+  },
+  {
+   "id": "xmx1wfz4efz246",
+   "chapter": 8,
+   "no": 4,
+   "question": "상진이가 집에 돌아왔을 때 엄마는 집이 어떻다고 잔소리했나요?",
+   "choices": [
+    "너무 시끄럽다",
+    "냄새가 난다",
+    "너무 춥다",
+    "청소를 안 했다"
+   ],
+   "answer": 3,
+   "hint": ""
+  }
+ ]
+}
