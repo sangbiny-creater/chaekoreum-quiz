@@ -72,7 +72,6 @@ def main(dump: Path):
                 "question": q["question"].strip(),
                 "choices": [str(c).strip() for c in q["choices"]],
                 "answer": int(q["answerIndex"]),
-                "hint": q.get("pageLabel") if str(q.get("pageLabel", "")).startswith("p.") else "",
             })
 
         cover = ""
