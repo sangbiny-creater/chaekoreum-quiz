@@ -52,6 +52,74 @@
     }
    ],
    "updatedAt": 1795960386817
+  },
+  {
+   "id": "bmx1wlo26rg9ff",
+   "title": "피터팬",
+   "author": "원작 제임스 매슈 배리, 글 양태석, 그림 한송이",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmx1wlo26rg9ff.jpg",
+   "count": 44,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "피터 팬의 그림자",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "네버랜드로 날아간 아이들",
+     "count": 4
+    },
+    {
+     "no": 4,
+     "title": "위기에 빠진 웬디",
+     "count": 4
+    },
+    {
+     "no": 5,
+     "title": "엄마가 된 웬디",
+     "count": 4
+    },
+    {
+     "no": 6,
+     "title": "인어의 호수",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "환상의 새",
+     "count": 4
+    },
+    {
+     "no": 8,
+     "title": "웬디가 들려준 이야기",
+     "count": 4
+    },
+    {
+     "no": 9,
+     "title": "해적에게 잡힌 아이들",
+     "count": 4
+    },
+    {
+     "no": 10,
+     "title": "후크의 해적선",
+     "count": 4
+    },
+    {
+     "no": 11,
+     "title": "피터와 후크의 마지막 싸움",
+     "count": 4
+    },
+    {
+     "no": 12,
+     "title": "집으로 돌아온 아이들",
+     "count": 4
+    }
+   ],
+   "updatedAt": 1795988136267
   }
  ]
 }
