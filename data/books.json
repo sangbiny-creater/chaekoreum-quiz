@@ -1,6 +1,54 @@
 {
  "books": [
   {
+   "id": "bmx36ehtg1ptfx",
+   "title": "내멋대로 날짜 뽑기",
+   "author": "최은옥 글, 김무연 그림",
+   "publisher": "주니어김영사",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmx36ehtg1ptfx.jpg",
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "재미없는 하루하루",
+     "count": 4
+    },
+    {
+     "no": 2,
+     "title": "신기하고 이상한 달력",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "즐거운 현장 학습",
+     "count": 4
+    },
+    {
+     "no": 4,
+     "title": "최고의 어린이날!",
+     "count": 4
+    },
+    {
+     "no": 5,
+     "title": "매일매일 신나는 날",
+     "count": 4
+    },
+    {
+     "no": 6,
+     "title": "날카로운 것의 정체",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "특별한 하루하루",
+     "count": 4
+    }
+   ],
+   "updatedAt": 1796037933414
+  },
+  {
    "id": "bmomgone2019",
    "title": "엄마가 사라진 날",
    "author": "고정욱 글, 이예숙 그림",
