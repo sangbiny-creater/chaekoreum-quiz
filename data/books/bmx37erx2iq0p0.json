@@ -1,0 +1,747 @@
+{
+ "id": "bmx37erx2iq0p0",
+ "title": "Soupy Saturdays with the Pain and the Great One",
+ "author": "Judy Blume",
+ "publisher": "",
+ "lang": "en",
+ "grade": "g34",
+ "cover": "covers/bmx37erx2iq0p0.jpg",
+ "count": 48,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Meet the Pain",
+   "count": 4
+  },
+  {
+   "no": 2,
+   "title": "Meet the Great One",
+   "count": 4
+  },
+  {
+   "no": 3,
+   "title": "Mr. Soupy",
+   "count": 4
+  },
+  {
+   "no": 4,
+   "title": "Soccer Doc",
+   "count": 4
+  },
+  {
+   "no": 5,
+   "title": "The Great Pretender",
+   "count": 4
+  },
+  {
+   "no": 6,
+   "title": "Party Girl",
+   "count": 4
+  },
+  {
+   "no": 7,
+   "title": "Olive One",
+   "count": 4
+  },
+  {
+   "no": 8,
+   "title": "Olive Two",
+   "count": 4
+  },
+  {
+   "no": 9,
+   "title": "Weirdo on Wheels",
+   "count": 4
+  },
+  {
+   "no": 10,
+   "title": "The Last Word from the Great One",
+   "count": 4
+  },
+  {
+   "no": 11,
+   "title": "The Last Word from the Pain",
+   "count": 4
+  },
+  {
+   "no": 12,
+   "title": "The Last Word from Fluzzy",
+   "count": 4
+  }
+ ],
+ "updatedAt": 1796040494843,
+ "questions": [
+  {
+   "id": "xmx382ocg3duoq",
+   "chapter": 1,
+   "no": 1,
+   "question": "What does the narrator call her sister, Abigail?",
+   "choices": [
+    "the Fast One",
+    "the Great One",
+    "the Smart One",
+    "the Funny One"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx382ochhozpi",
+   "chapter": 1,
+   "no": 2,
+   "question": "Why does the narrator call Abigail by that special name?",
+   "choices": [
+    "She gets the best grades",
+    "She thinks she is great",
+    "She is the oldest child",
+    "She wins every race"
+   ],
+   "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "xmx382ocib9jwb",
+   "chapter": 1,
+   "no": 3,
+   "question": "What does Abigail say when she is sure about something?",
+   "choices": [
+    "I know it!",
+    "I am right!",
+    "I told you so!",
+    "I can prove it!"
+   ],
+   "answer": 0,
+   "d": 2
+  },
+  {
+   "id": "xmx382oci3roo2",
+   "chapter": 1,
+   "no": 4,
+   "question": "What grade is Abigail in?",
+   "choices": [
+    "Third grade",
+    "Second grade",
+    "Fourth grade",
+    "First grade"
+   ],
+   "answer": 0,
+   "d": 3
+  },
+  {
+   "id": "xmx382ygg9tib7",
+   "chapter": 2,
+   "no": 1,
+   "question": "What is the real first name of the narrator's brother?",
+   "choices": [
+    "Jason",
+    "Jack",
+    "Jacob",
+    "Jamie"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx382yghjcwsv",
+   "chapter": 2,
+   "no": 2,
+   "question": "What short name do other people use for the brother?",
+   "choices": [
+    "Jay",
+    "Jake",
+    "Jace",
+    "Joe"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx382ygh4rhuw",
+   "chapter": 2,
+   "no": 3,
+   "question": "What nickname does the narrator use for the brother?",
+   "choices": [
+    "The Pest",
+    "The Boss",
+    "The Pain",
+    "The Bug"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx382yghoof0w",
+   "chapter": 2,
+   "no": 4,
+   "question": "How much older than the brother is the narrator?",
+   "choices": [
+    "Three years",
+    "One year",
+    "Five years",
+    "Two years"
+   ],
+   "answer": 3,
+   "d": 3
+  },
+  {
+   "id": "xmx3831yzmin8f",
+   "chapter": 3,
+   "no": 1,
+   "question": "What did the Pain wear on his head on a warm day?",
+   "choices": [
+    "Earmuffs",
+    "A winter hat",
+    "Sunglasses",
+    "A baseball cap"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "xmx3831z0e70pd",
+   "chapter": 3,
+   "no": 2,
+   "question": "What did the Pain and his brother buy at the shoe store?",
+   "choices": [
+    "Rain boots",
+    "Snow boots",
+    "Sneakers",
+    "Sandals"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx3831z0txtgc",
+   "chapter": 3,
+   "no": 3,
+   "question": "What is Mr. Soupy's job?",
+   "choices": [
+    "Haircutter",
+    "Shoe salesman",
+    "Doctor",
+    "Teacher"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "xmx3831z1pwg7g",
+   "chapter": 3,
+   "no": 4,
+   "question": "What color were the cardboard ears, besides pink dots?",
+   "choices": [
+    "Purple",
+    "Blue",
+    "Yellow",
+    "Green"
+   ],
+   "answer": 3,
+   "d": 3
+  },
+  {
+   "id": "xmx3835wskls75",
+   "chapter": 4,
+   "no": 1,
+   "question": "무엇이 Jake의 팀 유니폼의 색깔인가요? (Which two colors are the team uniform?)",
+   "choices": [
+    "Green and white",
+    "Red and blue",
+    "Orange and purple",
+    "Yellow and black"
+   ],
+   "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "xmx3835ws4b6d5",
+   "chapter": 4,
+   "no": 2,
+   "question": "Who is the coach of Jake's team? What do the kids call him?",
+   "choices": [
+    "Soccer Doc",
+    "Big Dr. Jake",
+    "Mr. Goalie",
+    "Coach Miranda"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "xmx3835wtc44gm",
+   "chapter": 4,
+   "no": 3,
+   "question": "What ran onto the field during the first game?",
+   "choices": [
+    "A squirrel named Nuts",
+    "A bird named Mookie",
+    "A cat named Fluzzy",
+    "A dog named Mookie"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx3835wu0iya5",
+   "chapter": 4,
+   "no": 4,
+   "question": "What food did Jake hide in his mashed potatoes at dinner?",
+   "choices": [
+    "Carrots",
+    "Beans",
+    "Corn",
+    "Peas"
+   ],
+   "answer": 3,
+   "d": 3
+  },
+  {
+   "id": "xmx3839qoqslc3",
+   "chapter": 5,
+   "no": 1,
+   "question": "What color is the Great One's bike?",
+   "choices": [
+    "Blue",
+    "Red",
+    "Pink",
+    "Green"
+   ],
+   "answer": 0,
+   "d": 3
+  },
+  {
+   "id": "xmx3839qpri8v7",
+   "chapter": 5,
+   "no": 2,
+   "question": "What does the Great One say is wrong with her bike when her friends come over?",
+   "choices": [
+    "It is being fixed",
+    "It is too small",
+    "It is lost",
+    "It has a flat tire"
+   ],
+   "answer": 0,
+   "d": 2
+  },
+  {
+   "id": "xmx3839qqi7rie",
+   "chapter": 5,
+   "no": 3,
+   "question": "What do the friends plan to do when they leave on their bikes?",
+   "choices": [
+    "Race to Sasha's house",
+    "Go to the park",
+    "Buy ice cream",
+    "Ride to school"
+   ],
+   "answer": 0,
+   "d": 2
+  },
+  {
+   "id": "xmx3839qq99jq6",
+   "chapter": 5,
+   "no": 4,
+   "question": "Who drives the Great One to Sasha's house?",
+   "choices": [
+    "Dad",
+    "Mom",
+    "Emily",
+    "Kaylee"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx383dfhfu6vp",
+   "chapter": 6,
+   "no": 1,
+   "question": "What color was the theme of Abigail's half birthday party?",
+   "choices": [
+    "Yellow",
+    "Pink",
+    "Blue",
+    "Purple"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx383dfiek3dv",
+   "chapter": 6,
+   "no": 2,
+   "question": "Where was the Pain supposed to go during the party?",
+   "choices": [
+    "School",
+    "Uncle's house",
+    "The park",
+    "Grandma's house"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx383dfjsfbjd",
+   "chapter": 6,
+   "no": 3,
+   "question": "Which friend's mom said her child could still come to the party?",
+   "choices": [
+    "Sasha's mom",
+    "Emily's mom",
+    "Madison's mom",
+    "Kaylee's mom"
+   ],
+   "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "xmx383dfjf820h",
+   "chapter": 6,
+   "no": 4,
+   "question": "What fever did Kaylee have?",
+   "choices": [
+    "A hundred and one",
+    "A hundred and three",
+    "Ninety-nine",
+    "A hundred and five"
+   ],
+   "answer": 1,
+   "d": 3
+  },
+  {
+   "id": "xmx383guou47rh",
+   "chapter": 7,
+   "no": 1,
+   "question": "What did Aunt Diana do to calm the crying baby?",
+   "choices": [
+    "Sang him a song",
+    "Gave him a pacifier",
+    "Gave him a bottle",
+    "Rocked him to sleep"
+   ],
+   "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "xmx383guo1yuet",
+   "chapter": 7,
+   "no": 2,
+   "question": "What was Aunt Diana worried about missing?",
+   "choices": [
+    "Her train",
+    "Her party",
+    "Her bus",
+    "Her plane"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx383gupit4w2",
+   "chapter": 7,
+   "no": 3,
+   "question": "Which food does the Great One say she does not like?",
+   "choices": [
+    "Olives",
+    "Carrots",
+    "Peas",
+    "Cauliflower"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "xmx383gupxfiia",
+   "chapter": 7,
+   "no": 4,
+   "question": "What color is the backpack Aunt Diana gives Mom?",
+   "choices": [
+    "Green",
+    "Yellow",
+    "Red",
+    "Blue"
+   ],
+   "answer": 2,
+   "d": 3
+  },
+  {
+   "id": "xmx383kju36g4u",
+   "chapter": 8,
+   "no": 1,
+   "question": "Where has Fluzzy been hiding since Olive came?",
+   "choices": [
+    "In the garage",
+    "In the closet",
+    "Under the bed",
+    "Behind the couch"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx383kju1pfxd",
+   "chapter": 8,
+   "no": 2,
+   "question": "What did Olive bite down on when Justin tried to brush her teeth?",
+   "choices": [
+    "A shoe",
+    "The toothbrush",
+    "A bone",
+    "A towel"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx383kjvhfv4f",
+   "chapter": 8,
+   "no": 3,
+   "question": "Who said that Olive might need a bath?",
+   "choices": [
+    "Aunt Diana",
+    "Dylan",
+    "Justin",
+    "Dad"
+   ],
+   "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "xmx383kjvwr0q0",
+   "chapter": 8,
+   "no": 4,
+   "question": "What did the Great One wear while Dad hosed off Olive?",
+   "choices": [
+    "Rain gear",
+    "A swimsuit",
+    "A winter coat",
+    "Rubber gloves"
+   ],
+   "answer": 0,
+   "d": 3
+  },
+  {
+   "id": "xmx383ohy1u8d5",
+   "chapter": 9,
+   "no": 1,
+   "question": "Who stayed with the family for a week?",
+   "choices": [
+    "Emily",
+    "Jackson",
+    "Mitchell",
+    "Olive"
+   ],
+   "answer": 3,
+   "d": 1
+  },
+  {
+   "id": "xmx383ohziqfj4",
+   "chapter": 9,
+   "no": 2,
+   "question": "Where did the family take Olive on Saturday?",
+   "choices": [
+    "The park",
+    "Grandma's house",
+    "Aunt Diana's house",
+    "The vet"
+   ],
+   "answer": 2,
+   "d": 2
+  },
+  {
+   "id": "xmx383oi0p9jcz",
+   "chapter": 9,
+   "no": 3,
+   "question": "What did the Pain eat for lunch?",
+   "choices": [
+    "Peanut butter sandwich",
+    "White cheese on white bread",
+    "Mini hot dogs",
+    "Soup with crackers"
+   ],
+   "answer": 1,
+   "d": 3
+  },
+  {
+   "id": "xmx383oi0s98gt",
+   "chapter": 9,
+   "no": 4,
+   "question": "Who offered to teach Abigail to ride a bike?",
+   "choices": [
+    "Mitchell",
+    "Mom",
+    "Dad",
+    "Aunt Diana"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "xmx383s4sc7x58",
+   "chapter": 10,
+   "no": 1,
+   "question": "What was the weather like on the next Saturday?",
+   "choices": [
+    "Rainy",
+    "Snowy",
+    "Sunny",
+    "Windy"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "xmx383s4ssvtlu",
+   "chapter": 10,
+   "no": 2,
+   "question": "What did the girl look for that she could not find?",
+   "choices": [
+    "Her crayons",
+    "Her library book",
+    "Her markers",
+    "Her backpack"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx383s4svsq5o",
+   "chapter": 10,
+   "no": 3,
+   "question": "Who did the girl ask about her missing things?",
+   "choices": [
+    "Her mother",
+    "Her father",
+    "Her teacher",
+    "The Pain"
+   ],
+   "answer": 3,
+   "d": 1
+  },
+  {
+   "id": "xmx383s4sjmp7d",
+   "chapter": 10,
+   "no": 4,
+   "question": "How did the Pain first answer when she asked him?",
+   "choices": [
+    "Of course",
+    "No way",
+    "Maybe",
+    "I don't know"
+   ],
+   "answer": 2,
+   "d": 3
+  },
+  {
+   "id": "xmx3841nt6vbtn",
+   "chapter": 11,
+   "no": 1,
+   "question": "When his sister called him a pain, what did he do?",
+   "choices": [
+    "He laughed",
+    "He yelled",
+    "He ran away",
+    "He cried"
+   ],
+   "answer": 0,
+   "d": 2
+  },
+  {
+   "id": "xmx3841ntul0bi",
+   "chapter": 11,
+   "no": 2,
+   "question": "What food did he say his sister was a big bowl of?",
+   "choices": [
+    "Pasta",
+    "Salad",
+    "Soup",
+    "Rice"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx3841ntbqfel",
+   "chapter": 11,
+   "no": 3,
+   "question": "Which word did his sister use to say how the soup sounded?",
+   "choices": [
+    "Salty",
+    "Hot",
+    "Yucky",
+    "Yummy"
+   ],
+   "answer": 3,
+   "d": 3
+  },
+  {
+   "id": "xmx3841nt7mkgw",
+   "chapter": 11,
+   "no": 4,
+   "question": "After she got mad, what did his sister do?",
+   "choices": [
+    "Called Dad",
+    "Went to bed",
+    "Chased him",
+    "Hid from him"
+   ],
+   "answer": 2,
+   "d": 2
+  },
+  {
+   "id": "xmx384cny8ywv5",
+   "chapter": 12,
+   "no": 1,
+   "question": "What game does the cat like best?",
+   "choices": [
+    "Run and chase",
+    "Jump rope",
+    "Tug of war",
+    "Hide and seek"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "xmx384cnzm5mk9",
+   "chapter": 12,
+   "no": 2,
+   "question": "Which thing does the boy throw during the game?",
+   "choices": [
+    "His teddy bear",
+    "His red ball",
+    "His elephant",
+    "His toy truck"
+   ],
+   "answer": 2,
+   "d": 3
+  },
+  {
+   "id": "xmx384cnzfo16h",
+   "chapter": 12,
+   "no": 3,
+   "question": "Why does the cat run around the children?",
+   "choices": [
+    "To stop the game",
+    "To get food",
+    "To hide away",
+    "To play too"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx384cnz8ds0m",
+   "chapter": 12,
+   "no": 4,
+   "question": "Who calls out for the children to stop fighting and biting?",
+   "choices": [
+    "Grandma and grandpa",
+    "The neighbors",
+    "The teacher",
+    "Mom and dad"
+   ],
+   "answer": 3,
+   "d": 1
+  }
+ ]
+}
