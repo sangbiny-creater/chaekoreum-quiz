@@ -38,7 +38,7 @@ Claude가 하는 일:
 
 ## 파일
 
-- `index.html`, `style.css`, `app.js`: 사이트 (빌드 도구 없음)
+- `index.html`, `style.css`, `app.js`: 사이트 (빌드 도구 없음). `app.js`나 `style.css`를 고치면 `index.html`의 `?v=` 날짜도 바꿔서 브라우저 캐시를 피한다.
 - `data/books.json`: 책 목록
 - `data/books/<id>.json`: 책별 문제 (`d`: 난이도 1=하, 2=중, 3=상)
 - `covers/`: 표지
