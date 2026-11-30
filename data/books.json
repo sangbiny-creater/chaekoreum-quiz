@@ -49,39 +49,6 @@
    "updatedAt": 1796037933414
   },
   {
-   "id": "bmx38fny3w5d28",
-   "title": "엄마, 화 났어?!",
-   "author": "솔로몬 S. 바게트",
-   "publisher": "SolnYou",
-   "lang": "ko",
-   "grade": "g12",
-   "cover": "covers/bmx38fny3w5d28.jpg",
-   "count": 16,
-   "chapters": [
-    {
-     "no": 1,
-     "title": "엄마는 미소천사",
-     "count": 4
-    },
-    {
-     "no": 2,
-     "title": "엄마, 화났어",
-     "count": 4
-    },
-    {
-     "no": 3,
-     "title": "마법의 주문",
-     "count": 4
-    },
-    {
-     "no": 4,
-     "title": "폭풍전야",
-     "count": 4
-    }
-   ],
-   "updatedAt": 1796041504362
-  },
-  {
    "id": "bmomgone2019",
    "title": "엄마가 사라진 날",
    "author": "고정욱 글, 이예숙 그림",
