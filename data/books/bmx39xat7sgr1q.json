@@ -1,0 +1,424 @@
+{
+ "id": "bmx39xat7sgr1q",
+ "title": "Lions at Lunchtime",
+ "author": "Mary Pope Osborne",
+ "publisher": "Random house",
+ "lang": "en",
+ "grade": "g34",
+ "cover": "covers/bmx39xat7sgr1q.jpg",
+ "count": 26,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Before Lunch",
+   "count": 3
+  },
+  {
+   "no": 2,
+   "title": "Jump, Beasts! Jump!",
+   "count": 3
+  },
+  {
+   "no": 3,
+   "title": "Disaster",
+   "count": 2
+  },
+  {
+   "no": 4,
+   "title": "Mud Bath",
+   "count": 2
+  },
+  {
+   "no": 5,
+   "title": "Ha-Ha",
+   "count": 3
+  },
+  {
+   "no": 6,
+   "title": "Spick-and-Span",
+   "count": 3
+  },
+  {
+   "no": 7,
+   "title": "Hi, There",
+   "count": 5
+  },
+  {
+   "no": 8,
+   "title": "Tiptoe",
+   "count": 3
+  },
+  {
+   "no": 9,
+   "title": "After Lunch",
+   "count": 2
+  }
+ ],
+ "updatedAt": 1796044672237,
+ "questions": [
+  {
+   "id": "xmx3ala3srqfpp",
+   "chapter": 1,
+   "no": 1,
+   "question": "Where were Jack and Annie coming back from at the start?",
+   "choices": [
+    "The school",
+    "The library",
+    "The grocery store",
+    "The zoo"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx3ala3t3coiz",
+   "chapter": 1,
+   "no": 2,
+   "question": "What kind of animal did Jack and Annie follow into the woods?",
+   "choices": [
+    "A little rabbit",
+    "A baby lion",
+    "A brown frog",
+    "A small deerlike animal"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx3ala3t2n0jd",
+   "chapter": 1,
+   "no": 3,
+   "question": "What did Jack take off after he climbed into the tree house?",
+   "choices": [
+    "His heavy pack",
+    "His rain boots",
+    "His warm coat",
+    "His winter hat"
+   ],
+   "answer": 0,
+   "d": 3
+  },
+  {
+   "id": "xmx3aldqvze370",
+   "chapter": 2,
+   "no": 1,
+   "question": "What animal was eating leaves from the tree outside the window?",
+   "choices": [
+    "A gazelle",
+    "A wildebeest",
+    "A zebra",
+    "A giraffe"
+   ],
+   "answer": 3,
+   "d": 1
+  },
+  {
+   "id": "xmx3aldqwucq3z",
+   "chapter": 2,
+   "no": 2,
+   "question": "Which two kinds of animals were on the same side of the river as Jack and Annie?",
+   "choices": [
+    "Birds and lions",
+    "Lions and zebras",
+    "Giraffes and zebras",
+    "Gazelles and giraffes"
+   ],
+   "answer": 2,
+   "d": 2
+  },
+  {
+   "id": "xmx3aldqw0z7j8",
+   "chapter": 2,
+   "no": 3,
+   "question": "Which animals swim across the river last?",
+   "choices": [
+    "The wildebeests",
+    "The giraffes",
+    "The tiny gazelles",
+    "The zebras"
+   ],
+   "answer": 2,
+   "d": 3
+  },
+  {
+   "id": "xmx3algrinpw20",
+   "chapter": 3,
+   "no": 1,
+   "question": "Which animal is the tallest in the world?",
+   "choices": [
+    "The wildebeest",
+    "The giraffe",
+    "The gazelle",
+    "The zebra"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx3algrmz7vgi",
+   "chapter": 3,
+   "no": 2,
+   "question": "What two foods did Jack forget to take out of his pack?",
+   "choices": [
+    "Eggs and rice",
+    "Peanut butter and bread",
+    "Apples and cheese",
+    "Milk and cookies"
+   ],
+   "answer": 1,
+   "d": 3
+  },
+  {
+   "id": "xmx3am8ag0z47y",
+   "chapter": 4,
+   "no": 1,
+   "question": "What did Annie fall into?",
+   "choices": [
+    "A deep cave",
+    "A pile of sand",
+    "A pool of mud",
+    "A river current"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx3am8agxge56",
+   "chapter": 4,
+   "no": 2,
+   "question": "What kind of bird circled over Jack and Annie?",
+   "choices": [
+    "An owl",
+    "A vulture",
+    "An eagle",
+    "A parrot"
+   ],
+   "answer": 1,
+   "d": 3
+  },
+  {
+   "id": "xmx3alo2t5gnrq",
+   "chapter": 5,
+   "no": 1,
+   "question": "Where did Annie lead the wildebeests to cross the river?",
+   "choices": [
+    "A muddy cave",
+    "A wooden bridge",
+    "A rocky hill",
+    "A sandy spot"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx3alo2uf2hb3",
+   "chapter": 5,
+   "no": 2,
+   "question": "What did Annie say Jack and she looked like after the river?",
+   "choices": [
+    "A lion",
+    "A traffic policeman",
+    "A mud suit",
+    "A zebra"
+   ],
+   "answer": 2,
+   "d": 3
+  },
+  {
+   "id": "xmx3alo2uy7eeg",
+   "chapter": 5,
+   "no": 3,
+   "question": "Which animals did Jack and Annie see standing in the tall grass?",
+   "choices": [
+    "Lions",
+    "Hyenas",
+    "Wildebeests",
+    "Zebras"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx3alrcgigowc",
+   "chapter": 6,
+   "no": 1,
+   "question": "What animal came out of the shadows to the pond?",
+   "choices": [
+    "A lion",
+    "An elephant",
+    "A zebra",
+    "A giraffe"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx3alrcgqikkr",
+   "chapter": 6,
+   "no": 2,
+   "question": "What did the elephant use to spray water on Annie?",
+   "choices": [
+    "Its feet",
+    "Its tail",
+    "Its ears",
+    "Its trunk"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xmx3alrchgz38j",
+   "chapter": 6,
+   "no": 3,
+   "question": "What color were the small bird's feathers?",
+   "choices": [
+    "Yellow",
+    "Dull gray",
+    "Bright red",
+    "Light blue"
+   ],
+   "answer": 1,
+   "d": 3
+  },
+  {
+   "id": "xmx3alvlwnddrf",
+   "chapter": 7,
+   "no": 1,
+   "question": "What did Annie think the round brown thing on the branch was at first?",
+   "choices": [
+    "A fruit",
+    "A nest",
+    "A rock",
+    "A lantern"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xmx3alvlwqwf4i",
+   "chapter": 7,
+   "no": 2,
+   "question": "What is the little gray bird called in Jack's book?",
+   "choices": [
+    "Bee eater",
+    "Forest finch",
+    "Sugar bird",
+    "Honey guide"
+   ],
+   "answer": 3,
+   "d": 1
+  },
+  {
+   "id": "xmx3alvlxu8a9u",
+   "chapter": 7,
+   "no": 3,
+   "question": "Which African people does the honey guide help?",
+   "choices": [
+    "The Maya",
+    "The Vikings",
+    "The Masai",
+    "The Zulu"
+   ],
+   "answer": 2,
+   "d": 2
+  },
+  {
+   "id": "xmx3alvlx5awcc",
+   "chapter": 7,
+   "no": 4,
+   "question": "What did Jack and Annie use to make the bees fly away?",
+   "choices": [
+    "Green weeds",
+    "Their hats",
+    "Smoke from a fire",
+    "Tree branches"
+   ],
+   "answer": 0,
+   "d": 2
+  },
+  {
+   "id": "xmx3alvly0cqcl",
+   "chapter": 7,
+   "no": 5,
+   "question": "What did Annie use to spread the peanut butter on the bread?",
+   "choices": [
+    "A knife",
+    "Her fingers",
+    "A leaf",
+    "A spoon"
+   ],
+   "answer": 1,
+   "d": 3
+  },
+  {
+   "id": "xmx3alyvugz21g",
+   "chapter": 8,
+   "no": 1,
+   "question": "How did Jack and Annie plan to walk to the rope ladder?",
+   "choices": [
+    "Swim",
+    "Crawl",
+    "Run fast",
+    "Tiptoe"
+   ],
+   "answer": 3,
+   "d": 1
+  },
+  {
+   "id": "xmx3alyvu66uli",
+   "chapter": 8,
+   "no": 2,
+   "question": "Which animals laughed and watched Jack and Annie?",
+   "choices": [
+    "Elephants",
+    "Monkeys",
+    "Hyenas",
+    "Zebras"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx3alyvvlp75m",
+   "chapter": 8,
+   "no": 3,
+   "question": "What one word was on the scroll at the end?",
+   "choices": [
+    "HONEY",
+    "GIRAFFE",
+    "LION",
+    "TIPTOE"
+   ],
+   "answer": 0,
+   "d": 3
+  },
+  {
+   "id": "xmx3am1zssginb",
+   "chapter": 9,
+   "no": 1,
+   "question": "What did Jack put with the other books after he pulled it from his pack?",
+   "choices": [
+    "The map book",
+    "The riddle card",
+    "The Africa book",
+    "The sandwich bag"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xmx3am1zuszg7f",
+   "chapter": 9,
+   "no": 2,
+   "question": "What did Jack do right before he said they should say they ate sandwiches on the way home?",
+   "choices": [
+    "Pushed his glasses",
+    "Opened the door",
+    "Waved to Mom",
+    "Picked up a scroll"
+   ],
+   "answer": 0,
+   "d": 3
+  }
+ ]
+}
