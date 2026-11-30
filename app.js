@@ -127,7 +127,7 @@ function renderBook(b){
           h("div",{class:"info"}, h("b",null,c.title), h("span",null,`${c.count}문제`))))),
       h("h2",{style:"margin-top:24px"},"2. 몇 문제를 풀까요?"),
       pool ? h("div",{class:"chips counts",role:"group","aria-label":"문제 수"}, steps.map(n=>
-        h("button",{class:"chip big",type:"button","aria-pressed":String(sel.n===n),onclick:()=>{ sel.want=n; renderBook(b); }}, n===pool && n>COUNT_STEPS[0] ? `모두 ${n}` : `${n}문제`)))
+        h("button",{class:"chip big",type:"button","aria-pressed":String(sel.n===n),onclick:()=>{ sel.want = n===pool ? Infinity : n; renderBook(b); }}, n===pool && n>COUNT_STEPS[0] ? `모두 ${n}` : `${n}문제`)))
         : h("p",{class:"small muted"},"먼저 챕터를 골라 주세요."),
       h("div",{class:"go"},
         h("div",{class:"small muted"}, pool ? `${chs.length===b.chapters.length?"전체":chs.length+"개 챕터"}에서 ${sel.n}문제` : "챕터를 골라 주세요",
