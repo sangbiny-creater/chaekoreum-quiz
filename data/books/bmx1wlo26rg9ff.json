@@ -82,7 +82,8 @@
     "서울",
     "파리"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 3
   },
   {
    "id": "xpp1q2",
@@ -95,7 +96,8 @@
     "개",
     "양"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 1
   },
   {
    "id": "xpp1q3",
@@ -108,7 +110,8 @@
     "네버랜드",
     "요정마을"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 1
   },
   {
    "id": "xpp1q4",
@@ -121,7 +124,8 @@
     "깃털",
     "나뭇잎"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 2
   },
   {
    "id": "xmx2cw81sg0oq0",
@@ -134,7 +138,8 @@
     "칼",
     "그림자"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx2cw81tvwvv3",
@@ -147,7 +152,8 @@
     "풀",
     "수건"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 2
   },
   {
    "id": "xmx2cw81t8dpze",
@@ -160,7 +166,8 @@
     "물로 씻었어요",
     "테이프로 붙였어요"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 3
   },
   {
    "id": "xmx2cw81uc4k3a",
@@ -173,7 +180,8 @@
     "반지",
     "구슬"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 2
   },
   {
    "id": "xmx2cwbaevv72y",
@@ -186,7 +194,8 @@
     "집을 잃은 소년들",
     "해적들"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwbafvhbt6",
@@ -199,7 +208,8 @@
     "별빛 가루",
     "반짝이는 모래"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 2
   },
   {
    "id": "xmx2cwbaffqq4j",
@@ -212,7 +222,8 @@
     "마이클",
     "존"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 1
   },
   {
    "id": "xmx2cwbafe15tg",
@@ -225,7 +236,8 @@
     "제임스 후크",
     "나나"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwebyy9eac",
@@ -238,7 +250,8 @@
     "우물 속",
     "나무 구멍"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 2
   },
   {
    "id": "xmx2cwebz62xez",
@@ -251,7 +264,8 @@
     "케이크",
     "빵"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwebz7ljld",
@@ -264,7 +278,8 @@
     "슬라이틀리",
     "투틀스"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx2cwebzo4iwt",
@@ -277,7 +292,8 @@
     "일주일",
     "하루"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 3
   },
   {
    "id": "xmx2cwh2roerq7",
@@ -290,7 +306,8 @@
     "작은 집",
     "큰 배"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwh2suzoc9",
@@ -303,7 +320,8 @@
     "피터의 칼",
     "웬디의 리본"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 3
   },
   {
    "id": "xmx2cwh2snmw2d",
@@ -316,7 +334,8 @@
     "엄마가 되는 것",
     "친구가 되는 것"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwh2spjcyp",
@@ -329,7 +348,8 @@
     "꽃들의 정원",
     "요정의 숲"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 2
   },
   {
    "id": "xmx2cwk495f5md",
@@ -342,7 +362,8 @@
     "팅커 벨",
     "웬디"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx2cwk4a82dva",
@@ -355,7 +376,8 @@
     "나무 위",
     "물속"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 2
   },
   {
    "id": "xmx2cwk4a15tip",
@@ -368,7 +390,8 @@
     "스타키",
     "후크"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx2cwk4ar48lv",
@@ -381,7 +404,8 @@
     "연어",
     "상어"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 2
   },
   {
    "id": "xmx2cwnegp3wae",
@@ -394,7 +418,8 @@
     "큰 방패",
     "나무 몽둥이"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 1
   },
   {
    "id": "xmx2cwneg6suc0",
@@ -407,7 +432,8 @@
     "시계 소리",
     "새 소리"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwneg532xd",
@@ -420,7 +446,8 @@
     "풍선",
     "우산"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 2
   },
   {
    "id": "xmx2cwnehlceac",
@@ -433,7 +460,8 @@
     "스타키의 모자",
     "웬디의 바구니"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 3
   },
   {
    "id": "xmx2cwqbbfxkhn",
@@ -446,7 +474,8 @@
     "낚시를 했어요",
     "노래를 불렀어요"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 3
   },
   {
    "id": "xmx2cwqbbru99b",
@@ -459,7 +488,8 @@
     "네버랜드",
     "바닷가"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 1
   },
   {
    "id": "xmx2cwqbc5ewbk",
@@ -472,7 +502,8 @@
     "물",
     "꿀"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwqbcy549g",
@@ -485,7 +516,8 @@
     "곰들",
     "늑대들"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 1
   },
   {
    "id": "xmx2cwtdxrcq5a",
@@ -498,7 +530,8 @@
     "밥을 먹고 있었어요",
     "낚시를 하고 있었어요"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 3
   },
   {
    "id": "xmx2cwtdxqxnia",
@@ -511,7 +544,8 @@
     "스미",
     "스타키"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwtdx2646x",
@@ -524,7 +558,8 @@
     "소금물",
     "독약"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 2
   },
   {
    "id": "xmx2cwtdyyo19l",
@@ -537,7 +572,8 @@
     "슬라이틀리",
     "팅커 벨"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx2cwwb20azlp",
@@ -550,7 +586,8 @@
     "상어",
     "악어"
    ],
-   "answer": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx2cwwb3ln9v0",
@@ -563,7 +600,8 @@
     "투틀스",
     "존"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 1
   },
   {
    "id": "xmx2cwwb3vwn7p",
@@ -576,7 +614,8 @@
     "투틀스",
     "마이클"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 3
   },
   {
    "id": "xmx2cwwb33zwtz",
@@ -589,7 +628,8 @@
     "돛대",
     "널빤지"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 2
   },
   {
    "id": "xmx2cwz8co7jhk",
@@ -602,7 +642,8 @@
     "대포 소리",
     "닭 울음소리"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 1
   },
   {
    "id": "xmx2cwz8c7g5w5",
@@ -615,7 +656,8 @@
     "에드",
     "슬라이틀리"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 2
   },
   {
    "id": "xmx2cwz8dvp4vc",
@@ -628,7 +670,8 @@
     "웬디의 망토",
     "아이들의 담요"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 3
   },
   {
    "id": "xmx2cwz8dzg2ww",
@@ -641,7 +684,8 @@
     "악어",
     "고래"
    ],
-   "answer": 2
+   "answer": 2,
+   "d": 1
   },
   {
    "id": "xmx2cx25e802ow",
@@ -654,7 +698,8 @@
     "마당 나무",
     "지하실"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 2
   },
   {
    "id": "xmx2cx25es0ytw",
@@ -667,7 +712,8 @@
     "대문",
     "지붕"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 1
   },
   {
    "id": "xmx2cx25fob0j2",
@@ -680,7 +726,8 @@
     "학교 친구들",
     "배를 탄 해적들"
    ],
-   "answer": 0
+   "answer": 0,
+   "d": 2
   },
   {
    "id": "xmx2cx25fuh8oo",
@@ -693,7 +740,8 @@
     "팅커",
     "마거릿"
    ],
-   "answer": 1
+   "answer": 1,
+   "d": 2
   }
  ]
 }

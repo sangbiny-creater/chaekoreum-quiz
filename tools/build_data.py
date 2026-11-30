@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""책오름 도서DB 덤프 -> 문제 풀이 사이트 데이터.
+"""책자람 도서DB 덤프 -> 문제 풀이 사이트 데이터.
 
 사용법:
   python3 tools/build_data.py <덤프 폴더>
@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LANGS = {"ko": "한글", "en": "영어"}
 GRADES = {"pre": "예비초", "g12": "초1~2", "g34": "초3~4", "g56": "초5~6"}
 GRADE_ORDER = ["pre", "g12", "g34", "g56"]
+LEVEL_NUM = {"하": 1, "중": 2, "상": 3}
 
 
 def load(p: Path):
@@ -72,6 +73,8 @@ def main(dump: Path):
                 "question": q["question"].strip(),
                 "choices": [str(c).strip() for c in q["choices"]],
                 "answer": int(q["answerIndex"]),
+                # 난이도: 1=하, 2=중, 3=상 (문제 고르기에만 쓰고 화면에는 보이지 않는다)
+                "d": LEVEL_NUM.get(q.get("level"), 2),
             })
 
         cover = ""
