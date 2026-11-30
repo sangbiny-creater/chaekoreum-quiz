@@ -91,7 +91,7 @@ function bestOf(bookId, part){
 async function bookView(id){
   show(h("p",{class:"loading"},"불러오는 중…"));
   let b; try{ b = await loadBook(id); }catch{ return show(h("p",{class:"empty"},"이 책을 찾을 수 없어요."), h("p",{class:"empty"},h("a",{href:"#"},"책 목록으로"))); }
-  if (!S.sel || S.sel.bookId!==b.id) S.sel = {bookId:b.id, chs:new Set(b.chapters.map(c=>c.no)), n:Math.min(10, b.count)};
+  if (!S.sel || S.sel.bookId!==b.id) S.sel = {bookId:b.id, chs:new Set(b.chapters.map(c=>c.no)), want:10, n:0};
   renderBook(b);
 }
 function renderBook(b){
@@ -100,7 +100,8 @@ function renderBook(b){
   const pool = b.questions.filter(q=>sel.chs.has(q.chapter)).length;
   const allOn = chs.length===b.chapters.length;
   const steps = [...COUNT_STEPS.filter(n=>n<pool), pool].filter((n,i,a)=>n>0 && a.indexOf(n)===i);
-  if (!steps.includes(sel.n)) sel.n = steps.filter(n=>n<=sel.n).pop() || steps[0] || 0;
+  // 아이가 고른 문제 수(want)를 기억해 두고, 고른 챕터에 문제가 그보다 적으면 가능한 만큼만
+  sel.n = steps.filter(n=>n<=sel.want).pop() || steps[0] || 0;
   const part = chs.length ? partKey(b, chs) : "";
   const best = part ? bestOf(b.id, part) : null;
   const toggle = no => { if (sel.chs.has(no)) sel.chs.delete(no); else sel.chs.add(no); renderBook(b); };
@@ -126,7 +127,7 @@ function renderBook(b){
           h("div",{class:"info"}, h("b",null,c.title), h("span",null,`${c.count}문제`))))),
       h("h2",{style:"margin-top:24px"},"2. 몇 문제를 풀까요?"),
       pool ? h("div",{class:"chips counts",role:"group","aria-label":"문제 수"}, steps.map(n=>
-        h("button",{class:"chip big",type:"button","aria-pressed":String(sel.n===n),onclick:()=>{ sel.n=n; renderBook(b); }}, n===pool && n>COUNT_STEPS[0] ? `모두 ${n}` : `${n}문제`)))
+        h("button",{class:"chip big",type:"button","aria-pressed":String(sel.n===n),onclick:()=>{ sel.want=n; renderBook(b); }}, n===pool && n>COUNT_STEPS[0] ? `모두 ${n}` : `${n}문제`)))
         : h("p",{class:"small muted"},"먼저 챕터를 골라 주세요."),
       h("div",{class:"go"},
         h("div",{class:"small muted"}, pool ? `${chs.length===b.chapters.length?"전체":chs.length+"개 챕터"}에서 ${sel.n}문제` : "챕터를 골라 주세요",
@@ -158,7 +159,7 @@ async function startPlay(id, part, n, onlyIds){
   if (!qs.length) return bookView(id);
   const key = partKey(b, chs);
   const label = key==="all" ? "전체" : chs.length===1 ? `${chs[0]}장 ${(b.chapters.find(c=>c.no===chs[0])||{}).title||""}` : `${chs.length}개 챕터`;
-  S.sel = {bookId:b.id, chs:new Set(chs), n:count};
+  S.sel = {bookId:b.id, chs:new Set(chs), want:(S.sel&&S.sel.bookId===b.id&&S.sel.want)||count, n:count};
   S.play = {
     book:b, part:key, n:count, label, retry: !!onlyIds,
     list: qs.map(q=>({...q, order:shuffle([0,1,2,3])})),
