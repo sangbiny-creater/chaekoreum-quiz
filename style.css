@@ -102,10 +102,10 @@ body.is-home .wrap{padding-top:8px}
 .wrap{max-width:1200px}
 .top-in{max-width:1200px}
 .hero-t{word-break:keep-all}
-.hero{position:relative;border-radius:28px;overflow:hidden;min-height:360px;display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:end;padding:40px 36px 28px;
+.hero{position:relative;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:end;padding:28px 36px;
   background:linear-gradient(180deg,#9fd8f5 0%,#c9ecfb 45%,#bfe6a1 62%,#7cc45e 100%)}
 .hero-bgs{position:absolute;inset:0}
-.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 2s ease}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 80%;opacity:0;transition:opacity 2s ease}
 .hero-bg.on{opacity:1}
 .hero-main,.me-card{position:relative}
 .hero-main{align-self:end;min-width:0}
