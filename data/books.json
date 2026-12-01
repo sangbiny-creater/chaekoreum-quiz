@@ -366,6 +366,81 @@
    "intro": ""
   },
   {
+   "id": "bmx56lse5p47eg",
+   "title": "로미오와 줄리엣",
+   "author": "원작 윌리엄 셰익스피어, 글 송윤섭, 그림 김혜연",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx56lse5p47eg.jpg",
+   "count": 42,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "서로 미워하는 두 집안",
+     "count": 4
+    },
+    {
+     "no": 2,
+     "title": "캐풀렛의 초대장",
+     "count": 3
+    },
+    {
+     "no": 3,
+     "title": "가면무도회",
+     "count": 5
+    },
+    {
+     "no": 4,
+     "title": "사랑을 약속한 두 사람",
+     "count": 3
+    },
+    {
+     "no": 5,
+     "title": "비밀 결혼식",
+     "count": 5
+    },
+    {
+     "no": 6,
+     "title": "티볼트와 로미오의 결투",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "베로나에서 쫓겨난 로미오",
+     "count": 3
+    },
+    {
+     "no": 8,
+     "title": "파리스 백작의 방문",
+     "count": 2
+    },
+    {
+     "no": 9,
+     "title": "함께 보낸 마지막 밤",
+     "count": 4
+    },
+    {
+     "no": 10,
+     "title": "로렌스 신부의 계획",
+     "count": 3
+    },
+    {
+     "no": 11,
+     "title": "장례식이 된 결혼식",
+     "count": 2
+    },
+    {
+     "no": 12,
+     "title": "죽음을 넘어선 사랑",
+     "count": 4
+    }
+   ],
+   "updatedAt": 1796160666341,
+   "createdAt": 1796158852349,
+   "intro": ""
+  },
+  {
    "id": "bmx3arn3360yho",
    "title": "미녀와 야수",
    "author": "잔 마리 르 프랑스 드 보몽 원작, 이시이 무츠미 편역, 양수현 번역",
@@ -573,6 +648,146 @@
    ],
    "updatedAt": 1796127926785,
    "createdAt": 1796125662919,
+   "intro": ""
+  },
+  {
+   "id": "bmx5616egao63k",
+   "title": "집 없는 아이",
+   "author": "엑토르 말로 원작, 양수현 번역",
+   "publisher": "은하수",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx5616egao63k.jpg",
+   "count": 53,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "샤바농 마을",
+     "count": 6
+    },
+    {
+     "no": 2,
+     "title": "할아버지와의 여행",
+     "count": 5
+    },
+    {
+     "no": 3,
+     "title": "힘든 나날들",
+     "count": 5
+    },
+    {
+     "no": 4,
+     "title": "백조호에 탄 레미",
+     "count": 3
+    },
+    {
+     "no": 5,
+     "title": "영원한 이별",
+     "count": 5
+    },
+    {
+     "no": 6,
+     "title": "파리의 가로폴리",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "꽃을 키우는 집",
+     "count": 6
+    },
+    {
+     "no": 8,
+     "title": "레미 극단",
+     "count": 4
+    },
+    {
+     "no": 9,
+     "title": "탄광에서",
+     "count": 5
+    },
+    {
+     "no": 10,
+     "title": "어머니에게 가는 길",
+     "count": 3
+    },
+    {
+     "no": 11,
+     "title": "드리스콜 가족",
+     "count": 3
+    },
+    {
+     "no": 12,
+     "title": "드디어 찾은 행복",
+     "count": 4
+    }
+   ],
+   "updatedAt": 1796159682690,
+   "createdAt": 1796157890728,
+   "intro": ""
+  },
+  {
+   "id": "bmx55hzpri3dn5",
+   "title": "프랑켄슈타인",
+   "author": "원작 메리 셸리, 글 정희성, 그림 윤현우",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx55hzpri3dn5.jpg",
+   "count": 52,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "북극 바다에서 만난 남자",
+     "count": 4
+    },
+    {
+     "no": 2,
+     "title": "제네바에서 보낸 시절",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "생명의 비밀을 찾아서",
+     "count": 5
+    },
+    {
+     "no": 4,
+     "title": "괴물의 탄생",
+     "count": 6
+    },
+    {
+     "no": 5,
+     "title": "누가 동생을 죽였을까?",
+     "count": 7
+    },
+    {
+     "no": 6,
+     "title": "괴물의 간절한 소원",
+     "count": 6
+    },
+    {
+     "no": 7,
+     "title": "고민에 빠진 빅토르",
+     "count": 4
+    },
+    {
+     "no": 8,
+     "title": "약속을 어긴 대가",
+     "count": 5
+    },
+    {
+     "no": 9,
+     "title": "끝없는 복수의 길",
+     "count": 5
+    },
+    {
+     "no": 10,
+     "title": "프랑켄슈타인의 죽음과 괴물의 고백",
+     "count": 6
+    }
+   ],
+   "updatedAt": 1796158620172,
+   "createdAt": 1796156995599,
    "intro": ""
   },
   {
