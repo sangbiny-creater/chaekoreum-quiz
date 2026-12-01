@@ -47,7 +47,8 @@
     }
    ],
    "updatedAt": 1796037933414,
-   "createdAt": 1796037579700
+   "createdAt": 1796037579700,
+   "intro": ""
   },
   {
    "id": "bmomgone2019",
@@ -101,7 +102,8 @@
     }
    ],
    "updatedAt": 1795960386817,
-   "createdAt": 1795958900000
+   "createdAt": 1795958900000,
+   "intro": ""
   },
   {
    "id": "bmx1wlo26rg9ff",
@@ -175,7 +177,8 @@
     }
    ],
    "updatedAt": 1796042886498,
-   "createdAt": 1795960652046
+   "createdAt": 1795960652046,
+   "intro": ""
   },
   {
    "id": "bmx39xat7sgr1q",
@@ -234,7 +237,8 @@
     }
    ],
    "updatedAt": 1796044672237,
-   "createdAt": 1796043495932
+   "createdAt": 1796043495932,
+   "intro": ""
   },
   {
    "id": "bmx37erx2iq0p0",
@@ -308,7 +312,8 @@
     }
    ],
    "updatedAt": 1796040494843,
-   "createdAt": 1796039272406
+   "createdAt": 1796039272406,
+   "intro": ""
   },
   {
    "id": "bmx3arn3360yho",
@@ -357,7 +362,8 @@
     }
    ],
    "updatedAt": 1796047319683,
-   "createdAt": 1796044911519
+   "createdAt": 1796044911519,
+   "intro": ""
   },
   {
    "id": "bmx4muf9jgv5v3",
@@ -421,7 +427,138 @@
     }
    ],
    "updatedAt": 1796127926785,
-   "createdAt": 1796125662919
+   "createdAt": 1796125662919,
+   "intro": ""
+  },
+  {
+   "id": "bmx4qpa0rl2573",
+   "title": "홍당무",
+   "author": "원작 쥘 르나르, 글 양태석, 그림 라임스튜디오",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx4qpa0rl2573.jpg",
+   "count": 53,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "닭장 문 닫기",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "자고새",
+     "count": 2
+    },
+    {
+     "no": 3,
+     "title": "무서운 꿈",
+     "count": 2
+    },
+    {
+     "no": 4,
+     "title": "오줌싸개",
+     "count": 2
+    },
+    {
+     "no": 5,
+     "title": "요강",
+     "count": 3
+    },
+    {
+     "no": 6,
+     "title": "멜론과 토끼",
+     "count": 2
+    },
+    {
+     "no": 7,
+     "title": "곡괭이",
+     "count": 2
+    },
+    {
+     "no": 8,
+     "title": "8 사냥총",
+     "count": 3
+    },
+    {
+     "no": 9,
+     "title": "나팔",
+     "count": 2
+    },
+    {
+     "no": 10,
+     "title": "오노린 할멈",
+     "count": 2
+    },
+    {
+     "no": 11,
+     "title": "냄비",
+     "count": 3
+    },
+    {
+     "no": 12,
+     "title": "아가트",
+     "count": 2
+    },
+    {
+     "no": 13,
+     "title": "홍당무가 하는 일",
+     "count": 2
+    },
+    {
+     "no": 14,
+     "title": "오는 길, 가는 길",
+     "count": 2
+    },
+    {
+     "no": 15,
+     "title": "펜대",
+     "count": 2
+    },
+    {
+     "no": 16,
+     "title": "아빠와 주고받은 편지",
+     "count": 4
+    },
+    {
+     "no": 17,
+     "title": "대부",
+     "count": 2
+    },
+    {
+     "no": 18,
+     "title": "샘",
+     "count": 2
+    },
+    {
+     "no": 19,
+     "title": "지렁이",
+     "count": 2
+    },
+    {
+     "no": 20,
+     "title": "결혼식 놀이",
+     "count": 2
+    },
+    {
+     "no": 21,
+     "title": "낚싯바늘",
+     "count": 3
+    },
+    {
+     "no": 22,
+     "title": "반항",
+     "count": 2
+    },
+    {
+     "no": 23,
+     "title": "마지막 말",
+     "count": 3
+    }
+   ],
+   "updatedAt": 1796133776970,
+   "createdAt": 1796132141308,
+   "intro": ""
   }
  ]
 }
