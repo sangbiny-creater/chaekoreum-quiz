@@ -288,6 +288,7 @@ async function bookView(id){
   renderBook(b);
 }
 /* ---------- 01 도서 상세 ---------- */
+const chTitle = c => String(c.title||"").replace(/^\s*\d+\s*장[.:\s]*/,"");
 function renderBook(b){
   const sel = S.sel, sm = selSummary(b, sel);
   const part = sm.chs.length ? partKey(b, sm.chs) : "all";
@@ -297,20 +298,17 @@ function renderBook(b){
     h("section",{class:"bd"},
       coverEl(b),
       h("div",{class:"bd-info"},
-        h("div",{class:"bd-title"}, h("h1",null,b.title),
-          h("button",{class:"gear",type:"button","aria-label":"문제 설정",title:"문제 설정",onclick:()=>openSettings(b)}, iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙"))),
+        h("div",{class:"bd-title"}, h("h1",null,b.title)),
         h("dl",{class:"bd-meta"},
           h("dt",null, iconImg("author"), "지은이"), h("dd",null, b.author||"—"),
           h("dt",null, iconImg("publisher"), "출판사"), h("dd",null, b.publisher||"—"),
           h("dt",null, iconImg("level"), "읽기 수준"), h("dd",null, h("span",{class:"lvchip"}, LEVEL_NAMES[b.grade]||GRADES[b.grade]||""))),
-        h("div",{class:"bd-intro"},
-          h("h2",null, iconImg("intro"), b.intro ? "책 소개" : "차례"),
-          b.intro ? h("p",null,b.intro)
-            : h("ol",{class:"toc"}, b.chapters.map(c=>h("li",null, h("b",null,`${c.no}장`), " ", String(c.title).replace(/^\s*\d+\s*장[.:\s]*/,""))))))),
-    h("div",{class:"bd-go"},
-      h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
-      h("button",{class:"bd-set",type:"button",onclick:()=>openSettings(b)},
-        `${sm.range} · ${sm.n}문제`, best ? h("span",{class:"muted"},` · 최고 ${best.score}/${best.total}`) : null, h("u",null,"바꾸기"))));
+        h("div",{class:"bd-play"},
+          h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
+          h("div",{class:"bd-set"},
+            h("span",null, `${sm.range} ${sm.n}문제`, best ? h("b",null,` 최고 ${best.score}/${best.total}`) : null),
+            h("button",{class:"gear",type:"button","aria-label":"문제 설정 바꾸기",title:"문제 설정",onclick:()=>openSettings(b)},
+              iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙")))))));
 }
 /* ---------- 02 문제 설정 ---------- */
 function openSettings(b){
@@ -330,10 +328,11 @@ function openSettings(b){
         onclick:()=>{ draft.want = n===pool ? Infinity : n; draw(); }}, n===pool && !COUNT_OPTS.includes(n) ? `모두 ${n}문제` : `${n}문제`)))
         : h("p",{class:"small muted"},"출제 범위를 먼저 골라 주세요."),
       h("h3",null, iconImg("range"), "출제 범위 ", h("small",null,"(장 선택 · 여러 개 가능)")),
-      h("div",{class:"pills"},
-        h("button",{type:"button",class:"pill","aria-pressed":String(allOn),onclick:()=>{ draft.chs = allOn ? new Set() : new Set(b.chapters.map(c=>c.no)); draw(); }},"전체"),
-        b.chapters.map(c=>h("button",{type:"button",class:"pill",title:c.title,"aria-pressed":String(!allOn && draft.chs.has(c.no)),
-          onclick:()=>{ if (allOn) draft.chs = new Set([c.no]); else if (draft.chs.has(c.no)) draft.chs.delete(c.no); else draft.chs.add(c.no); draw(); }}, `${c.no}장`))),
+      h("div",{class:"range"},
+        h("button",{type:"button",class:"pill all-pill","aria-pressed":String(allOn),onclick:()=>{ draft.chs = allOn ? new Set() : new Set(b.chapters.map(c=>c.no)); draw(); }},`전체 (${b.count}문제)`),
+        h("div",{class:"ch-pills"}, b.chapters.map(c=>h("button",{type:"button",class:"pill ch-pill","aria-pressed":String(!allOn && draft.chs.has(c.no)),
+          onclick:()=>{ if (allOn) draft.chs = new Set([c.no]); else if (draft.chs.has(c.no)) draft.chs.delete(c.no); else draft.chs.add(c.no); draw(); }},
+          h("b",null,`${c.no}장`), h("span",null, chTitle(c)), h("small",null,`${c.count}문제`))))),
       h("p",{class:"small muted set-sum"}, draft.chs.size ? `${allOn?"전체":[...draft.chs].sort((a,b)=>a-b).map(n=>n+"장").join(", ")}에서 ${Math.min(draft.want,pool)}문제를 내요` : "장을 하나 이상 골라 주세요"),
       h("div",{class:"set-btns"},
         h("button",{type:"button",class:"btn",onclick:close},"취소"),
