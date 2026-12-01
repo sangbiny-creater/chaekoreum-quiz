@@ -316,6 +316,56 @@
    "intro": ""
   },
   {
+   "id": "bmx4rs063pdala",
+   "title": "눈의 여왕",
+   "author": "원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx4rs063pdala.jpg",
+   "count": 38,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "깨진 거울 조각",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "카이와 게르다",
+     "count": 7
+    },
+    {
+     "no": 3,
+     "title": "요술쟁이 할머니의 꽃밭",
+     "count": 7
+    },
+    {
+     "no": 4,
+     "title": "똑똑한 공주와 까마귀",
+     "count": 6
+    },
+    {
+     "no": 5,
+     "title": "산적의 딸",
+     "count": 6
+    },
+    {
+     "no": 6,
+     "title": "라플란드 할머니와 핀란드 할머니",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "눈의 여왕의 성",
+     "count": 6
+    }
+   ],
+   "updatedAt": 1796151289794,
+   "createdAt": 1796133948123,
+   "intro": ""
+  },
+  {
    "id": "bmx3arn3360yho",
    "title": "미녀와 야수",
    "author": "잔 마리 르 프랑스 드 보몽 원작, 이시이 무츠미 편역, 양수현 번역",
