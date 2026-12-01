@@ -54,7 +54,7 @@
    "count": 2
   }
  ],
- "updatedAt": 1796044672237,
+ "updatedAt": 1796150651093,
  "createdAt": 1796043495932,
  "intro": "",
  "questions": [
@@ -87,18 +87,18 @@
    "d": 2
   },
   {
-   "id": "xmx3ala3t2n0jd",
+   "id": "xmx51pkjeyg5en",
    "chapter": 1,
    "no": 3,
-   "question": "What did Jack take off after he climbed into the tree house?",
+   "question": "Who was not at the tree house window when Jack and Annie first came?",
    "choices": [
-    "His heavy pack",
-    "His rain boots",
-    "His warm coat",
-    "His winter hat"
+    "Morgan",
+    "Kathleen",
+    "Teddy",
+    "Peanut"
    ],
    "answer": 0,
-   "d": 3
+   "d": 1
   },
   {
    "id": "xmx3aldqvze370",
@@ -129,18 +129,18 @@
    "d": 2
   },
   {
-   "id": "xmx3aldqw0z7j8",
+   "id": "xmx51pmr4hkqga",
    "chapter": 2,
    "no": 3,
-   "question": "Which animals swim across the river last?",
+   "question": "What is the name of the river the animals must cross?",
    "choices": [
-    "The wildebeests",
-    "The giraffes",
-    "The tiny gazelles",
-    "The zebras"
+    "Nile River",
+    "Congo River",
+    "Kenya River",
+    "Mara River"
    ],
-   "answer": 2,
-   "d": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx3algrinpw20",
@@ -157,18 +157,18 @@
    "d": 1
   },
   {
-   "id": "xmx3algrmz7vgi",
+   "id": "xmx51pox39g0mu",
    "chapter": 3,
    "no": 2,
-   "question": "What two foods did Jack forget to take out of his pack?",
+   "question": "Which animals do lions usually stay away from?",
    "choices": [
-    "Eggs and rice",
-    "Peanut butter and bread",
-    "Apples and cheese",
-    "Milk and cookies"
+    "Zebras",
+    "Gazelles",
+    "Giraffes",
+    "Wildebeests"
    ],
-   "answer": 1,
-   "d": 3
+   "answer": 2,
+   "d": 1
   },
   {
    "id": "xmx3am8ag0z47y",
@@ -185,18 +185,18 @@
    "d": 1
   },
   {
-   "id": "xmx3am8agxge56",
+   "id": "xmx51pr2xl5apl",
    "chapter": 4,
    "no": 2,
-   "question": "What kind of bird circled over Jack and Annie?",
+   "question": "What did Jack pick up to help pull Annie out?",
    "choices": [
-    "An owl",
-    "A vulture",
-    "An eagle",
-    "A parrot"
+    "A rope",
+    "A big net",
+    "A long towel",
+    "A tree branch"
    ],
-   "answer": 1,
-   "d": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx3alo2t5gnrq",
@@ -213,18 +213,18 @@
    "d": 2
   },
   {
-   "id": "xmx3alo2uf2hb3",
+   "id": "xmx51pt4xegk2f",
    "chapter": 5,
    "no": 2,
-   "question": "What did Annie say Jack and she looked like after the river?",
+   "question": "What did Jack take out to look up the spotted animals?",
    "choices": [
-    "A lion",
-    "A traffic policeman",
-    "A mud suit",
-    "A zebra"
+    "A camera",
+    "The book",
+    "A notebook",
+    "A map"
    ],
-   "answer": 2,
-   "d": 3
+   "answer": 1,
+   "d": 1
   },
   {
    "id": "xmx3alo2uy7eeg",
@@ -269,18 +269,18 @@
    "d": 2
   },
   {
-   "id": "xmx3alrchgz38j",
+   "id": "xmx51pvewb3330",
    "chapter": 6,
    "no": 3,
-   "question": "What color were the small bird's feathers?",
+   "question": "Why did Jack decide to leave Annie and solve the riddle alone?",
    "choices": [
-    "Yellow",
-    "Dull gray",
-    "Bright red",
-    "Light blue"
+    "He was afraid of the elephant",
+    "Annie was too slow",
+    "He wanted to eat lunch",
+    "Annie kept getting distracted"
    ],
-   "answer": 1,
-   "d": 3
+   "answer": 3,
+   "d": 2
   },
   {
    "id": "xmx3alvlwnddrf",
@@ -381,18 +381,18 @@
    "d": 1
   },
   {
-   "id": "xmx3alyvvlp75m",
+   "id": "xmx51pxt1kqq5h",
    "chapter": 8,
    "no": 3,
-   "question": "What one word was on the scroll at the end?",
+   "question": "What did Jack and Annie hide under to get close to the tree house?",
    "choices": [
-    "HONEY",
-    "GIRAFFE",
-    "LION",
-    "TIPTOE"
+    "A big rock",
+    "A lion",
+    "A zebra",
+    "A giraffe"
    ],
-   "answer": 0,
-   "d": 3
+   "answer": 3,
+   "d": 1
   },
   {
    "id": "xmx3am1zssginb",
@@ -409,18 +409,18 @@
    "d": 1
   },
   {
-   "id": "xmx3am1zuszg7f",
+   "id": "xmx51q0113wx13",
    "chapter": 9,
    "no": 2,
-   "question": "What did Jack do right before he said they should say they ate sandwiches on the way home?",
+   "question": "What did Annie put with the other two scrolls?",
    "choices": [
-    "Pushed his glasses",
-    "Opened the door",
-    "Waved to Mom",
-    "Picked up a scroll"
+    "Jack's glasses",
+    "The Africa book",
+    "The new scroll",
+    "Her backpack"
    ],
-   "answer": 0,
-   "d": 3
+   "answer": 2,
+   "d": 1
   }
  ]
 }
