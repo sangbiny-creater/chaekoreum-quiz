@@ -201,7 +201,8 @@ function homeView(){
     h("button",{class:"chip",type:"button","aria-pressed":String(f[key]===v), onclick:()=>{ f[key]=v; homeView(); }}, l)));
   let list = S.books.filter(b=>(f.grade==="all"||b.grade===f.grade)&&(f.lang==="all"||b.lang===f.lang));
   if (f.sort && f.sort!=="title") list = sortBooks(list, f.sort==="pick" ? "pick" : f.sort);
-  if (f.q.trim()){ const q=f.q.trim().toLowerCase(); list = list.filter(b=>(b.title+" "+b.author).toLowerCase().includes(q)); }
+  if (f.q.trim()){ const flat = s => String(s||"").toLowerCase().replace(/[\s·.,:'’!?~-]+/g,""); const q=flat(f.q);
+    list = list.filter(b=>[b.title,b.author,b.publisher].some(x=>flat(x).includes(q))); }
   const search = h("input",{class:"search",type:"search",id:"q",placeholder:"책 제목이나 지은이로 찾기",value:f.q,
     oninput:e=>{ f.q=e.target.value; const pos=e.target.selectionStart; homeView(); const el=document.getElementById("q"); el.focus(); try{el.setSelectionRange(pos,pos);}catch{} }});
   show(
