@@ -27,15 +27,17 @@ const bestKey = (bookId, part) => `best:${bookId}:${part}`;
 /* ---------- 프로필과 독서 기록 (지금은 이 기기의 브라우저에만 저장) ---------- */
 const AVATARS = [1,2,3,4,5,6,7,8,9,10,11,12];
 const profile = () => store.get("profile");
-function history(){ const h = store.get("history"); return Array.isArray(h) ? h : []; }
+function playLog(){ const h = store.get("history"); return Array.isArray(h) ? h : []; }
 // 문제를 끝까지 푼 책 = 읽은 책
 function readBookIds(){
-  const ids = new Set(history().map(x=>x.bookId));
+  const ids = new Set(playLog().map(x=>x.bookId));
   try{ for (let i=0;i<localStorage.length;i++){ const k=localStorage.key(i)||""; const m=k.match(/^chaekoreum:best:([^:]+):/); if (m) ids.add(m[1]); } }catch{}
   return ids;
 }
 // 포인트: 맞힌 문제 1개당 1P, 다 맞히면 5P 더
-const points = () => history().reduce((s,x)=>s + x.score + (x.score===x.total ? 5 : 0), 0);
+// 포인트: 처음으로 맞힌 문제마다 1P. 같은 문제를 다시 맞혀도 더하지 않는다
+function solved(){ const v = store.get("solved"); return v && typeof v==="object" ? v : {}; }
+const points = () => Object.values(solved()).reduce((s,ids)=>s + (Array.isArray(ids)?ids.length:0), 0);
 const LEVELS = [[0,"새싹 독서가"],[2,"떡잎 독서가"],[4,"줄기 독서가"],[7,"꽃봉오리 독서가"],[10,"독서왕"],[15,"책나무"]];
 function level(n){ let lv=1, name=LEVELS[0][1]; LEVELS.forEach(([min,t],i)=>{ if (n>=min){ lv=i+1; name=t; } }); return {lv, name}; }
 function avatarEl(p, cls){
@@ -176,7 +178,7 @@ function landingView(){
 function sortBooks(books, sort){
   const list = books.slice();
   if (sort==="popular"){
-    const plays = {}; history().forEach(x=>plays[x.bookId]=(plays[x.bookId]||0)+1);
+    const plays = {}; playLog().forEach(x=>plays[x.bookId]=(plays[x.bookId]||0)+1);
     return list.sort((a,b)=>(plays[b.id]||0)-(plays[a.id]||0) || b.count-a.count);
   }
   if (sort==="new") return list.sort((a,b)=>(b.createdAt||b.updatedAt||0)-(a.createdAt||a.updatedAt||0));
@@ -191,6 +193,11 @@ function sortBooks(books, sort){
   return list;
 }
 window.addEventListener("hashchange", route);
+// 주소가 지금과 같으면 hashchange가 일어나지 않으므로 직접 다시 연다 (예: 같은 설정으로 다시 풀기)
+document.addEventListener("click", e=>{
+  const a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (a && a.getAttribute("href")===location.hash){ e.preventDefault(); route(); }
+});
 
 /* ---------- 도서목록 ---------- */
 const SORTS = {title:"제목순", new:"신규", popular:"인기"};
@@ -218,7 +225,7 @@ function homeView(){
         return h("a",{class:"card",href:"#book/"+encodeURIComponent(b.id)},
           coverEl(b), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
           h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},`${b.count}문제`),
-            best ? h("span",{class:"tag star"},`최고 ${best.score}/${best.total}`) : null));
+            best ? h("span",{class:"tag star"},`최근 ${best.score}/${best.total}`) : null));
       }))
     : h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 다른 학년을 눌러 보세요." : "아직 준비된 책이 없어요."));
 }
@@ -235,13 +242,13 @@ function shelfView(){
   show(h("section",{class:"hello"}, h("h1",null,"내 책장"), h("p",null, list.length ? `문제를 푼 책 ${list.length}권이에요.` : "아직 문제를 푼 책이 없어요.")),
     list.length ? h("div",{class:"grid"}, list.map(b=>{ const best = bestOf(b.id,"all");
       return h("a",{class:"card",href:"#book/"+encodeURIComponent(b.id)}, coverEl(b), h("div",{class:"t"},b.title),
-        h("div",{class:"tags"}, best ? h("span",{class:"tag star"},`전체 최고 ${best.score}/${best.total}`) : h("span",{class:"tag"},"챕터별로 풀었어요"))); }))
+        h("div",{class:"tags"}, best ? h("span",{class:"tag star"},`전체 최근 ${best.score}/${best.total}`) : h("span",{class:"tag"},"챕터별로 풀었어요"))); }))
     : h("p",{class:"empty"}, h("a",{class:"btn primary",href:"#books"},"책 고르러 가기")));
 }
 /* ---------- 독서기록: 푼 기록 ---------- */
 function logView(){
   if (!profile()) return show(...needLogin("독서기록"));
-  const hs = history().slice().reverse();
+  const hs = playLog().slice().reverse();
   const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
   const nRead = [...readBookIds()].filter(id=>byId[id]).length;
   const fmt = t => new Date(t).toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"});
@@ -265,8 +272,10 @@ function partChapters(b, part){
   return String(part).split(",").map(Number).filter(n=>b.chapters.some(c=>c.no===n));
 }
 // 같은 책·같은 챕터 조합에서 가장 좋은 기록 (문제 수가 달라도 맞힌 비율이 가장 높은 것)
+// 그 범위를 가장 최근에 끝까지 푼 결과 (틀린 문제 다시 풀기는 제외)
+const lastKey = (bookId, part) => `last:${bookId}:${part}`;
 function bestOf(bookId, part){
-  const r = store.get(bestKey(bookId, part));
+  const r = store.get(lastKey(bookId, part)) || store.get(bestKey(bookId, part));
   return r && r.total ? r : null;
 }
 const LEVEL_NAMES = {pre:"예비 초등", g12:"초등 저학년 (1~2학년)", g34:"초등 중학년 (3~4학년)", g56:"초등 고학년 (5~6학년)"};
@@ -306,7 +315,7 @@ function renderBook(b){
         h("div",{class:"bd-play"},
           h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
           h("div",{class:"bd-set"},
-            h("span",null, `${sm.range} ${sm.n}문제`, best ? h("b",null,` 최고 ${best.score}/${best.total}`) : null),
+            h("span",null, `${sm.range} ${sm.n}문제`, best ? h("b",null,` 최근 ${best.score}/${best.total}`) : null),
             h("button",{class:"gear",type:"button","aria-label":"문제 설정 바꾸기",title:"문제 설정",onclick:()=>openSettings(b)},
               iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙")))))));
 }
@@ -418,9 +427,16 @@ function resultView(){
   const ratio = score/total;
   const stars = ratio >= .9 ? 3 : ratio >= .7 ? 2 : ratio >= .4 ? 1 : 0;
   if (!p.retry){
-    const k = bestKey(p.book.id, p.part), prev = store.get(k);
-    if (!prev || !prev.total || score/total > prev.score/prev.total || (score/total === prev.score/prev.total && total > prev.total)) store.set(k, {score, total, at:Date.now()});
-    if (!p.saved){ p.saved = true; const hs = history(); hs.push({bookId:p.book.id, part:p.part, label:p.label, score, total, at:Date.now()}); store.set("history", hs.slice(-500)); }
+    if (!p.saved) store.set(lastKey(p.book.id, p.part), {score, total, at:Date.now()});
+    if (!p.saved){ p.saved = true; const hs = playLog(); hs.push({bookId:p.book.id, part:p.part, label:p.label, score, total, at:Date.now()}); store.set("history", hs.slice(-500)); }
+  }
+  // 맞힌 문제 기록 (틀린 문제 다시 풀기에서 맞힌 것도 처음 맞힌 것이면 포인트)
+  if (!p.pointed){
+    p.pointed = true;
+    const sv = solved(), have = new Set(sv[p.book.id]||[]); const before = have.size;
+    p.list.forEach((q,i)=>{ if (p.answers[i]===q.answer) have.add(q.id); });
+    sv[p.book.id] = [...have]; store.set("solved", sv);
+    p.gained = have.size - before;
   }
   const msg = ratio===1 ? "모두 맞혔어요! 생각이 쑥쑥 자랐어요!" : ratio>=.7 ? "아주 잘했어요! 조금만 더 하면 모두 맞힐 수 있어요." : ratio>=.4 ? "좋아요! 틀린 부분을 다시 읽고 도전해 봐요." : "책을 한 번 더 읽고 다시 도전해 볼까요?";
   const bookHref = `#book/${encodeURIComponent(p.book.id)}`;
@@ -429,6 +445,7 @@ function resultView(){
     h("div",{class:"stars","aria-label":`별 ${stars}개`}, [0,1,2].map(i=>h("span",{class:i<stars?"":"off"},"★"))),
     h("div",{class:"score"}, score, h("small",null,` / ${total}`)),
     h("p",{class:"msg"}, msg),
+    profile() ? h("p",{class:"small muted",style:"margin:-10px 0 18px"}, p.gained ? `처음 맞힌 문제 ${p.gained}개 · +${p.gained}P` : "새로 맞힌 문제가 없어서 포인트는 그대로예요") : null,
     h("div",{class:"row"},
       p.wrong.length ? h("button",{class:"btn sun",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n, p.wrong.map(q=>q.id))},`틀린 문제 다시 풀기 (${p.wrong.length})`) : null,
       h("button",{class:"btn",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n)},"새 문제로 다시"),
