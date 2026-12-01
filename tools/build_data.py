@@ -105,6 +105,7 @@ def main(dump: Path):
             "chapters": [chapters[k] for k in sorted(chapters)],
             "updatedAt": b.get("updatedAt", 0),
             "createdAt": b.get("createdAt", 0),
+            "intro": b.get("intro", ""),
         }
         (out_books / f"{bid}.json").write_text(
             json.dumps({**meta, "questions": questions}, ensure_ascii=False, indent=1), encoding="utf-8")

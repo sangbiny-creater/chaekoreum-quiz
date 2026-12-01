@@ -61,3 +61,23 @@ Single cute icon for a Korean children's reading app, 512x512, transparent backg
 - icon-popular (인기 도서): `A bright orange-red flame with a happy little face, with a tiny open book glowing at its base.`
 - icon-new (신규 도서): `A shiny sunshine-yellow star burst (#F7C948) with two small sparkles beside it, sitting on top of a small closed green book.`
 - icon-pick (추천 도서): `A cheerful green thumbs-up hand (#6AAE4E) holding a small red heart, with a tiny book under it.`
+
+## 도서 상세·문제 설정·문제 풀기 아이콘 8장 (ic-*.png)
+
+512 × 512, 투명 배경. 같은 그림체가 되도록 공통 문장 뒤에 설명을 붙여 한 장씩 만듭니다.
+화면에서는 작게(22~40px) 쓰이므로 모양이 단순하고 굵어야 잘 보입니다.
+
+공통:
+
+```
+Single simple icon for a Korean children's reading app, 512x512, transparent background, centered with small padding. Bold, simple, rounded shapes that stay readable at 24px. Flat fill in deep green (#1F5D3A) with small sprout-green (#6AAE4E) and sunshine-yellow (#F7C948) accents, no outline clutter, no gradients, no text, no letters, no shadow.
+```
+
+- ic-settings (책 제목 옆 설정 버튼): `A rounded gear (cog) with a tiny green leaf sprouting from its center.`
+- ic-author (지은이): `A pencil writing a small curved line.`
+- ic-publisher (출판사): `A small neat stack of three books.`
+- ic-level (읽기 수준): `Three rising rounded bars like a signal meter, the tallest bar yellow.`
+- ic-intro (책 소개·차례): `An open book seen from the front.`
+- ic-count (문제 개수): `A clipboard with a checklist of three lines and a check mark.`
+- ic-range (출제 범위): `An open book with a yellow bookmark ribbon.`
+- ic-question (문제 앞 물음표): `A round green speech bubble with a bold white question mark inside.`

@@ -41,7 +41,7 @@ function level(n){ let lv=1, name=LEVELS[0][1]; LEVELS.forEach(([min,t],i)=>{ if
 function avatarEl(p, cls){
   const n = (p && p.avatar) || 1;
   const el = h("span",{class:"avatar "+(cls||"")}, h("span",{class:"ini"}, ((p&&p.name)||"?").slice(0,1)));
-  const img = h("img",{src:`img/avatar/avatar_${String(n).padStart(2,"0")}.webp`, alt:"", onerror:e=>e.target.remove()});
+  const img = h("img",{alt:""}); img.addEventListener("error", ()=>img.remove()); img.src = `img/avatar/avatar_${String(n).padStart(2,"0")}.webp`;
   el.prepend(img);
   return el;
 }
@@ -160,7 +160,7 @@ function landingView(){
 
   const books = S.books;
   const shelfRow = (icon, title, sort, list, empty) => h("section",{class:"shelf-row"},
-    h("div",{class:"sr-h"}, h("img",{class:"sr-i",src:`img/icon-${sort}.png`,alt:"","aria-hidden":"true",onerror:e=>e.target.remove()}), h("h2",null,title),
+    h("div",{class:"sr-h"}, safeImg(`img/icon-${sort}.png`, {class:"sr-i","aria-hidden":"true"}), h("h2",null,title),
       h("a",{class:"more",href:"#books?sort="+sort},"더보기 ", h("span",{"aria-hidden":"true"},"›"))),
     list.length ? h("div",{class:"sr-list"}, list.slice(0,10).map(b=>h("a",{class:"sr-card",href:"#book/"+encodeURIComponent(b.id)},
       coverEl(b), h("div",{class:"t"}, b.title))))
@@ -269,55 +269,80 @@ function bestOf(bookId, part){
   const r = store.get(bestKey(bookId, part));
   return r && r.total ? r : null;
 }
+const LEVEL_NAMES = {pre:"예비 초등", g12:"초등 저학년 (1~2학년)", g34:"초등 중학년 (3~4학년)", g56:"초등 고학년 (5~6학년)"};
+const COUNT_OPTS = [5, 10, 20];
+// 아이콘 그림 (GPT로 만든 그림이 img/ 에 있으면 쓰고, 없으면 글자만)
+function safeImg(src, attrs){ const im = h("img", {alt:"", ...attrs}); im.addEventListener("error", ()=>im.remove()); im.src = src; return im; }
+const iconImg = (name, cls) => safeImg(`img/ic-${name}.png`, {class:"ico "+(cls||""), "aria-hidden":"true"});
+function selSummary(b, sel){
+  const chs = b.chapters.filter(c=>sel.chs.has(c.no));
+  const pool = b.questions.filter(q=>sel.chs.has(q.chapter)).length;
+  const n = Math.min(sel.want, pool);
+  const range = chs.length===b.chapters.length ? "전체" : chs.length===1 ? `${chs[0].no}장` : chs.map(c=>c.no+"장").join("·");
+  return {chs:chs.map(c=>c.no), pool, n, range};
+}
 async function bookView(id){
   show(h("p",{class:"loading"},"불러오는 중…"));
-  let b; try{ b = await loadBook(id); }catch{ return show(h("p",{class:"empty"},"이 책을 찾을 수 없어요."), h("p",{class:"empty"},h("a",{href:"#"},"책 목록으로"))); }
-  if (!S.sel || S.sel.bookId!==b.id) S.sel = {bookId:b.id, chs:new Set(b.chapters.map(c=>c.no)), want:10, n:0};
+  let b; try{ b = await loadBook(id); }catch{ return show(h("p",{class:"empty"},"이 책을 찾을 수 없어요."), h("p",{class:"empty"},h("a",{href:"#books"},"도서목록으로"))); }
+  if (!S.sel || S.sel.bookId!==b.id) S.sel = {bookId:b.id, chs:new Set(b.chapters.map(c=>c.no)), want:10};
   renderBook(b);
 }
+/* ---------- 01 도서 상세 ---------- */
 function renderBook(b){
-  const sel = S.sel;
-  const chs = b.chapters.filter(c=>sel.chs.has(c.no)).map(c=>c.no);
-  const pool = b.questions.filter(q=>sel.chs.has(q.chapter)).length;
-  const allOn = chs.length===b.chapters.length;
-  const steps = [...COUNT_STEPS.filter(n=>n<pool), pool].filter((n,i,a)=>n>0 && a.indexOf(n)===i);
-  // 아이가 고른 문제 수(want)를 기억해 두고, 고른 챕터에 문제가 그보다 적으면 가능한 만큼만
-  sel.n = steps.filter(n=>n<=sel.want).pop() || steps[0] || 0;
-  const part = chs.length ? partKey(b, chs) : "";
-  const best = part ? bestOf(b.id, part) : null;
-  const toggle = no => { if (sel.chs.has(no)) sel.chs.delete(no); else sel.chs.add(no); renderBook(b); };
-  const scrollY = window.scrollY;
+  const sel = S.sel, sm = selSummary(b, sel);
+  const part = sm.chs.length ? partKey(b, sm.chs) : "all";
+  const best = bestOf(b.id, part);
   show(
-    h("a",{href:"#books",class:"small"},"← 도서목록"),
-    h("div",{class:"book",style:"margin-top:12px"},
+    h("nav",{class:"crumb","aria-label":"위치"}, h("a",{href:"#"},"홈"), h("span",{"aria-hidden":"true"},"›"), h("a",{href:"#books"},"도서목록"), h("span",{"aria-hidden":"true"},"›"), h("span",null,"도서 상세")),
+    h("section",{class:"bd"},
       coverEl(b),
-      h("div",{style:"min-width:0"},
-        h("h1",null,b.title),
-        h("p",{class:"muted",style:"margin:6px 0"}, [b.author,b.publisher].filter(Boolean).join(" · ")),
-        h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},LANGS[b.lang]||""), h("span",{class:"tag"},`${b.chapters.length}개 챕터 · ${b.count}문제`)))),
-    h("section",{class:"pick"},
-      h("h2",null,"1. 어디까지 읽었나요?"),
-      h("p",{class:"small muted",style:"margin:2px 0 10px"},"읽은 챕터를 모두 눌러 주세요. 여러 개를 고를 수 있어요."),
-      h("div",{class:"ch-list"},
-        h("button",{type:"button",class:"ch pickable all-ch","aria-pressed":String(allOn),
-          onclick:()=>{ sel.chs = allOn ? new Set() : new Set(b.chapters.map(c=>c.no)); renderBook(b); }},
-          h("span",{class:"box","aria-hidden":"true"}), h("div",{class:"info"}, h("b",null,"전체"), h("span",null,`모든 챕터 · ${b.count}문제`))),
-        b.chapters.map(c=>h("button",{type:"button",class:"ch pickable","aria-pressed":String(sel.chs.has(c.no)),onclick:()=>toggle(c.no)},
-          h("span",{class:"box","aria-hidden":"true"}),
-          h("span",{class:"no"},`${c.no}장`),
-          h("div",{class:"info"}, h("b",null,c.title), h("span",null,`${c.count}문제`))))),
-      h("h2",{style:"margin-top:24px"},"2. 몇 문제를 풀까요?"),
-      pool ? h("div",{class:"chips counts",role:"group","aria-label":"문제 수"}, steps.map(n=>
-        h("button",{class:"chip big",type:"button","aria-pressed":String(sel.n===n),onclick:()=>{ sel.want = n===pool ? Infinity : n; renderBook(b); }}, n===pool && n>COUNT_STEPS[0] ? `모두 ${n}` : `${n}문제`)))
-        : h("p",{class:"small muted"},"먼저 챕터를 골라 주세요."),
-      h("div",{class:"go"},
-        h("div",{class:"small muted"}, pool ? `${chs.length===b.chapters.length?"전체":chs.length+"개 챕터"}에서 ${sel.n}문제` : "챕터를 골라 주세요",
-          best ? h("div",null,`이 챕터들 최고 기록 ${best.score} / ${best.total}`) : null),
-        pool ? h("a",{class:"btn primary",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sel.n}`},"문제 풀기")
-             : h("button",{class:"btn primary",type:"button",disabled:true},"문제 풀기"))));
-  window.scrollTo(0, scrollY);
+      h("div",{class:"bd-info"},
+        h("div",{class:"bd-title"}, h("h1",null,b.title),
+          h("button",{class:"gear",type:"button","aria-label":"문제 설정",title:"문제 설정",onclick:()=>openSettings(b)}, iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙"))),
+        h("dl",{class:"bd-meta"},
+          h("dt",null, iconImg("author"), "지은이"), h("dd",null, b.author||"—"),
+          h("dt",null, iconImg("publisher"), "출판사"), h("dd",null, b.publisher||"—"),
+          h("dt",null, iconImg("level"), "읽기 수준"), h("dd",null, h("span",{class:"lvchip"}, LEVEL_NAMES[b.grade]||GRADES[b.grade]||""))),
+        h("div",{class:"bd-intro"},
+          h("h2",null, iconImg("intro"), b.intro ? "책 소개" : "차례"),
+          b.intro ? h("p",null,b.intro)
+            : h("ol",{class:"toc"}, b.chapters.map(c=>h("li",null, h("b",null,`${c.no}장`), " ", String(c.title).replace(/^\s*\d+\s*장[.:\s]*/,""))))))),
+    h("div",{class:"bd-go"},
+      h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
+      h("button",{class:"bd-set",type:"button",onclick:()=>openSettings(b)},
+        `${sm.range} · ${sm.n}문제`, best ? h("span",{class:"muted"},` · 최고 ${best.score}/${best.total}`) : null, h("u",null,"바꾸기"))));
 }
-
+/* ---------- 02 문제 설정 ---------- */
+function openSettings(b){
+  const draft = {chs:new Set(S.sel.chs), want:S.sel.want};
+  const dlg = h("dialog",{class:"settings"});
+  const close = () => { dlg.close(); dlg.remove(); };
+  const draw = () => {
+    const allOn = draft.chs.size===b.chapters.length;
+    const pool = b.questions.filter(q=>draft.chs.has(q.chapter)).length;
+    const opts = [...COUNT_OPTS.filter(n=>n<pool), pool].filter((n,i,a)=>n>0 && a.indexOf(n)===i);
+    const cur = Math.min(draft.want, pool);
+    dlg.replaceChildren(h("form",{method:"dialog",class:"set-in",onsubmit:e=>{ e.preventDefault(); if (!draft.chs.size) return;
+        S.sel = {bookId:b.id, chs:draft.chs, want:draft.want}; close(); renderBook(b); }},
+      h("div",{class:"set-h"}, h("h2",null, iconImg("settings"), "문제 설정"), h("button",{type:"button",class:"x",onclick:close,"aria-label":"닫기"},"✕")),
+      h("h3",null, iconImg("count"), "문제 개수"),
+      pool ? h("div",{class:"pills"}, opts.map(n=>h("button",{type:"button",class:"pill","aria-pressed":String(cur===n || (n===pool && draft.want>=pool)),
+        onclick:()=>{ draft.want = n===pool ? Infinity : n; draw(); }}, n===pool && !COUNT_OPTS.includes(n) ? `모두 ${n}문제` : `${n}문제`)))
+        : h("p",{class:"small muted"},"출제 범위를 먼저 골라 주세요."),
+      h("h3",null, iconImg("range"), "출제 범위 ", h("small",null,"(장 선택 · 여러 개 가능)")),
+      h("div",{class:"pills"},
+        h("button",{type:"button",class:"pill","aria-pressed":String(allOn),onclick:()=>{ draft.chs = allOn ? new Set() : new Set(b.chapters.map(c=>c.no)); draw(); }},"전체"),
+        b.chapters.map(c=>h("button",{type:"button",class:"pill",title:c.title,"aria-pressed":String(!allOn && draft.chs.has(c.no)),
+          onclick:()=>{ if (allOn) draft.chs = new Set([c.no]); else if (draft.chs.has(c.no)) draft.chs.delete(c.no); else draft.chs.add(c.no); draw(); }}, `${c.no}장`))),
+      h("p",{class:"small muted set-sum"}, draft.chs.size ? `${allOn?"전체":[...draft.chs].sort((a,b)=>a-b).map(n=>n+"장").join(", ")}에서 ${Math.min(draft.want,pool)}문제를 내요` : "장을 하나 이상 골라 주세요"),
+      h("div",{class:"set-btns"},
+        h("button",{type:"button",class:"btn",onclick:close},"취소"),
+        h("button",{type:"submit",class:"btn primary",disabled:!draft.chs.size},"적용하기"))));
+  };
+  draw();
+  document.body.append(dlg); dlg.showModal();
+  dlg.addEventListener("click", e=>{ if (e.target===dlg) close(); });
+}
 /* ---------- 문제 고르기 ---------- */
 // 고른 챕터의 문제 가운데 n개를 무작위로 뽑는다. 어려운 문제(d=3)는 4분의 1이 되도록 맞추고, 이야기 순서대로 낸다.
 function drawQuestions(pool, n){
@@ -339,57 +364,54 @@ async function startPlay(id, part, n, onlyIds){
   const qs = onlyIds ? pool.filter(q=>onlyIds.includes(q.id)) : drawQuestions(pool, count);
   if (!qs.length) return bookView(id);
   const key = partKey(b, chs);
-  const label = key==="all" ? "전체" : chs.length===1 ? `${chs[0]}장 ${(b.chapters.find(c=>c.no===chs[0])||{}).title||""}` : `${chs.length}개 챕터`;
-  S.sel = {bookId:b.id, chs:new Set(chs), want:(S.sel&&S.sel.bookId===b.id&&S.sel.want)||count, n:count};
+  const label = key==="all" ? "전체" : chs.length===1 ? `${chs[0]}장 ${(b.chapters.find(c=>c.no===chs[0])||{}).title||""}` : chs.length<=4 ? chs.map(n=>n+"장").join("·") : `${chs.length}개 장`;
+  S.sel = {bookId:b.id, chs:new Set(chs), want:(S.sel&&S.sel.bookId===b.id&&S.sel.want)||count};
   S.play = {
     book:b, part:key, n:count, label, retry: !!onlyIds,
     list: qs.map(q=>({...q, order:shuffle([0,1,2,3])})),
-    i:0, picked:null, right:0, wrong:[],
+    i:0, answers:qs.map(()=>null), right:0, wrong:[],
   };
   playView();
 }
 function playView(){
   const p = S.play, q = p.list[p.i], total = p.list.length;
-  const answered = p.picked != null;
-  const isRight = answered && p.picked === q.answer;
-  const opts = h("div",{class:"opts",role:"group","aria-label":"보기"}, q.order.map((ci,k)=>{
-    let cls = "opt";
-    if (answered){ if (ci===q.answer) cls+=" right"; else if (ci===p.picked) cls+=" wrong"; else cls+=" dim"; }
-    return h("button",{class:cls,type:"button",disabled:answered,onclick:()=>pick(ci)}, h("span",{class:"n"},k+1), h("span",null,q.choices[ci]));
-  }));
-  const rightPos = q.order.indexOf(q.answer);
-  show(h("div",{class:"play"},
-    h("div",{class:"play-top"},
-      h("a",{class:"btn sm",href:`#book/${encodeURIComponent(p.book.id)}`,"aria-label":"그만 풀기"},"✕"),
-      h("div",{class:"where"}, `${p.book.title} · ${p.label}${p.retry?" (틀린 문제)":""}`),
-      h("span",{class:"count"},`${p.i+1} / ${total}`)),
-    h("div",{class:"bar","aria-hidden":"true"}, h("i",{style:`width:${Math.round((p.i+(answered?1:0))/total*100)}%`})),
-    h("div",{class:"qcard"},
-      h("p",{class:"q"}, q.question),
-      opts,
-      answered ? h("div",{class:"fb "+(isRight?"good":"bad"),role:"status"},
-        h("b",null, isRight ? pickCheer() : "아쉬워요!"),
-        isRight ? null : h("div",null,`정답은 ${NUMS[rightPos]} ${q.choices[q.answer]}`)) : null,
-      answered ? h("button",{class:"btn sun next",type:"button",id:"nextBtn",onclick:next}, p.i+1<total ? "다음 문제" : "결과 보기") : null)));
-  if (answered) document.getElementById("nextBtn").focus({preventScroll:true});
+  const mine = p.answers[p.i];
+  const done = p.answers.filter(x=>x!=null).length;
+  const opts = h("div",{class:"opts2",role:"radiogroup","aria-label":"보기"}, q.order.map((ci,k)=>
+    h("button",{class:"opt2",type:"button",role:"radio","aria-checked":String(mine===ci),onclick:()=>pick(ci)},
+      h("span",{class:"t"}, q.choices[ci]), mine===ci ? h("span",{class:"ck","aria-hidden":"true"},"✓") : null)));
+  const last = p.i+1===total;
+  show(h("div",{class:"play2"},
+    h("div",{class:"p2-top"},
+      h("a",{href:`#book/${encodeURIComponent(p.book.id)}`,class:"p2-cover","aria-label":"그만 풀고 책으로"}, coverEl(p.book)),
+      h("div",{class:"p2-t"}, h("b",null,p.book.title), h("small",null, `${p.label}${p.retry?" · 틀린 문제":""}`)),
+      h("div",{class:"p2-prog"}, h("span",{class:"count"}, h("b",null,p.i+1), ` / ${total}`),
+        h("div",{class:"bar","aria-hidden":"true"}, h("i",{style:`width:${Math.round(done/total*100)}%`})))),
+    h("div",{class:"qcard2"},
+      h("p",{class:"q"}, iconImg("question","qmark"), h("span",null,q.question)),
+      opts),
+    h("div",{class:"p2-nav"},
+      h("button",{class:"btn big ghost",type:"button",disabled:p.i===0,onclick:()=>move(-1)},"‹ 이전 문제"),
+      h("button",{class:"btn big primary",type:"button",id:"nextBtn",disabled:mine==null,onclick:()=>move(1)}, last ? "결과 보기" : "다음 문제 ›"))));
 }
-const CHEERS = ["정답이에요!","맞았어요!","훌륭해요!","잘 읽었네요!","딩동댕!"];
-function pickCheer(){ return CHEERS[(S.play.i + S.play.right) % CHEERS.length]; }
-function pick(ci){
-  const p = S.play; if (p.picked != null) return;
-  p.picked = ci; const q = p.list[p.i];
-  if (ci === q.answer) p.right++; else p.wrong.push(q);
-  playView();
-}
-function next(){
+function pick(ci){ const p = S.play; p.answers[p.i] = ci; playView(); }
+function move(d){
   const p = S.play;
-  if (p.i+1 < p.list.length){ p.i++; p.picked=null; playView(); window.scrollTo({top:0}); }
-  else resultView();
+  if (d>0 && p.answers[p.i]==null) return;
+  if (d>0 && p.i+1===p.list.length){ grade(); return resultView(); }
+  p.i = Math.max(0, Math.min(p.list.length-1, p.i+d)); playView(); window.scrollTo({top:0});
+}
+// 채점: 끝까지 푼 뒤 한 번에
+function grade(){
+  const p = S.play;
+  p.right = 0; p.wrong = [];
+  p.list.forEach((q,i)=>{ if (p.answers[i]===q.answer) p.right++; else p.wrong.push(q); });
 }
 document.addEventListener("keydown", e=>{
-  const p = S.play; if (!p || !location.hash.startsWith("#play/")) return;
-  if (p.picked == null && /^[1-4]$/.test(e.key)){ pick(p.list[p.i].order[Number(e.key)-1]); }
-  else if (p.picked != null && e.key === "Enter" && document.activeElement?.id !== "nextBtn"){ next(); }
+  const p = S.play; if (!p || !location.hash.startsWith("#play/") || document.querySelector("dialog[open]")) return;
+  if (/^[1-4]$/.test(e.key)) pick(p.list[p.i].order[Number(e.key)-1]);
+  else if (e.key==="Enter" || e.key==="ArrowRight") move(1);
+  else if (e.key==="ArrowLeft") move(-1);
 });
 
 function resultView(){
@@ -411,7 +433,7 @@ function resultView(){
     h("div",{class:"row"},
       p.wrong.length ? h("button",{class:"btn sun",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n, p.wrong.map(q=>q.id))},`틀린 문제 다시 풀기 (${p.wrong.length})`) : null,
       h("button",{class:"btn",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n)},"새 문제로 다시"),
-      h("a",{class:"btn primary",href:bookHref},"챕터 다시 고르기")),
+      h("a",{class:"btn primary",href:bookHref},"설정 바꾸기")),
     p.wrong.length ? h("div",{class:"review"}, h("h2",null,"틀린 문제 살펴보기"),
       p.wrong.map(q=>h("div",{class:"rv"}, h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))) : null));
 }
