@@ -416,6 +416,101 @@
    "intro": ""
   },
   {
+   "id": "bmx52dxhpyc0k4",
+   "title": "소공녀 세라",
+   "author": "원작 프랜시스 호지슨 버넷, 만화 오가타 요시에, 번역 박은미",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx52dxhpyc0k4.jpg",
+   "count": 50,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "인도에서 온 여자아이",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "민친 교장 선생님",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "에밀리",
+     "count": 3
+    },
+    {
+     "no": 4,
+     "title": "프랑스어 수업",
+     "count": 3
+    },
+    {
+     "no": 5,
+     "title": "어먼가드 세인트 존",
+     "count": 2
+    },
+    {
+     "no": 6,
+     "title": "작은 로티",
+     "count": 3
+    },
+    {
+     "no": 7,
+     "title": "하녀 베키",
+     "count": 3
+    },
+    {
+     "no": 8,
+     "title": "다이아몬드 광산",
+     "count": 3
+    },
+    {
+     "no": 9,
+     "title": "슬픈 생일",
+     "count": 4
+    },
+    {
+     "no": 10,
+     "title": "새로운 생활",
+     "count": 3
+    },
+    {
+     "no": 11,
+     "title": "다락방에 온 손님",
+     "count": 3
+    },
+    {
+     "no": 12,
+     "title": "크리스마스에 받은 돈",
+     "count": 3
+    },
+    {
+     "no": 13,
+     "title": "인도인 람 다스와 새끼 원숭이",
+     "count": 3
+    },
+    {
+     "no": 14,
+     "title": "공주의 마음",
+     "count": 2
+    },
+    {
+     "no": 15,
+     "title": "마법",
+     "count": 5
+    },
+    {
+     "no": 16,
+     "title": "행복한 만남",
+     "count": 4
+    }
+   ],
+   "updatedAt": 1796155268636,
+   "createdAt": 1796151767245,
+   "intro": ""
+  },
+  {
    "id": "bmx4muf9jgv5v3",
    "title": "정글북",
    "author": "J. R. 키플링 원작, 유동한 역음, 김령현 그림",
