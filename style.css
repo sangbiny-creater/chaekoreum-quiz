@@ -205,8 +205,9 @@ dialog.login::backdrop{background:rgba(20,40,25,.45)}
 .bd .cover{width:240px;border-radius:16px;box-shadow:0 10px 22px -10px rgba(0,0,0,.45)}
 .bd-title{display:flex;align-items:center;gap:10px}
 .bd-title h1{font-family:var(--f-menu);font-weight:900;font-size:34px;line-height:1.2;word-break:keep-all}
-.gear{flex:none;width:42px;height:42px;border-radius:50%;border:2px solid var(--line);background:var(--surface);display:grid;place-items:center;cursor:pointer;padding:0;position:relative}
-.gear:hover{border-color:var(--accent)}
+.gear{flex:none;width:42px;height:42px;border:0;background:none;display:grid;place-items:center;cursor:pointer;padding:0;position:relative;border-radius:50%}
+.gear:hover .gear-img{transform:rotate(30deg)}
+.gear-img{transition:transform .2s}
 .gear-img{width:28px;height:28px;object-fit:contain}
 .gear:has(.gear-img) .gear-fallback{display:none}
 .gear-fallback{font-size:22px;line-height:1;color:var(--accent)}
