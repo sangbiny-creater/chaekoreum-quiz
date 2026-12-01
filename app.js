@@ -25,7 +25,7 @@ const store = {
 const bestKey = (bookId, part) => `best:${bookId}:${part}`;
 
 /* ---------- 프로필과 독서 기록 (지금은 이 기기의 브라우저에만 저장) ---------- */
-const AVATARS = [1,2,3,4];
+const AVATARS = [1,2,3,4,5,6,7,8,9,10,11,12];
 const profile = () => store.get("profile");
 function history(){ const h = store.get("history"); return Array.isArray(h) ? h : []; }
 // 문제를 끝까지 푼 책 = 읽은 책
@@ -41,7 +41,7 @@ function level(n){ let lv=1, name=LEVELS[0][1]; LEVELS.forEach(([min,t],i)=>{ if
 function avatarEl(p, cls){
   const n = (p && p.avatar) || 1;
   const el = h("span",{class:"avatar "+(cls||"")}, h("span",{class:"ini"}, ((p&&p.name)||"?").slice(0,1)));
-  const img = h("img",{src:`img/avatar-${n}.png`, alt:"", onerror:e=>e.target.remove()});
+  const img = h("img",{src:`img/avatar/avatar_${String(n).padStart(2,"0")}.webp`, alt:"", onerror:e=>e.target.remove()});
   el.prepend(img);
   return el;
 }
@@ -56,9 +56,6 @@ const ICONS = {
   get book(){ return svg('<path d="M2 5.5C4.5 4 8 4 12 6c4-2 7.5-2 10-.5V19c-2.5-1.5-6-1.5-10 .5-4-2-7.5-2-10-.5z"/><path d="M12 6v13.5"/>'); },
   get target(){ return svg('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M15 9l5-5M17 4h3v3"/>'); },
   get user(){ return svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'); },
-  get fire(){ return svg('<path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 1.5-5 3-6 0 2 1 3.5 2.5 3.5C11.5 9 11 5 12 2z" fill="currentColor" stroke="none"/>'); },
-  get sparkle(){ return svg('<path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z" fill="currentColor" stroke="none"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" fill="currentColor" stroke="none"/>'); },
-  get thumb(){ return svg('<path d="M7 10v11H3V10z" fill="currentColor"/><path d="M7 10l4-8c1.7 0 3 1.3 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7" fill="currentColor"/>'); },
 };
 
 async function loadBooks(){
@@ -163,16 +160,16 @@ function landingView(){
 
   const books = S.books;
   const shelfRow = (icon, title, sort, list, empty) => h("section",{class:"shelf-row"},
-    h("div",{class:"sr-h"}, h("span",{class:"sr-i "+sort,"aria-hidden":"true"}, icon), h("h2",null,title),
+    h("div",{class:"sr-h"}, h("img",{class:"sr-i",src:`img/icon-${sort}.png`,alt:"","aria-hidden":"true",onerror:e=>e.target.remove()}), h("h2",null,title),
       h("a",{class:"more",href:"#books?sort="+sort},"더보기 ", h("span",{"aria-hidden":"true"},"›"))),
     list.length ? h("div",{class:"sr-list"}, list.slice(0,10).map(b=>h("a",{class:"sr-card",href:"#book/"+encodeURIComponent(b.id)},
       coverEl(b), h("div",{class:"t"}, b.title))))
       : h("p",{class:"small muted"}, empty));
   show(hero,
     h("div",{class:"rows"},
-      shelfRow(ICONS.fire, "인기 도서", "popular", sortBooks(books,"popular"), "아직 책이 없어요."),
-      shelfRow(ICONS.sparkle, "신규 도서", "new", sortBooks(books,"new"), "아직 책이 없어요."),
-      shelfRow(ICONS.thumb, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.")));
+      shelfRow(null, "인기 도서", "popular", sortBooks(books,"popular"), "아직 책이 없어요."),
+      shelfRow(null, "신규 도서", "new", sortBooks(books,"new"), "아직 책이 없어요."),
+      shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.")));
 }
 // 인기: 이 기기에서 많이 푼 순 → 문제 수 많은 순 (전체 이용 통계는 서버가 생기면 바꾼다)
 // 신규: 등록한 순서 최신순 · 추천: 아이 학년에 맞고 아직 안 푼 책을 날마다 섞어서

@@ -5,8 +5,9 @@
 
 | 파일 | 쓰는 곳 | 크기 |
 |---|---|---|
-| hero-1.png, hero-2.png, hero-3.png | 홈 맨 위 큰 그림 (9초마다 천천히 바뀜) | 가로 2400 × 세로 900 |
-| avatar-1.png ~ avatar-4.png | 로그인할 때 고르는 캐릭터 | 512 × 512 |
+| hero-1~3 (적용 완료 → hero-N.webp) | 홈 맨 위 큰 그림 (9초마다 천천히 바뀜) | 가로 2048 × 세로 768 |
+| avatar 12장 (적용 완료 → avatar/avatar_NN.webp) | 로그인할 때 고르는 캐릭터 | 256 × 256 |
+| icon-popular.png, icon-new.png, icon-pick.png | 홈 책 줄 제목 앞 아이콘 (인기·신규·추천) | 512 × 512, 투명 배경 |
 
 ## 공통 규칙 (세 장 모두)
 
@@ -46,3 +47,17 @@ Cute children's app profile avatar, 512x512, round composition centered in the f
 - avatar-2: `A girl of about 9 with shoulder-length black hair and a small yellow hair clip, wearing a pink top.`
 - avatar-3: `A small white bunny with long ears, wearing tiny round glasses and holding a little book.`
 - avatar-4: `A small brown bear cub wearing a green scarf, holding a little book.`
+
+## 책 줄 아이콘 3장 (icon-popular, icon-new, icon-pick)
+
+세 장의 그림체가 같아지도록 공통 문장 뒤에 아이콘 설명을 붙여 한 장씩 만듭니다.
+
+공통:
+
+```
+Single cute icon for a Korean children's reading app, 512x512, transparent background, centered with small padding, chunky rounded shapes, thick dark green outline (#1F5D3A), soft cel shading with one small highlight, glossy sticker-like look, no text, no letters, no shadow on the background. Same friendly style as a children's picture book.
+```
+
+- icon-popular (인기 도서): `A bright orange-red flame with a happy little face, with a tiny open book glowing at its base.`
+- icon-new (신규 도서): `A shiny sunshine-yellow star burst (#F7C948) with two small sparkles beside it, sitting on top of a small closed green book.`
+- icon-pick (추천 도서): `A cheerful green thumbs-up hand (#6AAE4E) holding a small red heart, with a tiny book under it.`
