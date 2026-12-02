@@ -316,6 +316,121 @@
    "intro": ""
   },
   {
+   "id": "bmx672gudp5t4x",
+   "title": "나이팅게일",
+   "author": "글 다카하시 우라라, 번역 태오",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx672gudp5t4x.jpg",
+   "count": 45,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "부유한 집안의 플로렌스",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "동물을 좋아한 어린 시절",
+     "count": 2
+    },
+    {
+     "no": 3,
+     "title": "조용한 아이",
+     "count": 3
+    },
+    {
+     "no": 4,
+     "title": "언니와 다른 성격",
+     "count": 2
+    },
+    {
+     "no": 5,
+     "title": "신의 목소리",
+     "count": 2
+    },
+    {
+     "no": 6,
+     "title": "사교계 데뷔",
+     "count": 3
+    },
+    {
+     "no": 7,
+     "title": "간호사가 되고 싶어!",
+     "count": 3
+    },
+    {
+     "no": 8,
+     "title": "가족의 반대",
+     "count": 2
+    },
+    {
+     "no": 9,
+     "title": "내가 하고 싶은 일",
+     "count": 2
+    },
+    {
+     "no": 10,
+     "title": "간호의 첫걸음",
+     "count": 2
+    },
+    {
+     "no": 11,
+     "title": "새롭게 바꾼 병원",
+     "count": 2
+    },
+    {
+     "no": 12,
+     "title": "크림 전쟁의 시작",
+     "count": 2
+    },
+    {
+     "no": 13,
+     "title": "스쿠타리 병원",
+     "count": 3
+    },
+    {
+     "no": 14,
+     "title": "밤낮없는 간호",
+     "count": 2
+    },
+    {
+     "no": 15,
+     "title": "여왕에게서 온 편지",
+     "count": 2
+    },
+    {
+     "no": 16,
+     "title": "램프를 든 천사",
+     "count": 2
+    },
+    {
+     "no": 17,
+     "title": "크림 열병의 악몽",
+     "count": 2
+    },
+    {
+     "no": 18,
+     "title": "그리운 고향으로",
+     "count": 3
+    },
+    {
+     "no": 19,
+     "title": "병원과 간호 이야기",
+     "count": 2
+    },
+    {
+     "no": 20,
+     "title": "간호사의 길을 열다",
+     "count": 2
+    }
+   ],
+   "updatedAt": 1796221798218,
+   "createdAt": 1796220096710,
+   "intro": ""
+  },
+  {
    "id": "bmx4rs063pdala",
    "title": "눈의 여왕",
    "author": "원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오",
@@ -583,6 +698,71 @@
    ],
    "updatedAt": 1796162717707,
    "createdAt": 1796151767245,
+   "intro": ""
+  },
+  {
+   "id": "bmx65wpanj57in",
+   "title": "어린 왕자",
+   "author": "양태석 글, 김혜연 그림",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx65wpanj57in.jpg",
+   "count": 45,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "코끼리를 삼킨 보아뱀",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "사막과 어린 왕자",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "소행성 B612",
+     "count": 6
+    },
+    {
+     "no": 4,
+     "title": "어린 왕자의 장미꽃",
+     "count": 6
+    },
+    {
+     "no": 5,
+     "title": "어린 왕자가 만난 사람들",
+     "count": 8
+    },
+    {
+     "no": 6,
+     "title": "어린 왕자와 뱀과 장미꽃",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "길들인다는 것",
+     "count": 5
+    },
+    {
+     "no": 8,
+     "title": "철도원과 장사꾼",
+     "count": 2
+    },
+    {
+     "no": 9,
+     "title": "어린 왕자와의 이별",
+     "count": 6
+    },
+    {
+     "no": 10,
+     "title": "양의 입마개와 장미꽃의 유리 덮개",
+     "count": 2
+    }
+   ],
+   "updatedAt": 1796220051180,
+   "createdAt": 1796218148111,
    "intro": ""
   },
   {
