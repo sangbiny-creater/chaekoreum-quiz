@@ -81,3 +81,10 @@ Single simple icon for a Korean children's reading app, 512x512, transparent bac
 - ic-count (문제 개수): `A clipboard with a checklist of three lines and a check mark.`
 - ic-range (출제 범위): `An open book with a yellow bookmark ribbon.`
 - ic-question (문제 앞 물음표): `A round green speech bubble with a bold white question mark inside.`
+
+## 도서목록 설정 창 아이콘 2장 (ic-grade.png, ic-lang.png)
+
+위 "도서 상세·문제 설정·문제 풀기 아이콘"의 공통 문장 뒤에 아래 설명을 붙여 한 장씩 만듭니다. 파일을 `img/`에 넣으면 설정 창의 "학년"·"언어" 제목 앞에 바로 나옵니다 (없으면 글자만 보입니다).
+
+- ic-grade (학년): `A small school backpack with a tiny sprout leaf on its front pocket.`
+- ic-lang (언어): `Two overlapping rounded speech bubbles, the front one green and the back one yellow, with no letters inside.`
