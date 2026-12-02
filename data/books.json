@@ -586,6 +586,76 @@
    "intro": ""
   },
   {
+   "id": "bmx63p2ko5plto",
+   "title": "작은 아씨들",
+   "author": "루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림",
+   "publisher": "오하수",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx63p2ko5plto.jpg",
+   "count": 49,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "마치가 네 자매",
+     "count": 4
+    },
+    {
+     "no": 2,
+     "title": "멋진 크리스마스",
+     "count": 3
+    },
+    {
+     "no": 3,
+     "title": "첫 무도회",
+     "count": 5
+    },
+    {
+     "no": 4,
+     "title": "이웃과의 왕래",
+     "count": 6
+    },
+    {
+     "no": 5,
+     "title": "베스와 피아노",
+     "count": 4
+    },
+    {
+     "no": 6,
+     "title": "라임 사건",
+     "count": 5
+    },
+    {
+     "no": 7,
+     "title": "조와 에이미의 충돌",
+     "count": 8
+    },
+    {
+     "no": 8,
+     "title": "메그의 성장",
+     "count": 5
+    },
+    {
+     "no": 9,
+     "title": "슬픈 소식",
+     "count": 2
+    },
+    {
+     "no": 10,
+     "title": "작은 천사",
+     "count": 4
+    },
+    {
+     "no": 11,
+     "title": "다시 돌아온 크리스마스",
+     "count": 3
+    }
+   ],
+   "updatedAt": 1796217125324,
+   "createdAt": 1796214432840,
+   "intro": ""
+  },
+  {
    "id": "bmx4muf9jgv5v3",
    "title": "정글북",
    "author": "J. R. 키플링 원작, 유동한 역음, 김령현 그림",
