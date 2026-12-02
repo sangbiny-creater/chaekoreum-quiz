@@ -383,3 +383,33 @@ dialog.settings{width:min(620px,calc(100% - 32px))}
   .bl-grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:20px 12px}
   .bl-card .t{font-size:16px}
 }
+/* 즐겨찾기 버튼 (모든 책 표지 오른쪽 위) */
+.cover{position:relative}
+.fav{position:absolute;top:6px;right:6px;z-index:2;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center;
+  filter:drop-shadow(0 2px 3px rgba(0,0,0,.3));transition:transform .15s}
+.fav:hover{transform:scale(1.1)}
+.fav:active{transform:scale(.92)}
+.fav svg{width:34px;height:34px}
+.fav-img{width:34px;height:34px;object-fit:contain}
+.fav:has(.fav-img) svg{display:none}
+.fav.on{animation:fav-pop .3s}
+@keyframes fav-pop{50%{transform:scale(1.25)}}
+.bd .fav{top:10px;right:10px;width:42px;height:42px}
+.bd .fav svg,.bd .fav-img{width:42px;height:42px}
+@media (max-width:767px){ .fav{width:30px;height:30px} .fav svg,.fav-img{width:30px;height:30px} }
+/* 잠깐 떴다 사라지는 알림 */
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));z-index:50;transform:translate(-50%,16px);opacity:0;pointer-events:none;
+  background:var(--accent);color:#fff;font-family:var(--f-menu);font-weight:800;font-size:16px;padding:12px 22px;border-radius:999px;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);
+  transition:opacity .25s,transform .25s;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 내 책장 */
+.shelf{padding-bottom:20px}
+.shelf-sec+.shelf-sec{margin-top:34px;padding-top:28px;border-top:2px solid var(--surface-2)}
+.shelf-sec .sr-h{margin-bottom:18px}
+.sh-n{margin-left:10px;font-size:18px;color:var(--ink-3);font-weight:800;vertical-align:3px}
+.sh-toggle{margin-left:auto;width:42px;height:42px;border:0;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;cursor:pointer}
+.sh-toggle:hover{background:var(--accent-soft)}
+.sh-toggle .chev{width:11px;height:11px;border-width:0 3.5px 3.5px 0;transform:translateY(-3px) rotate(45deg)}
+.shelf-sec.open .sh-toggle .chev{transform:translateY(2px) rotate(225deg)}
+.sh-empty{text-align:center;color:var(--ink-2);background:var(--surface-2);border-radius:18px;padding:26px 16px}
+.sh-empty p{margin:0 0 12px}

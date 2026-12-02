@@ -48,7 +48,44 @@ function avatarEl(p, cls){
   return el;
 }
 function shuffle(a){ a=a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
-function coverEl(b){ return h("div",{class:"cover"}, b.cover ? h("img",{src:b.cover+(b.updatedAt?"?v="+b.updatedAt:""), alt:b.title+" 표지", loading:"lazy"}) : h("span",null,b.title)); }
+function coverEl(b, opt){
+  const c = h("div",{class:"cover"}, b.cover ? h("img",{src:b.cover+(b.updatedAt?"?v="+b.updatedAt:""), alt:b.title+" 표지", loading:"lazy"}) : h("span",null,b.title));
+  if (opt && opt.fav) c.append(favBtn(b));
+  return c;
+}
+/* ---------- 즐겨찾기 (이 기기에 저장: [{id, at}], 나중에 넣은 책이 앞) ---------- */
+function favList(){ const v = store.get("fav"); return Array.isArray(v) ? v.filter(x=>x && x.id) : []; }
+const isFav = id => favList().some(x=>x.id===id);
+function toggleFav(id){
+  const list = favList(); const on = !list.some(x=>x.id===id);
+  store.set("fav", on ? [{id, at:Date.now()}, ...list] : list.filter(x=>x.id!==id));
+  return on;
+}
+const FAV_SVG = {
+  get add(){ return svg('<circle cx="12" cy="12" r="10" fill="#fff" stroke="#1F5D3A"/><path d="M12 7.5v9M7.5 12h9" stroke="#1F5D3A"/>'); },
+  get on(){ return svg('<circle cx="12" cy="12" r="10" fill="#1F5D3A" stroke="#1F5D3A"/><path d="M12 17.2s-4.6-2.9-4.6-6.1c0-1.4 1.1-2.5 2.4-2.5.9 0 1.7.5 2.2 1.3.5-.8 1.3-1.3 2.2-1.3 1.3 0 2.4 1.1 2.4 2.5 0 3.2-4.6 6.1-4.6 6.1z" fill="#F7C948" stroke="#F7C948" stroke-width="1"/>'); },
+};
+function favBtn(b){
+  const btn = h("button",{type:"button",class:"fav"});
+  const draw = () => { const on = isFav(b.id);
+    btn.classList.toggle("on", on); btn.setAttribute("aria-pressed", String(on));
+    btn.setAttribute("aria-label", on ? `${b.title} 즐겨찾기 빼기` : `${b.title} 즐겨찾기에 추가`);
+    btn.replaceChildren(safeImg(on ? "img/fav-on.png" : "img/fav-add.png", {class:"fav-img","aria-hidden":"true"}), on ? FAV_SVG.on : FAV_SVG.add); };
+  btn.addEventListener("click", e=>{ e.preventDefault(); e.stopPropagation();
+    const on = toggleFav(b.id);
+    document.querySelectorAll(`.fav[data-id="${CSS.escape(b.id)}"]`).forEach(x=>x.__draw && x.__draw());
+    toast(on ? "즐겨찾기에 추가되었습니다" : "즐겨찾기에서 뺐어요");
+    if (!on && location.hash.startsWith("#shelf")) shelfView(); });
+  btn.dataset.id = b.id; btn.__draw = draw; draw();
+  return btn;
+}
+let toastTimer = null;
+function toast(msg){
+  let t = document.getElementById("toast");
+  if (!t){ t = h("div",{id:"toast",class:"toast",role:"status","aria-live":"polite"}); document.body.append(t); }
+  t.textContent = msg; t.classList.remove("show"); void t.offsetWidth; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(()=>t.classList.remove("show"), 1800);
+}
 function show(...nodes){ app.replaceChildren(...nodes); }
 // 아이콘 (단순한 선 그림)
 const svg = (d, extra) => { const t = document.createElement("template");
@@ -165,7 +202,7 @@ function landingView(){
     h("div",{class:"sr-h"}, safeImg(`img/icon-${sort}.png`, {class:"sr-i","aria-hidden":"true"}), h("h2",null,title),
       h("a",{class:"more",href:"#books?sort="+sort},"더보기 ", h("span",{"aria-hidden":"true"},"›"))),
     list.length ? h("div",{class:"sr-list"}, list.slice(0,10).map(b=>h("a",{class:"sr-card",href:"#book/"+encodeURIComponent(b.id)},
-      coverEl(b), h("div",{class:"t"}, b.title))))
+      coverEl(b,{fav:true}), h("div",{class:"t"}, b.title))))
       : h("p",{class:"small muted"}, empty));
   show(hero,
     h("div",{class:"rows"},
@@ -222,7 +259,7 @@ function bookGrid(){
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
   if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 학년이나 언어를 바꿔 보세요." : "아직 준비된 책이 없어요.");
   return h("div",{class:"bl-grid"}, list.map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
-    coverEl(b), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
+    coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
     h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},`${b.count}문제`)))));
 }
 // 펼침 메뉴 (전학년 ⌄ · 전체 언어 ⌄)
@@ -283,15 +320,32 @@ function needLogin(title){
   return [h("section",{class:"hello"}, h("h1",null,title)),
     h("div",{class:"empty"}, h("p",null,"로그인하면 읽은 책과 기록을 모아 볼 수 있어요."), h("button",{class:"btn primary",type:"button",onclick:openLogin},"로그인"))];
 }
-function shelfView(){
-  if (!profile()) return show(...needLogin("내 책장"));
+// 문제를 끝까지 푼 책을 마지막으로 푼 순서대로 (예전 기록만 있는 책은 뒤에)
+function readBooksByRecent(){
+  const last = {}; playLog().forEach(x=>{ if (x && x.bookId) last[x.bookId] = Math.max(last[x.bookId]||0, x.at||0); });
   const read = readBookIds();
-  const list = S.books.filter(b=>read.has(b.id));
-  show(h("section",{class:"hello"}, h("h1",null,"내 책장"), h("p",null, list.length ? `문제를 푼 책 ${list.length}권이에요.` : "아직 문제를 푼 책이 없어요.")),
-    list.length ? h("div",{class:"grid"}, list.map(b=>{ const best = bestOf(b.id,"all");
-      return h("a",{class:"card",href:"#book/"+encodeURIComponent(b.id)}, coverEl(b), h("div",{class:"t"},b.title),
-        h("div",{class:"tags"}, best ? h("span",{class:"tag star"},`전체 최근 ${best.score}/${best.total}`) : h("span",{class:"tag"},"챕터별로 풀었어요"))); }))
-    : h("p",{class:"empty"}, h("a",{class:"btn primary",href:"#books"},"책 고르러 가기")));
+  return S.books.filter(b=>read.has(b.id)).sort((a,b)=>(last[b.id]||0)-(last[a.id]||0));
+}
+S.shelfOpen = {fav:false, read:false};
+function shelfSection(key, icon, title, list, empty){
+  const open = S.shelfOpen[key], more = list.length > 6;
+  return h("section",{class:"shelf-sec"+(open?" open":"")},
+    h("div",{class:"sr-h"}, safeImg(`img/icon-${icon}.png`, {class:"sr-i","aria-hidden":"true"}),
+      h("h2",null, title, h("span",{class:"sh-n"}, String(list.length))),
+      more ? h("button",{type:"button",class:"sh-toggle","aria-expanded":String(open),"aria-label":open?`${title} 접기`:`${title} 모두 보기`,
+        onclick:()=>{ S.shelfOpen[key] = !open; shelfView(); }}, h("span",{class:"chev","aria-hidden":"true"})) : null),
+    list.length ? h("div",{class:"bl-grid"}, (open ? list : list.slice(0,6)).map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
+      coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
+      h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},`${b.count}문제`)))))
+    : h("div",{class:"sh-empty"}, empty));
+}
+function shelfView(){
+  if (!profile()) return show(h("section",{class:"booklist"}, ...needLogin("내 책장")));
+  const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
+  const favs = favList().map(x=>byId[x.id]).filter(Boolean);
+  show(h("section",{class:"booklist shelf"},
+    shelfSection("fav","fav","즐겨찾기", favs, [h("p",null,"책 표지 오른쪽 위의 ⊕ 버튼을 누르면 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 둘러보기")]),
+    shelfSection("read","read","읽은 책", readBooksByRecent(), [h("p",null,"문제를 끝까지 푼 책이 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 고르러 가기")])));
 }
 /* ---------- 독서기록: 푼 기록 ---------- */
 function logView(){
@@ -353,7 +407,7 @@ function renderBook(b){
   show(
     h("nav",{class:"crumb","aria-label":"위치"}, h("a",{href:"#"},"홈"), h("span",{"aria-hidden":"true"},"›"), h("a",{href:"#books"},"도서목록"), h("span",{"aria-hidden":"true"},"›"), h("span",null,"도서 상세")),
     h("section",{class:"bd"},
-      coverEl(b),
+      coverEl(b,{fav:true}),
       h("div",{class:"bd-info"},
         h("div",{class:"bd-title"}, h("h1",null,b.title)),
         h("dl",{class:"bd-meta"},

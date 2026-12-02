@@ -88,3 +88,23 @@ Single simple icon for a Korean children's reading app, 512x512, transparent bac
 
 - ic-grade (학년): `A small school backpack with a tiny sprout leaf on its front pocket.`
 - ic-lang (언어): `Two overlapping rounded speech bubbles, the front one green and the back one yellow, with no letters inside.`
+
+## 내 책장 · 즐겨찾기 그림 4장
+
+### 줄 제목 아이콘 2장 (icon-fav.png, icon-read.png)
+
+홈의 "인기 도서·신규 도서·추천 도서" 아이콘(icon-popular 등)과 같은 그림체입니다. 그때 쓴 공통 문장 뒤에 설명을 붙여 한 장씩 만듭니다.
+
+- icon-fav (즐겨찾기): `A plump red heart with a happy little face, hugging a small green book.`
+- icon-read (읽은 책): `A neat stack of three colorful books with a big green check mark badge on top.`
+
+### 표지 위 즐겨찾기 버튼 2장 (fav-add.png, fav-on.png)
+
+책 표지 오른쪽 위에 30~42px로 작게 올라가는 동그란 버튼입니다. 어떤 표지 위에서도 잘 보이도록 단순하고 또렷하게 만듭니다. 두 장은 크기·테두리 두께가 똑같아야 합니다.
+
+```
+Single round button icon for a Korean children's reading app, 512x512, transparent background, the circle fills the whole canvas with a tiny margin. Flat, bold, simple shapes that stay readable at 30px, thick deep green (#1F5D3A) circle border, no text, no letters, no shadow, no gradients.
+```
+
+- fav-add (아직 안 넣음): `White circle with a thick deep green plus sign in the center.`
+- fav-on (즐겨찾기 됨): `Deep green (#1F5D3A) filled circle with a sunshine-yellow (#F7C948) heart in the center.`
