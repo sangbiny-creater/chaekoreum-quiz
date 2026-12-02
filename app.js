@@ -70,7 +70,7 @@ function favBtn(b){
   const draw = () => { const on = isFav(b.id);
     btn.classList.toggle("on", on); btn.setAttribute("aria-pressed", String(on));
     btn.setAttribute("aria-label", on ? `${b.title} 즐겨찾기 빼기` : `${b.title} 즐겨찾기에 추가`);
-    btn.replaceChildren(safeImg(on ? "img/fav-on.png?v=2" : "img/fav-add.png?v=2", {class:"fav-img","aria-hidden":"true"}), on ? FAV_SVG.on : FAV_SVG.add); };
+    btn.replaceChildren(safeImg(on ? "img/fav-on.png?v=3" : "img/fav-add.png?v=2", {class:"fav-img","aria-hidden":"true"}), on ? FAV_SVG.on : FAV_SVG.add); };
   btn.addEventListener("click", e=>{ e.preventDefault(); e.stopPropagation();
     const on = toggleFav(b.id);
     document.querySelectorAll(`.fav[data-id="${CSS.escape(b.id)}"]`).forEach(x=>x.__draw && x.__draw());
