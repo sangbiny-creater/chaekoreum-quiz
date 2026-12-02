@@ -48,7 +48,7 @@ function avatarEl(p, cls){
   return el;
 }
 function shuffle(a){ a=a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
-function coverEl(b){ return h("div",{class:"cover"}, b.cover ? h("img",{src:b.cover, alt:b.title+" 표지", loading:"lazy"}) : h("span",null,b.title)); }
+function coverEl(b){ return h("div",{class:"cover"}, b.cover ? h("img",{src:b.cover+(b.updatedAt?"?v="+b.updatedAt:""), alt:b.title+" 표지", loading:"lazy"}) : h("span",null,b.title)); }
 function show(...nodes){ app.replaceChildren(...nodes); }
 // 아이콘 (단순한 선 그림)
 const svg = (d, extra) => { const t = document.createElement("template");
