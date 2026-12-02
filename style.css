@@ -413,3 +413,5 @@ dialog.settings{width:min(620px,calc(100% - 32px))}
 .shelf-sec.open .sh-toggle .chev{transform:translateY(2px) rotate(225deg)}
 .sh-empty{text-align:center;color:var(--ink-2);background:var(--surface-2);border-radius:18px;padding:26px 16px}
 .sh-empty p{margin:0 0 12px}
+/* 아직 안 넣은 책의 ⊕ 버튼은 눈에 띄지 않게 (그림 파일이 있을 때) */
+.fav:not(.on):has(.fav-img){filter:none}
