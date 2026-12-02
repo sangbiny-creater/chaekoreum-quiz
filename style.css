@@ -337,3 +337,47 @@ dialog.settings{width:min(620px,calc(100% - 32px))}
 .go .btn{min-width:150px}
 .btn:disabled{opacity:.5;cursor:default}
 @media (prefers-reduced-motion:reduce){.bar i,.cover{transition:none}}
+/* 01 도서목록 */
+.booklist{margin-top:22px;background:var(--surface);border-radius:28px;padding:28px 28px 34px;box-shadow:0 4px 24px -10px rgba(0,0,0,.18)}
+.bl-search{max-width:none}
+.bl-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:22px 0 24px}
+.bl-sorts,.bl-tools{display:flex;align-items:center;gap:10px}
+.sort-pill{border:2px solid #cfe6c4;background:var(--accent-soft);color:var(--ink);border-radius:999px;padding:9px 22px;min-width:88px;cursor:pointer;
+  font-family:var(--f-menu);font-weight:900;font-size:17px;line-height:1.3}
+.sort-pill:hover{border-color:var(--sprout)}
+.sort-pill[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.dd{position:relative}
+.dd-btn{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 20px;cursor:pointer;
+  font-family:var(--f-menu);font-weight:900;font-size:17px;line-height:1.3;color:var(--ink)}
+.dd-btn:hover,.dd.open .dd-btn{border-color:var(--accent)}
+.chev{width:8px;height:8px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .15s}
+.dd.open .chev{transform:translateY(1px) rotate(225deg)}
+.dd-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:4;list-style:none;margin:0;padding:6px;min-width:100%;background:var(--surface);border:2px solid var(--line);border-radius:16px;box-shadow:0 14px 30px -14px rgba(0,0,0,.35)}
+.dd-menu button{display:block;width:100%;text-align:left;white-space:nowrap;border:0;background:none;border-radius:10px;padding:9px 14px;cursor:pointer;font-family:var(--f-menu);font-weight:800;font-size:16px;color:var(--ink)}
+.dd-menu button:hover{background:var(--surface-2)}
+.dd-menu button[aria-selected=true]{background:var(--accent-soft);color:var(--accent)}
+.bl-gear{width:50px;height:50px;border:2px solid var(--line);background:var(--surface);border-radius:50%;display:grid;place-items:center;cursor:pointer;padding:0}
+.bl-gear:hover{border-color:var(--accent)}
+.bl-gear:hover .gear-img{transform:rotate(30deg)}
+.bl-gear:has(.gear-img) .gear-fallback{display:none}
+.bl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:26px 18px}
+.bl-card{text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px;min-width:0}
+.bl-card .cover{border-radius:14px;border:0;box-shadow:0 6px 14px -8px rgba(0,0,0,.4);margin-bottom:8px}
+.bl-card:hover .cover{transform:translateY(-3px)}
+.bl-card .t{font-family:var(--f-menu);font-weight:900;font-size:18px;line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bl-card .a{font-size:14px;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bl-card .tags{margin-top:6px}
+.bl-card .tag{font-family:var(--f-menu);font-weight:800;font-size:13px;padding:3px 11px}
+@media (max-width:767px){
+  .booklist{padding:18px 14px 24px;border-radius:22px}
+  .bl-bar{margin:16px 0 18px}
+  .bl-sorts{width:100%}
+  .sort-pill{flex:1;min-width:0;padding:8px 10px;font-size:15px}
+  .bl-tools{width:100%}
+  .bl-tools .dd{flex:1}
+  .dd-btn{width:100%;justify-content:space-between;padding:8px 14px;font-size:15px}
+  .bl-gear{width:44px;height:44px;flex:none}
+  .dd-menu{left:0;right:auto}
+  .bl-grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:20px 12px}
+  .bl-card .t{font-size:16px}
+}

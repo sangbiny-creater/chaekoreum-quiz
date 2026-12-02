@@ -4,7 +4,7 @@ const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 const NUMS = ["①","②","③","④"];
 const app = document.getElementById("app");
 
-const S = { books:null, loadErr:"", filter:{grade:"all", lang:"all", q:"", sort:"title"}, bookCache:{}, play:null, sel:null };
+const S = { books:null, loadErr:"", filter:{grade:"all", lang:"all", q:"", sort:"popular"}, bookCache:{}, play:null, sel:null };
 
 /* ---------- 도우미 ---------- */
 function h(tag, attrs, ...kids){
@@ -173,15 +173,19 @@ function landingView(){
       shelfRow(null, "신규 도서", "new", sortBooks(books,"new"), "아직 책이 없어요."),
       shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.")));
 }
-// 인기: 이 기기에서 많이 푼 순 → 문제 수 많은 순 (전체 이용 통계는 서버가 생기면 바꾼다)
-// 신규: 등록한 순서 최신순 · 추천: 아이 학년에 맞고 아직 안 푼 책을 날마다 섞어서
+// 인기: 많이 푼 순, 같으면 나중에 올린 책 먼저 (푼 횟수는 지금은 이 기기 기록 — 전체 이용 통계는 서버가 생기면 바꾼다)
+// 최신: 나중에 올린 순 · 제목: 가나다 → ABC · 추천: 아이 학년에 맞고 아직 안 푼 책을 날마다 섞어서
+const newer = (a,b) => (b.createdAt||b.updatedAt||0)-(a.createdAt||a.updatedAt||0);
+const isHangul = t => /^[\s\p{P}]*[\u3131-\u318E\uAC00-\uD7A3]/u.test(t||"");
+const byTitle = (a,b) => (isHangul(b.title)-isHangul(a.title)) || String(a.title).localeCompare(String(b.title), isHangul(a.title)?"ko":"en", {sensitivity:"base", numeric:true});
 function sortBooks(books, sort){
   const list = books.slice();
   if (sort==="popular"){
     const plays = {}; playLog().forEach(x=>plays[x.bookId]=(plays[x.bookId]||0)+1);
-    return list.sort((a,b)=>(plays[b.id]||0)-(plays[a.id]||0) || b.count-a.count);
+    return list.sort((a,b)=>(plays[b.id]||0)-(plays[a.id]||0) || newer(a,b));
   }
-  if (sort==="new") return list.sort((a,b)=>(b.createdAt||b.updatedAt||0)-(a.createdAt||a.updatedAt||0));
+  if (sort==="title") return list.sort(byTitle);
+  if (sort==="new") return list.sort(newer);
   if (sort==="pick"){
     const read = readBookIds();
     const grades = {}; books.filter(b=>read.has(b.id)).forEach(b=>grades[b.grade]=(grades[b.grade]||0)+1);
@@ -200,34 +204,78 @@ document.addEventListener("click", e=>{
 });
 
 /* ---------- 도서목록 ---------- */
-const SORTS = {title:"제목순", new:"신규", popular:"인기"};
+const SORTS = {popular:"인기순", new:"최신순", title:"제목순"};
+const GRADE_OPTS = {all:"전학년", ...GRADES};
+const LANG_OPTS = {all:"전체 언어", ...LANGS};
 function listView(){ return homeView(); }
+const flatText = s => String(s||"").toLowerCase().replace(/[\s·.,:'’!?~-]+/g,"");
+function filteredBooks(){
+  const f = S.filter;
+  let list = S.books.filter(b=>(f.grade==="all"||b.grade===f.grade)&&(f.lang==="all"||b.lang===f.lang));
+  list = sortBooks(list, f.sort in SORTS || f.sort==="pick" ? f.sort : "popular");
+  const q = flatText(f.q);
+  if (q) list = list.filter(b=>[b.title,b.author,b.publisher].some(x=>flatText(x).includes(q)));
+  return list;
+}
+function bookGrid(){
+  const list = filteredBooks();
+  if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
+  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 학년이나 언어를 바꿔 보세요." : "아직 준비된 책이 없어요.");
+  return h("div",{class:"bl-grid"}, list.map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
+    coverEl(b), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
+    h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},`${b.count}문제`)))));
+}
+// 펼침 메뉴 (전학년 ⌄ · 전체 언어 ⌄)
+function dropdown(key, opts){
+  const f = S.filter;
+  const wrap = h("div",{class:"dd"});
+  const btn = h("button",{type:"button",class:"dd-btn","aria-haspopup":"listbox","aria-expanded":"false"},
+    h("span",null, opts[f[key]]||opts.all), h("span",{class:"chev","aria-hidden":"true"}));
+  const menu = h("ul",{class:"dd-menu",role:"listbox",hidden:true}, Object.entries(opts).map(([v,l])=>
+    h("li",null, h("button",{type:"button",role:"option","aria-selected":String(f[key]===v), onclick:()=>{ f[key]=v; homeView(); }}, l))));
+  const setOpen = on => { menu.hidden = !on; btn.setAttribute("aria-expanded", String(on)); wrap.classList.toggle("open", on); };
+  btn.onclick = e => { e.stopPropagation(); const on = menu.hidden; document.querySelectorAll(".dd.open").forEach(d=>d.__close && d.__close()); setOpen(on); };
+  wrap.__close = () => setOpen(false);
+  wrap.append(btn, menu);
+  return wrap;
+}
+document.addEventListener("click", e=>{ if (!e.target.closest(".dd")) document.querySelectorAll(".dd.open").forEach(d=>d.__close && d.__close()); });
+document.addEventListener("keydown", e=>{ if (e.key==="Escape") document.querySelectorAll(".dd.open").forEach(d=>d.__close && d.__close()); });
+// 설정 버튼: 학년·언어를 버튼으로 골라 한꺼번에 적용
+function openListSettings(){
+  const draft = {grade:S.filter.grade, lang:S.filter.lang};
+  const dlg = h("dialog",{class:"settings list-set"});
+  const close = () => { dlg.close(); dlg.remove(); };
+  const group = (key, opts) => h("div",{class:"pills"}, Object.entries(opts).map(([v,l])=>
+    h("button",{type:"button",class:"pill","aria-pressed":String(draft[key]===v), onclick:()=>{ draft[key]=v; draw(); }}, l)));
+  const draw = () => dlg.replaceChildren(h("form",{method:"dialog",class:"set-in",onsubmit:e=>{ e.preventDefault();
+      S.filter.grade = draft.grade; S.filter.lang = draft.lang; close(); homeView(); }},
+    h("div",{class:"set-h"}, h("h2",null, iconImg("settings"), "목록 설정"), h("button",{type:"button",class:"x",onclick:close,"aria-label":"닫기"},"✕")),
+    h("h3",null, iconImg("grade"), "학년"), group("grade", GRADE_OPTS),
+    h("h3",null, iconImg("lang"), "언어"), group("lang", LANG_OPTS),
+    h("div",{class:"set-btns"},
+      h("button",{type:"button",class:"btn",onclick:close},"취소"),
+      h("button",{type:"submit",class:"btn primary"},"적용하기"))));
+  draw();
+  document.body.append(dlg); dlg.showModal();
+  dlg.addEventListener("click", e=>{ if (e.target===dlg) close(); });
+}
 function homeView(){
   const f = S.filter;
-  const chipRow = (key, opts) => h("div",{class:"chips",role:"group"}, Object.entries(opts).map(([v,l])=>
-    h("button",{class:"chip",type:"button","aria-pressed":String(f[key]===v), onclick:()=>{ f[key]=v; homeView(); }}, l)));
-  let list = S.books.filter(b=>(f.grade==="all"||b.grade===f.grade)&&(f.lang==="all"||b.lang===f.lang));
-  if (f.sort && f.sort!=="title") list = sortBooks(list, f.sort==="pick" ? "pick" : f.sort);
-  if (f.q.trim()){ const flat = s => String(s||"").toLowerCase().replace(/[\s·.,:'’!?~-]+/g,""); const q=flat(f.q);
-    list = list.filter(b=>[b.title,b.author,b.publisher].some(x=>flat(x).includes(q))); }
-  const search = h("input",{class:"search",type:"search",id:"q",placeholder:"책 제목이나 지은이로 찾기",value:f.q,
-    oninput:e=>{ f.q=e.target.value; const pos=e.target.selectionStart; homeView(); const el=document.getElementById("q"); el.focus(); try{el.setSelectionRange(pos,pos);}catch{} }});
-  show(
-    h("section",{class:"hello"}, h("h1",null,"도서목록"), h("p",null,"읽은 책을 골라 문제를 풀어 보세요.")),
-    h("div",{class:"filters"},
-      search,
-      chipRow("grade",{all:"전체 학년",...GRADES}),
-      new Set(S.books.map(b=>b.lang)).size > 1 ? chipRow("lang",{all:"모든 언어",...LANGS}) : null,
-      chipRow("sort",{title:"제목순", popular:"인기", new:"신규", pick:"추천"})),
-    S.loadErr ? h("p",{class:"empty"},S.loadErr)
-    : list.length ? h("div",{class:"grid"}, list.map(b=>{
-        const best = bestOf(b.id, "all");
-        return h("a",{class:"card",href:"#book/"+encodeURIComponent(b.id)},
-          coverEl(b), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
-          h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},`${b.count}문제`),
-            best ? h("span",{class:"tag star"},`최근 ${best.score}/${best.total}`) : null));
-      }))
-    : h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 다른 학년을 눌러 보세요." : "아직 준비된 책이 없어요."));
+  // 검색창은 홈 화면 검색창과 같은 모양. 글자를 칠 때마다 바로 걸러 준다
+  const input = h("input",{name:"q",type:"search",placeholder:"책 제목이나 지은이로 찾기","aria-label":"책 검색",value:f.q,
+    oninput:e=>{ f.q=e.target.value; grid.replaceWith(grid=bookGrid()); }});
+  const search = h("form",{class:"hero-search bl-search",role:"search",onsubmit:e=>{ e.preventDefault(); f.q=input.value; grid.replaceWith(grid=bookGrid()); input.blur(); }},
+    h("span",{class:"i","aria-hidden":"true"}, ICONS.search), input,
+    h("button",{type:"submit",class:"go-btn","aria-label":"검색"}, ICONS.search));
+  const sorts = h("div",{class:"bl-sorts",role:"group","aria-label":"정렬"}, Object.entries(SORTS).map(([v,l])=>
+    h("button",{type:"button",class:"sort-pill","aria-pressed":String(f.sort===v), onclick:()=>{ f.sort=v; homeView(); }}, l)));
+  const tools = h("div",{class:"bl-tools"},
+    dropdown("grade", GRADE_OPTS), dropdown("lang", LANG_OPTS),
+    h("button",{type:"button",class:"bl-gear",onclick:openListSettings,"aria-label":"목록 설정"},
+      iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙")));
+  let grid = bookGrid();
+  show(h("section",{class:"booklist"}, search, h("div",{class:"bl-bar"}, sorts, tools), grid));
 }
 
 /* ---------- 내 책장: 문제를 푼 책 ---------- */
