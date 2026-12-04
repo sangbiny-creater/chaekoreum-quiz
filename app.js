@@ -220,13 +220,19 @@ function landingView(){
     h("div",{class:"rows"},
       shelfRow(null, "인기 도서", "popular", sortBooks(books,"popular"), "아직 책이 없어요."),
       shelfRow(null, "신규 도서", "new", sortBooks(books,"new"), "아직 책이 없어요."),
-      shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.")));
+      readBookIds().size >= PICK_MIN ? shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.") : null));
 }
 // 인기: 많이 푼 순, 같으면 나중에 올린 책 먼저 (푼 횟수는 지금은 이 기기 기록 — 전체 이용 통계는 서버가 생기면 바꾼다)
 // 최신: 나중에 올린 순 · 제목: 가나다 → ABC · 추천: 아이 학년에 맞고 아직 안 푼 책을 날마다 섞어서
 const newer = (a,b) => (b.createdAt||b.updatedAt||0)-(a.createdAt||a.updatedAt||0);
 const isHangul = t => /^[\s\p{P}]*[\u3131-\u318E\uAC00-\uD7A3]/u.test(t||"");
 const byTitle = (a,b) => (isHangul(b.title)-isHangul(a.title)) || String(a.title).localeCompare(String(b.title), isHangul(a.title)?"ko":"en", {sensitivity:"base", numeric:true});
+// 추천 도서는 책을 5권 이상 풀어야 보인다
+const PICK_MIN = 5;
+const norm = s => String(s||"").replace(/\s+/g,"").toLowerCase();
+// "최은옥 글, 김무연 그림" → ["최은옥","김무연"] (글·그림·옮김 같은 말은 뺀다)
+const ROLE = "원작|글|그림|지음|옮김|엮음|역음|번역|만화|글·그림|글과 그림|저|역|편";
+const authorNames = b => String(b.author||"").split(/[,/&]/).map(x=>norm(x.replace(/\(.*?\)/g,"").replace(new RegExp(`^\\s*(${ROLE})\\s+`),"").replace(new RegExp(`\\s+(${ROLE})\\s*$`),""))).filter(x=>x.length>1 && !new RegExp(`^(${ROLE})$`).test(x));
 function sortBooks(books, sort){
   const list = books.slice();
   if (sort==="popular"){
@@ -237,11 +243,18 @@ function sortBooks(books, sort){
   if (sort==="new") return list.sort(newer);
   if (sort==="pick"){
     const read = readBookIds();
-    const grades = {}; books.filter(b=>read.has(b.id)).forEach(b=>grades[b.grade]=(grades[b.grade]||0)+1);
-    const myGrade = Object.entries(grades).sort((a,b)=>b[1]-a[1])[0]?.[0];
+    if (read.size < PICK_MIN) return [];
+    // 푼 책들의 언어·학년·출판사·작가를 세어, 많이 겹치는 안 푼 책부터 (같은 점수는 날마다 섞어서)
+    const done = books.filter(b=>read.has(b.id));
+    const tally = key => { const m={}; done.forEach(b=>key(b).forEach(k=>m[k]=(m[k]||0)+1)); return m; };
+    const gr = tally(b=>b.grade?[b.grade]:[]), pub = tally(b=>b.publisher?[norm(b.publisher)]:[]), au = tally(authorNames);
+    const lg = tally(b=>b.lang?[b.lang]:[]);
+    const n = done.length;
+    const score = b => 2*(lg[b.lang]||0)/n + 3*(gr[b.grade]||0)/n + 2*Math.min(1,(pub[norm(b.publisher)]||0)/2) + 3*Math.min(1,Math.max(0,...authorNames(b).map(a=>au[a]||0))/2);
     const day = Math.floor(Date.now()/864e5);
     const seed = id => { let x=day; for (const c of id) x=(x*31+c.charCodeAt(0))%100003; return x; };
-    return list.filter(b=>!read.has(b.id)).sort((a,b)=>((b.grade===myGrade)-(a.grade===myGrade)) || seed(a.id)-seed(b.id));
+    const sc = {}; list.forEach(b=>sc[b.id]=score(b));
+    return list.filter(b=>!read.has(b.id)).sort((a,b)=>(sc[b.id]-sc[a.id]) || seed(a.id)-seed(b.id));
   }
   return list;
 }
@@ -269,12 +282,11 @@ function filteredBooks(){
 function bookGrid(){
   const list = filteredBooks();
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
-  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 학년이나 언어를 바꿔 보세요." : "아직 준비된 책이 없어요.");
+  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 검색어나 언어를 바꿔 보세요." : "아직 준비된 책이 없어요.");
   return h("div",{class:"bl-grid"}, list.map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
-    coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
-    h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},`${b.count}문제`)))));
+    coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author))));
 }
-// 펼침 메뉴 (전학년 ⌄ · 전체 언어 ⌄)
+// 펼침 메뉴 (전체 언어 ⌄)
 function dropdown(key, opts){
   const f = S.filter;
   const wrap = h("div",{class:"dd"});
@@ -290,17 +302,16 @@ function dropdown(key, opts){
 }
 document.addEventListener("click", e=>{ if (!e.target.closest(".dd")) document.querySelectorAll(".dd.open").forEach(d=>d.__close && d.__close()); });
 document.addEventListener("keydown", e=>{ if (e.key==="Escape") document.querySelectorAll(".dd.open").forEach(d=>d.__close && d.__close()); });
-// 설정 버튼: 학년·언어를 버튼으로 골라 한꺼번에 적용
+// 설정 버튼: 언어를 버튼으로 골라 한꺼번에 적용
 function openListSettings(){
-  const draft = {grade:S.filter.grade, lang:S.filter.lang};
+  const draft = {lang:S.filter.lang};
   const dlg = h("dialog",{class:"settings list-set"});
   const close = () => { dlg.close(); dlg.remove(); };
   const group = (key, opts) => h("div",{class:"pills"}, Object.entries(opts).map(([v,l])=>
     h("button",{type:"button",class:"pill","aria-pressed":String(draft[key]===v), onclick:()=>{ draft[key]=v; draw(); }}, l)));
   const draw = () => dlg.replaceChildren(h("form",{method:"dialog",class:"set-in",onsubmit:e=>{ e.preventDefault();
-      S.filter.grade = draft.grade; S.filter.lang = draft.lang; close(); homeView(); }},
+      S.filter.lang = draft.lang; close(); homeView(); }},
     h("div",{class:"set-h"}, h("h2",null, iconImg("settings"), "목록 설정"), h("button",{type:"button",class:"x",onclick:close,"aria-label":"닫기"},"✕")),
-    h("h3",null, iconImg("grade"), "학년"), group("grade", GRADE_OPTS),
     h("h3",null, iconImg("lang"), "언어"), group("lang", LANG_OPTS),
     h("div",{class:"set-btns"},
       h("button",{type:"button",class:"btn",onclick:close},"취소"),
@@ -320,7 +331,7 @@ function homeView(){
   const sorts = h("div",{class:"bl-sorts",role:"group","aria-label":"정렬"}, Object.entries(SORTS).map(([v,l])=>
     h("button",{type:"button",class:"sort-pill","aria-pressed":String(f.sort===v), onclick:()=>{ f.sort=v; homeView(); }}, l)));
   const tools = h("div",{class:"bl-tools"},
-    dropdown("grade", GRADE_OPTS), dropdown("lang", LANG_OPTS),
+    dropdown("lang", LANG_OPTS),
     h("button",{type:"button",class:"bl-gear",onclick:openListSettings,"aria-label":"목록 설정"},
       iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙")));
   let grid = bookGrid();
@@ -352,8 +363,7 @@ function shelfSection(key, icon, title, list, empty){
       more ? h("button",{type:"button",class:"sh-toggle","aria-expanded":String(open),"aria-label":open?`${title} 접기`:`${title} 모두 보기`,
         onclick:()=>{ S.shelfOpen[key] = !open; shelfView(); }}, h("span",{class:"chev","aria-hidden":"true"})) : null),
     list.length ? h("div",{class:"bl-grid"}, (open ? list : list.slice(0,6)).map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
-      coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author),
-      h("div",{class:"tags"}, h("span",{class:"tag acc"},GRADES[b.grade]||""), h("span",{class:"tag"},`${b.count}문제`)))))
+      coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author))))
     : h("div",{class:"sh-empty"}, empty));
 }
 function shelfView(){
@@ -409,8 +419,7 @@ function renderBook(b){
         h("div",{class:"bd-title"}, h("h1",null,b.title)),
         h("dl",{class:"bd-meta"},
           h("dt",null, iconImg("author"), "지은이"), h("dd",null, b.author||"—"),
-          h("dt",null, iconImg("publisher"), "출판사"), h("dd",null, b.publisher||"—"),
-          h("dt",null, iconImg("level"), "읽기 수준"), h("dd",null, h("span",{class:"lvchip"}, LEVEL_NAMES[b.grade]||GRADES[b.grade]||""))),
+          h("dt",null, iconImg("publisher"), "출판사"), h("dd",null, b.publisher||"—")),
         h("div",{class:"bd-play"},
           h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
           h("div",{class:"bd-set"},
