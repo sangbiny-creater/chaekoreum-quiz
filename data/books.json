@@ -101,6 +101,56 @@
    "intro": ""
   },
   {
+   "id": "bmx8hpvl3atset",
+   "title": "빙글빙글 무인 문구점",
+   "author": "이명희 글, 정은선 그림",
+   "publisher": "보랏빛소 어린이",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmx8hpvl3atset.jpg",
+   "count": 39,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "빙글빙글 무인 문구점",
+     "count": 6
+    },
+    {
+     "no": 2,
+     "title": "보이지 않는 눈",
+     "count": 8
+    },
+    {
+     "no": 3,
+     "title": "자꾸만 가지고 싶어",
+     "count": 5
+    },
+    {
+     "no": 4,
+     "title": "딱 붙어 버린 거짓말",
+     "count": 4
+    },
+    {
+     "no": 5,
+     "title": "마음속 돌덩이",
+     "count": 6
+    },
+    {
+     "no": 6,
+     "title": "진짜 값진 선물",
+     "count": 5
+    },
+    {
+     "no": 7,
+     "title": "솜사탕 마음",
+     "count": 5
+    }
+   ],
+   "updatedAt": 1796360156604,
+   "createdAt": 1796358917415,
+   "intro": ""
+  },
+  {
    "id": "bmomgone2019",
    "title": "엄마가 사라진 날",
    "author": "고정욱 글, 이예숙 그림",
