@@ -101,6 +101,111 @@
    "intro": ""
   },
   {
+   "id": "bmx8ztf6z26n8p",
+   "title": "비밀의 화원",
+   "author": "프랜시스 호지슨 버넷 원작",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmx8ztf6z26n8p.jpg",
+   "count": 55,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "아무도 없어",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "황무지의 저택",
+     "count": 3
+    },
+    {
+     "no": 3,
+     "title": "하녀 마사",
+     "count": 3
+    },
+    {
+     "no": 4,
+     "title": "외톨이 메리",
+     "count": 2
+    },
+    {
+     "no": 5,
+     "title": "누군가 울고 있어!",
+     "count": 2
+    },
+    {
+     "no": 6,
+     "title": "비 오는 날의 저택 탐험",
+     "count": 2
+    },
+    {
+     "no": 7,
+     "title": "화원의 열쇠",
+     "count": 4
+    },
+    {
+     "no": 8,
+     "title": "울음소리의 정체",
+     "count": 3
+    },
+    {
+     "no": 9,
+     "title": "한밤중의 수다",
+     "count": 4
+    },
+    {
+     "no": 10,
+     "title": "비밀 이야기",
+     "count": 3
+    },
+    {
+     "no": 11,
+     "title": "꼬마 라자",
+     "count": 4
+    },
+    {
+     "no": 12,
+     "title": "봄이 왔어!",
+     "count": 5
+    },
+    {
+     "no": 13,
+     "title": "두 번 다시 안 올 거야!",
+     "count": 4
+    },
+    {
+     "no": 14,
+     "title": "디콘과 만난 콜린",
+     "count": 3
+    },
+    {
+     "no": 15,
+     "title": "신비한 마법",
+     "count": 3
+    },
+    {
+     "no": 16,
+     "title": "내가 누군지 알아?",
+     "count": 3
+    },
+    {
+     "no": 17,
+     "title": "꼬르륵꼬르륵, 배가 고파!",
+     "count": 2
+    },
+    {
+     "no": 18,
+     "title": "비밀의 화원에서",
+     "count": 3
+    }
+   ],
+   "updatedAt": 1796428228023,
+   "createdAt": 1796389315884,
+   "intro": ""
+  },
+  {
    "id": "bmx8hpvl3atset",
    "title": "빙글빙글 무인 문구점",
    "author": "이명희 글, 정은선 그림",
