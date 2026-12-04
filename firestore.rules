@@ -1,0 +1,46 @@
+rules_version = '2';
+// 책자람 Firestore 규칙 — Firebase 프로젝트 brown-crab-chaekoreum
+//  배포: firebase deploy --only firestore --project brown-crab-chaekoreum
+//  계정(accounts/{uid}) 하나에 사용자(profiles/p1~p5)를 5명까지. 사용자마다 문제 풀기 기록(plays).
+//  관리자 = admins/{이메일} 문서가 있는 구글 계정 (콘솔에서 직접 만듦). 회원 정보는 읽기 + 이용 정지만.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function verified() { return signedIn() && request.auth.token.email_verified == true; }
+    function isAdmin() { return verified() && exists(/databases/$(db)/documents/admins/$(request.auth.token.email)); }
+    function owner(uid) { return verified() && request.auth.uid == uid; }
+    function notBlocked(uid) { return get(/databases/$(db)/documents/accounts/$(uid)).data.get('status', 'active') != 'blocked'; }
+    function st(d) { return d.get('status', 'active'); }
+
+    // 약관 · 개인정보 수집 동의 · 개인정보 처리방침: 누구나 읽기, 관리자만 쓰기
+    match /legal/{key} {
+      allow read: if true;
+      allow write: if isAdmin();
+      match /history/{v} { allow read, write: if isAdmin(); }
+    }
+    match /admins/{email} { allow read: if signedIn() && request.auth.token.email == email; allow write: if false; }
+
+    match /accounts/{uid} {
+      allow read: if owner(uid) || isAdmin();
+      allow create: if owner(uid) && st(request.resource.data) == 'active';
+      // 본인은 상태(status)를 못 바꿈 · 관리자는 상태만 바꿈
+      allow update: if (owner(uid) && st(request.resource.data) == st(resource.data))
+                    || (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'statusNote', 'statusAt']));
+      allow delete: if owner(uid);
+
+      // 사용자: 칸이 p1~p5 다섯 개라 5명을 넘을 수 없음
+      match /profiles/{pid} {
+        allow read: if owner(uid) || isAdmin();
+        allow create, update: if owner(uid) && notBlocked(uid) && pid in ['p1', 'p2', 'p3', 'p4', 'p5']
+                              && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 12;
+        allow delete: if owner(uid);
+        match /plays/{id} {
+          allow read: if owner(uid) || isAdmin();
+          allow create: if owner(uid) && notBlocked(uid);
+          allow update: if false;
+          allow delete: if owner(uid);
+        }
+      }
+    }
+  }
+}

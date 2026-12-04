@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon-32.png">
+<title>책자람 백오피스</title>
+<!--
+  책자람 백오피스: 회원(계정·사용자)과 약관(이용약관 · 개인정보 수집·이용 동의 · 개인정보 처리방침)을 관리한다.
+  도서DB(문제 만들기)는 claude.ai 아티팩트에서 따로 관리한다 — 여기는 회원·약관만.
+  관리자 = Firestore admins/{이메일} 문서가 있는 구글 계정. 데이터 보호는 firestore.rules.
+-->
+<link rel="stylesheet" href="admin.css?v=20261204a">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://brown-crab.com/admin/" title="BROWN CRAB 백오피스 입구"><img src="../logo.png" alt="책자람" height="34"><b>백오피스</b></a>
+  <nav id="tabs" class="tabs" hidden>
+    <button type="button" data-tab="members" aria-selected="true">회원</button>
+    <button type="button" data-tab="legal" aria-selected="false">약관</button>
+  </nav>
+  <div id="who" class="who"></div>
+</header>
+<main id="app"><p class="muted center">불러오는 중…</p></main>
+<script type="module" src="admin.js?v=20261204b"></script>
+</body>
+</html>

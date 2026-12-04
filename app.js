@@ -1,4 +1,4 @@
-"use strict";
+import * as F from "./fb.js";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 const NUMS = ["①","②","③","④"];
@@ -22,22 +22,24 @@ const store = {
   get(k){ try{ return JSON.parse(localStorage.getItem("chaekoreum:"+k)); }catch{ return null; } },
   set(k,v){ try{ localStorage.setItem("chaekoreum:"+k, JSON.stringify(v)); }catch{} },
 };
-const bestKey = (bookId, part) => `best:${bookId}:${part}`;
 
-/* ---------- 프로필과 독서 기록 (지금은 이 기기의 브라우저에만 저장) ---------- */
+/* ---------- 계정 · 사용자 · 독서 기록 (Firebase: accounts/{uid}/profiles/{p1~p5}/plays) ---------- */
+// A.user = 로그인한 계정, A.profiles = 그 계정의 사용자(최대 5명), A.cur = 지금 고른 사용자, A.plays = 그 사용자의 푼 기록(오래된 것부터)
+const A = { inited:false, user:null, account:null, legal:null, profiles:[], cur:null, plays:[], busy:false };
 const AVATARS = [1,2,3,4,5,6,7,8,9,10,11,12];
-const profile = () => store.get("profile");
-function playLog(){ const h = store.get("history"); return Array.isArray(h) ? h : []; }
+const MAX_PROFILES = 5;
+const profile = () => A.cur;
+const playLog = () => A.cur ? A.plays : [];
 // 문제를 끝까지 푼 책 = 읽은 책
 function readBookIds(){
   const ids = new Set(playLog().map(x=>x.bookId));
-  try{ for (let i=0;i<localStorage.length;i++){ const k=localStorage.key(i)||""; const m=k.match(/^chaekoreum:best:([^:]+):/); if (m) ids.add(m[1]); } }catch{}
+  Object.keys(solved()).forEach(id=>ids.add(id));
   return ids;
 }
-// 포인트: 맞힌 문제 1개당 1P, 다 맞히면 5P 더
 // 포인트: 처음으로 맞힌 문제마다 1P. 같은 문제를 다시 맞혀도 더하지 않는다
-function solved(){ const v = store.get("solved"); return v && typeof v==="object" ? v : {}; }
+function solved(){ const v = A.cur && A.cur.solved; return v && typeof v==="object" ? v : {}; }
 const points = () => Object.values(solved()).reduce((s,ids)=>s + (Array.isArray(ids)?ids.length:0), 0);
+function wrongNote(){ const v = A.cur && A.cur.wrong; return v && typeof v==="object" ? v : {}; }
 const LEVELS = [[0,"새싹 독서가"],[2,"떡잎 독서가"],[4,"줄기 독서가"],[7,"꽃봉오리 독서가"],[10,"독서왕"],[15,"책나무"]];
 function level(n){ let lv=1, name=LEVELS[0][1]; LEVELS.forEach(([min,t],i)=>{ if (n>=min){ lv=i+1; name=t; } }); return {lv, name}; }
 function avatarEl(p, cls){
@@ -53,12 +55,13 @@ function coverEl(b, opt){
   if (opt && opt.fav) c.append(favBtn(b));
   return c;
 }
-/* ---------- 즐겨찾기 (이 기기에 저장: [{id, at}], 나중에 넣은 책이 앞) ---------- */
-function favList(){ const v = store.get("fav"); return Array.isArray(v) ? v.filter(x=>x && x.id) : []; }
+/* ---------- 즐겨찾기 (사용자마다: [{id, at}], 나중에 넣은 책이 앞) ---------- */
+function favList(){ const v = A.cur && A.cur.favs; return Array.isArray(v) ? v.filter(x=>x && x.id) : []; }
 const isFav = id => favList().some(x=>x.id===id);
 function toggleFav(id){
   const list = favList(); const on = !list.some(x=>x.id===id);
-  store.set("fav", on ? [{id, at:Date.now()}, ...list] : list.filter(x=>x.id!==id));
+  A.cur.favs = on ? [{id, at:Date.now()}, ...list] : list.filter(x=>x.id!==id);
+  saveProfile({favs:A.cur.favs});
   return on;
 }
 const FAV_SVG = {
@@ -72,6 +75,7 @@ function favBtn(b){
     btn.setAttribute("aria-label", on ? `${b.title} 즐겨찾기 빼기` : `${b.title} 즐겨찾기에 추가`);
     btn.replaceChildren(safeImg(on ? "img/fav-on.png?v=3" : "img/fav-add.png?v=2", {class:"fav-img","aria-hidden":"true"}), on ? FAV_SVG.on : FAV_SVG.add); };
   btn.addEventListener("click", e=>{ e.preventDefault(); e.stopPropagation();
+    if (!profile()){ toast("로그인하면 즐겨찾기를 모을 수 있어요"); return openAuth("login"); }
     const on = toggleFav(b.id);
     document.querySelectorAll(`.fav[data-id="${CSS.escape(b.id)}"]`).forEach(x=>x.__draw && x.__draw());
     toast(on ? "즐겨찾기에 추가되었습니다" : "즐겨찾기에서 뺐어요");
@@ -94,6 +98,8 @@ const ICONS = {
   get search(){ return svg('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'); },
   get book(){ return svg('<path d="M2 5.5C4.5 4 8 4 12 6c4-2 7.5-2 10-.5V19c-2.5-1.5-6-1.5-10 .5-4-2-7.5-2-10-.5z"/><path d="M12 6v13.5"/>'); },
   get target(){ return svg('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M15 9l5-5M17 4h3v3"/>'); },
+  get pen(){ return svg('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>'); },
+  get check(){ return svg('<circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/>'); },
   get user(){ return svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'); },
 };
 
@@ -117,9 +123,11 @@ async function route(){
   const qs = new URLSearchParams(query||"");
   if (S.books == null) await loadBooks();
   window.scrollTo(0,0);
-  const nav = parts[0]==="books"||parts[0]==="book" ? "books" : parts[0]==="shelf" ? "shelf" : parts[0]==="log" ? "log" : parts[0]==="play" ? "" : "home";
-  renderHeader(nav);
+  const nav = parts[0]==="books"||parts[0]==="book" ? "books" : parts[0]==="shelf" ? "shelf" : parts[0]==="log" ? "log" : parts[0]==="play"||parts[0]==="account"||parts[0]==="terms"||parts[0]==="privacy" ? "" : "home";
+  S.nav = nav; renderHeader(nav);
   document.body.classList.toggle("is-home", nav==="home");
+  if (parts[0]==="account") return accountView();
+  if (parts[0]==="terms" || parts[0]==="privacy") return legalView(parts[0]);
   if (parts[0]==="book" && parts[1]) return bookView(parts[1]);
   if (parts[0]==="play" && parts[1]) return startPlay(parts[1], parts[2]||"all", parseInt(parts[3],10)||0);
   if (parts[0]==="books"){ if (qs.has("q")) S.filter.q = qs.get("q"); if (qs.has("sort")) S.filter.sort = qs.get("sort"); return listView(); }
@@ -128,40 +136,38 @@ async function route(){
   landingView();
 }
 
-/* ---------- 머리글: 로고 · 메뉴 · 로그인/프로필 ---------- */
+/* ---------- 머리글: 로고 · 메뉴 · 가입하기/로그인 또는 사용자(아바타 + 이름) ---------- */
 function renderHeader(active){
   const p = profile();
   const nav = [["home","홈","#"],["books","도서목록","#books"],["shelf","내 책장","#shelf"],["log","독서기록","#log"]];
   document.getElementById("topNav").replaceChildren(...nav.map(([k,l,href])=>
     h("a",{href, class:"nav-a", "aria-current":active===k?"page":null}, l)));
-  document.getElementById("topUser").replaceChildren(p
-    ? h("button",{class:"me",type:"button","aria-label":`${p.name} 프로필`,onclick:openLogin}, avatarEl(p,"sm"))
-    : h("button",{class:"btn primary sm",type:"button",onclick:openLogin},"로그인"));
+  const box = document.getElementById("topUser");
+  if (!A.inited) return box.replaceChildren();
+  if (p) return box.replaceChildren(userMenu(p));
+  if (A.user) return box.replaceChildren(h("button",{class:"btn primary sm",type:"button",onclick:()=>afterLogin()},
+    F.providerOf(A.user)==="email" && !A.user.emailVerified ? "이메일 인증하기" : "사용자 고르기"));
+  box.replaceChildren(h("div",{class:"auth-btns"},
+    h("button",{class:"btn sm",type:"button",onclick:()=>openAuth("join")},"가입하기"),
+    h("button",{class:"btn primary sm",type:"button",onclick:()=>openAuth("login")},"로그인")));
 }
-// 로그인: 지금은 이름과 캐릭터만 이 기기에 저장한다 (계정 로그인은 다음 단계)
-function openLogin(){
-  const p = profile() || {name:"", avatar:1};
-  let pick = p.avatar || 1;
-  const dlg = h("dialog",{class:"login"});
-  const input = h("input",{type:"text",class:"field",maxlength:"12",placeholder:"이름 (예: 최상빈)",value:p.name||""});
-  const grid = h("div",{class:"avs",role:"radiogroup","aria-label":"캐릭터"});
-  const drawAv = () => grid.replaceChildren(...AVATARS.map(n=>h("button",{type:"button",class:"av-pick",role:"radio","aria-checked":String(pick===n),
-    onclick:()=>{ pick=n; drawAv(); }}, avatarEl({name:input.value||"?",avatar:n}))));
-  drawAv();
-  const close = () => { dlg.close(); dlg.remove(); };
-  dlg.append(h("form",{method:"dialog",class:"login-in",onsubmit:e=>{ e.preventDefault();
-      const name = input.value.trim(); if (!name){ input.focus(); return; }
-      store.set("profile",{name, avatar:pick}); close(); route(); }},
-    h("h2",null, profile() ? "내 프로필" : "로그인"),
-    h("p",{class:"small muted"},"이름과 캐릭터를 정하면 읽은 책과 포인트를 모아 볼 수 있어요. 지금은 이 기기에만 저장돼요."),
-    h("label",{class:"small"},"이름", input),
-    h("div",{class:"small",style:"margin-top:10px"},"캐릭터"), grid,
-    h("div",{class:"row",style:"margin-top:16px;justify-content:flex-end"},
-      profile() ? h("button",{type:"button",class:"btn sm",onclick:()=>{ if (confirm("로그아웃할까요? 이 기기의 기록은 그대로 남아요.")){ try{localStorage.removeItem("chaekoreum:profile");}catch{} close(); route(); } }},"로그아웃") : null,
-      h("button",{type:"button",class:"btn sm",onclick:close},"취소"),
-      h("button",{type:"submit",class:"btn primary sm"},"확인"))));
-  document.body.append(dlg); dlg.showModal(); input.focus();
+function userMenu(p){
+  const wrap = h("div",{class:"um"});
+  const btn = h("button",{class:"me",type:"button","aria-haspopup":"menu","aria-expanded":"false"}, avatarEl(p,"sm"), h("span",{class:"me-n"}, p.name), h("span",{class:"chev","aria-hidden":"true"}));
+  const item = (label, fn) => h("button",{type:"button",role:"menuitem",onclick:()=>{ setOpen(false); fn(); }}, label);
+  const menu = h("div",{class:"um-menu",role:"menu",hidden:true},
+    h("div",{class:"um-who"}, h("b",null,p.name), h("small",null, A.user && A.user.email)),
+    item("사용자 바꾸기", openPicker),
+    item("독서기록", ()=>location.hash="log"),
+    item("계정 설정 · 사용자 관리", ()=>location.hash="account"),
+    item("로그아웃", doLogout));
+  const setOpen = on => { menu.hidden = !on; btn.setAttribute("aria-expanded", String(on)); wrap.classList.toggle("open", on); };
+  btn.onclick = e => { e.stopPropagation(); setOpen(menu.hidden); };
+  document.addEventListener("click", e=>{ if (!wrap.contains(e.target)) setOpen(false); });
+  wrap.append(btn, menu);
+  return wrap;
 }
+const openLogin = () => openAuth("login");
 
 /* ---------- 첫 화면 (홈) ---------- */
 const HEROES = ["img/hero-1.webp","img/hero-2.webp","img/hero-3.webp"];
@@ -191,7 +197,7 @@ function landingView(){
            h("div",null, h("span",{class:"si"},ICONS.book), h("div",null, h("small",null,"읽은 책"), h("b",null,`${nRead}권`))),
            h("div",null, h("span",{class:"si"},ICONS.target), h("div",null, h("small",null,"포인트"), h("b",null,`${points()}P`))))]
       : [h("div",{class:"me-top"}, h("span",{class:"avatar lg guest"}, ICONS.user), h("div",null, h("b",{class:"me-name"},"반가워요!"), h("span",{class:"small muted"},"로그인하고 기록을 모아 보세요"))),
-         h("button",{class:"btn primary",type:"button",style:"width:100%;margin-top:14px",onclick:openLogin},"로그인")]));
+         h("div",{class:"me-btns"}, h("button",{class:"btn",type:"button",onclick:()=>openAuth("join")},"가입하기"), h("button",{class:"btn primary",type:"button",onclick:openLogin},"로그인"))]));
   clearInterval(heroTimer);
   let cur = start;
   heroTimer = setInterval(()=>{ if (!document.body.contains(hero)) return clearInterval(heroTimer);
@@ -317,8 +323,13 @@ function homeView(){
 
 /* ---------- 내 책장: 문제를 푼 책 ---------- */
 function needLogin(title){
+  if (A.user && !profile()) return [h("section",{class:"hello"}, h("h1",null,title)),
+    h("div",{class:"empty"}, h("p",null,"누가 읽을지 사용자를 먼저 골라 주세요."), h("button",{class:"btn primary",type:"button",onclick:afterLogin},"사용자 고르기"))];
   return [h("section",{class:"hello"}, h("h1",null,title)),
-    h("div",{class:"empty"}, h("p",null,"로그인하면 읽은 책과 기록을 모아 볼 수 있어요."), h("button",{class:"btn primary",type:"button",onclick:openLogin},"로그인"))];
+    h("div",{class:"empty"}, h("p",null,"로그인하면 읽은 책과 기록을 모아 볼 수 있어요."),
+      h("div",{class:"row",style:"justify-content:center"},
+        h("button",{class:"btn",type:"button",onclick:()=>openAuth("join")},"가입하기"),
+        h("button",{class:"btn primary",type:"button",onclick:()=>openAuth("login")},"로그인")))];
 }
 // 문제를 끝까지 푼 책을 마지막으로 푼 순서대로 (예전 기록만 있는 책은 뒤에)
 function readBooksByRecent(){
@@ -347,25 +358,6 @@ function shelfView(){
     shelfSection("fav","fav","즐겨찾기", favs, [h("p",null,"책 표지 오른쪽 위의 ⊕ 버튼을 누르면 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 둘러보기")]),
     shelfSection("read","read","읽은 책", readBooksByRecent(), [h("p",null,"문제를 끝까지 푼 책이 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 고르러 가기")])));
 }
-/* ---------- 독서기록: 푼 기록 ---------- */
-function logView(){
-  if (!profile()) return show(...needLogin("독서기록"));
-  const hs = playLog().slice().reverse();
-  const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
-  const nRead = [...readBookIds()].filter(id=>byId[id]).length;
-  const fmt = t => new Date(t).toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"});
-  show(h("section",{class:"hello"}, h("h1",null,"독서기록")),
-    h("div",{class:"log-sum"},
-      h("div",null, h("small",null,"읽은 책"), h("b",null,`${nRead}권`)),
-      h("div",null, h("small",null,"푼 횟수"), h("b",null,`${hs.length}번`)),
-      h("div",null, h("small",null,"포인트"), h("b",null,`${points()}P`))),
-    hs.length ? h("ol",{class:"log-list"}, hs.map(x=>{ const b = byId[x.bookId];
-      return h("li",null, b ? h("a",{href:"#book/"+encodeURIComponent(b.id)}, coverEl(b)) : h("span",{class:"cover"}),
-        h("div",null, h("b",null, b ? b.title : "내린 책"), h("div",{class:"small muted"}, `${fmt(x.at)} · ${x.label||""}`)),
-        h("span",{class:"log-score"+(x.score===x.total?" full":"")}, `${x.score} / ${x.total}`)); }))
-    : h("p",{class:"empty"}, "아직 기록이 없어요. 책을 골라 문제를 풀어 보세요.", h("br"), h("a",{class:"btn primary",href:"#books",style:"margin-top:12px"},"책 고르러 가기")));
-}
-
 /* ---------- 책 화면: 챕터와 문제 수 고르기 ---------- */
 const COUNT_STEPS = [5, 10, 15, 20];
 const partKey = (b, chs) => chs.length===b.chapters.length ? "all" : chs.slice().sort((x,y)=>x-y).join(",");
@@ -375,9 +367,8 @@ function partChapters(b, part){
 }
 // 같은 책·같은 챕터 조합에서 가장 좋은 기록 (문제 수가 달라도 맞힌 비율이 가장 높은 것)
 // 그 범위를 가장 최근에 끝까지 푼 결과 (틀린 문제 다시 풀기는 제외)
-const lastKey = (bookId, part) => `last:${bookId}:${part}`;
 function bestOf(bookId, part){
-  const r = store.get(lastKey(bookId, part)) || store.get(bestKey(bookId, part));
+  const r = playLog().filter(x=>x.bookId===bookId && x.part===part).pop();
   return r && r.total ? r : null;
 }
 const LEVEL_NAMES = {pre:"예비 초등", g12:"초등 저학년 (1~2학년)", g34:"초등 중학년 (3~4학년)", g56:"초등 고학년 (5~6학년)"};
@@ -528,18 +519,8 @@ function resultView(){
   const p = S.play, total = p.list.length, score = p.right;
   const ratio = score/total;
   const stars = ratio >= .9 ? 3 : ratio >= .7 ? 2 : ratio >= .4 ? 1 : 0;
-  if (!p.retry){
-    if (!p.saved) store.set(lastKey(p.book.id, p.part), {score, total, at:Date.now()});
-    if (!p.saved){ p.saved = true; const hs = playLog(); hs.push({bookId:p.book.id, part:p.part, label:p.label, score, total, at:Date.now()}); store.set("history", hs.slice(-500)); }
-  }
-  // 맞힌 문제 기록 (틀린 문제 다시 풀기에서 맞힌 것도 처음 맞힌 것이면 포인트)
-  if (!p.pointed){
-    p.pointed = true;
-    const sv = solved(), have = new Set(sv[p.book.id]||[]); const before = have.size;
-    p.list.forEach((q,i)=>{ if (p.answers[i]===q.answer) have.add(q.id); });
-    sv[p.book.id] = [...have]; store.set("solved", sv);
-    p.gained = have.size - before;
-  }
+  // 기록 저장: 로그인한 사용자만 (틀린 문제 다시 풀기는 푼 횟수에 넣지 않고, 맞힌 문제·오답노트만 고친다)
+  if (!p.saved && profile()){ p.saved = true; p.gained = saveResult(p); }
   const msg = ratio===1 ? "모두 맞혔어요! 생각이 쑥쑥 자랐어요!" : ratio>=.7 ? "아주 잘했어요! 조금만 더 하면 모두 맞힐 수 있어요." : ratio>=.4 ? "좋아요! 틀린 부분을 다시 읽고 도전해 봐요." : "책을 한 번 더 읽고 다시 도전해 볼까요?";
   const bookHref = `#book/${encodeURIComponent(p.book.id)}`;
   show(h("div",{class:"result"},
@@ -547,7 +528,8 @@ function resultView(){
     h("div",{class:"stars","aria-label":`별 ${stars}개`}, [0,1,2].map(i=>h("span",{class:i<stars?"":"off"},"★"))),
     h("div",{class:"score"}, score, h("small",null,` / ${total}`)),
     h("p",{class:"msg"}, msg),
-    profile() ? h("p",{class:"small muted",style:"margin:-10px 0 18px"}, p.gained ? `처음 맞힌 문제 ${p.gained}개 · +${p.gained}P` : "새로 맞힌 문제가 없어서 포인트는 그대로예요") : null,
+    profile() ? h("p",{class:"small muted",style:"margin:-10px 0 18px"}, p.gained ? `처음 맞힌 문제 ${p.gained}개 · +${p.gained}P` : "새로 맞힌 문제가 없어서 포인트는 그대로예요")
+      : h("p",{class:"small muted",style:"margin:-10px 0 18px"}, "로그인하면 점수와 포인트, 틀린 문제가 독서기록에 모여요. ", h("a",{href:"#",onclick:e=>{ e.preventDefault(); openAuth("login"); }},"로그인")),
     h("div",{class:"row"},
       p.wrong.length ? h("button",{class:"btn sun",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n, p.wrong.map(q=>q.id))},`틀린 문제 다시 풀기 (${p.wrong.length})`) : null,
       h("button",{class:"btn",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n)},"새 문제로 다시"),
@@ -556,4 +538,541 @@ function resultView(){
       p.wrong.map(q=>h("div",{class:"rv"}, h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))) : null));
 }
 
-route();
+
+/* =====================================================================
+   계정: 가입하기 · 로그인 · 이메일 인증 · 비밀번호 찾기/변경 · 약관 동의 · 사용자(최대 5명)
+   ===================================================================== */
+const { fs } = F;
+const accRef = () => fs.doc(F.db, "accounts", A.user.uid);
+const profCol = () => fs.collection(F.db, "accounts", A.user.uid, "profiles");
+const profRef = pid => fs.doc(F.db, "accounts", A.user.uid, "profiles", pid);
+const playCol = pid => fs.collection(F.db, "accounts", A.user.uid, "profiles", pid, "plays");
+const pidKey = () => "pid:" + (A.user ? A.user.uid : "");
+const tsMs = t => t && t.toMillis ? t.toMillis() : (typeof t === "number" ? t : 0);
+const GOOGLE_G = () => { const t = document.createElement("template");
+  t.innerHTML = '<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+  return t.content.firstChild; };
+
+// 공용 모달: 화면(screen)을 바꿔 끼우며 쓴다. lock=true 면 바깥을 눌러도 닫히지 않음 (약관 동의·첫 사용자 만들기)
+let modal = null;
+function openModal(lock){
+  closeModal();
+  const dlg = h("dialog",{class:"login acc"});
+  dlg.addEventListener("cancel", e=>{ if (dlg.__lock) e.preventDefault(); });
+  dlg.addEventListener("click", e=>{ if (e.target===dlg && !dlg.__lock) closeModal(); });
+  dlg.__lock = !!lock;
+  document.body.append(dlg); dlg.showModal();
+  return (modal = dlg);
+}
+function closeModal(){ if (modal){ try{ modal.close(); }catch{} modal.remove(); modal = null; } }
+const xBtn = () => h("button",{type:"button",class:"x",onclick:closeModal,"aria-label":"닫기"},"✕");
+const errBox = () => h("p",{class:"err",role:"alert"});
+function setErr(box, e){ box.textContent = e ? (typeof e==="string" ? e : F.errText(e)) : ""; }
+async function busy(btn, fn){
+  const t = btn.textContent; btn.disabled = true; btn.textContent = "잠시만요…";
+  try{ return await fn(); } finally { btn.disabled = false; btn.textContent = t; }
+}
+const pwField = (name, ph, ac) => h("input",{class:"field",type:"password",name,placeholder:ph,autocomplete:ac||"current-password",minlength:"6",required:true});
+const emailField = v => h("input",{class:"field",type:"email",name:"email",placeholder:"이메일 (아이디)",autocomplete:"email",required:true,value:v||""});
+// 아래쪽 작은 글자: 비밀번호 찾기 · 비밀번호 변경하기
+const typedEmail = () => { const i = modal && modal.querySelector("input[name=email]"); return i ? i.value.trim() : ""; };
+const pwLinks = () => h("div",{class:"acc-links"},
+  h("button",{type:"button",class:"linkish",onclick:()=>openAuth("find",{email:typedEmail()})},"비밀번호 찾기"),
+  h("span",{"aria-hidden":"true"},"·"),
+  h("button",{type:"button",class:"linkish",onclick:()=>openAuth("change",{email:typedEmail()})},"비밀번호 변경하기"));
+
+function openAuth(screen, opt){
+  opt = opt || {};
+  if (!F.READY){
+    const d = openModal();
+    return d.replaceChildren(h("div",{class:"login-in"}, h("div",{class:"acc-h"}, h("h2",null,"준비 중이에요"), xBtn()),
+      h("p",{class:"muted"},"로그인과 가입은 곧 열려요. 지금은 로그인 없이 문제를 풀 수 있어요.")));
+  }
+  const d = modal && !modal.__lock ? modal : openModal();
+  const err = errBox();
+  const googleBtn = label => h("button",{type:"button",class:"btn g-btn",onclick:async e=>{ setErr(err);
+      try{ A.busy = true; const u = await busy(e.currentTarget, F.signInGoogle); A.busy = false; if (!u) return; closeModal(); await afterLogin(); }
+      catch(x){ A.busy = false; setErr(err, x); } }}, GOOGLE_G(), label);
+  const S2 = {
+    join: () => [
+      h("div",{class:"acc-h"}, h("h2",null,"가입하기"), xBtn()),
+      h("p",{class:"muted small"},"보호자(만 14세 이상)가 가입하고, 아이들은 계정 안에 '사용자'로 만들어요."),
+      h("div",{class:"acc-col"},
+        h("button",{type:"button",class:"btn primary",onclick:()=>openAuth("joinEmail")},"✉ 이메일로 가입하기"),
+        googleBtn("Google로 가입하기")),
+      err,
+      h("p",{class:"small muted acc-alt"},"이미 계정이 있나요? ", h("button",{type:"button",class:"linkish strong",onclick:()=>openAuth("login")},"로그인")),
+      pwLinks()],
+    joinEmail: () => {
+      const f = h("form",{class:"acc-col",onsubmit:async e=>{ e.preventDefault(); setErr(err);
+          const email = f.email.value.trim(), pw = f.pw.value, pw2 = f.pw2.value;
+          if (pw !== pw2) return setErr(err,"비밀번호가 서로 달라요.");
+          try{ A.busy = true; await busy(f.querySelector("[type=submit]"), ()=>F.signUpEmail(email, pw)); openAuth("verify"); }
+          catch(x){ setErr(err, x); } finally { A.busy = false; } }},
+        emailField(opt.email), pwField("pw","비밀번호 (6자 이상)","new-password"), pwField("pw2","비밀번호 한 번 더","new-password"),
+        err, h("button",{type:"submit",class:"btn primary"},"인증 메일 받기"));
+      return [h("div",{class:"acc-h"}, h("button",{type:"button",class:"back",onclick:()=>openAuth("join"),"aria-label":"뒤로"},"‹"), h("h2",null,"이메일로 가입하기"), xBtn()),
+        h("p",{class:"muted small"},"적은 이메일로 인증 메일을 보내요. 메일 속 버튼을 눌러야 가입이 끝나요."), f];
+    },
+    verify: () => {
+      const u = F.auth.currentUser;
+      return [h("div",{class:"acc-h"}, h("h2",null,"이메일을 인증해 주세요"), xBtn()),
+        h("div",{class:"verify-box"}, h("div",{class:"v-icon","aria-hidden":"true"},"✉"),
+          h("p",null, h("b",null, u ? u.email : ""), h("br"), "로 인증 메일을 보냈어요."),
+          h("p",{class:"small muted"},"메일함에서 [이메일 인증] 버튼을 누른 뒤, 아래 버튼을 눌러 주세요. 메일이 안 보이면 스팸함도 확인해 주세요.")),
+        err,
+        h("div",{class:"acc-col"},
+          h("button",{type:"button",class:"btn primary",onclick:async e=>{ setErr(err);
+            try{ const v = await busy(e.currentTarget, async ()=>(await F.refreshUser()).emailVerified);
+              if (!v) return setErr(err,"아직 인증되지 않았어요. 메일 속 버튼을 눌렀는지 확인해 주세요.");
+              closeModal(); await afterLogin(); }catch(x){ setErr(err,x); } }},"인증했어요"),
+          h("button",{type:"button",class:"btn",onclick:async e=>{ setErr(err);
+            try{ await busy(e.currentTarget, F.resendVerify); toast("인증 메일을 다시 보냈어요"); }catch(x){ setErr(err,x); } }},"메일 다시 보내기")),
+        h("p",{class:"small muted acc-alt"}, h("button",{type:"button",class:"linkish",onclick:async ()=>{ await F.logout(); openAuth("join"); }},"다른 이메일로 가입하기"))];
+    },
+    login: () => {
+      const f = h("form",{class:"acc-col",onsubmit:async e=>{ e.preventDefault(); setErr(err);
+          try{ A.busy = true; const u = await busy(f.querySelector("[type=submit]"), ()=>F.signInEmail(f.email.value.trim(), f.pw.value));
+            A.busy = false;
+            if (!u.emailVerified){ await F.resendVerify().catch(()=>{}); return openAuth("verify"); }
+            closeModal(); await afterLogin(); }
+          catch(x){ A.busy = false; setErr(err, x); } }},
+        emailField(opt.email), pwField("pw","비밀번호"), err, h("button",{type:"submit",class:"btn primary"},"로그인"));
+      return [h("div",{class:"acc-h"}, h("h2",null,"로그인"), xBtn()), f,
+        h("div",{class:"or"}, h("span",null,"또는")), h("div",{class:"acc-col"}, googleBtn("Google로 로그인")),
+        h("p",{class:"small muted acc-alt"},"처음이에요? ", h("button",{type:"button",class:"linkish strong",onclick:()=>openAuth("join")},"가입하기")),
+        pwLinks()];
+    },
+    // 비밀번호 찾기: 아이디(이메일)를 알아야 찾을 수 있다 → 그 이메일로 새 비밀번호를 정하는 메일을 보낸다
+    find: () => {
+      const done = h("p",{class:"ok",role:"status"});
+      const f = h("form",{class:"acc-col",onsubmit:async e=>{ e.preventDefault(); setErr(err); done.textContent = "";
+          try{ await busy(f.querySelector("[type=submit]"), ()=>F.resetPassword(f.email.value.trim()));
+            done.textContent = `${f.email.value.trim()} 로 비밀번호를 새로 정하는 메일을 보냈어요. 메일 속 버튼을 눌러 새 비밀번호를 정해 주세요.`; }
+          catch(x){ setErr(err, x); } }},
+        emailField(opt.email), err, done, h("button",{type:"submit",class:"btn primary"},"메일 보내기"));
+      return [h("div",{class:"acc-h"}, h("button",{type:"button",class:"back",onclick:()=>openAuth("login"),"aria-label":"뒤로"},"‹"), h("h2",null,"비밀번호 찾기"), xBtn()),
+        h("p",{class:"muted small"},"가입한 이메일(아이디)을 넣어 주세요. 그 이메일로 비밀번호를 바꾸는 메일을 보내요. 구글로 가입했다면 구글 계정 비밀번호를 써요."), f];
+    },
+    change: () => {
+      const f = h("form",{class:"acc-col",onsubmit:async e=>{ e.preventDefault(); setErr(err);
+          const email = f.email.value.trim();
+          if (f.npw.value !== f.npw2.value) return setErr(err,"바꿀 비밀번호가 서로 달라요.");
+          if (f.npw.value === f.cur.value) return setErr(err,"지금 비밀번호와 다른 비밀번호로 정해 주세요.");
+          const wasIn = A.user && A.user.email === email;
+          try{ A.busy = true; await busy(f.querySelector("[type=submit]"), ()=>F.changePassword(email, f.cur.value, f.npw.value));
+            if (!wasIn){ await F.logout(); A.busy = false; toast("비밀번호를 바꿨어요. 새 비밀번호로 로그인해 주세요."); return openAuth("login",{email}); }
+            A.busy = false; closeModal(); toast("비밀번호를 바꿨어요"); }
+          catch(x){ A.busy = false; setErr(err, x); } }},
+        emailField(opt.email || (A.user && F.providerOf(A.user)==="email" ? A.user.email : "")),
+        pwField("cur","지금 비밀번호"), pwField("npw","바꿀 비밀번호 (6자 이상)","new-password"), pwField("npw2","바꿀 비밀번호 한 번 더","new-password"),
+        err, h("button",{type:"submit",class:"btn primary"},"비밀번호 바꾸기"));
+      return [h("div",{class:"acc-h"}, h("button",{type:"button",class:"back",onclick:()=>openAuth("login"),"aria-label":"뒤로"},"‹"), h("h2",null,"비밀번호 변경하기"), xBtn()),
+        h("p",{class:"muted small"},"이메일로 가입한 계정만 바꿀 수 있어요."), f];
+    },
+  };
+  d.replaceChildren(h("div",{class:"login-in"}, ...(S2[screen] || S2.login)()));
+  const first = d.querySelector("input:not([value]), input[value='']") || d.querySelector("input");
+  if (first) first.focus();
+}
+
+/* ---------- 약관 (legal/terms · legal/consent · legal/privacy) ---------- */
+async function loadLegal(){
+  if (A.legal) return A.legal;
+  const out = {};
+  await Promise.all(["terms","consent","privacy"].map(async k=>{ const s = await fs.getDoc(fs.doc(F.db,"legal",k)); out[k] = s.exists() ? s.data() : null; }));
+  return (A.legal = out);
+}
+// 다시 동의가 필요한가: 동의한 적이 없거나, 관리자가 '다시 동의 받기'로 올린 새 버전이 있으면
+function needConsent(acc, legal){
+  if (!acc || !acc.agreed) return true;
+  return ["terms","consent"].some(k=>legal[k] && legal[k].reconsent && (legal[k].version||1) > (acc.agreed[k]||0));
+}
+
+/* ---------- 로그인 뒤: 계정 확인 → (약관 동의 → 첫 사용자) → 사용자 고르기 ---------- */
+async function afterLogin(opt){
+  opt = opt || {};
+  const u = F.auth.currentUser; if (!u) return;
+  A.user = u; renderHeader(S.nav||"");
+  if (F.providerOf(u)==="email" && !u.emailVerified){ renderHeader(""); return opt.silent ? null : openAuth("verify"); }
+  let snap;
+  try{ snap = await fs.getDoc(accRef()); }catch(e){ toast(F.errText(e)); return; }
+  A.account = snap.exists() ? snap.data() : null;
+  if (A.account && A.account.status === "blocked"){
+    await F.logout(); resetAccount();
+    const d = openModal();
+    return d.replaceChildren(h("div",{class:"login-in"}, h("div",{class:"acc-h"}, h("h2",null,"이용이 정지된 계정이에요"), xBtn()),
+      h("p",{class:"muted"},"궁금한 점은 contact@brown-crab.com 으로 알려 주세요.")));
+  }
+  const legal = await loadLegal().catch(()=>({}));
+  if (needConsent(A.account, legal)) return openConsent(legal, !!A.account);
+  fs.updateDoc(accRef(), {lastLoginAt:fs.serverTimestamp(), email:u.email||""}).catch(()=>{});
+  await loadProfiles();
+  if (!A.profiles.length) return openProfileForm(null, {first:true});
+  // 새로 로그인하면 늘 누구로 들어갈지 고른다. 새로고침은 고른 사용자를 그대로 쓴다
+  const saved = store.get(pidKey());
+  if (opt.silent && saved && A.profiles.some(p=>p.id===saved)) return selectProfile(saved, {quiet:true});
+  route();
+  openPicker();
+}
+async function loadProfiles(){
+  const qs = await fs.getDocs(profCol());
+  A.profiles = qs.docs.map(d=>({id:d.id, ...d.data()})).sort((a,b)=>a.id.localeCompare(b.id));
+}
+function resetAccount(){ A.user = null; A.account = null; A.profiles = []; A.cur = null; A.plays = []; }
+
+function openConsent(legal, again){
+  const d = openModal(true);
+  const missing = !legal.terms || !legal.consent || !legal.privacy;
+  const chk = {terms:false, consent:false};
+  const err = errBox();
+  const next = h("button",{type:"button",class:"btn primary",disabled:true,onclick:async e=>{ setErr(err);
+      try{ await busy(e.currentTarget, async ()=>{
+          const agreed = {terms:legal.terms.version||1, consent:legal.consent.version||1, privacy:(legal.privacy&&legal.privacy.version)||1, at:Date.now()};
+          const u = A.user;
+          if (A.account) await fs.updateDoc(accRef(), {agreed, lastLoginAt:fs.serverTimestamp()});
+          else await fs.setDoc(accRef(), {email:u.email||"", provider:F.providerOf(u), status:"active", createdAt:fs.serverTimestamp(), lastLoginAt:fs.serverTimestamp(), agreed});
+          A.account = {...(A.account||{}), agreed}; });
+        d.__lock = false; closeModal(); await afterLogin(); }
+      catch(x){ setErr(err, x); } }},"동의하고 다음");
+  const sync = () => { next.disabled = !(chk.terms && chk.consent); all.checked = chk.terms && chk.consent; };
+  const all = h("input",{type:"checkbox",onchange:e=>{ chk.terms = chk.consent = e.target.checked; boxes.forEach(b=>b.checked=e.target.checked); sync(); }});
+  const boxes = [];
+  const row = (key, label) => {
+    const cb = h("input",{type:"checkbox",onchange:e=>{ chk[key] = e.target.checked; sync(); }}); boxes.push(cb);
+    const body = h("div",{class:"legal-txt",hidden:true}, legal[key] ? legal[key].body : "");
+    return h("div",{class:"cs-row"},
+      h("label",{class:"cs-l"}, cb, h("span",null, h("b",{class:"req"},"[필수] "), label)),
+      h("button",{type:"button",class:"linkish small",onclick:e=>{ body.hidden = !body.hidden; e.currentTarget.textContent = body.hidden ? "보기" : "접기"; }},"보기"),
+      body);
+  };
+  d.replaceChildren(h("div",{class:"login-in consent"},
+    h("div",{class:"acc-h"}, h("h2",null, again ? "약관이 바뀌었어요" : "약관 동의"), h("span",{class:"step"},"1 / 2")),
+    h("p",{class:"muted small"}, again ? "바뀐 약관을 읽고 다시 동의해 주세요." : "책자람을 쓰려면 아래 내용에 동의해 주세요."),
+    missing ? h("p",{class:"err"},"약관을 아직 준비하지 못했어요. 잠시 후 다시 해 주세요.") : [
+      h("label",{class:"cs-all"}, all, h("b",null,"모두 동의합니다")),
+      row("terms","서비스 이용약관"),
+      row("consent","개인정보 수집·이용 동의"),
+      h("h3",{class:"pp-h"},"개인정보 처리방침"),
+      h("div",{class:"legal-txt pp"}, legal.privacy.body)],
+    err,
+    h("div",{class:"row acc-foot"},
+      h("button",{type:"button",class:"btn",onclick:async ()=>{ d.__lock = false; closeModal(); await F.logout(); resetAccount(); route(); }},"나중에 하기"),
+      next)));
+}
+
+/* ---------- 사용자 만들기 · 고치기 (이름 + 캐릭터) ---------- */
+function localHistory(){
+  const hist = (()=>{ try{ const v = JSON.parse(localStorage.getItem("chaekoreum:history")); return Array.isArray(v) ? v : []; }catch{ return []; } })();
+  const solvedL = (()=>{ try{ const v = JSON.parse(localStorage.getItem("chaekoreum:solved")); return v && typeof v==="object" ? v : {}; }catch{ return {}; } })();
+  const favL = (()=>{ try{ const v = JSON.parse(localStorage.getItem("chaekoreum:fav")); return Array.isArray(v) ? v : []; }catch{ return []; } })();
+  const oldP = (()=>{ try{ return JSON.parse(localStorage.getItem("chaekoreum:profile")); }catch{ return null; } })();
+  return {hist, solved:solvedL, fav:favL, profile:oldP, any: hist.length || Object.keys(solvedL).length || favL.length};
+}
+function openProfileForm(p, opt){
+  opt = opt || {};
+  const isNew = !p;
+  const local = isNew && opt.first ? localHistory() : {any:false};
+  const d = openModal(!!opt.first);
+  let pick = (p && p.avatar) || (local.profile && local.profile.avatar) || 1;
+  const err = errBox();
+  const input = h("input",{type:"text",class:"field",maxlength:"12",placeholder:"이름 (예: 은유)",value:(p && p.name) || (local.profile && local.profile.name) || "",required:true});
+  const grid = h("div",{class:"avs",role:"radiogroup","aria-label":"캐릭터"});
+  const drawAv = () => grid.replaceChildren(...AVATARS.map(n=>h("button",{type:"button",class:"av-pick",role:"radio","aria-checked":String(pick===n),"aria-label":`캐릭터 ${n}`,
+    onclick:()=>{ pick=n; drawAv(); }}, avatarEl({name:input.value||"?",avatar:n}))));
+  drawAv();
+  const imp = local.any ? h("input",{type:"checkbox",checked:true}) : null;
+  const f = h("form",{class:"login-in",onsubmit:async e=>{ e.preventDefault(); setErr(err);
+      const name = input.value.trim(); if (!name){ input.focus(); return setErr(err,"이름을 넣어 주세요."); }
+      try{ await busy(f.querySelector("[type=submit]"), async ()=>{
+          if (isNew){
+            const used = new Set(A.profiles.map(x=>x.id));
+            const pid = ["p1","p2","p3","p4","p5"].find(x=>!used.has(x));
+            if (!pid) throw new Error(`사용자는 ${MAX_PROFILES}명까지 만들 수 있어요.`);
+            const data = {name, avatar:pick, createdAt:Date.now(), favs:[], solved:{}, wrong:{}, stats:{plays:0, right:0, total:0}};
+            if (imp && imp.checked){
+              data.favs = local.fav.filter(x=>x && x.id); data.solved = local.solved;
+              data.stats = local.hist.reduce((s,x)=>({plays:s.plays+1, right:s.right+(x.score||0), total:s.total+(x.total||0)}), {plays:0,right:0,total:0});
+            }
+            await fs.setDoc(profRef(pid), data);
+            if (imp && imp.checked && local.hist.length){
+              for (let i=0;i<local.hist.length;i+=400){
+                const b = fs.writeBatch(F.db);
+                local.hist.slice(i,i+400).forEach(x=>{ if (x && x.bookId) b.set(fs.doc(playCol(pid)), {bookId:x.bookId, part:x.part||"all", label:x.label||"", score:x.score||0, total:x.total||0, at:x.at||Date.now(), wrongIds:[]}); });
+                await b.commit();
+              }
+              ["history","solved","fav","profile"].forEach(k=>{ try{ localStorage.removeItem("chaekoreum:"+k); }catch{} });
+              try{ for (let i=localStorage.length-1;i>=0;i--){ const k=localStorage.key(i)||""; if (/^chaekoreum:(best|last):/.test(k)) localStorage.removeItem(k); } }catch{}
+            }
+            await loadProfiles();
+            d.__lock = false; closeModal();
+            await selectProfile(pid);
+            toast(opt.first ? `${name}, 반가워요!` : `${name} 사용자를 만들었어요`);
+          } else {
+            await fs.updateDoc(profRef(p.id), {name, avatar:pick});
+            Object.assign(A.profiles.find(x=>x.id===p.id)||{}, {name, avatar:pick});
+            if (A.cur && A.cur.id===p.id) Object.assign(A.cur, {name, avatar:pick});
+            closeModal(); toast("저장했어요"); route();
+          } }); }
+      catch(x){ setErr(err, x); } }},
+    h("div",{class:"acc-h"}, h("h2",null, opt.first ? "첫 사용자 만들기" : isNew ? "사용자 추가하기" : "사용자 고치기"),
+      opt.first ? h("span",{class:"step"},"2 / 2") : xBtn()),
+    h("p",{class:"muted small"}, opt.first
+      ? "책을 읽을 사람의 이름과 캐릭터를 정해 주세요. 독서기록·포인트·즐겨찾기는 사용자마다 따로 모여요. 나중에 사용자를 더 만들 수 있어요(최대 5명)."
+      : "이메일이 없는 아이도 이름과 캐릭터만 정하면 따로 기록을 모을 수 있어요."),
+    h("label",{class:"small"},"이름 (사이트에서 보이는 이름)", input),
+    h("div",{class:"small",style:"margin-top:10px"},"캐릭터"), grid,
+    imp ? h("label",{class:"imp small"}, imp, h("span",null,`이 기기에 있던 기록 가져오기 (푼 기록 ${local.hist.length}번, 즐겨찾기 ${local.fav.length}권)`)) : null,
+    err,
+    h("div",{class:"row acc-foot"},
+      opt.first ? h("button",{type:"button",class:"btn",onclick:async ()=>{ d.__lock = false; closeModal(); await F.logout(); resetAccount(); route(); }},"로그아웃")
+        : h("button",{type:"button",class:"btn",onclick:closeModal},"취소"),
+      h("button",{type:"submit",class:"btn primary"}, isNew ? "만들기" : "저장")));
+  d.replaceChildren(f);
+  input.focus();
+}
+
+/* ---------- 누가 읽을까요? (사용자 고르기) ---------- */
+function openPicker(){
+  if (!A.user) return openAuth("login");
+  const d = openModal(!A.cur);
+  d.classList.add("picker");
+  d.replaceChildren(h("div",{class:"login-in"},
+    h("div",{class:"acc-h"}, h("h2",null,"누가 읽을까요?"), A.cur ? xBtn() : null),
+    h("div",{class:"pk-grid"},
+      A.profiles.map(p=>h("button",{type:"button",class:"pk"+(A.cur&&A.cur.id===p.id?" on":""),onclick:async ()=>{ d.__lock=false; closeModal(); await selectProfile(p.id); }},
+        avatarEl(p,"lg"), h("b",null,p.name))),
+      A.profiles.length < MAX_PROFILES ? h("button",{type:"button",class:"pk add",onclick:()=>{ d.__lock=false; openProfileForm(null); }},
+        h("span",{class:"avatar lg add-av","aria-hidden":"true"},"+"), h("b",null,"사용자 추가")) : null),
+    h("div",{class:"row acc-foot"},
+      h("button",{type:"button",class:"btn sm",onclick:()=>{ d.__lock=false; closeModal(); location.hash = "account"; }},"사용자 관리"),
+      h("button",{type:"button",class:"btn sm",onclick:()=>{ d.__lock=false; closeModal(); doLogout(); }},"로그아웃"))));
+}
+async function selectProfile(pid, opt){
+  const p = A.profiles.find(x=>x.id===pid); if (!p) return;
+  A.cur = {favs:[], solved:{}, wrong:{}, stats:{plays:0,right:0,total:0}, ...p};
+  store.set(pidKey(), pid);
+  try{
+    const qs = await fs.getDocs(fs.query(playCol(pid), fs.orderBy("at","desc"), fs.limit(500)));
+    A.plays = qs.docs.map(d=>({id:d.id, ...d.data()})).reverse();
+  }catch(e){ A.plays = []; }
+  fs.updateDoc(profRef(pid), {lastAt:Date.now()}).catch(()=>{});
+  if (!(opt && opt.quiet)) toast(`${p.name}(으)로 들어왔어요`);
+  route();
+}
+async function doLogout(){
+  if (!confirm("로그아웃할까요?")) return;
+  await F.logout(); resetAccount(); toast("로그아웃했어요"); location.hash = ""; route();
+}
+// 사용자 문서 일부 고치기 (즐겨찾기 등)
+function saveProfile(patch){
+  if (!A.user || !A.cur) return;
+  fs.updateDoc(profRef(A.cur.id), patch).catch(e=>toast(F.errText(e)));
+}
+// 한 판 끝: 푼 기록 1개 + 맞힌 문제(포인트) · 오답노트 · 통계. 돌려주는 값 = 새로 얻은 포인트
+function saveResult(p){
+  const cur = A.cur, bid = p.book.id;
+  const sv = {...solved()}, have = new Set(sv[bid]||[]), before = have.size;
+  const wr = {...wrongNote()}, wrong = new Set(wr[bid]||[]);
+  p.list.forEach((q,i)=>{ if (p.answers[i]===q.answer){ have.add(q.id); wrong.delete(q.id); } else wrong.add(q.id); });
+  sv[bid] = [...have];
+  if (wrong.size) wr[bid] = [...wrong]; else delete wr[bid];
+  cur.solved = sv; cur.wrong = wr;
+  const patch = {solved:sv, wrong:wr, lastAt:Date.now()};
+  if (!p.retry){
+    const rec = {bookId:bid, title:p.book.title, part:p.part, n:p.n, label:p.label, score:p.right, total:p.list.length, at:Date.now(), wrongIds:p.wrong.map(q=>q.id)};
+    A.plays.push(rec);
+    const st = cur.stats || {plays:0,right:0,total:0};
+    cur.stats = patch.stats = {plays:(st.plays||0)+1, right:(st.right||0)+rec.score, total:(st.total||0)+rec.total};
+    fs.addDoc(playCol(cur.id), rec).catch(e=>toast(F.errText(e)));
+  }
+  saveProfile(patch);
+  return have.size - before;
+}
+
+/* ---------- 계정 설정 · 사용자 관리 (#account) ---------- */
+function accountView(){
+  if (!A.user) return show(h("section",{class:"booklist"}, ...needLogin("계정 설정")));
+  const u = A.user, prov = F.providerOf(u);
+  const joined = A.account && A.account.createdAt ? new Date(tsMs(A.account.createdAt)).toLocaleDateString("ko-KR") : "";
+  show(h("section",{class:"acc-page"},
+    h("div",{class:"hello"}, h("h1",null,"계정 설정")),
+    h("div",{class:"acc-card"},
+      h("h2",null,"사용자 ", h("span",{class:"sh-n"}, `${A.profiles.length} / ${MAX_PROFILES}`)),
+      h("p",{class:"small muted"},"한 계정에 사용자를 5명까지 만들 수 있어요. 독서기록·포인트·즐겨찾기는 사용자마다 따로예요. 사용자는 1명 이상 있어야 해요."),
+      h("ul",{class:"pf-list"}, A.profiles.map(p=>{
+        const st = p.stats || {};
+        return h("li",null, avatarEl(p,"sm"),
+          h("div",{class:"pf-t"}, h("b",null,p.name, A.cur&&A.cur.id===p.id ? h("span",{class:"tag acc"},"지금") : null),
+            h("small",null, `푼 횟수 ${st.plays||0}번 · ${Object.values(p.solved||{}).reduce((s,x)=>s+(x||[]).length,0)}P`)),
+          h("div",{class:"pf-b"},
+            A.cur&&A.cur.id===p.id ? null : h("button",{type:"button",class:"btn sm",onclick:()=>selectProfile(p.id)},"이 사용자로"),
+            h("button",{type:"button",class:"btn sm",onclick:()=>openProfileForm(p)},"고치기"),
+            h("button",{type:"button",class:"btn sm danger",disabled:A.profiles.length<=1,title:A.profiles.length<=1?"사용자는 1명 이상 있어야 해요":null,onclick:()=>deleteProfile(p)},"삭제")));
+      })),
+      A.profiles.length < MAX_PROFILES ? h("button",{type:"button",class:"btn primary",onclick:()=>openProfileForm(null)},"+ 사용자 추가하기") : h("p",{class:"small muted"},"사용자를 5명 모두 만들었어요.")),
+    h("div",{class:"acc-card"},
+      h("h2",null,"로그인 정보"),
+      h("dl",{class:"acc-dl"},
+        h("dt",null,"아이디(이메일)"), h("dd",null, u.email||"—"),
+        h("dt",null,"가입 방법"), h("dd",null, prov==="google" ? "구글" : "이메일"),
+        joined ? [h("dt",null,"가입일"), h("dd",null, joined)] : null),
+      h("div",{class:"row"},
+        prov==="email" ? h("button",{type:"button",class:"btn sm",onclick:()=>openAuth("change",{email:u.email})},"비밀번호 변경하기") : null,
+        h("button",{type:"button",class:"btn sm",onclick:doLogout},"로그아웃"))),
+    h("div",{class:"acc-card"},
+      h("h2",null,"약관"),
+      h("div",{class:"row"}, h("a",{class:"btn sm",href:"#terms"},"서비스 이용약관"), h("a",{class:"btn sm",href:"#privacy"},"개인정보 처리방침"))),
+    h("div",{class:"acc-card danger-zone"},
+      h("h2",null,"계정 삭제 (탈퇴)"),
+      h("p",{class:"small muted"},"계정을 지우면 이 계정의 사용자 ", h("b",null,`${A.profiles.length}명`), "과 모든 독서기록·포인트·즐겨찾기가 함께 지워지고 되살릴 수 없어요. 사용자 한 명만 지우려면 위의 [삭제]를 누르세요."),
+      h("button",{type:"button",class:"btn sm danger",onclick:openDeleteAccount},"계정 삭제하기"))));
+}
+async function deletePlays(pid){
+  for (;;){
+    const qs = await fs.getDocs(fs.query(playCol(pid), fs.limit(400)));
+    if (qs.empty) break;
+    const b = fs.writeBatch(F.db); qs.docs.forEach(d=>b.delete(d.ref)); await b.commit();
+  }
+}
+async function deleteProfile(p){
+  if (A.profiles.length <= 1) return toast("사용자는 1명 이상 있어야 해요");
+  if (!confirm(`'${p.name}' 사용자를 지울까요?\n이 사용자의 독서기록, 포인트, 즐겨찾기가 모두 지워지고 되살릴 수 없어요.`)) return;
+  try{
+    await deletePlays(p.id); await fs.deleteDoc(profRef(p.id));
+    A.profiles = A.profiles.filter(x=>x.id!==p.id);
+    toast(`'${p.name}' 사용자를 지웠어요`);
+    if (A.cur && A.cur.id===p.id){ A.cur = null; A.plays = []; store.set(pidKey(), null); openPicker(); }
+    route();
+  }catch(e){ toast(F.errText(e)); }
+}
+function openDeleteAccount(){
+  const d = openModal();
+  const prov = F.providerOf(A.user);
+  const err = errBox();
+  const ok = h("input",{type:"checkbox"});
+  const pw = prov==="email" ? pwField("pw","비밀번호 확인") : null;
+  const f = h("form",{class:"login-in",onsubmit:async e=>{ e.preventDefault(); setErr(err);
+      if (!ok.checked) return setErr(err,"지워지는 내용을 확인했다는 칸에 표시해 주세요.");
+      try{ await busy(f.querySelector("[type=submit]"), async ()=>{
+          await F.reauth(pw && pw.value);
+          for (const p of A.profiles){ await deletePlays(p.id); await fs.deleteDoc(profRef(p.id)); }
+          await fs.deleteDoc(accRef());
+          try{ localStorage.removeItem("chaekoreum:"+pidKey()); }catch{}
+          await F.removeAuthUser(); });
+        resetAccount(); closeModal(); toast("계정을 삭제했어요. 그동안 고마웠어요."); location.hash = ""; route(); }
+      catch(x){ setErr(err, x); } }},
+    h("div",{class:"acc-h"}, h("h2",null,"계정 삭제"), xBtn()),
+    h("p",null, h("b",null, A.user.email), " 계정을 지울까요?"),
+    h("ul",{class:"small muted del-list"},
+      h("li",null,`사용자 ${A.profiles.length}명 (${A.profiles.map(p=>p.name).join(", ")})`),
+      h("li",null,"모든 독서기록, 포인트, 즐겨찾기, 오답노트"),
+      h("li",null,"로그인 계정")),
+    pw ? h("label",{class:"small"},"보안을 위해 비밀번호를 한 번 더 넣어 주세요", pw) : h("p",{class:"small muted"},"보안을 위해 구글 로그인을 한 번 더 해요."),
+    h("label",{class:"imp small"}, ok, h("span",null,"모두 지워지고 되살릴 수 없다는 것을 알았어요")),
+    err,
+    h("div",{class:"row acc-foot"}, h("button",{type:"button",class:"btn",onclick:closeModal},"취소"), h("button",{type:"submit",class:"btn danger"},"계정 삭제")));
+  d.replaceChildren(f);
+}
+async function legalView(key){
+  show(h("p",{class:"loading"},"불러오는 중…"));
+  let doc = null;
+  try{ doc = F.READY ? (await loadLegal())[key] : null; }catch{}
+  show(h("section",{class:"acc-page"},
+    h("div",{class:"hello"}, h("h1",null, doc ? doc.title : key==="terms" ? "서비스 이용약관" : "개인정보 처리방침")),
+    doc ? h("div",{class:"acc-card legal-page"}, h("p",{class:"small muted"}, `버전 ${doc.version||1}`), h("div",{class:"legal-body"}, doc.body))
+        : h("p",{class:"empty"},"아직 준비 중이에요.")));
+}
+
+/* =====================================================================
+   독서기록 (#log): 요약 4칸 · 최근 7일 · 문제 풀기 기록 / 오답노트 / 읽은 책
+   ===================================================================== */
+S.logTab = "plays";
+const pct = (a,b) => b ? Math.round(a/b*100) : 0;
+const dayKey = t => { const d = new Date(t); return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`; };
+function logView(){
+  if (!profile()) return show(...needLogin("독서기록"));
+  const p = profile();
+  const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
+  const plays = playLog();
+  const nRead = [...readBookIds()].filter(id=>byId[id]).length;
+  const right = plays.reduce((s,x)=>s+(x.score||0),0), total = plays.reduce((s,x)=>s+(x.total||0),0);
+  const wr = wrongNote(); const nWrong = Object.entries(wr).filter(([id])=>byId[id]).reduce((s,[,ids])=>s+ids.length,0);
+  const lv = level(nRead);
+  // 최근 7일: 날마다 푼 문제 수
+  const days = [...Array(7)].map((_,i)=>{ const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()-6+i); return d; });
+  const perDay = days.map(d=>plays.filter(x=>dayKey(x.at)===dayKey(d)).reduce((s,x)=>s+(x.total||0),0));
+  const maxDay = Math.max(5, ...perDay);
+  let streak = 0; { const set = new Set(plays.map(x=>dayKey(x.at))); const d = new Date(); if (!set.has(dayKey(d))) d.setDate(d.getDate()-1); while (set.has(dayKey(d))){ streak++; d.setDate(d.getDate()-1); } }
+  const stat = (icon, label, val, unit, sub) => h("div",{class:"ls-card"},
+    h("span",{class:"ls-i"}, icon), h("small",null,label), h("b",null, val, h("span",{class:"u"},unit)), h("em",null, sub||" "));
+  const tabs = [["plays","문제 풀기 기록", plays.length],["wrong","오답노트", nWrong],["books","읽은 책", nRead]];
+  const body = S.logTab==="wrong" ? wrongTab(byId) : S.logTab==="books" ? booksTab(byId) : playsTab(byId);
+  show(h("section",{class:"log2"},
+    h("div",{class:"lg-head"}, avatarEl(p,"lg"), h("div",null, h("h1",null, `${p.name}의 독서기록`), h("span",{class:"lv"},`Lv.${lv.lv} ${lv.name}`))),
+    h("div",{class:"ls-row"},
+      stat(ICONS.book, "읽은 책", nRead, "권", "문제를 끝까지 푼 책"),
+      stat(ICONS.target, "누적 포인트", points(), "P", "처음 맞힌 문제마다 1P"),
+      stat(ICONS.pen, "문제 풀기 횟수", plays.length, "회", plays.length ? `푼 문제 ${total}개` : ""),
+      stat(ICONS.check, "평균 정답률", total ? pct(right,total) : "–", total ? "%" : "", total ? `${total}문제 중 ${right}개 맞힘` : "")),
+    h("div",{class:"lg-week"},
+      h("div",{class:"lw-h"}, h("h2",null,"최근 7일"), h("span",{class:"small muted"}, streak ? `${streak}일 연속으로 풀었어요!` : "오늘 문제를 풀면 연속 기록이 시작돼요")),
+      h("div",{class:"lw-bars"}, days.map((d,i)=>h("div",{class:"lw-d"+(i===6?" today":"")},
+        h("span",{class:"lw-n"}, perDay[i] ? String(perDay[i]) : ""),
+        h("div",{class:"lw-bar"}, h("i",{style:`height:${Math.round(perDay[i]/maxDay*100)}%`})),
+        h("small",null, i===6 ? "오늘" : "일월화수목금토"[d.getDay()]))))),
+    h("div",{class:"lg-tabs",role:"tablist"}, tabs.map(([k,l,n])=>h("button",{type:"button",role:"tab","aria-selected":String(S.logTab===k),onclick:()=>{ S.logTab=k; logView(); }}, l, h("span",{class:"sh-n"},String(n))))),
+    body));
+}
+function playsTab(byId){
+  const hs = playLog().slice().reverse();
+  if (!hs.length) return h("div",{class:"empty"}, h("p",null,"아직 기록이 없어요. 책을 골라 문제를 풀어 보세요."), h("a",{class:"btn primary",href:"#books"},"책 고르러 가기"));
+  const groups = []; let last = "";
+  hs.forEach(x=>{ const k = dayKey(x.at); if (k!==last){ groups.push({at:x.at, items:[]}); last = k; } groups[groups.length-1].items.push(x); });
+  const fmtD = t => new Date(t).toLocaleDateString("ko-KR",{month:"long",day:"numeric",weekday:"short"});
+  const fmtT = t => new Date(t).toLocaleTimeString("ko-KR",{hour:"numeric",minute:"2-digit"});
+  return h("div",{class:"lp"}, groups.map(g=>h("section",null, h("h3",{class:"lp-d"}, fmtD(g.at)),
+    h("ol",{class:"log-list"}, g.items.map(x=>{ const b = byId[x.bookId]; const r = pct(x.score,x.total);
+      return h("li",null, b ? h("a",{href:"#book/"+encodeURIComponent(b.id)}, coverEl(b)) : h("span",{class:"cover"}),
+        h("div",{class:"lp-t"}, h("b",null, b ? b.title : (x.title||"내린 책")), h("div",{class:"small muted"}, `${x.label||""} · ${fmtT(x.at)}`),
+          h("div",{class:"lp-bar"+(r===100?" full":""),"aria-hidden":"true"}, h("i",{style:`width:${r}%`}))),
+        h("div",{class:"lp-r"}, h("span",{class:"log-score"+(x.score===x.total?" full":"")}, `${x.score} / ${x.total}`), h("small",null,`${r}%`),
+          b ? h("a",{class:"lp-again",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(x.part||"all")}/${x.n||x.total}`},"다시 풀기") : null)); })))));
+}
+S.wrongOpen = {};
+function wrongTab(byId){
+  const wr = wrongNote();
+  const list = Object.entries(wr).filter(([id,ids])=>byId[id] && ids.length);
+  if (!list.length) return h("div",{class:"empty"}, h("p",null,"틀린 문제가 없어요! 문제를 풀다 틀리면 여기에 모이고, 다시 풀어 맞히면 빠져요."));
+  return h("div",{class:"wn"}, list.map(([id,ids])=>{ const b = byId[id]; const open = !!S.wrongOpen[id];
+    const qbox = h("div",{class:"wn-qs"});
+    if (open) loadBook(id).then(bk=>{ const qs = bk.questions.filter(q=>ids.includes(q.id));
+      qbox.replaceChildren(...qs.map(q=>h("div",{class:"rv"}, h("div",{class:"small muted"}, `${q.chapter}장`), h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))); }).catch(()=>{});
+    return h("div",{class:"wn-card"+(open?" open":"")},
+      h("div",{class:"wn-top"}, h("a",{href:"#book/"+encodeURIComponent(id)}, coverEl(b)),
+        h("div",{class:"wn-t"}, h("b",null,b.title), h("span",{class:"small muted"}, `틀린 문제 ${ids.length}개`)),
+        h("div",{class:"wn-b"},
+          h("button",{type:"button",class:"btn sun sm",onclick:()=>startPlay(id,"all",0,ids)},"오답 다시 풀기"),
+          h("button",{type:"button",class:"btn sm","aria-expanded":String(open),onclick:()=>{ S.wrongOpen[id] = !open; logView(); }}, open ? "접기" : "문제 보기"))),
+      open ? qbox : null);
+  }));
+}
+function booksTab(byId){
+  const plays = playLog(); const info = {};
+  plays.forEach(x=>{ const i = info[x.bookId] || (info[x.bookId] = {n:0, best:0, last:0}); i.n++; i.best = Math.max(i.best, pct(x.score,x.total)); i.last = Math.max(i.last, x.at||0); });
+  const list = readBooksByRecent();
+  if (!list.length) return h("div",{class:"empty"}, h("p",null,"문제를 끝까지 푼 책이 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 고르러 가기"));
+  return h("div",{class:"bl-grid"}, list.map(b=>{ const i = info[b.id] || {n:0,best:0,last:0};
+    return h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)}, coverEl(b,{fav:true}), h("div",{class:"t"},b.title),
+      h("div",{class:"tags"}, h("span",{class:"tag"},`${i.n}번 풂`), h("span",{class:"tag acc"},`최고 ${i.best}%`))); }));
+}
+
+/* ---------- 시작: 로그인 상태를 확인한 뒤 화면을 그린다 ---------- */
+F.onAuth(async u=>{
+  const first = !A.inited;
+  if (A.busy) return;
+  if (!u){ resetAccount(); A.inited = true; if (first) route(); else route(); return; }
+  if (first){ A.inited = true;
+    const viaRedirect = await F.googleRedirectResult().catch(()=>null);
+    await afterLogin({silent:!viaRedirect}); if (!A.cur) route(); }
+});
