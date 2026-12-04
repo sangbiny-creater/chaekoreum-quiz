@@ -801,6 +801,121 @@
    "intro": ""
   },
   {
+   "id": "bmx8mlsiju4xug",
+   "title": "슈퍼 토끼의 결심",
+   "author": "프란치스카 비어만 글, 그림",
+   "publisher": "주니어김영사",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx8mlsiju4xug.jpg",
+   "count": 93,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "금요일 오전",
+     "count": 5
+    },
+    {
+     "no": 2,
+     "title": "금요일 정오, 목이 간질간질",
+     "count": 5
+    },
+    {
+     "no": 3,
+     "title": "금요일 오후, 평범한 시간",
+     "count": 4
+    },
+    {
+     "no": 4,
+     "title": "금요일 저녁, 변신",
+     "count": 6
+    },
+    {
+     "no": 5,
+     "title": "금요일 밤, 새로운 능력",
+     "count": 3
+    },
+    {
+     "no": 6,
+     "title": "토요일 아침, 진짜 거대 토끼",
+     "count": 6
+    },
+    {
+     "no": 7,
+     "title": "일요일 저녁, 녹색 똥",
+     "count": 4
+    },
+    {
+     "no": 8,
+     "title": "월요일, 흔적 발견",
+     "count": 2
+    },
+    {
+     "no": 9,
+     "title": "여전히 월요일, 혼자가 아니야",
+     "count": 7
+    },
+    {
+     "no": 10,
+     "title": "화요일 아침, 계획",
+     "count": 4
+    },
+    {
+     "no": 11,
+     "title": "수요일, 청소",
+     "count": 3
+    },
+    {
+     "no": 12,
+     "title": "목요일, 작전",
+     "count": 7
+    },
+    {
+     "no": 13,
+     "title": "금요일, 구원자",
+     "count": 5
+    },
+    {
+     "no": 14,
+     "title": "금요일 밤, 만남",
+     "count": 8
+    },
+    {
+     "no": 15,
+     "title": "토요일과 일요일, 옳은 일",
+     "count": 2
+    },
+    {
+     "no": 16,
+     "title": "월요일, 진짜 상금",
+     "count": 2
+    },
+    {
+     "no": 17,
+     "title": "월요일 오후, 마지막 희망",
+     "count": 4
+    },
+    {
+     "no": 18,
+     "title": "화요일, 대소동",
+     "count": 6
+    },
+    {
+     "no": 19,
+     "title": "여전히 화요일, 해결책",
+     "count": 8
+    },
+    {
+     "no": 20,
+     "title": "수요일",
+     "count": 2
+    }
+   ],
+   "updatedAt": 1796369586352,
+   "createdAt": 1796367124892,
+   "intro": ""
+  },
+  {
    "id": "bmx65wpanj57in",
    "title": "어린 왕자",
    "author": "양태석 글, 김혜연 그림",
