@@ -57,3 +57,6 @@ label.f textarea{min-height:260px;resize:vertical;line-height:1.6}
 .toast.show{opacity:1}
 pre.view{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:12px;font:inherit;font-size:13px;max-height:320px;overflow:auto}
 .tabs[hidden]{display:none}
+.brand b,.tabs button,.who .btn{white-space:nowrap}
+.who{min-width:0}
+@media (max-width:700px){.top{flex-wrap:wrap;gap:8px 12px;padding:10px 14px}.who{flex:1 1 100%;justify-content:flex-end}.who>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
