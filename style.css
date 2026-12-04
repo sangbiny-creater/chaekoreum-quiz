@@ -571,3 +571,14 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .um-add{color:var(--accent)!important}
 .um-sep{height:2px;background:var(--surface-2);margin:4px 2px}
 .um-who{padding:6px 12px 8px}
+
+/* 다크 모드: 밝은 색을 직접 적어 둔 카드·버튼을 어두운 바탕으로 바꿔 글자가 보이게 */
+@media (prefers-color-scheme: dark){
+  .hero-search,.me-card{background:var(--surface)}
+  .qcard2{background:var(--surface);border-color:var(--line)}
+  .opt2{background:var(--bg);color:var(--ink)}
+  .opt2[aria-checked=true]{background:var(--accent-soft)}
+  .p2-prog .bar{background:var(--surface-2)}
+  .p2-nav .btn.ghost{background:var(--surface-2);border-color:var(--line);color:var(--accent)}
+  .logo img{filter:brightness(1.7) saturate(1.1)}
+}
