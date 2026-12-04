@@ -1076,6 +1076,61 @@
    "intro": ""
   },
   {
+   "id": "bmx8ldlpjw5lad",
+   "title": "천재 의사 시건방 - 5.마지막 초능력자",
+   "author": "강효미 글, 유영근 그림",
+   "publisher": "머스트비",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx8ldlpjw5lad.jpg",
+   "count": 31,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "떠나 버린 시건방",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "뜻밖의 선물",
+     "count": 6
+    },
+    {
+     "no": 3,
+     "title": "두 개의 태양",
+     "count": 4
+    },
+    {
+     "no": 4,
+     "title": "시건방, 초능력자가 되다?!",
+     "count": 3
+    },
+    {
+     "no": 5,
+     "title": "초능력의 비밀",
+     "count": 3
+    },
+    {
+     "no": 6,
+     "title": "시건방의 손",
+     "count": 3
+    },
+    {
+     "no": 7,
+     "title": "안녕, 새우등 마을",
+     "count": 4
+    },
+    {
+     "no": 8,
+     "title": "일 년 후",
+     "count": 6
+    }
+   ],
+   "updatedAt": 1796367500000,
+   "createdAt": 1796365063208,
+   "intro": ""
+  },
+  {
    "id": "bmx55hzpri3dn5",
    "title": "프랑켄슈타인",
    "author": "원작 메리 셸리, 글 정희성, 그림 윤현우",
