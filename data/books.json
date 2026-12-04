@@ -1066,6 +1066,91 @@
    "intro": ""
   },
   {
+   "id": "bmx8wca5j0rety",
+   "title": "요주의 인물",
+   "author": "황지영 글, 볼키드 그림",
+   "publisher": "독서주니어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx8wca5j0rety.jpg",
+   "count": 80,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "차례",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "요주의 인물",
+     "count": 5
+    },
+    {
+     "no": 3,
+     "title": "움푹",
+     "count": 5
+    },
+    {
+     "no": 4,
+     "title": "헛된 기대",
+     "count": 2
+    },
+    {
+     "no": 5,
+     "title": "잘못된 공약",
+     "count": 4
+    },
+    {
+     "no": 6,
+     "title": "제자리멀리뛰기",
+     "count": 7
+    },
+    {
+     "no": 7,
+     "title": "숨바꼭질",
+     "count": 8
+    },
+    {
+     "no": 8,
+     "title": "꿈 사진",
+     "count": 8
+    },
+    {
+     "no": 9,
+     "title": "비밀 초대",
+     "count": 7
+    },
+    {
+     "no": 10,
+     "title": "딱, 한발",
+     "count": 7
+    },
+    {
+     "no": 11,
+     "title": "구교사 · 이찬",
+     "count": 5
+    },
+    {
+     "no": 12,
+     "title": "친구는 무슨",
+     "count": 6
+    },
+    {
+     "no": 13,
+     "title": "비상벨 · 정후",
+     "count": 8
+    },
+    {
+     "no": 14,
+     "title": "최대한 멀리",
+     "count": 6
+    }
+   ],
+   "updatedAt": 1796386520521,
+   "createdAt": 1796383477352,
+   "intro": ""
+  },
+  {
    "id": "bmx63p2ko5plto",
    "title": "작은 아씨들",
    "author": "루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림",
