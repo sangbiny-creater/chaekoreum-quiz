@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://book.brown-crab.com"
-CSS_V = "20261204g"
+CSS_V = "20261204h"
 
 
 def esc(s):
