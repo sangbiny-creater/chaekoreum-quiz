@@ -126,6 +126,8 @@ def main(dump: Path):
     (ROOT / "data" / "books.json").write_text(
         json.dumps({"books": index}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"완료: 책 {len(index)}권")
+    import build_seo
+    build_seo.main()
 
 
 if __name__ == "__main__":

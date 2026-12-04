@@ -103,9 +103,22 @@ const ICONS = {
   get user(){ return svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'); },
 };
 
+// 책 목록은 메뉴를 옮길 때마다(15초에 한 번까지) 다시 확인해서, 새로 올린 책이 새로고침 없이 보이게 한다.
+// 바뀐 게 없으면 서버가 304로 답해서 금방 끝난다. 이미 받은 목록이 있으면 실패해도 그대로 쓴다.
+const BOOKS_TTL = 15000;
 async function loadBooks(){
-  try{ const r = await fetch("data/books.json", {cache:"no-cache"}); if (!r.ok) throw 0; S.books = (await r.json()).books || []; }
-  catch{ S.loadErr = "책 목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요."; S.books = []; }
+  try{
+    const r = await fetch("data/books.json", {cache:"no-cache"}); if (!r.ok) throw 0;
+    const next = (await r.json()).books || [];
+    const prev = new Map((S.books||[]).map(b=>[b.id, b.updatedAt]));
+    for (const b of next) if (prev.has(b.id) && prev.get(b.id) !== b.updatedAt) delete S.bookCache[b.id];
+    const changed = !S.books || S.books.length !== next.length || next.some(b=>prev.get(b.id) !== b.updatedAt);
+    S.books = next; S.booksAt = Date.now(); S.loadErr = null;
+    return changed;
+  }catch{
+    if (!S.books){ S.loadErr = "책 목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요."; S.books = []; }
+    return false;
+  }
 }
 async function loadBook(id){
   if (S.bookCache[id]) return S.bookCache[id];
@@ -121,7 +134,7 @@ async function route(){
   const [path, query] = raw.split("?");
   const parts = path.split("/").map(decodeURIComponent);
   const qs = new URLSearchParams(query||"");
-  if (S.books == null) await loadBooks();
+  if (S.books == null || S.loadErr || Date.now() - (S.booksAt||0) > BOOKS_TTL) await loadBooks();
   window.scrollTo(0,0);
   const nav = parts[0]==="books"||parts[0]==="book" ? "books" : parts[0]==="shelf" ? "shelf" : parts[0]==="log" ? "log" : parts[0]==="play"||parts[0]==="account"||parts[0]==="terms"||parts[0]==="privacy" ? "" : "home";
   S.nav = nav; renderHeader(nav);
@@ -259,6 +272,12 @@ function sortBooks(books, sort){
   return list;
 }
 window.addEventListener("hashchange", route);
+// 다른 앱에 다녀오면 책 목록을 다시 확인하고, 홈·도서목록·내 책장을 보고 있으면 바로 다시 그린다
+document.addEventListener("visibilitychange", async ()=>{
+  if (document.visibilityState !== "visible" || Date.now() - (S.booksAt||0) < BOOKS_TTL) return;
+  const changed = await loadBooks();
+  if (changed && ["home","books","shelf"].includes(S.nav) && !document.querySelector("dialog[open]")) route();
+});
 // 주소가 지금과 같으면 hashchange가 일어나지 않으므로 직접 다시 연다 (예: 같은 설정으로 다시 풀기)
 document.addEventListener("click", e=>{
   const a = e.target.closest && e.target.closest('a[href^="#"]');

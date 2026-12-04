@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /__/
+
+Sitemap: https://book.brown-crab.com/sitemap.xml
