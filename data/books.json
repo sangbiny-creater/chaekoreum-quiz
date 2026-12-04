@@ -981,6 +981,91 @@
    "intro": ""
   },
   {
+   "id": "bmx8n84gha602d",
+   "title": "요괴 객주 호원각",
+   "author": "글 신은경, 그림 신소현",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx8n84gha602d.jpg",
+   "count": 77,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "반지기라 불리는 아이",
+     "count": 6
+    },
+    {
+     "no": 3,
+     "title": "조신선과 무쇠 말",
+     "count": 5
+    },
+    {
+     "no": 4,
+     "title": "종이학을 타고 하늘로",
+     "count": 5
+    },
+    {
+     "no": 5,
+     "title": "요괴 객주 호원각",
+     "count": 7
+    },
+    {
+     "no": 6,
+     "title": "중노미가 된 호리",
+     "count": 7
+    },
+    {
+     "no": 7,
+     "title": "귀물각지기 깡철 아재",
+     "count": 6
+    },
+    {
+     "no": 8,
+     "title": "엄마를 닮은 끝방 손님",
+     "count": 5
+    },
+    {
+     "no": 9,
+     "title": "뜻밖의 손님",
+     "count": 5
+    },
+    {
+     "no": 10,
+     "title": "둔갑술 수련",
+     "count": 5
+    },
+    {
+     "no": 11,
+     "title": "거래각지기 사 서기",
+     "count": 4
+    },
+    {
+     "no": 12,
+     "title": "신물각의 꽃 도둑",
+     "count": 8
+    },
+    {
+     "no": 13,
+     "title": "불타는 호원각",
+     "count": 5
+    },
+    {
+     "no": 14,
+     "title": "호리가 속한 세계",
+     "count": 7
+    }
+   ],
+   "updatedAt": 1796381028371,
+   "createdAt": 1796368166801,
+   "intro": ""
+  },
+  {
    "id": "bmx63p2ko5plto",
    "title": "작은 아씨들",
    "author": "루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림",
