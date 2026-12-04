@@ -8,45 +8,40 @@
    "lang": "ko",
    "grade": "g12",
    "cover": "covers/bmx86p4fgszvzh.jpg",
-   "count": 37,
+   "count": 35,
    "chapters": [
     {
      "no": 1,
-     "title": "차례",
-     "count": 2
-    },
-    {
-     "no": 2,
      "title": "최악의 마왕쌤!",
      "count": 5
     },
     {
-     "no": 3,
+     "no": 2,
      "title": "다시 개학 날?",
      "count": 6
     },
     {
-     "no": 4,
+     "no": 3,
      "title": "최고로 즐거운 날",
      "count": 4
     },
     {
-     "no": 5,
+     "no": 4,
      "title": "속 편한 하루하루",
      "count": 4
     },
     {
-     "no": 6,
+     "no": 5,
      "title": "감동받은 아이들",
      "count": 5
     },
     {
-     "no": 7,
+     "no": 6,
      "title": "뒤바뀐 운명",
      "count": 6
     },
     {
-     "no": 8,
+     "no": 7,
      "title": "주문의 비밀",
      "count": 5
     }

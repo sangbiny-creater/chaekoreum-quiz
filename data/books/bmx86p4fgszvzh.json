@@ -6,45 +6,40 @@
  "lang": "ko",
  "grade": "g12",
  "cover": "covers/bmx86p4fgszvzh.jpg",
- "count": 37,
+ "count": 35,
  "chapters": [
   {
    "no": 1,
-   "title": "차례",
-   "count": 2
-  },
-  {
-   "no": 2,
    "title": "최악의 마왕쌤!",
    "count": 5
   },
   {
-   "no": 3,
+   "no": 2,
    "title": "다시 개학 날?",
    "count": 6
   },
   {
-   "no": 4,
+   "no": 3,
    "title": "최고로 즐거운 날",
    "count": 4
   },
   {
-   "no": 5,
+   "no": 4,
    "title": "속 편한 하루하루",
    "count": 4
   },
   {
-   "no": 6,
+   "no": 5,
    "title": "감동받은 아이들",
    "count": 5
   },
   {
-   "no": 7,
+   "no": 6,
    "title": "뒤바뀐 운명",
    "count": 6
   },
   {
-   "no": 8,
+   "no": 7,
    "title": "주문의 비밀",
    "count": 5
   }
@@ -54,36 +49,8 @@
  "intro": "",
  "questions": [
   {
-   "id": "xmx8hm0uky3pc7",
-   "chapter": 1,
-   "no": 1,
-   "question": "이 책의 첫 번째 이야기 제목에 나오는 선생님은 어떤 쌤인가요?",
-   "choices": [
-    "천사쌤",
-    "마왕쌤",
-    "요정쌤",
-    "도깨비쌤"
-   ],
-   "answer": 1,
-   "d": 1
-  },
-  {
-   "id": "xmx8hm0uk3c0gh",
-   "chapter": 1,
-   "no": 2,
-   "question": "책의 차례에서 '최고로 즐거운 날'은 몇 쪽부터 시작하나요?",
-   "choices": [
-    "35쪽",
-    "21쪽",
-    "53쪽",
-    "44쪽"
-   ],
-   "answer": 0,
-   "d": 2
-  },
-  {
    "id": "xmx8hm5omkbhlw",
-   "chapter": 2,
+   "chapter": 1,
    "no": 1,
    "question": "건우는 새 학기 첫날, 담임 선생님이 누구일지 걱정하며 어떤 선생님을 떠올렸나요?",
    "choices": [
@@ -97,7 +64,7 @@
   },
   {
    "id": "xmx8hm5ona53ub",
-   "chapter": 2,
+   "chapter": 1,
    "no": 2,
    "question": "건우가 새 학기에 들어간 반은 몇 학년 몇 반인가요?",
    "choices": [
@@ -111,7 +78,7 @@
   },
   {
    "id": "xmx8hm5onsqmtn",
-   "chapter": 2,
+   "chapter": 1,
    "no": 3,
    "question": "교실에 들어온 담임 선생님을 본 건우는 어떻게 되었나요?",
    "choices": [
@@ -125,7 +92,7 @@
   },
   {
    "id": "xmx8hm5oohocqf",
-   "chapter": 2,
+   "chapter": 1,
    "no": 4,
    "question": "며칠 뒤 방과 후에 아이들은 건우에게 왜 화가 났나요?",
    "choices": [
@@ -139,7 +106,7 @@
   },
   {
    "id": "xmx8hm5opsop26",
-   "chapter": 2,
+   "chapter": 1,
    "no": 5,
    "question": "노란 상자 앞면의 글자를 머리 위로 들고 있는 그림은 무엇이었나요?",
    "choices": [
@@ -153,7 +120,7 @@
   },
   {
    "id": "xmx8hmak79wqq4",
-   "chapter": 3,
+   "chapter": 2,
    "no": 1,
    "question": "건우가 학교에서 새로 만난 담임 선생님의 이름은 무엇인가요?",
    "choices": [
@@ -167,7 +134,7 @@
   },
   {
    "id": "xmx8hmak8385lh",
-   "chapter": 3,
+   "chapter": 2,
    "no": 2,
    "question": "건우가 짝꿍이라고 말한 아이의 이름은 무엇인가요?",
    "choices": [
@@ -181,7 +148,7 @@
   },
   {
    "id": "xmx8hmak8gdex4",
-   "chapter": 3,
+   "chapter": 2,
    "no": 3,
    "question": "전자 달력에는 어떤 날짜가 적혀 있었나요?",
    "choices": [
@@ -195,7 +162,7 @@
   },
   {
    "id": "xmx8hmak9nzrs8",
-   "chapter": 3,
+   "chapter": 2,
    "no": 4,
    "question": "나운동 선생님은 건강을 지키려면 무엇을 열심히 해야 한다고 했나요?",
    "choices": [
@@ -209,7 +176,7 @@
   },
   {
    "id": "xmx8hmak98qzib",
-   "chapter": 3,
+   "chapter": 2,
    "no": 5,
    "question": "선생님은 모든 수업 전에 제자리에서 몇 분씩 뛰자고 했나요?",
    "choices": [
@@ -223,7 +190,7 @@
   },
   {
    "id": "xmx8hmakapp2ky",
-   "chapter": 3,
+   "chapter": 2,
    "no": 6,
    "question": "선생님은 체육 시간에 운동장을 몇 바퀴 돌라고 했나요?",
    "choices": [
@@ -237,7 +204,7 @@
   },
   {
    "id": "xmx8hme96bmchu",
-   "chapter": 4,
+   "chapter": 3,
    "no": 1,
    "question": "건우가 아침에 일어나 확인한 날짜는 언제였나요?",
    "choices": [
@@ -251,7 +218,7 @@
   },
   {
    "id": "xmx8hme97xp6nh",
-   "chapter": 4,
+   "chapter": 3,
    "no": 2,
    "question": "건우가 교실에서 처음 말을 건 친구는 누구인가요?",
    "choices": [
@@ -265,7 +232,7 @@
   },
   {
    "id": "xmx8hme97wz6np",
-   "chapter": 4,
+   "chapter": 3,
    "no": 3,
    "question": "새로 온 선생님이 얼굴에 쓰고 들어온 것은 무엇인가요?",
    "choices": [
@@ -279,7 +246,7 @@
   },
   {
    "id": "xmx8hme982jlpx",
-   "chapter": 4,
+   "chapter": 3,
    "no": 4,
    "question": "선생님이 가면을 문구점에서 보고 비슷하다고 한 것은 선생님의 무엇인가요?",
    "choices": [
@@ -293,7 +260,7 @@
   },
   {
    "id": "xmx8hmi67thc7c",
-   "chapter": 5,
+   "chapter": 4,
    "no": 1,
    "question": "건우네 반 새 담임 선생님의 이름은 무엇인가요?",
    "choices": [
@@ -307,7 +274,7 @@
   },
   {
    "id": "xmx8hmi68cnznq",
-   "chapter": 5,
+   "chapter": 4,
    "no": 2,
    "question": "노숙제 선생님은 어떤 것을 내 주지 않겠다고 했나요?",
    "choices": [
@@ -321,7 +288,7 @@
   },
   {
    "id": "xmx8hmi68oofjb",
-   "chapter": 5,
+   "chapter": 4,
    "no": 3,
    "question": "새 학년 첫 시간에 아이들이 한 일은 무엇인가요?",
    "choices": [
@@ -335,7 +302,7 @@
   },
   {
    "id": "xmx8hmi69ldyua",
-   "chapter": 5,
+   "chapter": 4,
    "no": 4,
    "question": "선생님은 오후 종례 시간에 건우를 뭐라고 불렀나요?",
    "choices": [
@@ -349,7 +316,7 @@
   },
   {
    "id": "xmx8hnroukwlf5",
-   "chapter": 6,
+   "chapter": 5,
    "no": 1,
    "question": "새 학기 첫날, 건우네 반 선생님의 이름은 무엇인가요?",
    "choices": [
@@ -363,7 +330,7 @@
   },
   {
    "id": "xmx8hnrou6vav8",
-   "chapter": 6,
+   "chapter": 5,
    "no": 2,
    "question": "첫날 교실에 늦게 들어온 친구는 누구인가요?",
    "choices": [
@@ -377,7 +344,7 @@
   },
   {
    "id": "xmx8hnroueapsx",
-   "chapter": 6,
+   "chapter": 5,
    "no": 3,
    "question": "민수는 왜 학교에 늦었나요?",
    "choices": [
@@ -391,7 +358,7 @@
   },
   {
    "id": "xmx8hnrou7c4f6",
-   "chapter": 6,
+   "chapter": 5,
    "no": 4,
    "question": "민수가 기분이 좋았던 까닭은 엄마가 무엇을 사 준다고 해서인가요?",
    "choices": [
@@ -405,7 +372,7 @@
   },
   {
    "id": "xmx8hnrov66ow7",
-   "chapter": 6,
+   "chapter": 5,
    "no": 5,
    "question": "선생님이 여러 아이들 앞에서 건우에게 안 했다고 말한 것은 무엇인가요?",
    "choices": [
@@ -419,7 +386,7 @@
   },
   {
    "id": "xmx8hmrnk784ot",
-   "chapter": 7,
+   "chapter": 6,
    "no": 1,
    "question": "건우가 눈을 떴을 때 눈앞에 있던 것은 무엇인가요?",
    "choices": [
@@ -433,7 +400,7 @@
   },
   {
    "id": "xmx8hmrnmismuq",
-   "chapter": 7,
+   "chapter": 6,
    "no": 2,
    "question": "건우에게 자기소개를 한 개미의 이름은 무엇인가요?",
    "choices": [
@@ -447,7 +414,7 @@
   },
   {
    "id": "xmx8hmrnmpyd4g",
-   "chapter": 7,
+   "chapter": 6,
    "no": 3,
    "question": "건우가 개미들의 무엇으로 뽑혔다고 했나요?",
    "choices": [
@@ -461,7 +428,7 @@
   },
   {
    "id": "xmx8hmrnno67l8",
-   "chapter": 7,
+   "chapter": 6,
    "no": 4,
    "question": "집으로 돌아가려면 개미들을 데리고 어디로 가야 하나요?",
    "choices": [
@@ -475,7 +442,7 @@
   },
   {
    "id": "xmx8hmrno9f6za",
-   "chapter": 7,
+   "chapter": 6,
    "no": 5,
    "question": "곧 무엇이 내릴 거라고 아트가 말했나요?",
    "choices": [
@@ -489,7 +456,7 @@
   },
   {
    "id": "xmx8hmrnqxxo1l",
-   "chapter": 7,
+   "chapter": 6,
    "no": 6,
    "question": "건우가 걷다가 계속 잔소리를 하자 개미들은 어떻게 했나요?",
    "choices": [
@@ -503,7 +470,7 @@
   },
   {
    "id": "xmx8hmw50lc46a",
-   "chapter": 8,
+   "chapter": 7,
    "no": 1,
    "question": "건우와 개미들이 쉬는 동안 개미들이 가지고 놀던 것은 무엇인가요?",
    "choices": [
@@ -517,7 +484,7 @@
   },
   {
    "id": "xmx8hmw51e046i",
-   "chapter": 8,
+   "chapter": 7,
    "no": 2,
    "question": "건우가 개미들과 함께 한 운동은 무엇인가요?",
    "choices": [
@@ -531,7 +498,7 @@
   },
   {
    "id": "xmx8hmw51bcvkc",
-   "chapter": 8,
+   "chapter": 7,
    "no": 3,
    "question": "공을 혼자만 몰고 가서 건우에게 지적을 받은 개미는 누구인가요?",
    "choices": [
@@ -545,7 +512,7 @@
   },
   {
    "id": "xmx8hmw52mp0jt",
-   "chapter": 8,
+   "chapter": 7,
    "no": 4,
    "question": "건우가 개미들과 이야기하려던 때 하늘에서 무엇이 떨어졌나요?",
    "choices": [
@@ -559,7 +526,7 @@
   },
   {
    "id": "xmx8hmw539s83x",
-   "chapter": 8,
+   "chapter": 7,
    "no": 5,
    "question": "건우가 정신을 차렸을 때 있던 곳은 어디였나요?",
    "choices": [
