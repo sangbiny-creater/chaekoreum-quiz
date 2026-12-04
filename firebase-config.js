@@ -4,9 +4,13 @@
 //  localhost 에서 열면 이 값과 상관없이 로컬 에뮬레이터(demo-chaekoreum)에 붙어요.
 export const FIREBASE_CONFIG = {
   apiKey: "AIzaSyCE5KE9wdjIykwjWi2mORyetPG7jhUAY_s",
-  authDomain: "brown-crab-chaekoreum.firebaseapp.com",
+  authDomain: "book.brown-crab.com",
   projectId: "brown-crab-chaekoreum",
   storageBucket: "brown-crab-chaekoreum.firebasestorage.app",
   messagingSenderId: "351517091820",
   appId: "1:351517091820:web:3c0f080c41f36ddbe182c9",
 };
+// authDomain 을 사이트 주소로: 로그인 도우미 파일(__/auth/handler.html 등)을 이 사이트에 직접 올려 둠.
+//  그래야 사파리·카카오톡 안 브라우저 등에서 '페이지 넘겨서 로그인'이 막히지 않음 (도메인이 달라 저장소가 막히는 문제).
+//  도우미 파일 새로 받기: curl https://brown-crab-chaekoreum.firebaseapp.com/__/auth/{handler,handler.js,experiments.js,iframe,iframe.js}
+//  구글 클라우드 콘솔 → 사용자 인증 정보 → 웹 클라이언트의 '승인된 리디렉션 URI'에 https://book.brown-crab.com/__/auth/handler 가 있어야 함.

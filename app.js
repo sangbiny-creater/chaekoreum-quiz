@@ -1,4 +1,4 @@
-import * as F from "./fb.js";
+import * as F from "./fb.js?v=20261204c";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 const NUMS = ["①","②","③","④"];

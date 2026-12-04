@@ -11,7 +11,7 @@ import {
   getFirestore, connectFirestoreEmulator, doc, getDoc, getDocs, setDoc, updateDoc, deleteDoc, addDoc,
   collection, query, orderBy, limit, writeBatch, serverTimestamp, deleteField, startAfter, where,
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
-import { FIREBASE_CONFIG } from "./firebase-config.js";
+import { FIREBASE_CONFIG } from "./firebase-config.js?v=20261204c";
 
 export const EMULATOR = ["localhost", "127.0.0.1"].includes(location.hostname);
 export const READY = EMULATOR || !!FIREBASE_CONFIG;
@@ -74,6 +74,8 @@ export async function signInGoogle() {
     throw e;
   }
 }
+// 백오피스용: 처음부터 페이지를 넘겨서 로그인 (authDomain 이 사이트 주소라 막히지 않음)
+export function signInGoogleRedirect() { const p = new GoogleAuthProvider(); p.setCustomParameters({ prompt: "select_account" }); return signInWithRedirect(auth, p); }
 export async function googleRedirectResult() {
   try { if (!sessionStorage.getItem("ck_redirect")) return null; sessionStorage.removeItem("ck_redirect"); } catch { return null; }
   const r = await getRedirectResult(auth); return r && r.user;

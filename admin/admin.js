@@ -1,5 +1,5 @@
 // 책자람 백오피스: 회원 · 약관
-import * as F from "../fb.js";
+import * as F from "../fb.js?v=20261204c";
 import { LEGAL_KEYS, LEGAL_LABEL, LEGAL_DEFAULTS } from "./legal-defaults.js";
 const { fs } = F;
 const app = document.getElementById("app");
@@ -35,7 +35,7 @@ function loginView(msg) {
     h("h2", null, "책자람 백오피스"),
     h("p", { class: "muted" }, "관리자로 등록된 구글 계정으로 로그인하세요."),
     msg ? h("p", { style: "color:var(--bad)" }, msg) : null,
-    F.READY ? h("button", { class: "btn primary", type: "button", onclick: async () => { try { await F.signInGoogle(); } catch (e) { loginView(F.errText(e)); } } }, "Google로 로그인")
+    F.READY ? h("button", { class: "btn primary", type: "button", onclick: async () => { try { await F.signInGoogleRedirect(); } catch (e) { loginView(F.errText(e)); } } }, "Google로 로그인")
       : h("p", { class: "muted" }, "Firebase 프로젝트를 아직 연결하지 않았어요 (firebase-config.js).")));
 }
 F.onAuth(async (u) => {
