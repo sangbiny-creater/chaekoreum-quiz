@@ -1,4 +1,4 @@
-import * as F from "./fb.js?v=20261204c";
+import * as F from "./fb.js?v=20261204e";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 const NUMS = ["①","②","③","④"];
@@ -155,10 +155,16 @@ function userMenu(p){
   const wrap = h("div",{class:"um"});
   const btn = h("button",{class:"me",type:"button","aria-haspopup":"menu","aria-expanded":"false"}, avatarEl(p,"sm"), h("span",{class:"me-n"}, p.name), h("span",{class:"chev","aria-hidden":"true"}));
   const item = (label, fn) => h("button",{type:"button",role:"menuitem",onclick:()=>{ setOpen(false); fn(); }}, label);
+  // 이 계정의 사용자 목록(아바타 + 이름) — 누르면 그 사용자로 바뀜
+  const users = A.profiles.map(x=>h("button",{type:"button",role:"menuitemradio","aria-checked":String(x.id===p.id),class:"um-user"+(x.id===p.id?" on":""),
+      onclick:()=>{ setOpen(false); if (x.id!==p.id) selectProfile(x.id); }},
+    avatarEl(x,"sm"), h("span",{class:"um-un"}, x.name), x.id===p.id ? h("span",{class:"um-now"},"지금") : null));
   const menu = h("div",{class:"um-menu",role:"menu",hidden:true},
-    h("div",{class:"um-who"}, h("b",null,p.name), h("small",null, A.user && A.user.email)),
-    item("사용자 바꾸기", openPicker),
-    item("독서기록", ()=>location.hash="log"),
+    h("div",{class:"um-who"}, h("small",null, A.user && A.user.email)),
+    h("div",{class:"um-users"}, users),
+    A.profiles.length < MAX_PROFILES ? h("button",{type:"button",role:"menuitem",class:"um-add",onclick:()=>{ setOpen(false); openProfileForm(null); }},
+      h("span",{class:"um-plus","aria-hidden":"true"},"+"), h("span",null,"사용자 추가하기")) : null,
+    h("div",{class:"um-sep"}),
     item("계정 설정 · 사용자 관리", ()=>location.hash="account"),
     item("로그아웃", doLogout));
   const setOpen = on => { menu.hidden = !on; btn.setAttribute("aria-expanded", String(on)); wrap.classList.toggle("open", on); };
@@ -746,6 +752,14 @@ function openConsent(legal, again){
       h("button",{type:"button",class:"linkish small",onclick:e=>{ body.hidden = !body.hidden; e.currentTarget.textContent = body.hidden ? "보기" : "접기"; }},"보기"),
       body);
   };
+  // 개인정보 처리방침: 동의 항목이 아니라 안내 → 체크박스 자리를 비워 글자 시작을 [필수]와 맞춤
+  const ppRow = (text) => {
+    const body = h("div",{class:"legal-txt",hidden:true}, text);
+    return h("div",{class:"cs-row"},
+      h("div",{class:"cs-l cs-info"}, h("span",{class:"cs-gap","aria-hidden":"true"}), h("span",null,"개인정보 처리방침")),
+      h("button",{type:"button",class:"linkish small",onclick:e=>{ body.hidden = !body.hidden; e.currentTarget.textContent = body.hidden ? "보기" : "접기"; }},"보기"),
+      body);
+  };
   d.replaceChildren(h("div",{class:"login-in consent"},
     h("div",{class:"acc-h"}, h("h2",null, again ? "약관이 바뀌었어요" : "약관 동의"), h("span",{class:"step"},"1 / 2")),
     h("p",{class:"muted small"}, again ? "바뀐 약관을 읽고 다시 동의해 주세요." : "책자람을 쓰려면 아래 내용에 동의해 주세요."),
@@ -753,8 +767,7 @@ function openConsent(legal, again){
       h("label",{class:"cs-all"}, all, h("b",null,"모두 동의합니다")),
       row("terms","서비스 이용약관"),
       row("consent","개인정보 수집·이용 동의"),
-      h("h3",{class:"pp-h"},"개인정보 처리방침"),
-      h("div",{class:"legal-txt pp"}, legal.privacy.body)],
+      ppRow(legal.privacy.body)],
     err,
     h("div",{class:"row acc-foot"},
       h("button",{type:"button",class:"btn",onclick:async ()=>{ d.__lock = false; closeModal(); await F.logout(); resetAccount(); route(); }},"나중에 하기"),
