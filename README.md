@@ -41,6 +41,20 @@ Claude가 하는 일:
 2. `python3 tools/build_data.py <덤프 폴더>`를 실행해 `data/`와 `covers/`를 다시 만듭니다.
 3. 커밋하고 `main`에 푸시합니다. GitHub Pages가 1~2분 안에 반영합니다.
 
+## 백오피스에서 고치기 (https://book.brown-crab.com/admin/)
+
+- **도서** 탭: 사이트에 올라간 책의 정보(도서명·지은이·출판사·언어·학년·숨김), 챕터 이름, 문제 문구·보기·정답·난이도를 고치고 문제를 지우거나 새로 씁니다.
+  책 사진·OCR·챕터 범위·Claude로 문제 만들기·표지는 도서DB에서만 합니다.
+- **기준** 탭: 포인트·별 기준(`app.js`와 같아야 함)과 문제 만드는 기준(도서DB의 `QUIZ_GUIDE`와 같아야 함) — `admin/guide.js`.
+- 저장하면 Firestore `site_books/{id}`(책 한 권, 공개 데이터와 같은 모양)와 `site/index`(목록 정보)에 쓰고, `edits`에 변경 기록(`synced:false`)을 남깁니다.
+- 사이트(`app.js`)는 정적 데이터와 Firestore 가운데 `updatedAt`이 더 새것을 씁니다. `hidden:true`면 목록·책 화면에서 뺍니다.
+- 도서DB(claude.ai 아티팩트)는 밖에서 쓸 수 없어서, Claude에게 **"백오피스 수정 반영해 줘"**라고 하면 옮깁니다:
+  1. 브라우저로 `admin/#books`를 열어 '동기화'의 **Claude용 변경 기록 (JSON)**을 읽습니다 (관리자 로그인 필요).
+  2. 도서DB에서 그 책들의 `books/<id>`와 `quiz/main`을 덤프한 뒤 `python3 tools/apply_admin_edits.py <edits.json> <덤프> <출력>`.
+  3. 출력된 `<id>.book.json`(update)과 `<id>.quiz.json`(set)을 `ArtifactData`로 도서DB에 씁니다. 책 `updatedAt`이 지금 시각이 돼서 다음 사이트 업데이트 때 정적 데이터가 이깁니다.
+  4. 백오피스에서 **도서DB에 반영 완료로 표시**를 누르고, 평소처럼 사이트를 업데이트합니다.
+- **사이트를 업데이트하기 전에 반드시 기다리는 변경이 없는지 먼저 봅니다.** 반영하지 않고 정적 데이터를 새로 올리면 그 책은 정적 데이터가 더 새것이 돼서 백오피스 수정이 사이트에서 가려집니다.
+
 ## 도메인
 
 - `book.brown-crab.com`: 가비아 DNS에 `book` CNAME → `sangbiny-creater.github.io.` 레코드, 저장소의 `CNAME` 파일.
@@ -52,6 +66,8 @@ Claude가 하는 일:
 - `data/books/<id>.json`: 책별 문제 (`d`: 난이도 1=하, 2=중, 3=상)
 - `covers/`: 표지
 - `tools/build_data.py`: 도서DB 덤프 → 사이트 데이터
+- `tools/apply_admin_edits.py`: 백오피스 변경 기록 → 도서DB에 쓸 문서
+- `admin/`: 백오피스 (회원·약관·도서·기준)
 
 ## 회원 (Firebase)
 

@@ -60,3 +60,28 @@ pre.view{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:12
 .brand b,.tabs button,.who .btn{white-space:nowrap}
 .who{min-width:0}
 @media (max-width:700px){.top{flex-wrap:wrap;gap:8px 12px;padding:10px 14px}.who{flex:1 1 100%;justify-content:flex-end}.who>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+/* 도서 · 기준 탭 */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px;align-items:start}
+@media (max-width:700px){.guide-grid{grid-template-columns:1fr}}
+.rule h3{margin:14px 0 4px;font-size:15px}
+.rule ul{margin:0;padding-left:20px}
+.rule li{margin:3px 0}
+.lead{font-weight:700;margin:0}
+.bk-head{display:flex;gap:18px;align-items:flex-start}
+.bk-cover{width:110px;border-radius:10px;border:1px solid var(--line)}
+@media (max-width:700px){.bk-head{flex-direction:column}.bk-cover{width:90px}}
+.bk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+@media (max-width:700px){.bk-grid{grid-template-columns:1fr}}
+label.f select{border:1px solid var(--line);border-radius:10px;padding:9px 11px;font:inherit;font-size:14px;color:var(--ink);background:var(--card)}
+.ch-title{flex:1;min-width:160px;border:1px solid var(--line);border-radius:10px;padding:7px 10px;font:inherit;font-weight:700;font-size:16px;color:var(--ink);background:var(--card)}
+.qc{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
+.qc.open{cursor:default;background:var(--bg);margin:0 -20px;padding:12px 20px}
+.qn{font-weight:800;color:var(--acc);min-width:34px}
+.qch{margin:6px 0 0;padding-left:22px;font-size:14px;color:var(--ink2)}
+.qch li.right{color:var(--acc);font-weight:700}
+.ch-row{display:flex;gap:8px;align-items:center;margin-top:6px}
+.ch-row input[type=text]{flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:14px;color:var(--ink);background:var(--card)}
+.f>span{font-size:13px;color:var(--ink2)}
+.pill.lv1{background:#e3f4e8;color:#1f7a3f}.pill.lv2{background:#fff1d6;color:#9a6200}.pill.lv3{background:var(--bad-soft);color:var(--bad)}
+.bar select{border:1px solid var(--line);border-radius:10px;padding:6px 8px;font:inherit;background:var(--card);color:var(--ink)}
+.qc label.f textarea{min-height:64px}

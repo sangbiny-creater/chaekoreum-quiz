@@ -106,10 +106,29 @@ const ICONS = {
 // 책 목록은 메뉴를 옮길 때마다(15초에 한 번까지) 다시 확인해서, 새로 올린 책이 새로고침 없이 보이게 한다.
 // 바뀐 게 없으면 서버가 304로 답해서 금방 끝난다. 이미 받은 목록이 있으면 실패해도 그대로 쓴다.
 const BOOKS_TTL = 15000;
+// 백오피스에서 고친 책(Firestore site/index · site_books/{id})이 정적 데이터보다 새것이면 그걸 쓴다. 숨김(hidden)으로 바꾼 책은 뺀다.
+//  읽기 횟수를 아끼려고 목록 정보는 1분에 한 번만 다시 읽는다. 실패하면 정적 데이터만 쓴다.
+const LIVE_TTL = 60000;
+async function liveIndex(){
+  if (!F.READY || !F.db) return null;
+  if (S.live && Date.now() - S.liveAt < LIVE_TTL) return S.live;
+  try{ const s = await F.fs.getDoc(F.fs.doc(F.db, "site", "index")); S.live = s.exists() ? (s.data().books || {}) : {}; S.liveAt = Date.now(); }
+  catch{ if (!S.live) return null; }
+  return S.live;
+}
+const LIVE_META = ["title","author","publisher","lang","grade","count","chapters","updatedAt"];
+function overlay(list, live){
+  if (!live) return list;
+  return list.map(b=>{
+    const o = live[b.id]; if (!o || !((o.updatedAt||0) > (b.updatedAt||0))) return b;
+    if (o.hidden) return null;
+    const m = {...b}; LIVE_META.forEach(k=>{ if (o[k] != null) m[k] = o[k]; }); return m;
+  }).filter(Boolean);
+}
 async function loadBooks(){
   try{
     const r = await fetch("data/books.json", {cache:"no-cache"}); if (!r.ok) throw 0;
-    const next = (await r.json()).books || [];
+    const next = overlay((await r.json()).books || [], await liveIndex());
     const prev = new Map((S.books||[]).map(b=>[b.id, b.updatedAt]));
     for (const b of next) if (prev.has(b.id) && prev.get(b.id) !== b.updatedAt) delete S.bookCache[b.id];
     const changed = !S.books || S.books.length !== next.length || next.some(b=>prev.get(b.id) !== b.updatedAt);
@@ -122,9 +141,12 @@ async function loadBooks(){
 }
 async function loadBook(id){
   if (S.bookCache[id]) return S.bookCache[id];
-  const r = await fetch(`data/books/${encodeURIComponent(id)}.json`, {cache:"no-cache"});
-  if (!r.ok) throw new Error("not found");
-  return (S.bookCache[id] = await r.json());
+  const stat = fetch(`data/books/${encodeURIComponent(id)}.json`, {cache:"no-cache"}).then(r=>r.ok ? r.json() : null).catch(()=>null);
+  const live = (F.READY && F.db) ? F.fs.getDoc(F.fs.doc(F.db, "site_books", id)).then(s=>s.exists() ? s.data() : null).catch(()=>null) : null;
+  const [a, b] = await Promise.all([stat, live]);
+  const pick = b && (!a || (b.updatedAt||0) > (a.updatedAt||0)) ? b : a;
+  if (!pick || (pick === b && b.hidden)) throw new Error("not found");
+  return (S.bookCache[id] = pick);
 }
 
 /* ---------- 라우팅 ---------- */

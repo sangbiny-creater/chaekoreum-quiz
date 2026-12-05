@@ -1,6 +1,8 @@
-// 책자람 백오피스: 회원 · 약관
+// 책자람 백오피스: 회원 · 약관 · 도서(문제 손보기) · 기준(포인트·출제)
 import * as F from "../fb.js?v=20261204c";
 import { LEGAL_KEYS, LEGAL_LABEL, LEGAL_DEFAULTS } from "./legal-defaults.js";
+import { initBooks, booksView } from "./books.js?v=20261206a";
+import { POINT_RULES, QUIZ_GUIDE_LEAD, QUIZ_GUIDE, QUIZ_RULES } from "./guide.js?v=20261206a";
 const { fs } = F;
 const app = document.getElementById("app");
 const S = { tab: "members", accounts: null, sel: null, q: "", filter: "all", legal: {} };
@@ -48,10 +50,26 @@ F.onAuth(async (u) => {
 document.getElementById("tabs").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-tab]"); if (!b) return;
   S.tab = b.dataset.tab;
+  history.replaceState(null, "", "#" + S.tab);
   document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
   render();
 });
-function render() { return S.tab === "legal" ? legalView() : membersView(); }
+function render() { return S.tab === "legal" ? legalView() : S.tab === "books" ? booksView() : S.tab === "guide" ? guideView() : membersView(); }
+initBooks({ h, toast, fmt, app });
+// 주소 끝 #books · #guide 로 바로 그 탭 열기 (Claude가 동기화할 때 #books 로 연다)
+{ const t = location.hash.replace("#", ""); if (["members", "legal", "books", "guide"].includes(t)) { S.tab = t; document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === t))); } }
+
+/* ---------- 기준: 포인트 · 문제 만들기 ---------- */
+function ruleList(secs) {
+  return secs.map((sec) => h("div", { class: "rule" }, h("h3", null, sec.h), h("ul", null, sec.items.map((t) => h("li", null, t)))));
+}
+function guideView() {
+  app.replaceChildren(
+    h("div", { class: "note" }, "아이들이 받는 포인트·별 기준과, 도서DB에서 문제를 만들 때 지키는 기준이에요. 문제 기준은 도서DB의 ‘문제낼 때 주의할 점’과 같은 내용이고, 도서DB에서 바뀌면 Claude가 여기도 같이 맞춰요."),
+    h("div", { class: "guide-grid" },
+      h("section", { class: "card" }, h("h2", null, "포인트 · 별 주는 기준"), ruleList(POINT_RULES)),
+      h("section", { class: "card" }, h("h2", null, "문제 만드는 기준"), h("p", { class: "lead" }, QUIZ_GUIDE_LEAD), ruleList(QUIZ_GUIDE), ruleList(QUIZ_RULES))));
+}
 
 /* ---------- 회원 ---------- */
 async function loadAccounts() {

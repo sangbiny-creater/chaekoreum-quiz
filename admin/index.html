@@ -7,12 +7,13 @@
 <link rel="icon" href="../favicon-32.png">
 <title>책자람 백오피스</title>
 <!--
-  책자람 백오피스: 회원(계정·사용자)과 약관(이용약관 · 개인정보 수집·이용 동의 · 개인정보 처리방침)을 관리한다.
-  도서DB(문제 만들기)는 claude.ai 아티팩트에서 따로 관리한다 — 여기는 회원·약관만.
+  책자람 백오피스: 회원(계정·사용자), 약관, 도서(공개된 책의 정보·문제를 손으로 고치기), 기준(포인트·출제 기준)을 관리한다.
+  책 사진·OCR·Claude로 문제 만들기는 claude.ai 도서DB 아티팩트에서만. 여기서 고친 것은 Firestore(site_books · site/index)에 저장돼
+  사이트에 바로 보이고, 변경 기록(edits)을 Claude가 읽어 도서DB에 옮긴다.
   관리자 = Firestore admins/{이메일} 문서가 있는 구글 계정. 데이터 보호는 firestore.rules.
 -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="admin.css?v=20261204e">
+<link rel="stylesheet" href="admin.css?v=20261206a">
 </head>
 <body>
 <header class="top">
@@ -20,10 +21,12 @@
   <nav id="tabs" class="tabs" hidden>
     <button type="button" data-tab="members" aria-selected="true">회원</button>
     <button type="button" data-tab="legal" aria-selected="false">약관</button>
+    <button type="button" data-tab="books" aria-selected="false">도서</button>
+    <button type="button" data-tab="guide" aria-selected="false">기준</button>
   </nav>
   <div id="who" class="who"></div>
 </header>
 <main id="app"><p class="muted center">불러오는 중…</p></main>
-<script type="module" src="admin.js?v=20261204c"></script>
+<script type="module" src="admin.js?v=20261206a"></script>
 </body>
 </html>

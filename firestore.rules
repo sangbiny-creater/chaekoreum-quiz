@@ -20,6 +20,13 @@ service cloud.firestore {
     }
     match /admins/{email} { allow read: if signedIn() && request.auth.token.email == email; allow write: if false; }
 
+    // 백오피스에서 고친 책·문제: 누구나 읽기(사이트가 정적 데이터보다 새것이면 이걸 씀), 관리자만 쓰기
+    //  site/index = 책 목록 정보, site_books/{책id} = 책 한 권의 문제 (공개 데이터와 같은 모양, 본문·근거 문장 없음)
+    match /site/{key} { allow read: if true; allow write: if isAdmin(); }
+    match /site_books/{bookId} { allow read: if true; allow write: if isAdmin(); }
+    // 백오피스 변경 기록: 도서DB에 아직 옮기지 않은 것(synced == false)을 Claude가 동기화할 때 읽음
+    match /edits/{id} { allow read, write: if isAdmin(); }
+
     match /accounts/{uid} {
       allow read: if owner(uid) || isAdmin();
       allow create: if owner(uid) && st(request.resource.data) == 'active';
