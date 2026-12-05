@@ -21,7 +21,7 @@ from guides import GUIDES
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://book.brown-crab.com"
-CSS_V = "20261204h"
+CSS_V = "20261205a"
 
 
 def esc(s):

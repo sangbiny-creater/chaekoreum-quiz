@@ -321,24 +321,6 @@ function dropdown(key, opts){
 }
 document.addEventListener("click", e=>{ if (!e.target.closest(".dd")) document.querySelectorAll(".dd.open").forEach(d=>d.__close && d.__close()); });
 document.addEventListener("keydown", e=>{ if (e.key==="Escape") document.querySelectorAll(".dd.open").forEach(d=>d.__close && d.__close()); });
-// 설정 버튼: 언어를 버튼으로 골라 한꺼번에 적용
-function openListSettings(){
-  const draft = {lang:S.filter.lang};
-  const dlg = h("dialog",{class:"settings list-set"});
-  const close = () => { dlg.close(); dlg.remove(); };
-  const group = (key, opts) => h("div",{class:"pills"}, Object.entries(opts).map(([v,l])=>
-    h("button",{type:"button",class:"pill","aria-pressed":String(draft[key]===v), onclick:()=>{ draft[key]=v; draw(); }}, l)));
-  const draw = () => dlg.replaceChildren(h("form",{method:"dialog",class:"set-in",onsubmit:e=>{ e.preventDefault();
-      S.filter.lang = draft.lang; close(); homeView(); }},
-    h("div",{class:"set-h"}, h("h2",null, iconImg("settings"), "목록 설정"), h("button",{type:"button",class:"x",onclick:close,"aria-label":"닫기"},"✕")),
-    h("h3",null, iconImg("lang"), "언어"), group("lang", LANG_OPTS),
-    h("div",{class:"set-btns"},
-      h("button",{type:"button",class:"btn",onclick:close},"취소"),
-      h("button",{type:"submit",class:"btn primary"},"적용하기"))));
-  draw();
-  document.body.append(dlg); dlg.showModal();
-  dlg.addEventListener("click", e=>{ if (e.target===dlg) close(); });
-}
 function homeView(){
   const f = S.filter;
   // 검색창은 홈 화면 검색창과 같은 모양. 글자를 칠 때마다 바로 걸러 준다
@@ -347,14 +329,13 @@ function homeView(){
   const search = h("form",{class:"hero-search bl-search",role:"search",onsubmit:e=>{ e.preventDefault(); f.q=input.value; grid.replaceWith(grid=bookGrid()); input.blur(); }},
     h("span",{class:"i","aria-hidden":"true"}, ICONS.search), input,
     h("button",{type:"submit",class:"go-btn","aria-label":"검색"}, ICONS.search));
-  const sorts = h("div",{class:"bl-sorts",role:"group","aria-label":"정렬"}, Object.entries(SORTS).map(([v,l])=>
-    h("button",{type:"button",class:"sort-pill","aria-pressed":String(f.sort===v), onclick:()=>{ f.sort=v; homeView(); }}, l)));
-  const tools = h("div",{class:"bl-tools"},
-    dropdown("lang", LANG_OPTS),
-    h("button",{type:"button",class:"bl-gear",onclick:openListSettings,"aria-label":"목록 설정"},
-      iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙")));
+  // 정렬 버튼 바로 옆에 언어 펼침 메뉴
+  const sorts = h("div",{class:"bl-sorts"},
+    h("div",{class:"bl-pills",role:"group","aria-label":"정렬"}, Object.entries(SORTS).map(([v,l])=>
+      h("button",{type:"button",class:"sort-pill","aria-pressed":String(f.sort===v), onclick:()=>{ f.sort=v; homeView(); }}, l))),
+    dropdown("lang", LANG_OPTS));
   let grid = bookGrid();
-  show(h("section",{class:"booklist"}, search, h("div",{class:"bl-bar"}, sorts, tools), grid));
+  show(h("section",{class:"booklist"}, search, h("div",{class:"bl-bar"}, sorts), grid));
 }
 
 /* ---------- 내 책장: 문제를 푼 책 ---------- */
