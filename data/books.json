@@ -311,6 +311,106 @@
    "intro": ""
   },
   {
+   "id": "bmx9r62fztvhn9",
+   "title": "오즈의 마법사",
+   "author": "원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmx9r62fztvhn9.jpg",
+   "count": 46,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "날아간 집",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "먼치킨의 나라",
+     "count": 3
+    },
+    {
+     "no": 3,
+     "title": "지혜가 갖고 싶은 허수아비",
+     "count": 2
+    },
+    {
+     "no": 4,
+     "title": "양철 나무꾼",
+     "count": 2
+    },
+    {
+     "no": 5,
+     "title": "겁쟁이 사자",
+     "count": 2
+    },
+    {
+     "no": 6,
+     "title": "괴물 칼리다",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "죽음의 꽃밭",
+     "count": 3
+    },
+    {
+     "no": 8,
+     "title": "에메랄드 시",
+     "count": 4
+    },
+    {
+     "no": 9,
+     "title": "저마다 다르게 나타난 오즈",
+     "count": 2
+    },
+    {
+     "no": 10,
+     "title": "서쪽 마녀",
+     "count": 4
+    },
+    {
+     "no": 11,
+     "title": "날개 달린 원숭이",
+     "count": 2
+    },
+    {
+     "no": 12,
+     "title": "오즈의 정체",
+     "count": 4
+    },
+    {
+     "no": 13,
+     "title": "기구를 만들다",
+     "count": 3
+    },
+    {
+     "no": 14,
+     "title": "문지기 나무",
+     "count": 2
+    },
+    {
+     "no": 15,
+     "title": "도자기 나라 공주님",
+     "count": 2
+    },
+    {
+     "no": 16,
+     "title": "동물의 왕",
+     "count": 2
+    },
+    {
+     "no": 17,
+     "title": "남쪽 마녀",
+     "count": 3
+    }
+   ],
+   "updatedAt": 1796437596141,
+   "createdAt": 1796435255519,
+   "intro": ""
+  },
+  {
    "id": "bmx1wlo26rg9ff",
    "title": "피터팬",
    "author": "원작 제임스 매슈 배리, 글 양태석, 그림 한송이",
