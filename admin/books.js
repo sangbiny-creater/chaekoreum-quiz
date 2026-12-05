@@ -224,7 +224,7 @@ function validate(W) {
   }
   return null;
 }
-const qPub = (q) => ({ id: q.id, chapter: q.chapter, no: q.no, question: q.question, choices: q.choices, answer: q.answer, d: q.d });
+const qPub = (q) => ({ id: q.id, chapter: q.chapter, no: q.no, question: q.question, choices: q.choices, answer: q.answer, d: q.d, ...(q.p != null ? { p: q.p } : {}) });
 function diff(base, W, by, at) {
   const out = [], common = { bookId: W.id, title: W.title, by, at, synced: false };
   const bm = {}, am = {};

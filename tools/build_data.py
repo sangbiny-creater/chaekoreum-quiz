@@ -60,11 +60,16 @@ def main(dump: Path):
             continue
         items.sort(key=lambda q: (q.get("chapterNo", 0), q.get("no", 0)))
 
+        # 챕터가 차지하는 쪽수 (사이트가 문제를 챕터 쪽수 비율대로 고를 때 씀): 다음 챕터 시작 - 이 챕터 시작
+        starts = sorted(int(c.get("start", 0)) for c in (b.get("chapters") or []))
+        end = int(b.get("nextOrder") or (int(b.get("pageCount") or 0) + 1))
+        spans = {i + 1: {"start": s, "pages": max(1, (starts[i + 1] if i + 1 < len(starts) else end) - s)} for i, s in enumerate(starts)}
+
         chapters = {}
         questions = []
         for q in items:
             no = int(q.get("chapterNo", 0))
-            chapters.setdefault(no, {"no": no, "title": q.get("chapterTitle", f"{no}장"), "count": 0})
+            chapters.setdefault(no, {"no": no, "title": q.get("chapterTitle", f"{no}장"), "count": 0, **({"pages": spans[no]["pages"], "start": spans[no]["start"]} if no in spans else {})})
             chapters[no]["count"] += 1
             questions.append({
                 "id": q["id"],
@@ -75,6 +80,8 @@ def main(dump: Path):
                 "answer": int(q["answerIndex"]),
                 # 난이도: 1=하, 2=중, 3=상 (문제 고르기에만 쓰고 화면에는 보이지 않는다)
                 "d": LEVEL_NUM.get(q.get("level"), 2),
+                # 문제 근거가 있는 쪽 순서 (책 안 위치만, 본문 아님): 챕터가 하나뿐일 때 앞·중간·뒤를 고르게 내려고 씀
+                **({"p": int(q["pageOrder"])} if isinstance(q.get("pageOrder"), (int, float)) else {}),
             })
 
         cover = ""

@@ -39,6 +39,12 @@ function readBookIds(){
 // 포인트: 처음으로 맞힌 문제마다 1P. 같은 문제를 다시 맞혀도 더하지 않는다
 function solved(){ const v = A.cur && A.cur.solved; return v && typeof v==="object" ? v : {}; }
 const points = () => Object.values(solved()).reduce((s,ids)=>s + (Array.isArray(ids)?ids.length:0), 0);
+// 별: 한 번 풀 때 맞힌 비율로 90% 이상 3개, 70% 이상 2개, 40% 이상 1개
+const starsOf = (score, total) => { if (!total) return 0; const r = score/total; return r >= .9 ? 3 : r >= .7 ? 2 : r >= .4 ? 1 : 0; };
+// 책마다 가장 마지막으로 푼 판의 별 (틀린 문제 다시 풀기는 기록에 없어서 빠진다). 모은 별 = 책별 마지막 별의 합
+function bookStars(){ const m = {}; playLog().forEach(x=>{ if (x && x.bookId && x.total) m[x.bookId] = starsOf(x.score||0, x.total); }); return m; }
+const totalStars = (ids) => { const m = bookStars(); return Object.entries(m).filter(([id])=>!ids || ids.has(id)).reduce((s,[,n])=>s+n, 0); };
+const starRow = (n, cls) => h("span",{class:"star-row"+(cls?" "+cls:""),role:"img","aria-label":`별 ${n}개`}, [0,1,2].map(i=>h("i",{class:i<n?"on":null,"aria-hidden":"true"},"★")));
 function wrongNote(){ const v = A.cur && A.cur.wrong; return v && typeof v==="object" ? v : {}; }
 const LEVELS = [[0,"새싹 독서가"],[2,"떡잎 독서가"],[4,"줄기 독서가"],[7,"꽃봉오리 독서가"],[10,"독서왕"],[15,"책나무"]];
 function level(n){ let lv=1, name=LEVELS[0][1]; LEVELS.forEach(([min,t],i)=>{ if (n>=min){ lv=i+1; name=t; } }); return {lv, name}; }
@@ -99,6 +105,7 @@ const ICONS = {
   get book(){ return svg('<path d="M2 5.5C4.5 4 8 4 12 6c4-2 7.5-2 10-.5V19c-2.5-1.5-6-1.5-10 .5-4-2-7.5-2-10-.5z"/><path d="M12 6v13.5"/>'); },
   get target(){ return svg('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M15 9l5-5M17 4h3v3"/>'); },
   get pen(){ return svg('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>'); },
+  get star(){ return svg('<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>'); },
   get check(){ return svg('<circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/>'); },
   get user(){ return svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'); },
 };
@@ -236,7 +243,8 @@ function landingView(){
       ? [h("div",{class:"me-top"}, avatarEl(p,"lg"), h("div",null, h("b",{class:"me-name"},p.name), h("span",{class:"lv"},`Lv.${lv.lv} ${lv.name}`))),
          h("div",{class:"me-stats"},
            h("div",null, h("span",{class:"si"},ICONS.book), h("div",null, h("small",null,"읽은 책"), h("b",null,`${nRead}권`))),
-           h("div",null, h("span",{class:"si"},ICONS.target), h("div",null, h("small",null,"포인트"), h("b",null,`${points()}P`))))]
+           h("div",null, h("span",{class:"si"},ICONS.target), h("div",null, h("small",null,"포인트"), h("b",null,`${points()}P`))),
+           h("div",null, h("span",{class:"si star"},ICONS.star), h("div",null, h("small",null,"별"), h("b",null,`${totalStars(new Set(S.books.map(b=>b.id)))}개`))))]
       : [h("div",{class:"me-top"}, h("span",{class:"avatar lg guest"}, ICONS.user), h("div",null, h("b",{class:"me-name"},"반가워요!"), h("span",{class:"small muted"},"로그인하고 기록을 모아 보세요"))),
          h("div",{class:"me-btns"}, h("button",{class:"btn",type:"button",onclick:()=>openAuth("join")},"가입하기"), h("button",{class:"btn primary",type:"button",onclick:openLogin},"로그인"))]));
   clearInterval(heroTimer);
@@ -245,17 +253,18 @@ function landingView(){
     layers[cur].classList.remove("on"); cur=(cur+1)%layers.length; layers[cur].classList.add("on"); }, 9000);
 
   const books = S.books;
-  const shelfRow = (icon, title, sort, list, empty) => h("section",{class:"shelf-row"},
+  // 추천 도서는 더보기 없이 5권만 (인기·신규는 10권 + 더보기 → 도서목록 인기순·최신순)
+  const shelfRow = (icon, title, sort, list, empty, max=10, more=true) => h("section",{class:"shelf-row"},
     h("div",{class:"sr-h"}, safeImg(`img/icon-${sort}.png`, {class:"sr-i","aria-hidden":"true"}), h("h2",null,title),
-      h("a",{class:"more",href:"#books?sort="+sort},"더보기 ", h("span",{"aria-hidden":"true"},"›"))),
-    list.length ? h("div",{class:"sr-list"}, list.slice(0,10).map(b=>h("a",{class:"sr-card",href:"#book/"+encodeURIComponent(b.id)},
+      more ? h("a",{class:"more",href:"#books?sort="+sort},"더보기 ", h("span",{"aria-hidden":"true"},"›")) : null),
+    list.length ? h("div",{class:"sr-list"}, list.slice(0,max).map(b=>h("a",{class:"sr-card",href:"#book/"+encodeURIComponent(b.id)},
       coverEl(b,{fav:true}), h("div",{class:"t"}, b.title))))
       : h("p",{class:"small muted"}, empty));
   show(hero,
     h("div",{class:"rows"},
       shelfRow(null, "인기 도서", "popular", sortBooks(books,"popular"), "아직 책이 없어요."),
       shelfRow(null, "신규 도서", "new", sortBooks(books,"new"), "아직 책이 없어요."),
-      readBookIds().size >= PICK_MIN ? shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.") : null));
+      readBookIds().size >= PICK_MIN ? shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.", 5, false) : null));
 }
 // 인기: 많이 푼 순, 같으면 나중에 올린 책 먼저 (푼 횟수는 지금은 이 기기 기록 — 전체 이용 통계는 서버가 생기면 바꾼다)
 // 최신: 나중에 올린 순 · 제목: 가나다 → ABC · 추천: 아이 학년에 맞고 아직 안 푼 책을 날마다 섞어서
@@ -320,12 +329,29 @@ function filteredBooks(){
   if (q) list = list.filter(b=>[b.title,b.author,b.publisher].some(x=>flatText(x).includes(q)));
   return list;
 }
+// 도서목록은 처음에 BOOK_PAGE권만 그리고, 아래로 내려 끝에 가까워지면 다음 BOOK_PAGE권을 붙인다 (책이 많아져도 처음 화면이 빠르게)
+const BOOK_PAGE = 24;
 function bookGrid(){
   const list = filteredBooks();
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
   if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 검색어나 언어를 바꿔 보세요." : "아직 준비된 책이 없어요.");
-  return h("div",{class:"bl-grid"}, list.map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
-    coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author))));
+  const grid = h("div",{class:"bl-grid"});
+  const sentinel = h("div",{class:"bl-more","aria-hidden":"true"});
+  let shown = 0, io = null;
+  const more = () => {
+    grid.append(...list.slice(shown, shown+BOOK_PAGE).map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
+      coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author))));
+    shown += BOOK_PAGE;
+    if (shown >= list.length){ if (io) io.disconnect(); sentinel.remove(); }
+  };
+  more();
+  if (shown < list.length){
+    if ("IntersectionObserver" in window){
+      io = new IntersectionObserver(es=>{ if (!sentinel.isConnected) return io.disconnect(); if (es.some(e=>e.isIntersecting)) more(); }, {rootMargin:"600px 0px"});
+      setTimeout(()=>{ if (sentinel.isConnected) io.observe(sentinel); });
+    } else { while (shown < list.length) more(); }
+  }
+  return h("div",null, grid, sentinel);
 }
 // 펼침 메뉴 (전체 언어 ⌄)
 function dropdown(key, opts){
@@ -482,13 +508,44 @@ function openSettings(b){
   dlg.addEventListener("click", e=>{ if (e.target===dlg) close(); });
 }
 /* ---------- 문제 고르기 ---------- */
-// 고른 챕터의 문제 가운데 n개를 무작위로 뽑는다. 어려운 문제(d=3)는 4분의 1이 되도록 맞추고, 이야기 순서대로 낸다.
-function drawQuestions(pool, n){
+// 고른 챕터마다 쪽수 비율대로 문제 수를 나눠 고르게 낸다 (예: 5챕터가 10%·30%·20%·20%·20%이고 10문제면 1·3·2·2·2).
+//  챕터가 하나뿐이면 그 챕터를 앞·중간·뒷부분 셋으로 나눠 같은 방식으로 낸다.
+//  어려운 문제(d=3)는 전체의 4분의 1쯤 되게 같은 챕터 안에서 바꿔 맞추고, 이야기 순서대로 낸다.
+function shareOut(n, groups){
+  // 큰 나머지 방식: 비율대로 나눈 몫을 먼저 주고, 남은 문제는 나머지가 큰 묶음부터. 문제가 모자란 묶음은 다른 묶음이 채운다
+  const W = groups.reduce((s,g)=>s+g.w,0) || 1;
+  const q = groups.map(g=>Math.min(g.list.length, Math.floor(n*g.w/W)));
+  const rem = groups.map((g,i)=>({i, r:n*g.w/W - Math.floor(n*g.w/W)})).sort((a,b)=>b.r-a.r || b.i-a.i);
+  let left = n - q.reduce((s,x)=>s+x,0);
+  while (left > 0){
+    const open = rem.filter(x=>q[x.i] < groups[x.i].list.length); if (!open.length) break;
+    for (const x of open){ if (!left) break; q[x.i]++; left--; }
+  }
+  return q;
+}
+function questionGroups(b, pool){
+  const chs = [...new Set(pool.map(q=>q.chapter))];
+  if (chs.length > 1) return chs.map(no=>{ const c = b.chapters.find(x=>x.no===no) || {}; const list = pool.filter(q=>q.chapter===no);
+    return {w: c.pages || list.length, list}; });
+  // 챕터 하나: 쪽 위치(p)로 앞·중간·뒤 셋으로 (위치가 없으면 문제 순서로)
+  const c = b.chapters.find(x=>x.no===chs[0]) || {};
+  const hasP = pool.every(q=>typeof q.p==="number") && c.pages;
+  const pos = (q,i) => hasP ? (q.p - (c.start||0)) / c.pages : i / pool.length;
+  return [0,1,2].map(k=>({w:1, list:pool.filter((q,i)=>Math.min(2, Math.floor(pos(q,i)*3))===k)})).filter(g=>g.list.length);
+}
+function drawQuestions(b, pool, n){
   if (n >= pool.length) return pool.slice();
-  const hard = shuffle(pool.filter(q=>q.d===3)), rest = shuffle(pool.filter(q=>q.d!==3));
-  let nh = Math.min(hard.length, Math.round(n/4));
-  if (rest.length < n-nh) nh = Math.min(hard.length, n-rest.length);
-  const picked = new Set([...hard.slice(0,nh), ...rest.slice(0,n-nh)]);
+  const groups = questionGroups(b, pool);
+  const quota = shareOut(n, groups);
+  const picks = groups.map((g,i)=>{ const s = shuffle(g.list.slice()); return {take:s.slice(0,quota[i]), rest:s.slice(quota[i])}; });
+  // 상(d=3)을 전체 4분의 1쯤으로: 같은 묶음 안에서만 바꿔서 챕터 비율은 그대로 둔다
+  const want = Math.round(n/4);
+  let hard = picks.reduce((s,x)=>s+x.take.filter(q=>q.d===3).length,0);
+  for (const x of shuffle(picks.slice())){
+    while (hard < want){ const i = x.take.findIndex(q=>q.d!==3), j = x.rest.findIndex(q=>q.d===3); if (i<0||j<0) break; [x.take[i], x.rest[j]] = [x.rest[j], x.take[i]]; hard++; }
+    while (hard > want){ const i = x.take.findIndex(q=>q.d===3), j = x.rest.findIndex(q=>q.d!==3); if (i<0||j<0) break; [x.take[i], x.rest[j]] = [x.rest[j], x.take[i]]; hard--; }
+  }
+  const picked = new Set(picks.flatMap(x=>x.take));
   return pool.filter(q=>picked.has(q));
 }
 
@@ -499,7 +556,7 @@ async function startPlay(id, part, n, onlyIds){
   const pool = b.questions.filter(q=>chs.includes(q.chapter));
   if (!pool.length) return bookView(id);
   const count = Math.max(1, Math.min(n || pool.length, pool.length));
-  const qs = onlyIds ? pool.filter(q=>onlyIds.includes(q.id)) : drawQuestions(pool, count);
+  const qs = onlyIds ? pool.filter(q=>onlyIds.includes(q.id)) : drawQuestions(b, pool, count);
   if (!qs.length) return bookView(id);
   const key = partKey(b, chs);
   const label = key==="all" ? "전체" : chs.length===1 ? `${chs[0]}장 ${(b.chapters.find(c=>c.no===chs[0])||{}).title||""}` : chs.length<=4 ? chs.map(n=>n+"장").join("·") : `${chs.length}개 장`;
@@ -555,7 +612,7 @@ document.addEventListener("keydown", e=>{
 function resultView(){
   const p = S.play, total = p.list.length, score = p.right;
   const ratio = score/total;
-  const stars = ratio >= .9 ? 3 : ratio >= .7 ? 2 : ratio >= .4 ? 1 : 0;
+  const stars = starsOf(score, total);
   // 기록 저장: 로그인한 사용자만 (틀린 문제 다시 풀기는 푼 횟수에 넣지 않고, 맞힌 문제·오답노트만 고친다)
   if (!p.saved && profile()){ p.saved = true; p.gained = saveResult(p); }
   const msg = ratio===1 ? "모두 맞혔어요! 생각이 쑥쑥 자랐어요!" : ratio>=.7 ? "아주 잘했어요! 조금만 더 하면 모두 맞힐 수 있어요." : ratio>=.4 ? "좋아요! 틀린 부분을 다시 읽고 도전해 봐요." : "책을 한 번 더 읽고 다시 도전해 볼까요?";
@@ -1057,6 +1114,7 @@ function logView(){
     h("div",{class:"ls-row"},
       stat(ICONS.book, "읽은 책", nRead, "권", "문제를 끝까지 푼 책"),
       stat(ICONS.target, "누적 포인트", points(), "P", "처음 맞힌 문제마다 1P"),
+      stat(ICONS.star, "모은 별", totalStars(new Set(Object.keys(byId))), "개", "책마다 마지막에 받은 별"),
       stat(ICONS.pen, "문제 풀기 횟수", plays.length, "회", plays.length ? `푼 문제 ${total}개` : ""),
       stat(ICONS.check, "평균 정답률", total ? pct(right,total) : "–", total ? "%" : "", total ? `${total}문제 중 ${right}개 맞힘` : "")),
     h("div",{class:"lg-week"},
@@ -1080,7 +1138,7 @@ function playsTab(byId){
       return h("li",null, b ? h("a",{href:"#book/"+encodeURIComponent(b.id)}, coverEl(b)) : h("span",{class:"cover"}),
         h("div",{class:"lp-t"}, h("b",null, b ? b.title : (x.title||"내린 책")), h("div",{class:"small muted"}, `${x.label||""} · ${fmtT(x.at)}`),
           h("div",{class:"lp-bar"+(r===100?" full":""),"aria-hidden":"true"}, h("i",{style:`width:${r}%`}))),
-        h("div",{class:"lp-r"}, h("span",{class:"log-score"+(x.score===x.total?" full":"")}, `${x.score} / ${x.total}`), h("small",null,`${r}%`),
+        h("div",{class:"lp-r"}, starRow(starsOf(x.score||0, x.total)), h("span",{class:"log-score"+(x.score===x.total?" full":"")}, `${x.score} / ${x.total}`), h("small",null,`${r}%`),
           b ? h("a",{class:"lp-again",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(x.part||"all")}/${x.n||x.total}`},"다시 풀기") : null)); })))));
 }
 S.wrongOpen = {};
@@ -1104,10 +1162,11 @@ function wrongTab(byId){
 function booksTab(byId){
   const plays = playLog(); const info = {};
   plays.forEach(x=>{ const i = info[x.bookId] || (info[x.bookId] = {n:0, best:0, last:0}); i.n++; i.best = Math.max(i.best, pct(x.score,x.total)); i.last = Math.max(i.last, x.at||0); });
-  const list = readBooksByRecent();
+  const list = readBooksByRecent(), st = bookStars();
   if (!list.length) return h("div",{class:"empty"}, h("p",null,"문제를 끝까지 푼 책이 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 고르러 가기"));
   return h("div",{class:"bl-grid"}, list.map(b=>{ const i = info[b.id] || {n:0,best:0,last:0};
     return h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)}, coverEl(b,{fav:true}), h("div",{class:"t"},b.title),
+      st[b.id] != null ? starRow(st[b.id]) : null,
       h("div",{class:"tags"}, h("span",{class:"tag"},`${i.n}번 풂`), h("span",{class:"tag acc"},`최고 ${i.best}%`))); }));
 }
 
