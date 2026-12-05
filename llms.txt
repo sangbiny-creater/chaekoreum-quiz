@@ -1,0 +1,33 @@
+# 책자람 (book.brown-crab.com)
+
+> 책자람은 초등학생을 위한 무료 독서 퀴즈 사이트입니다. 아이가 읽은 책의 챕터별 4지선다 문제를 풀며 내용을 이해했는지 확인하고, 푼 책과 점수가 '내 책장'과 '독서기록'에 자동으로 남습니다. 초등 독서 습관, 초등 독서 기록, 초등 독해력 키우기에 쓸 수 있습니다.
+
+## 안내 글
+- [초등 독서 습관 기르는 법](https://book.brown-crab.com/guide/reading-habit/): 초등학생 독서 습관을 기르는 방법. 매일 같은 시간 읽기, 아이가 고른 책, 읽고 나서 짧은 퀴즈로 확인하기까지 집에서 바로 해 볼 수 있는 방법을 정리했어요.
+- [초등 독서 기록 쉽게 남기는 법](https://book.brown-crab.com/guide/reading-log/): 초등학생 독서 기록장을 쉽게 쓰는 방법. 독후감이 부담스러운 아이도 읽은 책·날짜·퀴즈 점수만으로 독서 기록을 꾸준히 남길 수 있어요.
+- [초등 독해력 키우는 독서 퀴즈](https://book.brown-crab.com/guide/reading-comprehension/): 초등학생 독해력을 키우는 방법. 문제집 지문 대신 아이가 실제로 읽은 책으로 챕터별 독해 문제를 풀며 이해력과 집중력을 기를 수 있어요.
+
+## 독서 퀴즈가 있는 책
+- [Lions at Lunchtime](https://book.brown-crab.com/books/bmx39xat7sgr1q/) — Mary Pope Osborne, 26문제
+- [Soupy Saturdays with the Pain and the Great One](https://book.brown-crab.com/books/bmx37erx2iq0p0/) — Judy Blume, 48문제
+- [나이팅게일](https://book.brown-crab.com/books/bmx672gudp5t4x/) — 글 다카하시 우라라, 번역 태오, 45문제
+- [내 멋대로 선생님 뽑기](https://book.brown-crab.com/books/bmx86p4fgszvzh/) — 최은옥 글, 김무연 그림, 35문제
+- [내멋대로 날짜 뽑기](https://book.brown-crab.com/books/bmx36ehtg1ptfx/) — 최은옥 글, 김무연 그림, 28문제
+- [눈의 여왕](https://book.brown-crab.com/books/bmx4rs063pdala/) — 원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오, 38문제
+- [로미오와 줄리엣](https://book.brown-crab.com/books/bmx56lse5p47eg/) — 원작 윌리엄 셰익스피어, 글 송윤섭, 그림 김혜연, 42문제
+- [미녀와 야수](https://book.brown-crab.com/books/bmx3arn3360yho/) — 잔 마리 르 프랑스 드 보몽 원작, 이시이 무츠미 편역, 양수현 번역, 30문제
+- [비밀의 화원](https://book.brown-crab.com/books/bmx8ztf6z26n8p/) — 프랜시스 호지슨 버넷 원작, 55문제
+- [빙글빙글 무인 문구점](https://book.brown-crab.com/books/bmx8hpvl3atset/) — 이명희 글, 정은선 그림, 39문제
+- [소공녀 세라](https://book.brown-crab.com/books/bmx52dxhpyc0k4/) — 원작 프랜시스 호지슨 버넷, 만화 오가타 요시에, 번역 박은미, 50문제
+- [슈퍼 토끼의 결심](https://book.brown-crab.com/books/bmx8mlsiju4xug/) — 프란치스카 비어만 글, 그림, 93문제
+- [어린 왕자](https://book.brown-crab.com/books/bmx65wpanj57in/) — 양태석 글, 김혜연 그림, 45문제
+- [엄마가 사라진 날](https://book.brown-crab.com/books/bmomgone2019/) — 고정욱 글, 이예숙 그림, 32문제
+- [요괴 객주 호원각](https://book.brown-crab.com/books/bmx8n84gha602d/) — 글 신은경, 그림 신소현, 77문제
+- [요주의 인물](https://book.brown-crab.com/books/bmx8wca5j0rety/) — 황지영 글, 볼키드 그림, 80문제
+- [작은 아씨들](https://book.brown-crab.com/books/bmx63p2ko5plto/) — 루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림, 49문제
+- [정글북](https://book.brown-crab.com/books/bmx4muf9jgv5v3/) — J. R. 키플링 원작, 유동한 역음, 김령현 그림, 69문제
+- [집 없는 아이](https://book.brown-crab.com/books/bmx5616egao63k/) — 엑토르 말로 원작, 양수현 번역, 53문제
+- [천재 의사 시건방 - 5.마지막 초능력자](https://book.brown-crab.com/books/bmx8ldlpjw5lad/) — 강효미 글, 유영근 그림, 31문제
+- [프랑켄슈타인](https://book.brown-crab.com/books/bmx55hzpri3dn5/) — 원작 메리 셸리, 글 정희성, 그림 윤현우, 52문제
+- [피터팬](https://book.brown-crab.com/books/bmx1wlo26rg9ff/) — 원작 제임스 매슈 배리, 글 양태석, 그림 한송이, 48문제
+- [홍당무](https://book.brown-crab.com/books/bmx4qpa0rl2573/) — 원작 쥘 르나르, 글 양태석, 그림 라임스튜디오, 53문제
