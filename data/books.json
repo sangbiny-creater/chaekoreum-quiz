@@ -861,6 +861,61 @@
    "intro": ""
   },
   {
+   "id": "bmx9rzqq1oouty",
+   "title": "말괄량이 길들이기",
+   "author": "원작 윌리엄 셰익스피어, 장태석 글, 김혜연 그림",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmx9rzqq1oouty.jpg",
+   "count": 54,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "화창한 봄날, 사랑에 빠지다",
+     "count": 7
+    },
+    {
+     "no": 2,
+     "title": "베로나의 괴짜 신사",
+     "count": 6
+    },
+    {
+     "no": 3,
+     "title": "사랑을 찾는 남자들",
+     "count": 6
+    },
+    {
+     "no": 4,
+     "title": "거침없는 사나이",
+     "count": 6
+    },
+    {
+     "no": 5,
+     "title": "괴짜 신사와 말괄량이의 만남",
+     "count": 7
+    },
+    {
+     "no": 6,
+     "title": "뒤죽박죽 결혼식",
+     "count": 7
+    },
+    {
+     "no": 7,
+     "title": "얌전해진 말괄량이",
+     "count": 8
+    },
+    {
+     "no": 8,
+     "title": "루첸티오와 비앙카의 비밀 결혼",
+     "count": 7
+    }
+   ],
+   "updatedAt": 1796440000000,
+   "createdAt": 1796436640009,
+   "intro": ""
+  },
+  {
    "id": "bmx3arn3360yho",
    "title": "미녀와 야수",
    "author": "잔 마리 르 프랑스 드 보몽 원작, 이시이 무츠미 편역, 양수현 번역",
