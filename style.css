@@ -409,6 +409,7 @@ dialog.settings{width:min(620px,calc(100% - 32px))}
 .shelf-sec .sr-h{margin-bottom:18px}
 .sh-n{margin-left:10px;font-size:18px;color:var(--ink-3);font-weight:800;vertical-align:3px}
 .sh-toggle{margin-left:auto;width:42px;height:42px;border:0;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center;cursor:pointer}
+.shelf .bl-card[hidden],.sh-toggle[hidden]{display:none}
 .sh-toggle:hover{background:var(--accent-soft)}
 .sh-toggle .chev{width:11px;height:11px;border-width:0 3.5px 3.5px 0;transform:translateY(-3px) rotate(45deg)}
 .shelf-sec.open .sh-toggle .chev{transform:translateY(2px) rotate(225deg)}

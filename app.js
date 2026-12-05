@@ -403,16 +403,30 @@ function readBooksByRecent(){
   return S.books.filter(b=>read.has(b.id)).sort((a,b)=>(last[b.id]||0)-(last[a.id]||0));
 }
 S.shelfOpen = {fav:false, read:false};
+// 접혀 있을 땐 화면 너비에 맞춰 '한 줄'에 들어가는 만큼만 보여 준다 (칸 수는 CSS 격자가 정함, 창 크기가 바뀌면 다시 셈)
 function shelfSection(key, icon, title, list, empty){
-  const open = S.shelfOpen[key], more = list.length > 6;
+  const open = S.shelfOpen[key];
+  const toggle = h("button",{type:"button",class:"sh-toggle",hidden:true,"aria-expanded":String(open),"aria-label":open?`${title} 접기`:`${title} 모두 보기`,
+    onclick:()=>{ S.shelfOpen[key] = !open; shelfView(); }}, h("span",{class:"chev","aria-hidden":"true"}));
+  const grid = list.length ? h("div",{class:"bl-grid"}, list.map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
+      coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author)))) : null;
+  if (grid){
+    const fit = () => {
+      if (!grid.isConnected) return;
+      const cols = Math.max(1, getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length);
+      [...grid.children].forEach((c,i)=>{ c.hidden = !open && i >= cols; });
+      toggle.hidden = list.length <= cols;
+    };
+    queueMicrotask(fit); requestAnimationFrame(fit);
+    if ("ResizeObserver" in window){
+      const ro = new ResizeObserver(()=>{ if (!grid.isConnected) return ro.disconnect(); fit(); });
+      ro.observe(grid);
+    }
+  }
   return h("section",{class:"shelf-sec"+(open?" open":"")},
     h("div",{class:"sr-h"}, safeImg(`img/icon-${icon}.png`, {class:"sr-i","aria-hidden":"true"}),
-      h("h2",null, title, h("span",{class:"sh-n"}, String(list.length))),
-      more ? h("button",{type:"button",class:"sh-toggle","aria-expanded":String(open),"aria-label":open?`${title} 접기`:`${title} 모두 보기`,
-        onclick:()=>{ S.shelfOpen[key] = !open; shelfView(); }}, h("span",{class:"chev","aria-hidden":"true"})) : null),
-    list.length ? h("div",{class:"bl-grid"}, (open ? list : list.slice(0,6)).map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
-      coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author))))
-    : h("div",{class:"sh-empty"}, empty));
+      h("h2",null, title, h("span",{class:"sh-n"}, String(list.length))), toggle),
+    grid || h("div",{class:"sh-empty"}, empty));
 }
 function shelfView(){
   if (!profile()) return show(h("section",{class:"booklist"}, ...needLogin("내 책장")));
