@@ -6,7 +6,7 @@
  "lang": "en",
  "grade": "g34",
  "cover": "covers/bmx39xat7sgr1q.jpg",
- "count": 26,
+ "count": 20,
  "chapters": [
   {
    "no": 1,
@@ -16,7 +16,7 @@
   {
    "no": 2,
    "title": "Jump, Beasts! Jump!",
-   "count": 3
+   "count": 2
   },
   {
    "no": 3,
@@ -31,22 +31,22 @@
   {
    "no": 5,
    "title": "Ha-Ha",
-   "count": 3
+   "count": 2
   },
   {
    "no": 6,
    "title": "Spick-and-Span",
-   "count": 3
+   "count": 2
   },
   {
    "no": 7,
    "title": "Hi, There",
-   "count": 5
+   "count": 3
   },
   {
    "no": 8,
    "title": "Tiptoe",
-   "count": 3
+   "count": 2
   },
   {
    "no": 9,
@@ -59,365 +59,281 @@
  "intro": "",
  "questions": [
   {
-   "id": "xmx3ala3srqfpp",
+   "id": "xfco5xf7j5jvwp",
    "chapter": 1,
    "no": 1,
-   "question": "Where were Jack and Annie coming back from at the start?",
+   "question": "On the way home from the grocery store, what led Jack and Annie to the magic tree house?",
    "choices": [
-    "The school",
-    "The library",
-    "The grocery store",
-    "The zoo"
-   ],
-   "answer": 2,
-   "d": 1
-  },
-  {
-   "id": "xmx3ala3t3coiz",
-   "chapter": 1,
-   "no": 2,
-   "question": "What kind of animal did Jack and Annie follow into the woods?",
-   "choices": [
-    "A little rabbit",
-    "A baby lion",
-    "A brown frog",
-    "A small deerlike animal"
-   ],
-   "answer": 3,
-   "d": 2
-  },
-  {
-   "id": "xmx51pkjeyg5en",
-   "chapter": 1,
-   "no": 3,
-   "question": "Who was not at the tree house window when Jack and Annie first came?",
-   "choices": [
-    "Morgan",
-    "Kathleen",
-    "Teddy",
-    "Peanut"
+    "A small deerlike animal, a Thomson's gazelle",
+    "A giraffe",
+    "A lion cub",
+    "A rabbit"
    ],
    "answer": 0,
    "d": 1
   },
   {
-   "id": "xmx3aldqvze370",
-   "chapter": 2,
-   "no": 1,
-   "question": "What animal was eating leaves from the tree outside the window?",
+   "id": "xt723t92gknf0o",
+   "chapter": 1,
+   "no": 2,
+   "question": "Why did Morgan give Jack and Annie a new riddle and a book about Africa?",
    "choices": [
-    "A gazelle",
-    "A wildebeest",
-    "A zebra",
-    "A giraffe"
+    "So they could find their way home",
+    "So they could keep working toward becoming Master Librarians",
+    "So they could study for a school test",
+    "So they could buy groceries"
    ],
-   "answer": 3,
+   "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "xxqvvuwrvkolwj",
+   "chapter": 1,
+   "no": 3,
+   "question": "Before the tree house spun away to Africa, what did Morgan warn them to watch out for?",
+   "choices": [
+    "The river",
+    "The hyenas",
+    "The lions",
+    "The bees"
+   ],
+   "answer": 2,
    "d": 1
   },
   {
-   "id": "xmx3aldqwucq3z",
+   "id": "xc9bduauxh76d4",
    "chapter": 2,
-   "no": 2,
-   "question": "Which two kinds of animals were on the same side of the river as Jack and Annie?",
+   "no": 1,
+   "question": "When they arrived in Africa, why were so many animals gathered by the river?",
    "choices": [
-    "Birds and lions",
-    "Lions and zebras",
-    "Giraffes and zebras",
-    "Gazelles and giraffes"
+    "They were sleeping by the water",
+    "They were hiding from a storm",
+    "They were migrating and had to cross the river",
+    "They were waiting for food from people"
    ],
    "answer": 2,
    "d": 2
   },
   {
-   "id": "xmx51pmr4hkqga",
+   "id": "x8viunk5uh8e3a",
    "chapter": 2,
-   "no": 3,
-   "question": "What is the name of the river the animals must cross?",
+   "no": 2,
+   "question": "Why did Annie run off toward the river?",
    "choices": [
-    "Nile River",
-    "Congo River",
-    "Kenya River",
-    "Mara River"
+    "She wanted to help the scared animals cross",
+    "She saw the lions",
+    "She wanted to swim",
+    "She wanted to find the riddle answer"
    ],
-   "answer": 3,
+   "answer": 0,
    "d": 1
   },
   {
-   "id": "xmx3algrinpw20",
+   "id": "x4z16y454ng5qc",
    "chapter": 3,
    "no": 1,
-   "question": "Which animal is the tallest in the world?",
+   "question": "From reading the Africa book, what did Jack learn about how the zebras, wildebeests, and gazelles live?",
    "choices": [
-    "The wildebeest",
-    "The giraffe",
-    "The gazelle",
-    "The zebra"
-   ],
-   "answer": 1,
-   "d": 1
-  },
-  {
-   "id": "xmx51pox39g0mu",
-   "chapter": 3,
-   "no": 2,
-   "question": "Which animals do lions usually stay away from?",
-   "choices": [
-    "Zebras",
-    "Gazelles",
-    "Giraffes",
-    "Wildebeests"
-   ],
-   "answer": 2,
-   "d": 1
-  },
-  {
-   "id": "xmx3am8ag0z47y",
-   "chapter": 4,
-   "no": 1,
-   "question": "What did Annie fall into?",
-   "choices": [
-    "A deep cave",
-    "A pile of sand",
-    "A pool of mud",
-    "A river current"
-   ],
-   "answer": 2,
-   "d": 1
-  },
-  {
-   "id": "xmx51pr2xl5apl",
-   "chapter": 4,
-   "no": 2,
-   "question": "What did Jack pick up to help pull Annie out?",
-   "choices": [
-    "A rope",
-    "A big net",
-    "A long towel",
-    "A tree branch"
-   ],
-   "answer": 3,
-   "d": 1
-  },
-  {
-   "id": "xmx3alo2t5gnrq",
-   "chapter": 5,
-   "no": 1,
-   "question": "Where did Annie lead the wildebeests to cross the river?",
-   "choices": [
-    "A muddy cave",
-    "A wooden bridge",
-    "A rocky hill",
-    "A sandy spot"
-   ],
-   "answer": 3,
-   "d": 2
-  },
-  {
-   "id": "xmx51pt4xegk2f",
-   "chapter": 5,
-   "no": 2,
-   "question": "What did Jack take out to look up the spotted animals?",
-   "choices": [
-    "A camera",
-    "The book",
-    "A notebook",
-    "A map"
-   ],
-   "answer": 1,
-   "d": 1
-  },
-  {
-   "id": "xmx3alo2uy7eeg",
-   "chapter": 5,
-   "no": 3,
-   "question": "Which animals did Jack and Annie see standing in the tall grass?",
-   "choices": [
-    "Lions",
-    "Hyenas",
-    "Wildebeests",
-    "Zebras"
-   ],
-   "answer": 1,
-   "d": 1
-  },
-  {
-   "id": "xmx3alrcgigowc",
-   "chapter": 6,
-   "no": 1,
-   "question": "What animal came out of the shadows to the pond?",
-   "choices": [
-    "A lion",
-    "An elephant",
-    "A zebra",
-    "A giraffe"
-   ],
-   "answer": 1,
-   "d": 1
-  },
-  {
-   "id": "xmx3alrcgqikkr",
-   "chapter": 6,
-   "no": 2,
-   "question": "What did the elephant use to spray water on Annie?",
-   "choices": [
-    "Its feet",
-    "Its tail",
-    "Its ears",
-    "Its trunk"
-   ],
-   "answer": 3,
-   "d": 2
-  },
-  {
-   "id": "xmx51pvewb3330",
-   "chapter": 6,
-   "no": 3,
-   "question": "Why did Jack decide to leave Annie and solve the riddle alone?",
-   "choices": [
-    "He was afraid of the elephant",
-    "Annie was too slow",
-    "He wanted to eat lunch",
-    "Annie kept getting distracted"
-   ],
-   "answer": 3,
-   "d": 2
-  },
-  {
-   "id": "xmx3alvlwnddrf",
-   "chapter": 7,
-   "no": 1,
-   "question": "What did Annie think the round brown thing on the branch was at first?",
-   "choices": [
-    "A fruit",
-    "A nest",
-    "A rock",
-    "A lantern"
-   ],
-   "answer": 1,
-   "d": 1
-  },
-  {
-   "id": "xmx3alvlwqwf4i",
-   "chapter": 7,
-   "no": 2,
-   "question": "What is the little gray bird called in Jack's book?",
-   "choices": [
-    "Bee eater",
-    "Forest finch",
-    "Sugar bird",
-    "Honey guide"
-   ],
-   "answer": 3,
-   "d": 1
-  },
-  {
-   "id": "xmx3alvlxu8a9u",
-   "chapter": 7,
-   "no": 3,
-   "question": "Which African people does the honey guide help?",
-   "choices": [
-    "The Maya",
-    "The Vikings",
-    "The Masai",
-    "The Zulu"
-   ],
-   "answer": 2,
-   "d": 2
-  },
-  {
-   "id": "xmx3alvlx5awcc",
-   "chapter": 7,
-   "no": 4,
-   "question": "What did Jack and Annie use to make the bees fly away?",
-   "choices": [
-    "Green weeds",
-    "Their hats",
-    "Smoke from a fire",
-    "Tree branches"
+    "Each animal depends on the one that goes before",
+    "They fight over the same grass",
+    "They never cross the river",
+    "Each animal lives completely alone"
    ],
    "answer": 0,
    "d": 2
   },
   {
-   "id": "xmx3alvly0cqcl",
-   "chapter": 7,
-   "no": 5,
-   "question": "What did Annie use to spread the peanut butter on the bread?",
+   "id": "x20uv0db12gspj",
+   "chapter": 3,
+   "no": 2,
+   "question": "While Jack was reading about the animals, what disaster happened?",
    "choices": [
-    "A knife",
-    "Her fingers",
-    "A leaf",
-    "A spoon"
+    "Jack lost the book",
+    "The tree house vanished",
+    "A lion chased Jack",
+    "Annie suddenly disappeared at the riverbank"
+   ],
+   "answer": 3,
+   "d": 1
+  },
+  {
+   "id": "xu7bsv8kzsn6er",
+   "chapter": 4,
+   "no": 1,
+   "question": "What had happened to Annie at the riverbank?",
+   "choices": [
+    "She slipped into a deep pool of mud",
+    "She got stuck in a tree",
+    "She fell into the river",
+    "She was caught by a lion"
+   ],
+   "answer": 0,
+   "d": 1
+  },
+  {
+   "id": "x0gc0wzz7uzefp",
+   "chapter": 4,
+   "no": 2,
+   "question": "How did Annie finally get out of the mudhole?",
+   "choices": [
+    "Jack jumped in and carried her",
+    "The wildebeests pushed her out",
+    "An elephant pulled her out",
+    "She got angry at the vulture and lunged for the tree roots"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "x8y08n2jpts604",
+   "chapter": 5,
+   "no": 1,
+   "question": "Right after getting out of the mud, how did Annie keep the wildebeests from getting stuck too?",
+   "choices": [
+    "She scared them back across the river",
+    "She waved them over to a clear, sandy spot",
+    "She filled the mudhole with sand",
+    "She asked Jack to build a bridge"
    ],
    "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "x7ozff7m6jo92v",
+   "chapter": 5,
+   "no": 2,
+   "question": "How did Jack and Annie get the laughing hyenas to run away?",
+   "choices": [
+    "They hid in the grass",
+    "They climbed a tree",
+    "They threw food at them",
+    "They made monster faces and rushed at them"
+   ],
+   "answer": 3,
+   "d": 2
+  },
+  {
+   "id": "xhfa43003snbfh",
+   "chapter": 6,
+   "no": 1,
+   "question": "At the pond, how did the elephant help Jack and Annie?",
+   "choices": [
+    "It showed them the honey",
+    "It sprayed them with water and washed off the mud",
+    "It carried them to the tree house",
+    "It scared away the lions"
+   ],
+   "answer": 1,
+   "d": 1
+  },
+  {
+   "id": "xiwyckb5iastgi",
+   "chapter": 6,
+   "no": 2,
+   "question": "Why did Annie follow the little gray bird into the forest even though Jack didn't want to?",
+   "choices": [
+    "She felt the bird needed their help and was important",
+    "She was hungry",
+    "She wanted to find the lions",
+    "She was lost"
+   ],
+   "answer": 0,
+   "d": 2
+  },
+  {
+   "id": "x7e2mpe5o3qh90",
+   "chapter": 7,
+   "no": 1,
+   "question": "What does the honey guide bird do with the Masai people?",
+   "choices": [
+    "It warns them about lions",
+    "It leads them to beehives and shares the honeycomb",
+    "It carries their messages",
+    "It sings them to sleep"
+   ],
+   "answer": 1,
+   "d": 2
+  },
+  {
+   "id": "xc3b1akfpoq7om",
+   "chapter": 7,
+   "no": 2,
+   "question": "When the Masai warrior appeared after they took the honey, what did Jack and Annie do?",
+   "choices": [
+    "They ran back to the tree house",
+    "They hid behind the trees",
+    "They shared peanut butter and honey sandwiches with him",
+    "They gave him the Africa book"
+   ],
+   "answer": 2,
+   "d": 2
+  },
+  {
+   "id": "x964hds0oiv1x5",
+   "chapter": 7,
+   "no": 3,
+   "question": "On the way back, where did Jack and Annie finally find the lions?",
+   "choices": [
+    "Inside the forest",
+    "Swimming in the river",
+    "Sleeping under the tree with the tree house",
+    "Chasing the zebras"
+   ],
+   "answer": 2,
+   "d": 1
+  },
+  {
+   "id": "xf2l1ne5jmmq9w",
+   "chapter": 8,
+   "no": 1,
+   "question": "When the big lion woke up and stared at Jack, why did Jack decide to walk under the giraffe?",
+   "choices": [
+    "He remembered reading that lions avoid giraffes",
+    "The giraffe was his friend",
+    "Giraffes are faster than lions",
+    "Annie told him to"
+   ],
+   "answer": 0,
    "d": 3
   },
   {
-   "id": "xmx3alyvugz21g",
-   "chapter": 8,
-   "no": 1,
-   "question": "How did Jack and Annie plan to walk to the rope ladder?",
-   "choices": [
-    "Swim",
-    "Crawl",
-    "Run fast",
-    "Tiptoe"
-   ],
-   "answer": 3,
-   "d": 1
-  },
-  {
-   "id": "xmx3alyvu66uli",
+   "id": "xodz1es6zif657",
    "chapter": 8,
    "no": 2,
-   "question": "Which animals laughed and watched Jack and Annie?",
+   "question": "After they escaped into the tree house, what was the answer to Morgan's riddle?",
    "choices": [
-    "Elephants",
-    "Monkeys",
-    "Hyenas",
-    "Zebras"
+    "Lion",
+    "Honey",
+    "Gold",
+    "Giraffe"
    ],
-   "answer": 2,
-   "d": 1
+   "answer": 1,
+   "d": 2
   },
   {
-   "id": "xmx51pxt1kqq5h",
-   "chapter": 8,
-   "no": 3,
-   "question": "What did Jack and Annie hide under to get close to the tree house?",
-   "choices": [
-    "A big rock",
-    "A lion",
-    "A zebra",
-    "A giraffe"
-   ],
-   "answer": 3,
-   "d": 1
-  },
-  {
-   "id": "xmx3am1zssginb",
+   "id": "xlnhhf8km877nz",
    "chapter": 9,
    "no": 1,
-   "question": "What did Jack put with the other books after he pulled it from his pack?",
+   "question": "Back home, why did Annie say the giraffe was \"the true honey\" on that trip?",
    "choices": [
-    "The map book",
-    "The riddle card",
-    "The Africa book",
-    "The sandwich bag"
+    "It was the color of honey",
+    "It ate honey from the beehive",
+    "It gave them a honeycomb",
+    "It was sweet and golden, with danger all around it"
    ],
-   "answer": 2,
-   "d": 1
+   "answer": 3,
+   "d": 3
   },
   {
-   "id": "xmx51q0113wx13",
+   "id": "x1w1rb1wvkat34",
    "chapter": 9,
    "no": 2,
-   "question": "What did Annie put with the other two scrolls?",
+   "question": "Why weren't Jack and Annie hungry for lunch when they got home?",
    "choices": [
-    "Jack's glasses",
-    "The Africa book",
-    "The new scroll",
-    "Her backpack"
+    "They were too scared to eat",
+    "They ate at the grocery store",
+    "They were full from their picnic with the Masai warrior",
+    "Mom forgot to make lunch"
    ],
    "answer": 2,
    "d": 1
