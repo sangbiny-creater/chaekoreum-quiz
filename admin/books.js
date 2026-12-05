@@ -1,7 +1,7 @@
 // 백오피스 '도서' 탭: 사이트에 공개된 책의 정보·챕터 이름·문제를 손으로 고친다.
 //  저장하면 Firestore site_books/{id} · site/index 에 쓰고(사이트가 바로 이걸 씀), edits 에 변경 기록을 남긴다.
 //  도서DB(claude.ai 아티팩트)는 밖에서 쓸 수 없어서, Claude가 '동기화' 화면의 기록을 읽어 도서DB에 옮긴 뒤 '반영 완료'를 누른다.
-//  책 본문·근거 문장은 여기에 없다 (공개 데이터와 같은 모양만 다룬다).
+//  책 본문은 공개 데이터와 따로, 관리자만 읽는 book_text/{id}(+parts)에 둔다. 도서DB '백오피스용 본문 내려받기' 파일을 '본문 올리기'로 넣는다.
 import * as F from "../fb.js?v=20261204c";
 const { fs } = F;
 
@@ -10,7 +10,7 @@ const GRADES = { pre: "예비초", g12: "초1~2", g34: "초3~4", g56: "초5~6" }
 const LV = { 1: "하", 2: "중", 3: "상" };
 const NUM = ["①", "②", "③", "④"];
 const META_KEYS = ["title", "author", "publisher", "lang", "grade", "hidden"];
-const B = { list: null, sel: null, base: null, work: null, q: "", pending: null, openQ: null };
+const B = { list: null, sel: null, base: null, work: null, q: "", pending: null, openQ: null, texts: null, view: "quiz", text: null };
 
 let h, toast, fmt, app;
 export function initBooks(ctx) { ({ h, toast, fmt, app } = ctx); }
@@ -43,6 +43,10 @@ async function loadBook(id) {
   b.chapters = (b.chapters || []).slice().sort((x, y) => x.no - y.no);
   return b;
 }
+async function loadTexts() {
+  const qs = await fs.getDocs(fs.collection(F.db, "book_text"));
+  B.texts = Object.fromEntries(qs.docs.map((d) => [d.id, d.data()]));
+}
 async function loadPending() {
   const qs = await fs.getDocs(fs.query(fs.collection(F.db, "edits"), fs.where("synced", "==", false), fs.limit(500)));
   B.pending = qs.docs.map((d) => ({ _id: d.id, ...d.data() })).sort((a, b) => ms(a.at) - ms(b.at));
@@ -52,26 +56,27 @@ async function loadPending() {
 export async function booksView(reload) {
   if (!B.list || reload) {
     app.replaceChildren(h("p", { class: "muted center" }, "책 목록을 불러오는 중…"));
-    try { await Promise.all([loadList(), loadPending()]); } catch (e) { return app.replaceChildren(h("p", { class: "center", style: "color:var(--bad)" }, F.errText(e))); }
+    try { await Promise.all([loadList(), loadPending(), loadTexts().catch(() => { B.texts = {}; })]); } catch (e) { return app.replaceChildren(h("p", { class: "center", style: "color:var(--bad)" }, F.errText(e))); }
   }
   if (B.sel) return bookEditor();
   const q = B.q.trim().toLowerCase();
   const list = B.list.filter((b) => !q || `${b.title} ${b.author || ""} ${b.publisher || ""}`.toLowerCase().includes(q));
   const byBook = {}; (B.pending || []).forEach((e) => { byBook[e.bookId] = (byBook[e.bookId] || 0) + 1; });
   app.replaceChildren(
-    syncCard(),
+    syncCard(), textCard(),
     h("div", { class: "card" },
       h("div", { class: "bar" },
         h("input", { type: "search", placeholder: "책 제목·지은이·출판사 검색", value: B.q, oninput: (e) => { B.q = e.target.value; clearTimeout(B.qt); B.qt = setTimeout(() => { booksView(); const i = app.querySelector(".card .bar input[type=search]"); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); } }),
         h("button", { class: "btn", type: "button", onclick: () => booksView(true) }, "새로고침")),
       h("p", { class: "small muted" }, `사이트에 올라간 책 ${list.length}권 · 새 책 등록, 사진 올리기, Claude로 문제 만들기는 도서DB에서 해요.`),
       h("div", { class: "tbl-wrap" }, h("table", null,
-        h("thead", null, h("tr", null, ["도서명", "지은이", "학년", "문제", "상태", "마지막 수정"].map((t) => h("th", null, t)))),
+        h("thead", null, h("tr", null, ["도서명", "지은이", "학년", "문제", "본문", "상태", "마지막 수정"].map((t) => h("th", null, t)))),
         h("tbody", null, list.map((b) => h("tr", { onclick: () => openBook(b.id) },
           h("td", null, b.title, byBook[b.id] ? h("span", { class: "pill bad", style: "margin-left:6px" }, `도서DB 반영 대기 ${byBook[b.id]}`) : null),
           h("td", { class: "small" }, b.author || "—"),
           h("td", null, GRADES[b.grade] || "—"),
           h("td", null, b.count != null ? b.count : "—"),
+          h("td", { class: "small" }, B.texts && B.texts[b.id] ? `${B.texts[b.id].pageCount}쪽` : "—"),
           h("td", null, b.hidden ? h("span", { class: "pill bad" }, "숨김") : h("span", { class: "pill" }, "공개")),
           h("td", { class: "small" }, fmt(b.updatedAt))))))))
   );
@@ -104,6 +109,81 @@ function syncCard() {
       } }, "도서DB에 반영 완료로 표시")));
   return box;
 }
+/* ---------- 본문 올리기 (도서DB '백오피스용 본문 내려받기' 파일) ---------- */
+const PART_BYTES = 600 * 1024; // 문서 하나 1MB 제한보다 넉넉히 작게
+function textCard() {
+  const n = Object.keys(B.texts || {}).length;
+  const last = Math.max(0, ...Object.values(B.texts || {}).map((t) => t.updatedAt || 0));
+  const input = h("input", { type: "file", accept: ".json,application/json", style: "display:none", onchange: (e) => { const f = e.target.files[0]; e.target.value = ""; if (f) uploadTexts(f, msg); } });
+  const msg = h("span", { class: "small muted" }, n ? `본문이 있는 책 ${n}권 · 마지막으로 올린 때 ${fmt(last)}` : "아직 올린 본문이 없어요");
+  return h("div", { class: "card" },
+    h("div", { class: "lg-head" }, h("h2", null, "책 본문 (관리자만 보기)"),
+      h("button", { class: "btn", type: "button", onclick: () => input.click() }, "본문 올리기"), input),
+    h("p", { class: "small muted", style: "margin:0 0 6px" }, "도서DB 목록 화면의 ‘관리 도구 → 백오피스용 본문 내려받기’로 받은 파일을 넣어요. 같은 책은 새 본문으로 바뀌어요. 본문은 관리자만 읽을 수 있고 책자람 사이트에는 나오지 않아요."),
+    msg);
+}
+async function uploadTexts(file, msg) {
+  let data;
+  try { data = JSON.parse(await file.text()); } catch { return toast("JSON 파일을 읽지 못했어요"); }
+  if (!data || data.kind !== "chaekoreum-text" || !data.books) return toast("도서DB에서 내려받은 본문 파일이 아니에요");
+  const ids = Object.keys(data.books);
+  if (!confirm(`${ids.length}권의 본문을 올릴까요? 이미 있는 책은 새 본문으로 바뀌어요.`)) return;
+  const enc = new TextEncoder();
+  let done = 0;
+  try {
+    for (const id of ids) {
+      const bk = data.books[id], pages = (bk.pages || []).slice().sort((a, b) => a.o - b.o);
+      const parts = []; let cur = [], size = 0;
+      for (const p of pages) {
+        const sz = enc.encode(JSON.stringify(p)).length;
+        if (cur.length && size + sz > PART_BYTES) { parts.push(cur); cur = []; size = 0; }
+        cur.push(p); size += sz;
+      }
+      if (cur.length || !parts.length) parts.push(cur);
+      const old = (B.texts && B.texts[id] && B.texts[id].parts) || 0;
+      const chars = pages.reduce((s, p) => s + (p.text || "").replace(/\s/g, "").length, 0);
+      const meta = { title: bk.title || "", chapters: bk.chapters || [], pageCount: pages.length, chars, parts: parts.length, exportedAt: data.exportedAt || null, updatedAt: Date.now(), by: F.auth.currentUser.email };
+      const b = fs.writeBatch(F.db);
+      parts.forEach((pg, k) => b.set(fs.doc(F.db, "book_text", id, "parts", String(k).padStart(3, "0")), { pages: pg }));
+      for (let k = parts.length; k < old; k++) b.delete(fs.doc(F.db, "book_text", id, "parts", String(k).padStart(3, "0")));
+      b.set(fs.doc(F.db, "book_text", id), meta);
+      await b.commit();
+      (B.texts = B.texts || {})[id] = meta;
+      done++; msg.textContent = `올리는 중 ${done}/${ids.length} · ${bk.title}`;
+    }
+    toast(`${done}권의 본문을 올렸어요`); booksView();
+  } catch (e) { toast(`${done}권까지 올리고 멈췄어요: ${F.errText(e)}`); booksView(); }
+}
+async function loadText(id) {
+  const meta = B.texts && B.texts[id];
+  if (!meta) return null;
+  const qs = await fs.getDocs(fs.collection(F.db, "book_text", id, "parts"));
+  const pages = qs.docs.sort((a, b) => a.id.localeCompare(b.id)).flatMap((d) => d.data().pages || []).sort((a, b) => a.o - b.o);
+  return { ...meta, pages };
+}
+function textView() {
+  const T = B.text, wrap = h("div", { class: "card bt" });
+  if (T === "loading") { wrap.append(h("p", { class: "muted center" }, "본문을 불러오는 중…")); return wrap; }
+  if (!T) { wrap.append(h("p", { class: "muted center" }, "아직 이 책의 본문을 올리지 않았어요. 도서 목록 위 ‘본문 올리기’로 넣어 주세요.")); return wrap; }
+  const chs = (T.chapters || []).slice().sort((a, b) => a.start - b.start);
+  const chAt = new Map(chs.map((c, i) => [c.start, `${i + 1}. ${c.title}`]));
+  const find = h("input", { type: "search", placeholder: "본문에서 찾기", oninput: (e) => {
+    const q = e.target.value.trim(); let first = null, n = 0;
+    body.querySelectorAll(".bt-pg").forEach((el) => { const hit = q && el.dataset.t.includes(q); el.classList.toggle("hit", !!hit); if (hit) { n++; if (!first) first = el; } });
+    cnt.textContent = q ? `${n}쪽` : ""; if (first) first.scrollIntoView({ block: "center" });
+  } });
+  const cnt = h("span", { class: "small muted" });
+  const body = h("div", { class: "bt-body" }, T.pages.map((p) => [
+    chAt.has(p.o) ? h("h3", { class: "bt-ch" }, chAt.get(p.o)) : null,
+    h("div", { class: "bt-pg", "data-t": p.text || "" },
+      h("div", { class: "bt-no" }, p.page ? `${p.page}쪽` : `(${p.o})`, p.heading ? ` · ${p.heading}` : ""),
+      p.text ? h("div", { class: "bt-tx" }, p.text) : h("div", { class: "bt-tx muted" }, "(그림만 있는 쪽)"))]));
+  wrap.append(
+    h("div", { class: "lg-head" }, h("h2", null, "본문"), h("span", { class: "small muted" }, `${T.pageCount}쪽 · 글자 ${T.chars.toLocaleString()}자 · ${fmt(T.updatedAt)} 올림`)),
+    h("div", { class: "bar" }, find, cnt),
+    body);
+  return wrap;
+}
 function describe(e) {
   const qn = (q) => (q ? `${q.chapter}-${q.no}` : "");
   switch (e.kind) {
@@ -118,7 +198,7 @@ function describe(e) {
 
 /* ---------- 책 한 권 고치기 ---------- */
 async function openBook(id) {
-  B.sel = id; B.openQ = null;
+  B.sel = id; B.openQ = null; B.view = "quiz"; B.text = null;
   app.replaceChildren(h("p", { class: "muted center" }, "책을 불러오는 중…"));
   try { B.base = await loadBook(id); B.work = clone(B.base); } catch (e) { B.sel = null; toast(F.errText(e)); return booksView(); }
   bookEditor();
@@ -136,8 +216,17 @@ function bookEditor() {
   const state = h("span", { class: "small muted" });
   function mark() { state.textContent = dirty() ? "저장하지 않은 수정이 있어요" : ""; }
   const cover = W.cover ? h("img", { src: "../" + W.cover, alt: "", class: "bk-cover" }) : null;
+  const seg = h("div", { class: "seg" }, [["quiz", "문제"], ["text", "본문"]].map(([v, l]) => h("button", { type: "button", "aria-pressed": String(B.view === v), onclick: async () => {
+    if (B.view === v) return;
+    B.view = v; bookEditor();
+    if (v === "text" && (B.text === null)) { B.text = "loading"; bookEditor(); try { B.text = await loadText(B.sel); } catch (e) { B.text = null; toast(F.errText(e)); } if (B.view === "text") bookEditor(); }
+  } }, l)));
+  if (B.view === "text") {
+    app.replaceChildren(h("div", { class: "bar" }, h("button", { class: "btn", type: "button", onclick: back }, "← 책 목록"), h("b", null, W.title), h("span", { style: "flex:1" }), seg), textView());
+    return;
+  }
   app.replaceChildren(
-    h("div", { class: "bar" }, h("button", { class: "btn", type: "button", onclick: back }, "← 책 목록"), h("span", { style: "flex:1" }), state, mkSave()),
+    h("div", { class: "bar" }, h("button", { class: "btn", type: "button", onclick: back }, "← 책 목록"), h("span", { style: "flex:1" }), seg, state, mkSave()),
     h("div", { class: "card" },
       h("div", { class: "bk-head" }, cover,
         h("div", { style: "flex:1;min-width:0" },

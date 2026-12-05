@@ -1,7 +1,7 @@
 // 책자람 백오피스: 회원 · 약관 · 도서(문제 손보기) · 기준(포인트·출제)
 import * as F from "../fb.js?v=20261204c";
 import { LEGAL_KEYS, LEGAL_LABEL, LEGAL_DEFAULTS } from "./legal-defaults.js";
-import { initBooks, booksView } from "./books.js?v=20261206b";
+import { initBooks, booksView } from "./books.js?v=20261206c";
 import { POINT_RULES, QUIZ_GUIDE_LEAD, QUIZ_GUIDE, QUIZ_RULES, PICK_RULES } from "./guide.js?v=20261206b";
 const { fs } = F;
 const app = document.getElementById("app");

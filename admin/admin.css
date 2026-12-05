@@ -85,3 +85,15 @@ label.f select{border:1px solid var(--line);border-radius:10px;padding:9px 11px;
 .pill.lv1{background:#e3f4e8;color:#1f7a3f}.pill.lv2{background:#fff1d6;color:#9a6200}.pill.lv3{background:var(--bad-soft);color:var(--bad)}
 .bar select{border:1px solid var(--line);border-radius:10px;padding:6px 8px;font:inherit;background:var(--card);color:var(--ink)}
 .qc label.f textarea{min-height:64px}
+/* 도서 → 책 화면 문제/본문 바꾸기, 본문 보기 */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--card);color:var(--ink);font:inherit;font-weight:600;padding:7px 16px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+.bt .bar input[type=search]{flex:1;min-width:0}
+.bt-body{margin-top:10px}
+.bt-ch{margin:26px 0 8px;font-size:17px;padding-top:14px;border-top:2px solid var(--line)}
+.bt-ch:first-child{margin-top:4px;border-top:0;padding-top:0}
+.bt-pg{padding:10px 0;border-bottom:1px solid var(--line)}
+.bt-pg.hit{background:var(--sun-soft);border-radius:8px;padding:10px}
+.bt-no{font-size:12px;color:var(--ink2);margin-bottom:4px}
+.bt-tx{white-space:pre-wrap;line-height:1.75;font-size:15px}

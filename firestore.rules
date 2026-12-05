@@ -26,6 +26,11 @@ service cloud.firestore {
     match /site_books/{bookId} { allow read: if true; allow write: if isAdmin(); }
     // 백오피스 변경 기록: 도서DB에 아직 옮기지 않은 것(synced == false)을 Claude가 동기화할 때 읽음
     match /edits/{id} { allow read, write: if isAdmin(); }
+    // 책 본문 (도서DB에서 내보낸 OCR 글): 관리자만 읽고 쓰기. 공개 사이트는 절대 읽지 않는다
+    match /book_text/{bookId} {
+      allow read, write: if isAdmin();
+      match /parts/{k} { allow read, write: if isAdmin(); }
+    }
 
     match /accounts/{uid} {
       allow read: if owner(uid) || isAdmin();
