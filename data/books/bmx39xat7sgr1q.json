@@ -64,10 +64,10 @@
    "no": 1,
    "question": "On the way home from the grocery store, what led Jack and Annie to the magic tree house?",
    "choices": [
-    "A small deerlike animal, a Thomson's gazelle",
-    "A giraffe",
-    "A lion cub",
-    "A rabbit"
+    "A small deerlike gazelle",
+    "A tall giraffe in the woods",
+    "A lion cub lost near the store",
+    "Morgan waving from a window"
    ],
    "answer": 0,
    "d": 1
@@ -78,10 +78,10 @@
    "no": 2,
    "question": "Why did Morgan give Jack and Annie a new riddle and a book about Africa?",
    "choices": [
-    "So they could find their way home",
-    "So they could keep working toward becoming Master Librarians",
-    "So they could study for a school test",
-    "So they could buy groceries"
+    "To help them find a pet lion",
+    "To help them become Master Librarians",
+    "To help them study hard for a school test",
+    "To help the Masai find honey"
    ],
    "answer": 1,
    "d": 2
@@ -108,8 +108,8 @@
    "choices": [
     "They were sleeping by the water",
     "They were hiding from a storm",
-    "They were migrating and had to cross the river",
-    "They were waiting for food from people"
+    "They had to cross the river",
+    "They were waiting for people"
    ],
    "answer": 2,
    "d": 2
@@ -120,10 +120,10 @@
    "no": 2,
    "question": "Why did Annie run off toward the river?",
    "choices": [
-    "She wanted to help the scared animals cross",
-    "She saw the lions",
-    "She wanted to swim",
-    "She wanted to find the riddle answer"
+    "She wanted to help the animals",
+    "She saw the lions by the water",
+    "She wanted to go for a swim",
+    "She wanted to find the riddle"
    ],
    "answer": 0,
    "d": 1
@@ -134,10 +134,10 @@
    "no": 1,
    "question": "From reading the Africa book, what did Jack learn about how the zebras, wildebeests, and gazelles live?",
    "choices": [
-    "Each animal depends on the one that goes before",
-    "They fight over the same grass",
+    "Each one follows the one before",
+    "They all fight over the green grass",
     "They never cross the river",
-    "Each animal lives completely alone"
+    "Each animal lives all alone"
    ],
    "answer": 0,
    "d": 2
@@ -148,10 +148,10 @@
    "no": 2,
    "question": "While Jack was reading about the animals, what disaster happened?",
    "choices": [
-    "Jack lost the book",
-    "The tree house vanished",
-    "A lion chased Jack",
-    "Annie suddenly disappeared at the riverbank"
+    "Jack dropped the book in the river",
+    "The tree house spun away",
+    "A big lion chased after Jack",
+    "Annie suddenly disappeared"
    ],
    "answer": 3,
    "d": 1
@@ -163,9 +163,9 @@
    "question": "What had happened to Annie at the riverbank?",
    "choices": [
     "She slipped into a deep pool of mud",
-    "She got stuck in a tree",
-    "She fell into the river",
-    "She was caught by a lion"
+    "She got stuck high up in a tall tree",
+    "She fell into the river with the zebras",
+    "She was caught by the laughing hyenas"
    ],
    "answer": 0,
    "d": 1
@@ -179,7 +179,7 @@
     "Jack jumped in and carried her",
     "The wildebeests pushed her out",
     "An elephant pulled her out",
-    "She got angry at the vulture and lunged for the tree roots"
+    "She lunged for the tree roots"
    ],
    "answer": 3,
    "d": 2
@@ -190,8 +190,8 @@
    "no": 1,
    "question": "Right after getting out of the mud, how did Annie keep the wildebeests from getting stuck too?",
    "choices": [
-    "She scared them back across the river",
-    "She waved them over to a clear, sandy spot",
+    "She scared them back across",
+    "She waved them to a sandy spot",
     "She filled the mudhole with sand",
     "She asked Jack to build a bridge"
    ],
@@ -204,10 +204,10 @@
    "no": 2,
    "question": "How did Jack and Annie get the laughing hyenas to run away?",
    "choices": [
-    "They hid in the grass",
-    "They climbed a tree",
-    "They threw food at them",
-    "They made monster faces and rushed at them"
+    "They hid in the tall grass",
+    "They climbed into the tree house",
+    "They threw their sandwiches",
+    "They made monster faces at them"
    ],
    "answer": 3,
    "d": 2
@@ -218,10 +218,10 @@
    "no": 1,
    "question": "At the pond, how did the elephant help Jack and Annie?",
    "choices": [
-    "It showed them the honey",
-    "It sprayed them with water and washed off the mud",
-    "It carried them to the tree house",
-    "It scared away the lions"
+    "It led them to the beehive",
+    "It washed off the mud with water",
+    "It carried them on its back",
+    "It scared the hungry lions far away"
    ],
    "answer": 1,
    "d": 1
@@ -232,10 +232,10 @@
    "no": 2,
    "question": "Why did Annie follow the little gray bird into the forest even though Jack didn't want to?",
    "choices": [
-    "She felt the bird needed their help and was important",
-    "She was hungry",
-    "She wanted to find the lions",
-    "She was lost"
+    "She felt the bird needed help",
+    "She was hungry and wanted food",
+    "She thought it would find the lions",
+    "She was lost and needed the way"
    ],
    "answer": 0,
    "d": 2
@@ -247,9 +247,9 @@
    "question": "What does the honey guide bird do with the Masai people?",
    "choices": [
     "It warns them about lions",
-    "It leads them to beehives and shares the honeycomb",
+    "It leads them to beehives",
     "It carries their messages",
-    "It sings them to sleep"
+    "It sings the children to sleep"
    ],
    "answer": 1,
    "d": 2
@@ -260,10 +260,10 @@
    "no": 2,
    "question": "When the Masai warrior appeared after they took the honey, what did Jack and Annie do?",
    "choices": [
-    "They ran back to the tree house",
+    "They ran back to the tree house fast",
     "They hid behind the trees",
-    "They shared peanut butter and honey sandwiches with him",
-    "They gave him the Africa book"
+    "They shared sandwiches with him",
+    "They gave him their book"
    ],
    "answer": 2,
    "d": 2
@@ -274,10 +274,10 @@
    "no": 3,
    "question": "On the way back, where did Jack and Annie finally find the lions?",
    "choices": [
-    "Inside the forest",
-    "Swimming in the river",
-    "Sleeping under the tree with the tree house",
-    "Chasing the zebras"
+    "Hiding deep in the forest",
+    "Swimming across the wide river",
+    "Sleeping under the tree house",
+    "Chasing the gazelles"
    ],
    "answer": 2,
    "d": 1
@@ -288,10 +288,10 @@
    "no": 1,
    "question": "When the big lion woke up and stared at Jack, why did Jack decide to walk under the giraffe?",
    "choices": [
-    "He remembered reading that lions avoid giraffes",
+    "He read that lions avoid giraffes",
     "The giraffe was his friend",
-    "Giraffes are faster than lions",
-    "Annie told him to"
+    "He knew giraffes run faster than lions",
+    "Annie told him to hide there"
    ],
    "answer": 0,
    "d": 3
@@ -317,9 +317,9 @@
    "question": "Back home, why did Annie say the giraffe was \"the true honey\" on that trip?",
    "choices": [
     "It was the color of honey",
-    "It ate honey from the beehive",
+    "It ate sweet honey from the beehive",
     "It gave them a honeycomb",
-    "It was sweet and golden, with danger all around it"
+    "It was golden with danger around it"
    ],
    "answer": 3,
    "d": 3
@@ -331,8 +331,8 @@
    "question": "Why weren't Jack and Annie hungry for lunch when they got home?",
    "choices": [
     "They were too scared to eat",
-    "They ate at the grocery store",
-    "They were full from their picnic with the Masai warrior",
+    "They ate snacks at the corner store",
+    "They ate a picnic with the warrior",
     "Mom forgot to make lunch"
    ],
    "answer": 2,
