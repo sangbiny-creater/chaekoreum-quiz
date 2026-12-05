@@ -101,6 +101,101 @@
    "intro": ""
   },
   {
+   "id": "bmxag0ct8prsch",
+   "title": "내멋대로 산타뽑기",
+   "author": "최은옥 글, 김무연 그림",
+   "publisher": "주니어 김영사",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxag0ct8prsch.jpg",
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "투덜이 산타 툴툴",
+     "count": 3
+    },
+    {
+     "no": 2,
+     "title": "산타를 구합니다",
+     "count": 3
+    },
+    {
+     "no": 3,
+     "title": "산타 뽑기는 어려워!",
+     "count": 3
+    },
+    {
+     "no": 4,
+     "title": "산타 뽑기는 정말 어려워!",
+     "count": 3
+    },
+    {
+     "no": 5,
+     "title": "말도 안 돼!",
+     "count": 3
+    },
+    {
+     "no": 6,
+     "title": "최고의 산타들",
+     "count": 3
+    }
+   ],
+   "updatedAt": 1796505684375,
+   "createdAt": 1796476979420,
+   "intro": ""
+  },
+  {
+   "id": "bmxag6fq7b06b4",
+   "title": "내멋대로 산타뽑기3 - 스노박스 특급작전",
+   "author": "최은옥 글, 김무연 그림",
+   "publisher": "주니어 김영사",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxag6fq7b06b4.jpg",
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "정글에서 온 편지",
+     "count": 3
+    },
+    {
+     "no": 2,
+     "title": "원숭이의 가방",
+     "count": 3
+    },
+    {
+     "no": 3,
+     "title": "선물 배달 방법 찾기",
+     "count": 3
+    },
+    {
+     "no": 4,
+     "title": "원숭이의 장난",
+     "count": 3
+    },
+    {
+     "no": 5,
+     "title": "오해를 푸는 방법",
+     "count": 3
+    },
+    {
+     "no": 6,
+     "title": "가방의 비밀",
+     "count": 3
+    },
+    {
+     "no": 7,
+     "title": "최고의 크리스마스 선물",
+     "count": 3
+    }
+   ],
+   "updatedAt": 1796505252224,
+   "createdAt": 1796477263135,
+   "intro": ""
+  },
+  {
    "id": "bmx8ztf6z26n8p",
    "title": "비밀의 화원",
    "author": "프랜시스 호지슨 버넷 원작",
@@ -408,6 +503,46 @@
    ],
    "updatedAt": 1796437596141,
    "createdAt": 1796435255519,
+   "intro": ""
+  },
+  {
+   "id": "bmxaesn95dxymt",
+   "title": "책먹는여우의 겨울이야기",
+   "author": "프란치스카 비어만 글,그림",
+   "publisher": "주니어 김영사",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxaesn95dxymt.jpg",
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 12
+    }
+   ],
+   "updatedAt": 1796505720958,
+   "createdAt": 1796474940090,
+   "intro": ""
+  },
+  {
+   "id": "bmxaehxwcr55rb",
+   "title": "책먹는여우의 여름이야기",
+   "author": "프란치스카 비어만 글,그림",
+   "publisher": "주니어 김영사",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxaehxwcr55rb.jpg",
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 12
+    }
+   ],
+   "updatedAt": 1796505766211,
+   "createdAt": 1796474440668,
    "intro": ""
   },
   {
@@ -1276,6 +1411,81 @@
    "intro": ""
   },
   {
+   "id": "bmxab36jbrc9n7",
+   "title": "소공자",
+   "author": "원작 프랜시스 호지슨 버넷, 양태석 글, 조성경 그림",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxab36jbrc9n7.jpg",
+   "count": 26,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "영국에서 온 손님",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "세드릭과 좋은 친구들",
+     "count": 3
+    },
+    {
+     "no": 3,
+     "title": "뉴욕을 떠나는 세드릭",
+     "count": 2
+    },
+    {
+     "no": 4,
+     "title": "영국의 도린코트",
+     "count": 2
+    },
+    {
+     "no": 5,
+     "title": "백작 할아버지와의 첫 만남",
+     "count": 2
+    },
+    {
+     "no": 6,
+     "title": "모던트 목사의 방문",
+     "count": 2
+    },
+    {
+     "no": 7,
+     "title": "사랑의 힘으로",
+     "count": 2
+    },
+    {
+     "no": 8,
+     "title": "폰틀로이의 조랑말",
+     "count": 2
+    },
+    {
+     "no": 9,
+     "title": "가난한 동네",
+     "count": 2
+    },
+    {
+     "no": 10,
+     "title": "놀라운 일이 벌어지다",
+     "count": 2
+    },
+    {
+     "no": 11,
+     "title": "가짜 폰틀로이 사건",
+     "count": 3
+    },
+    {
+     "no": 12,
+     "title": "행복한 생일 파티",
+     "count": 2
+    }
+   ],
+   "updatedAt": 1796482679353,
+   "createdAt": 1796468713175,
+   "intro": ""
+  },
+  {
    "id": "bmx8mlsiju4xug",
    "title": "슈퍼 토끼의 결심",
    "author": "프란치스카 비어만 글, 그림",
@@ -2078,6 +2288,76 @@
    ],
    "updatedAt": 1796367500000,
    "createdAt": 1796365063208,
+   "intro": ""
+  },
+  {
+   "id": "bmxaf1nkmo7hef",
+   "title": "트러블여행사2 전설의 마법 동물 돌보기",
+   "author": "히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김",
+   "publisher": "길벗스쿨",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxaf1nkmo7hef.jpg",
+   "count": 35,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "1장",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "2장",
+     "count": 4
+    },
+    {
+     "no": 4,
+     "title": "3장",
+     "count": 4
+    },
+    {
+     "no": 5,
+     "title": "4장",
+     "count": 4
+    },
+    {
+     "no": 6,
+     "title": "5장",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "6장",
+     "count": 3
+    },
+    {
+     "no": 8,
+     "title": "7장",
+     "count": 2
+    },
+    {
+     "no": 9,
+     "title": "8장",
+     "count": 4
+    },
+    {
+     "no": 10,
+     "title": "9장",
+     "count": 2
+    },
+    {
+     "no": 11,
+     "title": "에필로그",
+     "count": 2
+    }
+   ],
+   "updatedAt": 1796505709759,
+   "createdAt": 1796475360406,
    "intro": ""
   },
   {

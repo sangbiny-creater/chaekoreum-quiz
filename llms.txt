@@ -13,6 +13,8 @@
 - [나이팅게일](https://book.brown-crab.com/books/bmx672gudp5t4x/) — 글 다카하시 우라라, 번역 태오, 41문제
 - [내 멋대로 선생님 뽑기](https://book.brown-crab.com/books/bmx86p4fgszvzh/) — 최은옥 글, 김무연 그림, 21문제
 - [내멋대로 날짜 뽑기](https://book.brown-crab.com/books/bmx36ehtg1ptfx/) — 최은옥 글, 김무연 그림, 22문제
+- [내멋대로 산타뽑기](https://book.brown-crab.com/books/bmxag0ct8prsch/) — 최은옥 글, 김무연 그림, 18문제
+- [내멋대로 산타뽑기3 - 스노박스 특급작전](https://book.brown-crab.com/books/bmxag6fq7b06b4/) — 최은옥 글, 김무연 그림, 21문제
 - [눈의 여왕](https://book.brown-crab.com/books/bmx4rs063pdala/) — 원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오, 24문제
 - [로미오와 줄리엣](https://book.brown-crab.com/books/bmx56lse5p47eg/) — 원작 윌리엄 셰익스피어, 글 송윤섭, 그림 김혜연, 27문제
 - [말괄량이 길들이기](https://book.brown-crab.com/books/bmx9rzqq1oouty/) — 원작 윌리엄 셰익스피어, 장태석 글, 김혜연 그림, 26문제
@@ -23,6 +25,7 @@
 - [빙글빙글 무인 문구점](https://book.brown-crab.com/books/bmx8hpvl3atset/) — 이명희 글, 정은선 그림, 20문제
 - [빨간 머리 앤](https://book.brown-crab.com/books/bmx9x544ekun16/) — 원작 루시 모드 몽고메리, 편역 우리오카 에리, 번역 고향옥, 39문제
 - [소공녀 세라](https://book.brown-crab.com/books/bmx52dxhpyc0k4/) — 원작 프랜시스 호지슨 버넷, 만화 오가타 요시에, 번역 박은미, 31문제
+- [소공자](https://book.brown-crab.com/books/bmxab36jbrc9n7/) — 원작 프랜시스 호지슨 버넷, 양태석 글, 조성경 그림, 26문제
 - [슈퍼 토끼의 결심](https://book.brown-crab.com/books/bmx8mlsiju4xug/) — 프란치스카 비어만 글, 그림, 43문제
 - [안네의 일기](https://book.brown-crab.com/books/bmx9xhoy2cgjtc/) — 원작 안네 프랑크, 29문제
 - [알프스 소녀 하이디](https://book.brown-crab.com/books/bmx9x5pjapnfkx/) — 요한나 슈피리 원작, 39문제
@@ -35,7 +38,10 @@
 - [장돌이네 떡집](https://book.brown-crab.com/books/bmxach6zsuz7tg/) — 김리리 글, 김이랑 그림, 31문제
 - [정글북](https://book.brown-crab.com/books/bmx4muf9jgv5v3/) — J. R. 키플링 원작, 유동한 역음, 김령현 그림, 29문제
 - [집 없는 아이](https://book.brown-crab.com/books/bmx5616egao63k/) — 엑토르 말로 원작, 양수현 번역, 31문제
+- [책먹는여우의 겨울이야기](https://book.brown-crab.com/books/bmxaesn95dxymt/) — 프란치스카 비어만 글,그림, 12문제
+- [책먹는여우의 여름이야기](https://book.brown-crab.com/books/bmxaehxwcr55rb/) — 프란치스카 비어만 글,그림, 12문제
 - [천재 의사 시건방 - 5.마지막 초능력자](https://book.brown-crab.com/books/bmx8ldlpjw5lad/) — 강효미 글, 유영근 그림, 21문제
+- [트러블여행사2 전설의 마법 동물 돌보기](https://book.brown-crab.com/books/bmxaf1nkmo7hef/) — 히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김, 35문제
 - [파리의 노트르담](https://book.brown-crab.com/books/bmxa8ulu7rl2oq/) — 빅토르 위고 원작, 이지현 글, 라임 스튜디오 그림, 27문제
 - [폭풍의 언덕](https://book.brown-crab.com/books/bmx9rx2n71x90j/) — 원작 에밀리 브론테, 양태석 글, 조성경 그림, 31문제
 - [프랑켄슈타인](https://book.brown-crab.com/books/bmx55hzpri3dn5/) — 원작 메리 셸리, 글 정희성, 그림 윤현우, 30문제
