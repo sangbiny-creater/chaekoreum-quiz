@@ -1441,7 +1441,7 @@
      "count": 3
     }
    ],
-   "updatedAt": 1796448822419,
+   "updatedAt": 1796464504604,
    "createdAt": 1796445875594,
    "intro": ""
   },
@@ -1826,6 +1826,66 @@
    "intro": ""
   },
   {
+   "id": "bmxach6zsuz7tg",
+   "title": "장돌이네 떡집",
+   "author": "김리리 글, 김이랑 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxach6zsuz7tg.jpg",
+   "count": 31,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1장",
+     "count": 3
+    },
+    {
+     "no": 2,
+     "title": "2장",
+     "count": 4
+    },
+    {
+     "no": 3,
+     "title": "3장",
+     "count": 3
+    },
+    {
+     "no": 4,
+     "title": "4장",
+     "count": 4
+    },
+    {
+     "no": 5,
+     "title": "5장",
+     "count": 3
+    },
+    {
+     "no": 6,
+     "title": "6장",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "7장",
+     "count": 3
+    },
+    {
+     "no": 8,
+     "title": "8장",
+     "count": 4
+    },
+    {
+     "no": 9,
+     "title": "9장",
+     "count": 3
+    }
+   ],
+   "updatedAt": 1796473208396,
+   "createdAt": 1796471046569,
+   "intro": ""
+  },
+  {
    "id": "bmx4muf9jgv5v3",
    "title": "정글북",
    "author": "J. R. 키플링 원작, 유동한 역음, 김령현 그림",
@@ -2018,6 +2078,76 @@
    ],
    "updatedAt": 1796367500000,
    "createdAt": 1796365063208,
+   "intro": ""
+  },
+  {
+   "id": "bmxa8ulu7rl2oq",
+   "title": "파리의 노트르담",
+   "author": "빅토르 위고 원작, 이지현 글, 라임 스튜디오 그림",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxa8ulu7rl2oq.jpg",
+   "count": 27,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "대강당에 모인 사람들",
+     "count": 2
+    },
+    {
+     "no": 2,
+     "title": "광인들의 교황",
+     "count": 2
+    },
+    {
+     "no": 3,
+     "title": "집시 아가씨와 시인",
+     "count": 3
+    },
+    {
+     "no": 4,
+     "title": "카지모도의 눈물",
+     "count": 2
+    },
+    {
+     "no": 5,
+     "title": "집시 아가씨, 에스메랄다",
+     "count": 2
+    },
+    {
+     "no": 6,
+     "title": "마녀재판",
+     "count": 4
+    },
+    {
+     "no": 7,
+     "title": "신성한 피난처",
+     "count": 2
+    },
+    {
+     "no": 8,
+     "title": "엇갈린 마음",
+     "count": 3
+    },
+    {
+     "no": 9,
+     "title": "한밤중의 대격돌",
+     "count": 3
+    },
+    {
+     "no": 10,
+     "title": "어머니와 딸",
+     "count": 2
+    },
+    {
+     "no": 11,
+     "title": "사라진 유골",
+     "count": 2
+    }
+   ],
+   "updatedAt": 1796471254764,
+   "createdAt": 1796464953871,
    "intro": ""
   },
   {
