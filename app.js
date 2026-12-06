@@ -46,9 +46,19 @@ function bookStars(){ const m = {}; playLog().forEach(x=>{ if (x && x.bookId && 
 const totalStars = (ids) => { const m = bookStars(); return Object.entries(m).filter(([id])=>!ids || ids.has(id)).reduce((s,[,n])=>s+n, 0); };
 const starRow = (n, cls) => h("span",{class:"star-row"+(cls?" "+cls:""),role:"img","aria-label":`별 ${n}개`}, [0,1,2].map(i=>h("i",{class:i<n?"on":null,"aria-hidden":"true"},"★")));
 function wrongNote(){ const v = A.cur && A.cur.wrong; return v && typeof v==="object" ? v : {}; }
-// 레벨: 별과 누적 포인트를 둘 다 넘어야 올라가요 (기준 탭 admin/guide.js 와 같게)
-const LEVELS = [[0,0,"씨앗"],[30,270,"새싹"],[90,810,"떡잎"],[210,1890,"잎새"],[390,3120,"꽃송이"],[600,4800,"열매"],[800,6400,"꿈나무"],[1100,8500,"큰나무"],[1500,11000,"아름드리"]];
-function level(stars, pts){ let i = 0; LEVELS.forEach(([s,p],k)=>{ if (stars>=s && pts>=p) i = k; }); return {lv:i, name:LEVELS[i][2]}; }
+// 단계: 별과 누적 포인트를 둘 다 넘어야 올라가요. Lv: 그 단계에 들어간 뒤 읽은 책 10권마다 1씩 (기준 탭 admin/guide.js 와 같게)
+const STAGES = [[0,0,"씨앗"],[30,270,"새싹"],[90,810,"떡잎"],[210,1890,"잎새"],[390,3120,"꽃송이"],[600,4800,"열매"],[800,6400,"꿈나무"],[1100,8500,"큰나무"],[1500,11000,"아름드리"]];
+const LV_BOOKS = 10;
+function stageOf(stars, pts){ let i = 0; STAGES.forEach(([s,p],k)=>{ if (stars>=s && pts>=p) i = k; }); return i; }
+// 단계마다 처음 들어간 때의 읽은 권수를 사용자 문서(stageAt)에 남겨 두고, 그 뒤로 읽은 권수로 Lv를 센다
+function growth(stars, pts, nRead){
+  const n = stageOf(stars, pts), cur = A.cur;
+  const at = cur && cur.stageAt && typeof cur.stageAt==="object" ? {...cur.stageAt} : {};
+  if (cur && typeof at[n] !== "number"){ at[n] = n===0 ? 0 : nRead; cur.stageAt = at; saveProfile({stageAt:at}); }
+  const since = Math.max(0, nRead - (at[n]||0));
+  return {stage:n, name:STAGES[n][2], lv:Math.floor(since/LV_BOOKS)+1};
+}
+const growthText = (g) => `[${g.stage}단계] ${g.name} Lv.${g.lv}`;
 function avatarEl(p, cls){
   const n = (p && p.avatar) || 1;
   const el = h("span",{class:"avatar "+(cls||"")}, h("span",{class:"ini"}, ((p&&p.name)||"?").slice(0,1)));
@@ -225,7 +235,7 @@ function landingView(){
   const p = profile();
   const read = readBookIds();
   const nRead = [...read].filter(id=>S.books.some(b=>b.id===id)).length;
-  const lv = level(totalStars(new Set(S.books.map(b=>b.id))), points());
+  const lv = growth(totalStars(new Set(S.books.map(b=>b.id))), points(), nRead);
   const search = h("form",{class:"hero-search",role:"search",onsubmit:e=>{ e.preventDefault(); location.hash = "books?q="+encodeURIComponent(e.target.q.value.trim()); }},
     h("span",{class:"i","aria-hidden":"true"}, ICONS.search),
     h("input",{name:"q",type:"search",placeholder:"책 제목, 작가명으로 검색해 보세요.","aria-label":"책 검색"}),
@@ -241,7 +251,7 @@ function landingView(){
         : ["책을 읽고 문제를 풀면", h("br"), "생각이 ", h("em",null,"쑥쑥"), " 자라요!"]),
       search),
     h("aside",{class:"me-card"}, p
-      ? [h("div",{class:"me-top"}, avatarEl(p,"lg"), h("div",null, h("b",{class:"me-name"},p.name), h("span",{class:"lv"},`Lv.${lv.lv} ${lv.name}`))),
+      ? [h("div",{class:"me-top"}, avatarEl(p,"lg"), h("div",null, h("b",{class:"me-name"},p.name), h("span",{class:"lv"},growthText(lv)))),
          h("div",{class:"me-stats"},
            h("div",null, h("span",{class:"si"},ICONS.book), h("div",null, h("small",null,"읽은 책"), h("b",null,`${nRead}권`))),
            h("div",null, h("span",{class:"si"},ICONS.target), h("div",null, h("small",null,"포인트"), h("b",null,`${points()}P`))),
@@ -1114,7 +1124,7 @@ function logView(){
   const nRead = [...readBookIds()].filter(id=>byId[id]).length;
   const right = plays.reduce((s,x)=>s+(x.score||0),0), total = plays.reduce((s,x)=>s+(x.total||0),0);
   const wr = wrongNote(); const nWrong = Object.entries(wr).filter(([id])=>byId[id]).reduce((s,[,ids])=>s+ids.length,0);
-  const lv = level(totalStars(new Set(Object.keys(byId))), points());
+  const lv = growth(totalStars(new Set(Object.keys(byId))), points(), nRead);
   // 최근 7일: 날마다 푼 문제 수
   const days = [...Array(7)].map((_,i)=>{ const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()-6+i); return d; });
   const perDay = days.map(d=>plays.filter(x=>dayKey(x.at)===dayKey(d)).reduce((s,x)=>s+(x.total||0),0));
@@ -1125,7 +1135,7 @@ function logView(){
   const tabs = [["plays","문제 풀기 기록", plays.length],["wrong","오답노트", nWrong],["books","읽은 책", nRead]];
   const body = S.logTab==="wrong" ? wrongTab(byId) : S.logTab==="books" ? booksTab(byId) : playsTab(byId);
   show(h("section",{class:"log2"},
-    h("div",{class:"lg-head"}, avatarEl(p,"lg"), h("div",null, h("h1",null, `${p.name}의 독서기록`), h("span",{class:"lv"},`Lv.${lv.lv} ${lv.name}`))),
+    h("div",{class:"lg-head"}, avatarEl(p,"lg"), h("div",null, h("h1",null, `${p.name}의 독서기록`), h("span",{class:"lv"},growthText(lv)))),
     h("div",{class:"ls-row"},
       stat(ICONS.book, "읽은 책", nRead, "권", "문제를 끝까지 푼 책"),
       stat(ICONS.target, "누적 포인트", points(), "P", "처음 맞힌 문제마다 1P"),
