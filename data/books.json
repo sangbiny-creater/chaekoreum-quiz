@@ -1780,6 +1780,70 @@
    "intro": ""
   },
   {
+   "id": "bmxbb4j5v3g8pg",
+   "title": "사씨남정기",
+   "author": "양태석 글, 조성경 그림 (원작 김만중)",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxbb4j5v3g8pg.jpg",
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "어진 며느리를 얻다",
+     "count": 4,
+     "pages": 23,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "둘째 부인을 맞이하다",
+     "count": 4,
+     "pages": 23,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "억울하게 쫓겨난 사 씨",
+     "count": 3,
+     "pages": 20,
+     "start": 49
+    },
+    {
+     "no": 4,
+     "title": "이상한 꿈",
+     "count": 4,
+     "pages": 25,
+     "start": 69
+    },
+    {
+     "no": 5,
+     "title": "놀라운 인연",
+     "count": 3,
+     "pages": 18,
+     "start": 94
+    },
+    {
+     "no": 6,
+     "title": "위기에 빠지다",
+     "count": 2,
+     "pages": 14,
+     "start": 112
+    },
+    {
+     "no": 7,
+     "title": "가족이 다시 만나다",
+     "count": 4,
+     "pages": 21,
+     "start": 126
+    }
+   ],
+   "updatedAt": 1796531800000,
+   "createdAt": 1796529242371,
+   "intro": ""
+  },
+  {
    "id": "bmx52dxhpyc0k4",
    "title": "소공녀 세라",
    "author": "원작 프랜시스 호지슨 버넷, 만화 오가타 요시에, 번역 박은미",
@@ -2550,6 +2614,105 @@
    "intro": ""
   },
   {
+   "id": "bmxbayejwp5uii",
+   "title": "왕자와 거지",
+   "author": "마크 트웨인 원작, 무라오카 하나코 편역, 무라오카 미에 편저, 양수현 번역",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxbayejwp5uii.jpg",
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "같은 날 태어난 두 아이",
+     "count": 2,
+     "pages": 7,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "왕자와 톰의 만남",
+     "count": 2,
+     "pages": 12,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "왕자가 된 거지 톰",
+     "count": 2,
+     "pages": 12,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "거지가 된 왕자",
+     "count": 3,
+     "pages": 12,
+     "start": 34
+    },
+    {
+     "no": 5,
+     "title": "왕자를 구한 헨든",
+     "count": 2,
+     "pages": 13,
+     "start": 46
+    },
+    {
+     "no": 6,
+     "title": "영국의 왕이 된 톰",
+     "count": 3,
+     "pages": 15,
+     "start": 59
+    },
+    {
+     "no": 7,
+     "title": "숲에서 길을 잃은 왕자",
+     "count": 3,
+     "pages": 13,
+     "start": 74
+    },
+    {
+     "no": 8,
+     "title": "위기의 순간",
+     "count": 2,
+     "pages": 8,
+     "start": 87
+    },
+    {
+     "no": 9,
+     "title": "헨든의 고향으로",
+     "count": 2,
+     "pages": 7,
+     "start": 95
+    },
+    {
+     "no": 10,
+     "title": "대관식 날",
+     "count": 2,
+     "pages": 5,
+     "start": 102
+    },
+    {
+     "no": 11,
+     "title": "두 명의 왕자",
+     "count": 3,
+     "pages": 14,
+     "start": 107
+    },
+    {
+     "no": 12,
+     "title": "국왕 에드워드 6세",
+     "count": 2,
+     "pages": 8,
+     "start": 121
+    }
+   ],
+   "updatedAt": 1796529918865,
+   "createdAt": 1796528956460,
+   "intro": ""
+  },
+  {
    "id": "bmx8n84gha602d",
    "title": "요괴 객주 호원각",
    "author": "글 신은경, 그림 신소현",
@@ -3090,7 +3253,7 @@
      "start": 101
     }
    ],
-   "updatedAt": 1796515613636,
+   "updatedAt": 1796530019357,
    "createdAt": 1796514227222,
    "intro": ""
   },
