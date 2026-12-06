@@ -2833,6 +2833,77 @@
    "intro": ""
   },
   {
+   "id": "bmxb26pedpcqch",
+   "title": "진짜 나로 변신",
+   "author": "야마세 다카유키 글, 하세가와 핫치 그림",
+   "publisher": "책속물고기",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxb26pedpcqch.jpg",
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "운 좋은 손님",
+     "count": 2,
+     "pages": 10,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "악당이 나타났다",
+     "count": 2,
+     "pages": 8,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "진짜로 변신",
+     "count": 2,
+     "pages": 13,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "내가 나라는 증거",
+     "count": 4,
+     "pages": 24,
+     "start": 35
+    },
+    {
+     "no": 5,
+     "title": "변신 벨트의 비밀",
+     "count": 4,
+     "pages": 20,
+     "start": 59
+    },
+    {
+     "no": 6,
+     "title": "영웅이 되려면",
+     "count": 2,
+     "pages": 12,
+     "start": 79
+    },
+    {
+     "no": 7,
+     "title": "정의로운 복수",
+     "count": 2,
+     "pages": 10,
+     "start": 91
+    },
+    {
+     "no": 8,
+     "title": "안녕, 선더 가면",
+     "count": 2,
+     "pages": 13,
+     "start": 101
+    }
+   ],
+   "updatedAt": 1796515613636,
+   "createdAt": 1796514227222,
+   "intro": ""
+  },
+  {
    "id": "bmx5616egao63k",
    "title": "집 없는 아이",
    "author": "엑토르 말로 원작, 양수현 번역",
