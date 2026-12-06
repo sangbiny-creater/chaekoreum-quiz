@@ -4032,88 +4032,46 @@
    "intro": ""
   },
   {
-   "id": "bmxbnavwi039vi",
+   "id": "bmxbwebjyala0g",
    "title": "이상한 무인 사진관",
    "author": "서아람 글, 안병현 그림",
    "publisher": "리곰스쿨",
    "lang": "ko",
    "grade": "g34",
-   "cover": "covers/bmxbnavwi039vi.jpg",
-   "count": 32,
+   "cover": "covers/bmxbwebjyala0g.jpg",
+   "count": 16,
    "chapters": [
     {
      "no": 1,
      "title": "나이를 바꿔 주는 어른 네 컷",
      "count": 4,
-     "pages": 23,
-     "start": 7
+     "pages": 41,
+     "start": 8
     },
     {
      "no": 2,
-     "title": "‘좋아요’ 생성 인싸 포토",
-     "count": 3,
-     "pages": 12,
-     "start": 30
+     "title": "키 커지는 롱롱 필름",
+     "count": 4,
+     "pages": 20,
+     "start": 49
     },
     {
      "no": 3,
-     "title": "K-제사에 끌려온 초등학생, 과연 조상님 귀신은 나타날 것인가?",
-     "count": 2,
-     "pages": 6,
-     "start": 42
-    },
-    {
-     "no": 4,
-     "title": "키 커지는 롱롱 필름",
-     "count": 3,
-     "pages": 20,
-     "start": 48
-    },
-    {
-     "no": 5,
      "title": "집사 전용 캣 스마일",
      "count": 4,
      "pages": 25,
-     "start": 68
+     "start": 69
     },
     {
-     "no": 6,
+     "no": 4,
      "title": "셀프 편집 패밀리 포토샵",
-     "count": 2,
-     "pages": 1,
-     "start": 93
-    },
-    {
-     "no": 7,
-     "title": "무인 사진관",
      "count": 4,
-     "pages": 18,
+     "pages": 77,
      "start": 94
-    },
-    {
-     "no": 8,
-     "title": "렌즈를 보고 웃어 주세요, 브이!",
-     "count": 2,
-     "pages": 6,
-     "start": 112
-    },
-    {
-     "no": 9,
-     "title": "레전드 프로게이머 폴라로이드",
-     "count": 4,
-     "pages": 24,
-     "start": 118
-    },
-    {
-     "no": 10,
-     "title": "커플 탄생 러브러브 머그잔",
-     "count": 4,
-     "pages": 27,
-     "start": 142
     }
    ],
-   "updatedAt": 1796550328898,
-   "createdAt": 1796549694211,
+   "updatedAt": 1796565144148,
+   "createdAt": 1796564971006,
    "intro": ""
   },
   {
