@@ -3265,6 +3265,140 @@
    "intro": ""
   },
   {
+   "id": "bmxb9nw4nelye6",
+   "title": "키다리 아저씨",
+   "author": "원작 진 웹스터, 편역 고마츠바라 히로코, 번역 양수현",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxb9nw4nelye6.jpg",
+   "count": 37,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "우울한 수요일",
+     "count": 4,
+     "pages": 16,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "제루샤 애벗이 키다리 아저씨에게 보내는 편지",
+     "count": 2,
+     "pages": 9,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "대학 생활의 시작",
+     "count": 2,
+     "pages": 6,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "처음으로 받은 크리스마스 선물",
+     "count": 2,
+     "pages": 4,
+     "start": 34
+    },
+    {
+     "no": 5,
+     "title": "시험 전날 밤",
+     "count": 2,
+     "pages": 1,
+     "start": 38
+    },
+    {
+     "no": 6,
+     "title": "일요일",
+     "count": 2,
+     "pages": 1,
+     "start": 39
+    },
+    {
+     "no": 7,
+     "title": "키다리 아저씨에게서 온 카드",
+     "count": 2,
+     "pages": 7,
+     "start": 40
+    },
+    {
+     "no": 8,
+     "title": "록 윌로우 농장",
+     "count": 2,
+     "pages": 12,
+     "start": 47
+    },
+    {
+     "no": 9,
+     "title": "2학년이 되다",
+     "count": 2,
+     "pages": 7,
+     "start": 59
+    },
+    {
+     "no": 10,
+     "title": "행복으로 가득한 삶",
+     "count": 2,
+     "pages": 10,
+     "start": 66
+    },
+    {
+     "no": 11,
+     "title": "이루지 못한 소망",
+     "count": 2,
+     "pages": 7,
+     "start": 76
+    },
+    {
+     "no": 12,
+     "title": "농장에서 보낸 여름",
+     "count": 2,
+     "pages": 6,
+     "start": 83
+    },
+    {
+     "no": 13,
+     "title": "3학년이 되다",
+     "count": 2,
+     "pages": 9,
+     "start": 89
+    },
+    {
+     "no": 14,
+     "title": "홀로서기를 위한 첫걸음",
+     "count": 3,
+     "pages": 12,
+     "start": 98
+    },
+    {
+     "no": 15,
+     "title": "졸업",
+     "count": 2,
+     "pages": 7,
+     "start": 110
+    },
+    {
+     "no": 16,
+     "title": "텅 빈 마음",
+     "count": 2,
+     "pages": 7,
+     "start": 117
+    },
+    {
+     "no": 17,
+     "title": "키다리 아저씨",
+     "count": 2,
+     "pages": 5,
+     "start": 124
+    }
+   ],
+   "updatedAt": 1796528200000,
+   "createdAt": 1796526786407,
+   "intro": ""
+  },
+  {
    "id": "bmxb8m27apmnxd",
    "title": "톰 소여의 모험",
    "author": "마크 트웨인 원작, 나스다 준 편역, 남궁가윤 번역",
