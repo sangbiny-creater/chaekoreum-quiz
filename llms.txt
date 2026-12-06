@@ -28,6 +28,7 @@
 - [소공녀 세라](https://book.brown-crab.com/books/bmx52dxhpyc0k4/) — 원작 프랜시스 호지슨 버넷, 만화 오가타 요시에, 번역 박은미, 31문제
 - [소공자](https://book.brown-crab.com/books/bmxab36jbrc9n7/) — 원작 프랜시스 호지슨 버넷, 양태석 글, 조성경 그림, 26문제
 - [슈퍼 토끼의 결심](https://book.brown-crab.com/books/bmx8mlsiju4xug/) — 프란치스카 비어만 글, 그림, 43문제
+- [아라비안 나이트](https://book.brown-crab.com/books/bmxb7n291e0i54/) — 편역 미오 치즈루, 번역 양수현, 32문제
 - [안네의 일기](https://book.brown-crab.com/books/bmx9xhoy2cgjtc/) — 원작 안네 프랑크, 29문제
 - [알프스 소녀 하이디](https://book.brown-crab.com/books/bmx9x5pjapnfkx/) — 요한나 슈피리 원작, 39문제
 - [어린 왕자](https://book.brown-crab.com/books/bmx65wpanj57in/) — 양태석 글, 김혜연 그림, 37문제
@@ -43,9 +44,11 @@
 - [책먹는여우의 겨울이야기](https://book.brown-crab.com/books/bmxaesn95dxymt/) — 프란치스카 비어만 글,그림, 12문제
 - [책먹는여우의 여름이야기](https://book.brown-crab.com/books/bmxaehxwcr55rb/) — 프란치스카 비어만 글,그림, 12문제
 - [천재 의사 시건방 - 5.마지막 초능력자](https://book.brown-crab.com/books/bmx8ldlpjw5lad/) — 강효미 글, 유영근 그림, 21문제
+- [톰 소여의 모험](https://book.brown-crab.com/books/bmxb8m27apmnxd/) — 마크 트웨인 원작, 나스다 준 편역, 남궁가윤 번역, 25문제
 - [트러블여행사2 전설의 마법 동물 돌보기](https://book.brown-crab.com/books/bmxaf1nkmo7hef/) — 히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김, 35문제
 - [파리의 노트르담](https://book.brown-crab.com/books/bmxa8ulu7rl2oq/) — 빅토르 위고 원작, 이지현 글, 라임 스튜디오 그림, 27문제
 - [폭풍의 언덕](https://book.brown-crab.com/books/bmx9rx2n71x90j/) — 원작 에밀리 브론테, 양태석 글, 조성경 그림, 31문제
 - [프랑켄슈타인](https://book.brown-crab.com/books/bmx55hzpri3dn5/) — 원작 메리 셸리, 글 정희성, 그림 윤현우, 30문제
+- [플랜더스의 개](https://book.brown-crab.com/books/bmxb7kuluxeys7/) — 원작 위다, 편역 니스다 준, 번역 정수현, 25문제
 - [피터팬](https://book.brown-crab.com/books/bmx1wlo26rg9ff/) — 원작 제임스 매슈 배리, 글 양태석, 그림 한송이, 36문제
 - [홍당무](https://book.brown-crab.com/books/bmx4qpa0rl2573/) — 원작 쥘 르나르, 글 양태석, 그림 라임스튜디오, 33문제

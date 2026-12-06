@@ -2161,6 +2161,133 @@
    "intro": ""
   },
   {
+   "id": "bmxb7n291e0i54",
+   "title": "아라비안 나이트",
+   "author": "편역 미오 치즈루, 번역 양수현",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxb7n291e0i54.jpg",
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "신드바드의모험-모험의 시작",
+     "count": 2,
+     "pages": 10,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "다시 바다로",
+     "count": 2,
+     "pages": 10,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "다이아몬드 골짜기",
+     "count": 2,
+     "pages": 7,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "로크의 둥지",
+     "count": 2,
+     "pages": 4,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "계속되는 모험",
+     "count": 2,
+     "pages": 7,
+     "start": 36
+    },
+    {
+     "no": 6,
+     "title": "신드바드, 떠내려가다",
+     "count": 2,
+     "pages": 10,
+     "start": 43
+    },
+    {
+     "no": 7,
+     "title": "마을의 비밀",
+     "count": 2,
+     "pages": 4,
+     "start": 53
+    },
+    {
+     "no": 8,
+     "title": "신드바드, 하늘을 날다",
+     "count": 2,
+     "pages": 6,
+     "start": 57
+    },
+    {
+     "no": 9,
+     "title": "모험의 끝",
+     "count": 2,
+     "pages": 10,
+     "start": 63
+    },
+    {
+     "no": 10,
+     "title": "하늘을 나는 양탄자-세 왕자와 공주",
+     "count": 2,
+     "pages": 9,
+     "start": 73
+    },
+    {
+     "no": 11,
+     "title": "후세인 왕자가 찾은 보물",
+     "count": 2,
+     "pages": 10,
+     "start": 82
+    },
+    {
+     "no": 12,
+     "title": "알리 왕자가 찾은 보물",
+     "count": 2,
+     "pages": 6,
+     "start": 92
+    },
+    {
+     "no": 13,
+     "title": "아메드 왕자가 찾은 보물",
+     "count": 2,
+     "pages": 7,
+     "start": 98
+    },
+    {
+     "no": 14,
+     "title": "다시 만난 세 왕자",
+     "count": 2,
+     "pages": 11,
+     "start": 105
+    },
+    {
+     "no": 15,
+     "title": "공주의 결혼 상대",
+     "count": 2,
+     "pages": 7,
+     "start": 116
+    },
+    {
+     "no": 16,
+     "title": "활쏘기 시합",
+     "count": 2,
+     "pages": 7,
+     "start": 123
+    }
+   ],
+   "updatedAt": 1796525685600,
+   "createdAt": 1796523388453,
+   "intro": ""
+  },
+  {
    "id": "bmx9xhoy2cgjtc",
    "title": "안네의 일기",
    "author": "원작 안네 프랑크",
@@ -3138,6 +3265,84 @@
    "intro": ""
   },
   {
+   "id": "bmxb8m27apmnxd",
+   "title": "톰 소여의 모험",
+   "author": "마크 트웨인 원작, 나스다 준 편역, 남궁가윤 번역",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxb8m27apmnxd.jpg",
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "폴리 이모",
+     "count": 2,
+     "pages": 13,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "귀여운 전학생",
+     "count": 4,
+     "pages": 18,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "한밤중 묘지에서",
+     "count": 3,
+     "pages": 15,
+     "start": 34
+    },
+    {
+     "no": 4,
+     "title": "톰, 해적이 되다",
+     "count": 3,
+     "pages": 18,
+     "start": 49
+    },
+    {
+     "no": 5,
+     "title": "세 아이의 장례식",
+     "count": 2,
+     "pages": 10,
+     "start": 67
+    },
+    {
+     "no": 6,
+     "title": "베키의 위기",
+     "count": 2,
+     "pages": 9,
+     "start": 77
+    },
+    {
+     "no": 7,
+     "title": "유령의 집",
+     "count": 4,
+     "pages": 17,
+     "start": 86
+    },
+    {
+     "no": 8,
+     "title": "동굴 속 두 아이",
+     "count": 2,
+     "pages": 12,
+     "start": 103
+    },
+    {
+     "no": 9,
+     "title": "악인의 최후",
+     "count": 3,
+     "pages": 15,
+     "start": 115
+    }
+   ],
+   "updatedAt": 1796526903972,
+   "createdAt": 1796525021350,
+   "intro": ""
+  },
+  {
    "id": "bmxaf1nkmo7hef",
    "title": "트러블여행사2 전설의 마법 동물 돌보기",
    "author": "히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김",
@@ -3496,6 +3701,91 @@
    ],
    "updatedAt": 1796390912441,
    "createdAt": 1796156995599,
+   "intro": ""
+  },
+  {
+   "id": "bmxb7kuluxeys7",
+   "title": "플랜더스의 개",
+   "author": "원작 위다, 편역 니스다 준, 번역 정수현",
+   "publisher": "은하수 미디어",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxb7kuluxeys7.jpg",
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "우리는 친구",
+     "count": 2,
+     "pages": 13,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "파트라슈",
+     "count": 3,
+     "pages": 14,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "보고 싶은 루벤스의 그림",
+     "count": 2,
+     "pages": 9,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "사랑스러운 알루아",
+     "count": 3,
+     "pages": 14,
+     "start": 39
+    },
+    {
+     "no": 5,
+     "title": "넬로의 꿈",
+     "count": 3,
+     "pages": 14,
+     "start": 53
+    },
+    {
+     "no": 6,
+     "title": "빨간 풍차 집",
+     "count": 2,
+     "pages": 11,
+     "start": 67
+    },
+    {
+     "no": 7,
+     "title": "하늘로 떠난 할아버지",
+     "count": 2,
+     "pages": 10,
+     "start": 78
+    },
+    {
+     "no": 8,
+     "title": "슬픈 크리스마스이브",
+     "count": 2,
+     "pages": 9,
+     "start": 88
+    },
+    {
+     "no": 9,
+     "title": "마지막 부탁",
+     "count": 3,
+     "pages": 18,
+     "start": 97
+    },
+    {
+     "no": 10,
+     "title": "언제까지나 함께",
+     "count": 3,
+     "pages": 13,
+     "start": 115
+    }
+   ],
+   "updatedAt": 1796524733816,
+   "createdAt": 1796523285234,
    "intro": ""
   },
   {
