@@ -46,8 +46,9 @@ function bookStars(){ const m = {}; playLog().forEach(x=>{ if (x && x.bookId && 
 const totalStars = (ids) => { const m = bookStars(); return Object.entries(m).filter(([id])=>!ids || ids.has(id)).reduce((s,[,n])=>s+n, 0); };
 const starRow = (n, cls) => h("span",{class:"star-row"+(cls?" "+cls:""),role:"img","aria-label":`별 ${n}개`}, [0,1,2].map(i=>h("i",{class:i<n?"on":null,"aria-hidden":"true"},"★")));
 function wrongNote(){ const v = A.cur && A.cur.wrong; return v && typeof v==="object" ? v : {}; }
-const LEVELS = [[0,"새싹 독서가"],[2,"떡잎 독서가"],[4,"줄기 독서가"],[7,"꽃봉오리 독서가"],[10,"독서왕"],[15,"책나무"]];
-function level(n){ let lv=1, name=LEVELS[0][1]; LEVELS.forEach(([min,t],i)=>{ if (n>=min){ lv=i+1; name=t; } }); return {lv, name}; }
+// 레벨: 별과 누적 포인트를 둘 다 넘어야 올라가요 (기준 탭 admin/guide.js 와 같게)
+const LEVELS = [[0,0,"씨앗"],[30,270,"새싹"],[90,810,"떡잎"],[210,1890,"잎새"],[390,3120,"꽃송이"],[600,4800,"열매"],[800,6400,"꿈나무"],[1100,8500,"큰나무"],[1500,11000,"아름드리"]];
+function level(stars, pts){ let i = 0; LEVELS.forEach(([s,p],k)=>{ if (stars>=s && pts>=p) i = k; }); return {lv:i, name:LEVELS[i][2]}; }
 function avatarEl(p, cls){
   const n = (p && p.avatar) || 1;
   const el = h("span",{class:"avatar "+(cls||"")}, h("span",{class:"ini"}, ((p&&p.name)||"?").slice(0,1)));
@@ -224,7 +225,7 @@ function landingView(){
   const p = profile();
   const read = readBookIds();
   const nRead = [...read].filter(id=>S.books.some(b=>b.id===id)).length;
-  const lv = level(nRead);
+  const lv = level(totalStars(new Set(S.books.map(b=>b.id))), points());
   const search = h("form",{class:"hero-search",role:"search",onsubmit:e=>{ e.preventDefault(); location.hash = "books?q="+encodeURIComponent(e.target.q.value.trim()); }},
     h("span",{class:"i","aria-hidden":"true"}, ICONS.search),
     h("input",{name:"q",type:"search",placeholder:"책 제목, 작가명으로 검색해 보세요.","aria-label":"책 검색"}),
@@ -1113,7 +1114,7 @@ function logView(){
   const nRead = [...readBookIds()].filter(id=>byId[id]).length;
   const right = plays.reduce((s,x)=>s+(x.score||0),0), total = plays.reduce((s,x)=>s+(x.total||0),0);
   const wr = wrongNote(); const nWrong = Object.entries(wr).filter(([id])=>byId[id]).reduce((s,[,ids])=>s+ids.length,0);
-  const lv = level(nRead);
+  const lv = level(totalStars(new Set(Object.keys(byId))), points());
   // 최근 7일: 날마다 푼 문제 수
   const days = [...Array(7)].map((_,i)=>{ const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()-6+i); return d; });
   const perDay = days.map(d=>plays.filter(x=>dayKey(x.at)===dayKey(d)).reduce((s,x)=>s+(x.total||0),0));
