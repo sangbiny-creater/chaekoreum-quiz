@@ -21,7 +21,11 @@
 - [돈이 사라진 날](https://book.brown-crab.com/books/bmxbilnb2akzh5/) — 고정욱 글, 김다정 그림, 22문제
 - [로미오와 줄리엣](https://book.brown-crab.com/books/bmx56lse5p47eg/) — 원작 윌리엄 셰익스피어, 글 송윤섭, 그림 김혜연, 27문제
 - [말괄량이 길들이기](https://book.brown-crab.com/books/bmx9rzqq1oouty/) — 원작 윌리엄 셰익스피어, 장태석 글, 김혜연 그림, 26문제
+- [맛있으면 0칼로리](https://book.brown-crab.com/books/bmxbry9iufwbii/) — 신미애 글, 유영근 그림, 18문제
 - [미녀와 야수](https://book.brown-crab.com/books/bmx3arn3360yho/) — 잔 마리 르 프랑스 드 보몽 원작, 이시이 무츠미 편역, 양수현 번역, 19문제
+- [미야옹 마음 분식점1 - 좀비개가 나타나는 골목](https://book.brown-crab.com/books/bmxbuq47okuo5n/) — 주미 글, 안병현 그림, 21문제
+- [미야옹 마음 분식점2- 바다거북 구출대작전](https://book.brown-crab.com/books/bmxbuvgfh01pqb/) — 주미 글, 안병현 그림, 18문제
+- [미야옹 마음 분식점3 - 고양이 별에서 온 하트 이모티콘](https://book.brown-crab.com/books/bmxbv0pj639lbx/) — 주미 글, 안병현 그림, 19문제
 - [반고흐](https://book.brown-crab.com/books/bmx9tz1ar6zxjb/) — 글 야마모토 마사미, 그림 오즈노 유미, 29문제
 - [베토벤](https://book.brown-crab.com/books/bmx9tvcefmwqkt/) — 고시미즈 리에코 글, 욘 그림, 31문제
 - [비밀의 화원](https://book.brown-crab.com/books/bmx8ztf6z26n8p/) — 프랜시스 호지슨 버넷 원작, 37문제
@@ -36,13 +40,19 @@
 - [알프스 소녀 하이디](https://book.brown-crab.com/books/bmx9x5pjapnfkx/) — 요한나 슈피리 원작, 39문제
 - [어린 왕자](https://book.brown-crab.com/books/bmx65wpanj57in/) — 양태석 글, 김혜연 그림, 37문제
 - [엄마가 사라진 날](https://book.brown-crab.com/books/bmomgone2019/) — 고정욱 글, 이예숙 그림, 25문제
+- [엽기과학자 프래니1 - 거대한 도시락 괴물](https://book.brown-crab.com/books/bmxbv675abf944/) — 짐 벤튼 글, 그림, 32문제
+- [엽기과학자 프래니2 - 거인 큐피드의 공격](https://book.brown-crab.com/books/bmxbvl65uhhd4y/) — 짐 벤튼 글, 그림, 22문제
 - [오즈의 마법사](https://book.brown-crab.com/books/bmx9r62fztvhn9/) — 원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥, 31문제
 - [왕자와 거지](https://book.brown-crab.com/books/bmxbayejwp5uii/) — 마크 트웨인 원작, 무라오카 하나코 편역, 무라오카 미에 편저, 양수현 번역, 28문제
 - [요괴 객주 호원각](https://book.brown-crab.com/books/bmx8n84gha602d/) — 글 신은경, 그림 신소현, 42문제
 - [요주의 인물](https://book.brown-crab.com/books/bmx8wca5j0rety/) — 황지영 글, 볼키드 그림, 38문제
+- [우렁도령 오늘도 숙제완료](https://book.brown-crab.com/books/bmxbvow5njw635/) — 강유진 글, 달상 그림, 19문제
+- [이상한 무인 라면 가게](https://book.brown-crab.com/books/bmxbvutzu96qyb/) — 서아람 글, 안병현 그림, 24문제
 - [이상한 무인 문구점](https://book.brown-crab.com/books/bmxbmbbybca649/) — 서아람 글, 안병현 그림, 31문제
+- [이상한 무인 빵집](https://book.brown-crab.com/books/bmxbw906udrata/) — 서아람 글, 안병현 그림, 28문제
 - [이상한 무인 사진관](https://book.brown-crab.com/books/bmxbnavwi039vi/) — 서아람 글, 안병현 그림, 32문제
 - [이상한 무인 아이스크림 가게](https://book.brown-crab.com/books/bmxbm18km0dagx/) — 서아람 글, 안병현 그림, 32문제
+- [이상한 무인 오락실](https://book.brown-crab.com/books/bmxbwh0nz4wog1/) — 서아람 글, 안병현 그림, 28문제
 - [이상한 무인 옷 가게](https://book.brown-crab.com/books/bmxbldg1z1gij1/) — 서아람 글, 안병현 그림, 38문제
 - [이상한 무인 편의점](https://book.brown-crab.com/books/bmxbmyxefktvrl/) — 서아람 글, 안병현 그림, 36문제
 - [작은 아씨들](https://book.brown-crab.com/books/bmx63p2ko5plto/) — 루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림, 26문제
@@ -65,3 +75,4 @@
 - [피터팬](https://book.brown-crab.com/books/bmx1wlo26rg9ff/) — 원작 제임스 매슈 배리, 글 양태석, 그림 한송이, 36문제
 - [학교가 사라진 날](https://book.brown-crab.com/books/bmxbey1z3lj4em/) — 고정욱 글, 허구 그림, 21문제
 - [홍당무](https://book.brown-crab.com/books/bmx4qpa0rl2573/) — 원작 쥘 르나르, 글 양태석, 그림 라임스튜디오, 33문제
+- [힘을 내요 젤리 파워!](https://book.brown-crab.com/books/bmxbtgcdihk9wy/) — 류미정 글, 고형주 그림, 16문제

@@ -449,6 +449,283 @@
    "intro": ""
   },
   {
+   "id": "bmxbry9iufwbii",
+   "title": "맛있으면 0칼로리",
+   "author": "신미애 글, 유영근 그림",
+   "publisher": "그린애플",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbry9iufwbii.jpg",
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "맛있는 게 너무 많아",
+     "count": 2,
+     "pages": 13,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "엄마의 결심",
+     "count": 4,
+     "pages": 16,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "어떻게든 해야 해",
+     "count": 2,
+     "pages": 9,
+     "start": 31
+    },
+    {
+     "no": 4,
+     "title": "사는 게 힘들다",
+     "count": 2,
+     "pages": 7,
+     "start": 40
+    },
+    {
+     "no": 5,
+     "title": "헛수고",
+     "count": 2,
+     "pages": 7,
+     "start": 47
+    },
+    {
+     "no": 6,
+     "title": "내가 비만일 리 없잖아",
+     "count": 2,
+     "pages": 9,
+     "start": 54
+    },
+    {
+     "no": 7,
+     "title": "마른 게 싫다고?",
+     "count": 2,
+     "pages": 10,
+     "start": 63
+    },
+    {
+     "no": 8,
+     "title": "운동이 즐겁다니",
+     "count": 2,
+     "pages": 9,
+     "start": 73
+    }
+   ],
+   "updatedAt": 1796561136500,
+   "createdAt": 1796557503415,
+   "intro": ""
+  },
+  {
+   "id": "bmxbuq47okuo5n",
+   "title": "미야옹 마음 분식점1 - 좀비개가 나타나는 골목",
+   "author": "주미 글, 안병현 그림",
+   "publisher": "지구별아이",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbuq47okuo5n.jpg",
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "좀비 개가 나타나는 골목",
+     "count": 2,
+     "pages": 13,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "진수가 오게 된 이유 0",
+     "count": 2,
+     "pages": 7,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "용기와 힘이 깃든 핫도그",
+     "count": 2,
+     "pages": 8,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "무적 소년 진수 0",
+     "count": 2,
+     "pages": 1,
+     "start": 34
+    },
+    {
+     "no": 5,
+     "title": "* 프롤로그",
+     "count": 2,
+     "pages": 8,
+     "start": 35
+    },
+    {
+     "no": 6,
+     "title": "핫도그(hot dog)의 부작용 9",
+     "count": 3,
+     "pages": 16,
+     "start": 43
+    },
+    {
+     "no": 7,
+     "title": "수상한 건물",
+     "count": 2,
+     "pages": 10,
+     "start": 59
+    },
+    {
+     "no": 8,
+     "title": "탈출을 위하여",
+     "count": 2,
+     "pages": 9,
+     "start": 69
+    },
+    {
+     "no": 9,
+     "title": "좀비의 소원",
+     "count": 2,
+     "pages": 12,
+     "start": 78
+    },
+    {
+     "no": 10,
+     "title": "응 분식점",
+     "count": 2,
+     "pages": 3,
+     "start": 90
+    }
+   ],
+   "updatedAt": 1796562330629,
+   "createdAt": 1796562162132,
+   "intro": ""
+  },
+  {
+   "id": "bmxbuvgfh01pqb",
+   "title": "미야옹 마음 분식점2- 바다거북 구출대작전",
+   "author": "주미 글, 안병현 그림",
+   "publisher": "지구벌아이",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbuvgfh01pqb.jpg",
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "용왕초등학교 친구들 o0o",
+     "count": 2,
+     "pages": 6,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "바닷가 쓰레기 줍기 6",
+     "count": 2,
+     "pages": 7,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "신비한 마음 분식점",
+     "count": 4,
+     "pages": 17,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "아기 바다거북과의 만남 oo",
+     "count": 4,
+     "pages": 19,
+     "start": 37
+    },
+    {
+     "no": 5,
+     "title": "준우의 놀라운 변신",
+     "count": 2,
+     "pages": 6,
+     "start": 56
+    },
+    {
+     "no": 6,
+     "title": "꼬부를 찾아 주세요!",
+     "count": 2,
+     "pages": 12,
+     "start": 62
+    },
+    {
+     "no": 7,
+     "title": "바다거북 삼총사 000",
+     "count": 2,
+     "pages": 10,
+     "start": 74
+    }
+   ],
+   "updatedAt": 1796562619237,
+   "createdAt": 1796562411245,
+   "intro": ""
+  },
+  {
+   "id": "bmxbv0pj639lbx",
+   "title": "미야옹 마음 분식점3 - 고양이 별에서 온 하트 이모티콘",
+   "author": "주미 글, 안병현 그림",
+   "publisher": "지구별아이",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbv0pj639lbx.jpg",
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "알림 소리에 묻힌 골골송 o",
+     "count": 3,
+     "pages": 12,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "빨간 목도리가 걸린 순순집",
+     "count": 3,
+     "pages": 14,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "몸이 바뀌는 고등어구이",
+     "count": 4,
+     "pages": 20,
+     "start": 32
+    },
+    {
+     "no": 4,
+     "title": "t 프롤로그",
+     "count": 4,
+     "pages": 22,
+     "start": 52
+    },
+    {
+     "no": 5,
+     "title": "몽실이를 위한 특별한 선물",
+     "count": 2,
+     "pages": 8,
+     "start": 74
+    },
+    {
+     "no": 6,
+     "title": "고양이 별에서 온 하트 이모티콘",
+     "count": 3,
+     "pages": 16,
+     "start": 82
+    }
+   ],
+   "updatedAt": 1796562869807,
+   "createdAt": 1796562656322,
+   "intro": ""
+  },
+  {
    "id": "bmx8ztf6z26n8p",
    "title": "비밀의 화원",
    "author": "프랜시스 호지슨 버넷 원작",
@@ -725,6 +1002,218 @@
    "intro": ""
   },
   {
+   "id": "bmxbv675abf944",
+   "title": "엽기과학자 프래니1 - 거대한 도시락 괴물",
+   "author": "짐 벤튼 글, 그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbv675abf944.jpg",
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "프래니의 아주 특별한 방",
+     "count": 2,
+     "pages": 4,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "새 친구들을 만난 프래니",
+     "count": 2,
+     "pages": 4,
+     "start": 10
+    },
+    {
+     "no": 4,
+     "title": "실험이라면 자신 있어",
+     "count": 2,
+     "pages": 6,
+     "start": 14
+    },
+    {
+     "no": 5,
+     "title": "달라도 너무 다른 아이들",
+     "count": 2,
+     "pages": 10,
+     "start": 20
+    },
+    {
+     "no": 6,
+     "title": "친구를 사귀고 싶어",
+     "count": 2,
+     "pages": 2,
+     "start": 30
+    },
+    {
+     "no": 7,
+     "title": "변신에 성공한 프래니",
+     "count": 2,
+     "pages": 6,
+     "start": 32
+    },
+    {
+     "no": 8,
+     "title": "친구가 있다는 건 행복해",
+     "count": 2,
+     "pages": 5,
+     "start": 38
+    },
+    {
+     "no": 9,
+     "title": "쓰레기통 폭발 사건",
+     "count": 2,
+     "pages": 8,
+     "start": 43
+    },
+    {
+     "no": 10,
+     "title": "쓰레기 버릴 땐 조심해야 해",
+     "count": 2,
+     "pages": 9,
+     "start": 51
+    },
+    {
+     "no": 11,
+     "title": "엽기 과학자를 따르라",
+     "count": 2,
+     "pages": 4,
+     "start": 60
+    },
+    {
+     "no": 12,
+     "title": "햄으로 만든 착한 괴물",
+     "count": 2,
+     "pages": 6,
+     "start": 64
+    },
+    {
+     "no": 13,
+     "title": "도시락 괴물의 최후",
+     "count": 2,
+     "pages": 8,
+     "start": 70
+    },
+    {
+     "no": 14,
+     "title": "쉽게 얻은 것은 쉽게 잃는다",
+     "count": 2,
+     "pages": 2,
+     "start": 78
+    },
+    {
+     "no": 15,
+     "title": "다시 따분한 생활로",
+     "count": 2,
+     "pages": 4,
+     "start": 80
+    },
+    {
+     "no": 16,
+     "title": "그래도 난 엽기가 좋아",
+     "count": 2,
+     "pages": 6,
+     "start": 84
+    }
+   ],
+   "updatedAt": 1796563555845,
+   "createdAt": 1796562912431,
+   "intro": ""
+  },
+  {
+   "id": "bmxbvl65uhhd4y",
+   "title": "엽기과학자 프래니2 - 거인 큐피드의 공격",
+   "author": "짐 벤튼 글, 그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbvl65uhhd4y.jpg",
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 8,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "2. 벼룩투성이 조수",
+     "count": 2,
+     "pages": 8,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "3. 골칫덩어리 강아지",
+     "count": 2,
+     "pages": 4,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "4. 넌 공이나 가지고 놀아",
+     "count": 2,
+     "pages": 2,
+     "start": 23
+    },
+    {
+     "no": 5,
+     "title": "5. 사랑의 카드를 쓰자",
+     "count": 2,
+     "pages": 6,
+     "start": 25
+    },
+    {
+     "no": 6,
+     "title": "6. 프래니의 밸런타인데이 카드",
+     "count": 2,
+     "pages": 8,
+     "start": 31
+    },
+    {
+     "no": 7,
+     "title": "7. 말랑말랑한 말을 찾아라",
+     "count": 2,
+     "pages": 2,
+     "start": 39
+    },
+    {
+     "no": 8,
+     "title": "8. 큐피드는 이렇게 생겼구나",
+     "count": 2,
+     "pages": 3,
+     "start": 41
+    },
+    {
+     "no": 9,
+     "title": "9. 통통하고 귀엽네, 아 시시해",
+     "count": 2,
+     "pages": 2,
+     "start": 44
+    },
+    {
+     "no": 10,
+     "title": "10. 따분하고 지루해",
+     "count": 4,
+     "pages": 59,
+     "start": 46
+    }
+   ],
+   "updatedAt": 1796564353125,
+   "createdAt": 1796563610994,
+   "intro": ""
+  },
+  {
    "id": "bmx9r62fztvhn9",
    "title": "오즈의 마법사",
    "author": "원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥",
@@ -856,6 +1345,77 @@
    ],
    "updatedAt": 1796437596141,
    "createdAt": 1796435255519,
+   "intro": ""
+  },
+  {
+   "id": "bmxbvow5njw635",
+   "title": "우렁도령 오늘도 숙제완료",
+   "author": "강유진 글, 달상 그림",
+   "publisher": "그린애플",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbvow5njw635.jpg",
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "count": 2,
+     "pages": 7,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "시아의 숙제",
+     "count": 2,
+     "pages": 11,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "출동, 우렁 도령",
+     "count": 2,
+     "pages": 12,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "진짜 숙제",
+     "count": 3,
+     "pages": 13,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "우렁 도령의 안티 팬",
+     "count": 2,
+     "pages": 12,
+     "start": 45
+    },
+    {
+     "no": 6,
+     "title": "위가 문제일까?",
+     "count": 2,
+     "pages": 9,
+     "start": 57
+    },
+    {
+     "no": 7,
+     "title": "숙제 해결",
+     "count": 4,
+     "pages": 19,
+     "start": 66
+    },
+    {
+     "no": 8,
+     "title": "에필로그",
+     "count": 2,
+     "pages": 1,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1796563949825,
+   "createdAt": 1796563784651,
    "intro": ""
   },
   {
@@ -1134,6 +1694,70 @@
    ],
    "updatedAt": 1796541727578,
    "createdAt": 1796535658623,
+   "intro": ""
+  },
+  {
+   "id": "bmxbtgcdihk9wy",
+   "title": "힘을 내요 젤리 파워!",
+   "author": "류미정 글, 고형주 그림",
+   "publisher": "그린애플",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxbtgcdihk9wy.jpg",
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엄마 몰래 군것질",
+     "count": 4,
+     "pages": 34,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "달라진 얼굴색",
+     "count": 2,
+     "pages": 13,
+     "start": 36
+    },
+    {
+     "no": 3,
+     "title": "주체할 수 없는 힘",
+     "count": 2,
+     "pages": 6,
+     "start": 49
+    },
+    {
+     "no": 4,
+     "title": "홍삼 향 가득",
+     "count": 2,
+     "pages": 6,
+     "start": 55
+    },
+    {
+     "no": 5,
+     "title": "사라진 힘",
+     "count": 2,
+     "pages": 9,
+     "start": 61
+    },
+    {
+     "no": 6,
+     "title": "진짜 강함",
+     "count": 2,
+     "pages": 6,
+     "start": 70
+    },
+    {
+     "no": 7,
+     "title": "에필로그 X",
+     "count": 2,
+     "pages": 3,
+     "start": 76
+    }
+   ],
+   "updatedAt": 1796561408307,
+   "createdAt": 1796560026534,
    "intro": ""
   },
   {
@@ -3202,6 +3826,63 @@
    "intro": ""
   },
   {
+   "id": "bmxbvutzu96qyb",
+   "title": "이상한 무인 라면 가게",
+   "author": "서아람 글, 안병현 그림",
+   "publisher": "리곰스쿨",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxbvutzu96qyb.jpg",
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "빛나라 진짜 라푼젤면",
+     "count": 4,
+     "pages": 21,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "교양이 쑥쑥 자라면",
+     "count": 4,
+     "pages": 22,
+     "start": 28
+    },
+    {
+     "no": 3,
+     "title": "활활 불타올라면",
+     "count": 4,
+     "pages": 20,
+     "start": 50
+    },
+    {
+     "no": 4,
+     "title": "진실의 참이라면",
+     "count": 4,
+     "pages": 23,
+     "start": 70
+    },
+    {
+     "no": 5,
+     "title": "비밀은 없어 왕거울면",
+     "count": 4,
+     "pages": 46,
+     "start": 93
+    },
+    {
+     "no": 6,
+     "title": "마법의 스프 수달라면",
+     "count": 4,
+     "pages": 30,
+     "start": 139
+    }
+   ],
+   "updatedAt": 1796564664042,
+   "createdAt": 1796564061786,
+   "intro": ""
+  },
+  {
    "id": "bmxbmbbybca649",
    "title": "이상한 무인 문구점",
    "author": "서아람 글, 안병현 그림",
@@ -3284,6 +3965,70 @@
    ],
    "updatedAt": 1796549043339,
    "createdAt": 1796548035395,
+   "intro": ""
+  },
+  {
+   "id": "bmxbw906udrata",
+   "title": "이상한 무인 빵집",
+   "author": "서아람 글, 안병현 그림",
+   "publisher": "라곰스쿨",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxbw906udrata.jpg",
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "절약왕 자린고비 소금빵",
+     "count": 4,
+     "pages": 23,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "찾아라 셜록 홈스 명탐정 도넛",
+     "count": 4,
+     "pages": 22,
+     "start": 30
+    },
+    {
+     "no": 3,
+     "title": "360도 트위스트 꽈배기",
+     "count": 4,
+     "pages": 20,
+     "start": 52
+    },
+    {
+     "no": 4,
+     "title": "잘난 척쟁이 퇴치! 고소 통쾌 깨찰빵",
+     "count": 4,
+     "pages": 24,
+     "start": 72
+    },
+    {
+     "no": 5,
+     "title": "매일 생일 포에버 버스데이 케이크",
+     "count": 4,
+     "pages": 24,
+     "start": 96
+    },
+    {
+     "no": 6,
+     "title": "'베프'를 위한 텔레파시 초코 소라빵",
+     "count": 4,
+     "pages": 23,
+     "start": 120
+    },
+    {
+     "no": 7,
+     "title": "동심 만땅 충전 1976 고로케",
+     "count": 4,
+     "pages": 28,
+     "start": 143
+    }
+   ],
+   "updatedAt": 1796564924436,
+   "createdAt": 1796564722998,
    "intro": ""
   },
   {
@@ -3447,6 +4192,70 @@
    ],
    "updatedAt": 1796547982106,
    "createdAt": 1796547564454,
+   "intro": ""
+  },
+  {
+   "id": "bmxbwh0nz4wog1",
+   "title": "이상한 무인 오락실",
+   "author": "서아람 글, 안병현 그림",
+   "publisher": "리곰스쿨",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxbwh0nz4wog1.jpg",
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "만능 뽑기 저절로 독후감 노트",
+     "count": 4,
+     "pages": 23,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "리얼 대전 킹 오브 태권도",
+     "count": 4,
+     "pages": 23,
+     "start": 30
+    },
+    {
+     "no": 3,
+     "title": "여드름 박멸 물총 슈팅 뾰루지",
+     "count": 4,
+     "pages": 23,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "VR 방 탈출 명탐정 가족",
+     "count": 4,
+     "pages": 25,
+     "start": 76
+    },
+    {
+     "no": 5,
+     "title": "소원 성취 오케이 댄스 마스터",
+     "count": 4,
+     "pages": 24,
+     "start": 101
+    },
+    {
+     "no": 6,
+     "title": "인체 탐험 4D 꾸룩꾸룩 어드벤처",
+     "count": 4,
+     "pages": 21,
+     "start": 125
+    },
+    {
+     "no": 7,
+     "title": "완벽주의 여왕 틀린 그림 찾기",
+     "count": 4,
+     "pages": 30,
+     "start": 146
+    }
+   ],
+   "updatedAt": 1796565721872,
+   "createdAt": 1796565096863,
    "intro": ""
   },
   {
