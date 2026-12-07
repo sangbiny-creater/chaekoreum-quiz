@@ -8,6 +8,7 @@
 - [초등 독해력 키우는 독서 퀴즈](https://book.brown-crab.com/guide/reading-comprehension/): 초등학생 독해력을 키우는 방법. 문제집 지문 대신 아이가 실제로 읽은 책으로 챕터별 독해 문제를 풀며 이해력과 집중력을 기를 수 있어요.
 
 ## 독서 퀴즈가 있는 책
+- [5월의 1학년](https://book.brown-crab.com/books/bmxdavkxx0aq6f/) — 인숙민 글, 차상미 그림, 13문제
 - [Lions at Lunchtime](https://book.brown-crab.com/books/bmx39xat7sgr1q/) — Mary Pope Osborne, 20문제
 - [Soupy Saturdays with the Pain and the Great One](https://book.brown-crab.com/books/bmx37erx2iq0p0/) — Judy Blume, 25문제
 - [꿈이 사라진 날](https://book.brown-crab.com/books/bmxbitw7xmayir/) — 류원정 글, 하꿈고 그림, 18문제
@@ -17,9 +18,13 @@
 - [내멋대로 날짜 뽑기](https://book.brown-crab.com/books/bmx36ehtg1ptfx/) — 최은옥 글, 김무연 그림, 22문제
 - [내멋대로 산타뽑기](https://book.brown-crab.com/books/bmxag0ct8prsch/) — 최은옥 글, 김무연 그림, 18문제
 - [내멋대로 산타뽑기3 - 스노박스 특급작전](https://book.brown-crab.com/books/bmxag6fq7b06b4/) — 최은옥 글, 김무연 그림, 21문제
+- [너의 이름은 빠사삭](https://book.brown-crab.com/books/bmxdaxzlwxjrjs/) — 신전향 글, 인다 그림, 15문제
 - [눈의 여왕](https://book.brown-crab.com/books/bmx4rs063pdala/) — 원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오, 24문제
+- [도서관에 간 외계인](https://book.brown-crab.com/books/bmxdaz61d5ycap/) — 박미숙 최향숙 글, 김중석 그림, 4문제
+- [돈방석 목욕탕](https://book.brown-crab.com/books/bmxdazilnrq5w2/) — 성주희 글, 박현주 그림, 13문제
 - [돈이 사라진 날](https://book.brown-crab.com/books/bmxbilnb2akzh5/) — 고정욱 글, 김다정 그림, 22문제
 - [로미오와 줄리엣](https://book.brown-crab.com/books/bmx56lse5p47eg/) — 원작 윌리엄 셰익스피어, 글 송윤섭, 그림 김혜연, 27문제
+- [마법의 코끼리 똥 일기장](https://book.brown-crab.com/books/bmxdazvf7nhwu4/) — 오드 글, 시미씨 그림, 19문제
 - [말괄량이 길들이기](https://book.brown-crab.com/books/bmx9rzqq1oouty/) — 원작 윌리엄 셰익스피어, 장태석 글, 김혜연 그림, 26문제
 - [맛있으면 0칼로리](https://book.brown-crab.com/books/bmxbry9iufwbii/) — 신미애 글, 유영근 그림, 18문제
 - [미녀와 야수](https://book.brown-crab.com/books/bmx3arn3360yho/) — 잔 마리 르 프랑스 드 보몽 원작, 이시이 무츠미 편역, 양수현 번역, 19문제
@@ -27,6 +32,7 @@
 - [미야옹 마음 분식점2- 바다거북 구출대작전](https://book.brown-crab.com/books/bmxbuvgfh01pqb/) — 주미 글, 안병현 그림, 18문제
 - [미야옹 마음 분식점3 - 고양이 별에서 온 하트 이모티콘](https://book.brown-crab.com/books/bmxbv0pj639lbx/) — 주미 글, 안병현 그림, 19문제
 - [반고흐](https://book.brown-crab.com/books/bmx9tz1ar6zxjb/) — 글 야마모토 마사미, 그림 오즈노 유미, 29문제
+- [반반 솜사탕](https://book.brown-crab.com/books/bmxdb3qe1j01bo/) — 김진형 글, 홍그림 그림, 18문제
 - [베토벤](https://book.brown-crab.com/books/bmx9tvcefmwqkt/) — 고시미즈 리에코 글, 욘 그림, 31문제
 - [비밀의 화원](https://book.brown-crab.com/books/bmx8ztf6z26n8p/) — 프랜시스 호지슨 버넷 원작, 37문제
 - [빙글빙글 무인 문구점](https://book.brown-crab.com/books/bmx8hpvl3atset/) — 이명희 글, 정은선 그림, 20문제
@@ -42,11 +48,15 @@
 - [엄마가 사라진 날](https://book.brown-crab.com/books/bmomgone2019/) — 고정욱 글, 이예숙 그림, 25문제
 - [엽기과학자 프래니1 - 거대한 도시락 괴물](https://book.brown-crab.com/books/bmxbv675abf944/) — 짐 벤튼 글, 그림, 32문제
 - [엽기과학자 프래니2 - 거인 큐피드의 공격](https://book.brown-crab.com/books/bmxbvl65uhhd4y/) — 짐 벤튼 글, 그림, 22문제
+- [엽기과학자 프래니3- 투명인간이 된 프래니](https://book.brown-crab.com/books/bmxdmjs6cyg3g9/) — 짐 벤트 글·그림, 34문제
+- [엽기과학자 프래니4 - 타임머신타고 시간여행](https://book.brown-crab.com/books/bmxdmkqjjptsh9/) — 짐 벤튼 글·그림, 36문제
 - [오즈의 마법사](https://book.brown-crab.com/books/bmx9r62fztvhn9/) — 원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥, 31문제
 - [왕자와 거지](https://book.brown-crab.com/books/bmxbayejwp5uii/) — 마크 트웨인 원작, 무라오카 하나코 편역, 무라오카 미에 편저, 양수현 번역, 28문제
 - [요괴 객주 호원각](https://book.brown-crab.com/books/bmx8n84gha602d/) — 글 신은경, 그림 신소현, 42문제
 - [요주의 인물](https://book.brown-crab.com/books/bmx8wca5j0rety/) — 황지영 글, 볼키드 그림, 38문제
 - [우렁도령 오늘도 숙제완료](https://book.brown-crab.com/books/bmxbvow5njw635/) — 강유진 글, 달상 그림, 19문제
+- [우리 반 나쁜 말 하는 애](https://book.brown-crab.com/books/bmxdb44ga8xdkz/) — 임수경 글, 이주희 그림, 19문제
+- [우리 선생님도 똥 쌌대](https://book.brown-crab.com/books/bmxdmhuqylzr6s/) — 이지현 글, 조원형 그림, 12문제
 - [이상한 무인 라면 가게](https://book.brown-crab.com/books/bmxbvutzu96qyb/) — 서아람 글, 안병현 그림, 24문제
 - [이상한 무인 문구점](https://book.brown-crab.com/books/bmxbmbbybca649/) — 서아람 글, 안병현 그림, 31문제
 - [이상한 무인 빵집](https://book.brown-crab.com/books/bmxbw906udrata/) — 서아람 글, 안병현 그림, 28문제
@@ -65,6 +75,8 @@
 - [책먹는여우의 여름이야기](https://book.brown-crab.com/books/bmxaehxwcr55rb/) — 프란치스카 비어만 글,그림, 12문제
 - [책이 사라진 날](https://book.brown-crab.com/books/bmxbegymaqn3co/) — 고정욱 글, 서현 그림, 14문제
 - [천재 의사 시건방 - 5.마지막 초능력자](https://book.brown-crab.com/books/bmx8ldlpjw5lad/) — 강효미 글, 유영근 그림, 21문제
+- [크리스마스 돌아오다](https://book.brown-crab.com/books/bmxdmib5m48ei3/) — 박선화 글, 국민지 그림, 18문제
+- [크아앙 나도 무서워질 거야!](https://book.brown-crab.com/books/bmxdmipoz7vu6o/) — 전이슬 글, 김현정 그림, 20문제
 - [키다리 아저씨](https://book.brown-crab.com/books/bmxb9nw4nelye6/) — 원작 진 웹스터, 편역 고마츠바라 히로코, 번역 양수현, 37문제
 - [톰 소여의 모험](https://book.brown-crab.com/books/bmxb8m27apmnxd/) — 마크 트웨인 원작, 나스다 준 편역, 남궁가윤 번역, 25문제
 - [트러블여행사2 전설의 마법 동물 돌보기](https://book.brown-crab.com/books/bmxaf1nkmo7hef/) — 히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김, 35문제
