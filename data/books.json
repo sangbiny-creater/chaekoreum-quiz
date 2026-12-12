@@ -1967,6 +1967,28 @@
    "intro": ""
   },
   {
+   "id": "bmxkaegfjvus98",
+   "title": "왕구리네 떡집",
+   "author": "김리리 글, 김이랑 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxkaegfjvus98.jpg",
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 18,
+     "pages": 59,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797072984614,
+   "createdAt": 1797072221359,
+   "intro": ""
+  },
+  {
    "id": "bmxbvow5njw635",
    "title": "우렁도령 오늘도 숙제완료",
    "author": "강유진 글, 달상 그림",
@@ -2163,6 +2185,28 @@
    ],
    "updatedAt": 1797039973104,
    "createdAt": 1796669272042,
+   "intro": ""
+  },
+  {
+   "id": "bmxkafdusi6szx",
+   "title": "책 먹는 여우의 봄 이야기",
+   "author": "프란치스카 비어만 글·그림",
+   "publisher": "주니어김영사",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxkafdusi6szx.jpg",
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 12,
+     "pages": 56,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797073069514,
+   "createdAt": 1797072264677,
    "intro": ""
   },
   {
@@ -3031,6 +3075,28 @@
    ],
    "updatedAt": 1797039945570,
    "createdAt": 1795960652046,
+   "intro": ""
+  },
+  {
+   "id": "bmxkaewav6cwd6",
+   "title": "하하 자매 떡 집",
+   "author": "김리리 글, 김이랑 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxkaewav6cwd6.jpg",
+   "count": 17,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 17,
+     "pages": 72,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797073147395,
+   "createdAt": 1797072241927,
    "intro": ""
   },
   {

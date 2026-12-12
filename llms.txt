@@ -62,6 +62,7 @@
 - [엽기과학자 프래니8 - 머리카락 괴물의 습격](https://book.brown-crab.com/books/bmxdmommmtnogu/) — 짐 벤트 글·그림, 37문제
 - [엽기과학자 프래니9 - 재앙을 부르는 악마의 머핀](https://book.brown-crab.com/books/bmxdmpfn09v1dz/) — 짐 벤튼 글·그림, 37문제
 - [오즈의 마법사](https://book.brown-crab.com/books/bmx9r62fztvhn9/) — 원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥, 31문제
+- [왕구리네 떡집](https://book.brown-crab.com/books/bmxkaegfjvus98/) — 김리리 글, 김이랑 그림, 18문제
 - [왕자와 거지](https://book.brown-crab.com/books/bmxbayejwp5uii/) — 마크 트웨인 원작, 무라오카 하나코 편역, 무라오카 미에 편저, 양수현 번역, 28문제
 - [요괴 객주 호원각](https://book.brown-crab.com/books/bmx8n84gha602d/) — 글 신은경, 그림 신소현, 42문제
 - [요주의 인물](https://book.brown-crab.com/books/bmx8wca5j0rety/) — 황지영 글, 볼키드 그림, 38문제
@@ -83,6 +84,7 @@
 - [제인 에어](https://book.brown-crab.com/books/bmxbdtlkzt7lhl/) — 샬럿 브론테 원작, 양태석 글, 조성경 그림, 24문제
 - [진짜 나로 변신](https://book.brown-crab.com/books/bmxb26pedpcqch/) — 야마세 다카유키 글, 하세가와 핫치 그림, 20문제
 - [집 없는 아이](https://book.brown-crab.com/books/bmx5616egao63k/) — 엑토르 말로 원작, 양수현 번역, 31문제
+- [책 먹는 여우의 봄 이야기](https://book.brown-crab.com/books/bmxkafdusi6szx/) — 프란치스카 비어만 글·그림, 12문제
 - [책먹는여우의 겨울이야기](https://book.brown-crab.com/books/bmxaesn95dxymt/) — 프란치스카 비어만 글,그림, 12문제
 - [책먹는여우의 여름이야기](https://book.brown-crab.com/books/bmxaehxwcr55rb/) — 프란치스카 비어만 글,그림, 12문제
 - [책이 사라진 날](https://book.brown-crab.com/books/bmxbegymaqn3co/) — 고정욱 글, 서현 그림, 14문제
@@ -113,6 +115,7 @@
 - [프랑켄슈타인](https://book.brown-crab.com/books/bmx55hzpri3dn5/) — 원작 메리 셸리, 글 정희성, 그림 윤현우, 30문제
 - [플랜더스의 개](https://book.brown-crab.com/books/bmxb7kuluxeys7/) — 원작 위다, 편역 니스다 준, 번역 정수현, 25문제
 - [피터팬](https://book.brown-crab.com/books/bmx1wlo26rg9ff/) — 원작 제임스 매슈 배리, 글 양태석, 그림 한송이, 36문제
+- [하하 자매 떡 집](https://book.brown-crab.com/books/bmxkaewav6cwd6/) — 김리리 글, 김이랑 그림, 17문제
 - [학교가 사라진 날](https://book.brown-crab.com/books/bmxbey1z3lj4em/) — 고정욱 글, 허구 그림, 21문제
 - [할머니는 1학년](https://book.brown-crab.com/books/bmxdmqt325ji36/) — 김인자 글, 조미애 그림, 4문제
 - [행복한 왕자](https://book.brown-crab.com/books/bmxjxt6uysrt3s/) — 오스카 와일드 글, 조르주 르루안 그림, 5문제
