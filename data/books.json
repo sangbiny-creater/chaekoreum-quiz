@@ -1825,52 +1825,52 @@
    "lang": "ko",
    "grade": "g12",
    "cover": "covers/bmxdmhuqylzr6s.jpg",
-   "count": 12,
+   "count": 31,
    "chapters": [
     {
      "no": 1,
      "title": "한 번의 실수",
-     "count": 2,
+     "count": 5,
      "pages": 3,
      "start": 2
     },
     {
      "no": 2,
      "title": "파주 슈퍼",
-     "count": 2,
+     "count": 5,
      "pages": 8,
      "start": 5
     },
     {
      "no": 3,
      "title": "괴로운 아침",
-     "count": 2,
+     "count": 7,
      "pages": 8,
      "start": 13
     },
     {
      "no": 4,
      "title": "으악, 큰일났다",
-     "count": 2,
+     "count": 5,
      "pages": 13,
      "start": 21
     },
     {
      "no": 5,
      "title": "우리 선생님도 똥 쌌대",
-     "count": 2,
+     "count": 6,
      "pages": 12,
      "start": 34
     },
     {
      "no": 6,
      "title": "나만 그런 거 아니야",
-     "count": 2,
+     "count": 3,
      "pages": 11,
      "start": 46
     }
    ],
-   "updatedAt": 1796670109893,
+   "updatedAt": 1797039973104,
    "createdAt": 1796669272042,
    "intro": ""
   },
@@ -1973,6 +1973,268 @@
    ],
    "updatedAt": 1796535215879,
    "createdAt": 1796534861123,
+   "intro": ""
+  },
+  {
+   "id": "bmxju8m6ijfejc",
+   "title": "처음 한국사7 - 조선시대",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxju8m6ijfejc.jpg",
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "농업과 상업의 발전",
+     "count": 2,
+     "pages": 2,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "새로운 농업 기술의 등장",
+     "count": 2,
+     "pages": 3,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "넓은 토지를 경작하는 농민의 등장",
+     "count": 2,
+     "pages": 3,
+     "start": 9
+    },
+    {
+     "no": 4,
+     "title": "돈으로 물건을 사고파는 시대",
+     "count": 2,
+     "pages": 3,
+     "start": 12
+    },
+    {
+     "no": 5,
+     "title": "상업의 발달을 이끈 상인들",
+     "count": 2,
+     "pages": 4,
+     "start": 15
+    },
+    {
+     "no": 6,
+     "title": "시장의 큰손으로 등장한 상인들",
+     "count": 2,
+     "pages": 2,
+     "start": 19
+    },
+    {
+     "no": 7,
+     "title": "장돌뱅이의 무대, 장시",
+     "count": 2,
+     "pages": 7,
+     "start": 21
+    },
+    {
+     "no": 8,
+     "title": "새로운 길을 찾은 지식인들",
+     "count": 2,
+     "pages": 5,
+     "start": 28
+    },
+    {
+     "no": 9,
+     "title": "서양 과학에 대한 관심",
+     "count": 2,
+     "pages": 2,
+     "start": 33
+    },
+    {
+     "no": 10,
+     "title": "우리 것에 대한 연구, 국학",
+     "count": 2,
+     "pages": 7,
+     "start": 35
+    },
+    {
+     "no": 11,
+     "title": "양반 관리들의 하수인, 중인",
+     "count": 2,
+     "pages": 2,
+     "start": 42
+    },
+    {
+     "no": 12,
+     "title": "중인들이 모여 살던 중촌",
+     "count": 2,
+     "pages": 3,
+     "start": 44
+    },
+    {
+     "no": 13,
+     "title": "수령보다 더 미움받던 향리",
+     "count": 2,
+     "pages": 2,
+     "start": 47
+    },
+    {
+     "no": 14,
+     "title": "인왕산은 중인 예술가들의 요람",
+     "count": 2,
+     "pages": 3,
+     "start": 49
+    },
+    {
+     "no": 15,
+     "title": "중인도 벼슬하게 해 달라!",
+     "count": 4,
+     "pages": 60,
+     "start": 52
+    }
+   ],
+   "updatedAt": 1797047644525,
+   "createdAt": 1797045075018,
+   "intro": ""
+  },
+  {
+   "id": "bmxjtk809qdk6n",
+   "title": "처음 한국사9 - 일제강점기",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjtk809qdk6n.jpg",
+   "count": 33,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "대한 제국의 멸망",
+     "count": 2,
+     "pages": 2,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "러시아를 꺾은 일본",
+     "count": 2,
+     "pages": 3,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "강제로 맺은 을사늑약",
+     "count": 2,
+     "pages": 5,
+     "start": 9
+    },
+    {
+     "no": 4,
+     "title": "고종 황제를 강제로 하야시키다",
+     "count": 2,
+     "pages": 3,
+     "start": 14
+    },
+    {
+     "no": 5,
+     "title": "불법으로 맺은 한일 병합 조약",
+     "count": 2,
+     "pages": 7,
+     "start": 17
+    },
+    {
+     "no": 6,
+     "title": "나라 되찾기 운동",
+     "count": 2,
+     "pages": 2,
+     "start": 24
+    },
+    {
+     "no": 7,
+     "title": "의병들이 일어나다",
+     "count": 2,
+     "pages": 2,
+     "start": 26
+    },
+    {
+     "no": 8,
+     "title": "항일 의병이 된 군인들",
+     "count": 2,
+     "pages": 3,
+     "start": 28
+    },
+    {
+     "no": 9,
+     "title": "실력으로 일제를 이기자",
+     "count": 2,
+     "pages": 3,
+     "start": 31
+    },
+    {
+     "no": 10,
+     "title": "온 국민이 참여한 나랏빚 갚기",
+     "count": 2,
+     "pages": 3,
+     "start": 34
+    },
+    {
+     "no": 11,
+     "title": "항일 비밀 단체, 신민회",
+     "count": 3,
+     "pages": 7,
+     "start": 37
+    },
+    {
+     "no": 12,
+     "title": "야만적인 무단 통치가 시작되다",
+     "count": 2,
+     "pages": 3,
+     "start": 44
+    },
+    {
+     "no": 13,
+     "title": "농민들을 울린 토지 조사 사업",
+     "count": 2,
+     "pages": 3,
+     "start": 47
+    },
+    {
+     "no": 14,
+     "title": "일제의 쌀 수탈, 산미 증식 계획",
+     "count": 2,
+     "pages": 3,
+     "start": 50
+    },
+    {
+     "no": 15,
+     "title": "경제 활동의 족쇄, 회사령",
+     "count": 4,
+     "pages": 67,
+     "start": 53
+    }
+   ],
+   "updatedAt": 1797047286240,
+   "createdAt": 1797043936905,
+   "intro": ""
+  },
+  {
+   "id": "bmxjvtawi8fvey",
+   "title": "친구란 어떤 사람일까?",
+   "author": "채인선 글, 한지선 그림",
+   "publisher": "미세기",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjvtawi8fvey.jpg",
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 4,
+     "pages": 21,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797050493092,
+   "createdAt": 1797047719794,
    "intro": ""
   },
   {
@@ -2132,6 +2394,256 @@
    "intro": ""
   },
   {
+   "id": "bmxjvunuqz8uwu",
+   "title": "팥빙수 눈사람 펑펑1",
+   "author": "나은 글, 보람 그림",
+   "publisher": "창비",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjvunuqz8uwu.jpg",
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "눈사람 안경점의 펑펑",
+     "count": 2,
+     "pages": 5,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "수상한 발자국의 정체가 궁금해",
+     "count": 4,
+     "pages": 19,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "소풍 날의 날씨가 궁금해",
+     "count": 4,
+     "pages": 30,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "내 짝꿍이 궁금해",
+     "count": 2,
+     "pages": 12,
+     "start": 56
+    },
+    {
+     "no": 5,
+     "title": "직원을 구합니다",
+     "count": 2,
+     "pages": 13,
+     "start": 68
+    }
+   ],
+   "updatedAt": 1797050992336,
+   "createdAt": 1797047783234,
+   "intro": ""
+  },
+  {
+   "id": "bmxjvykov8d8s3",
+   "title": "팥빙수 눈사람 펑펑2",
+   "author": "나은 동화, 보람 그림",
+   "publisher": "창비",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjvykov8d8s3.jpg",
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "펑펑과 스피노",
+     "count": 2,
+     "pages": 10,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "마지막 여행을 부탁해",
+     "count": 3,
+     "pages": 16,
+     "start": 12
+    },
+    {
+     "no": 3,
+     "title": "새 학교의 친구들이 궁금해",
+     "count": 3,
+     "pages": 18,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "지구의 미래가 궁금해",
+     "count": 3,
+     "pages": 16,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "냉장고의 비밀",
+     "count": 2,
+     "pages": 10,
+     "start": 62
+    }
+   ],
+   "updatedAt": 1797051766677,
+   "createdAt": 1797047965759,
+   "intro": ""
+  },
+  {
+   "id": "bmxjxe56fzcqro",
+   "title": "팥빙수 눈사람 펑펑3",
+   "author": "나은 동화, 보람 그림",
+   "publisher": "창비",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjxe56fzcqro.jpg",
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "스피노의 비밀이 궁금해",
+     "count": 2,
+     "pages": 9,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "내 사과를 부탁해",
+     "count": 4,
+     "pages": 20,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "선생님의 정체가 궁금해",
+     "count": 4,
+     "pages": 23,
+     "start": 31
+    },
+    {
+     "no": 4,
+     "title": "일하는 엄마가 궁금해",
+     "count": 3,
+     "pages": 15,
+     "start": 54
+    },
+    {
+     "no": 5,
+     "title": "눈사람이 태어나고",
+     "count": 2,
+     "pages": 8,
+     "start": 69
+    }
+   ],
+   "updatedAt": 1797051405227,
+   "createdAt": 1797050371767,
+   "intro": ""
+  },
+  {
+   "id": "bmxjxi1vyohzi3",
+   "title": "팥빙수 눈사람 펑펑4",
+   "author": "나은 동화, 보람 그림",
+   "publisher": "창비",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjxi1vyohzi3.jpg",
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "눈꽃 축제에 가다!",
+     "count": 3,
+     "pages": 15,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "책 제목이 궁금해",
+     "count": 3,
+     "pages": 16,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "썰매 대회 우승자를 알려 줘",
+     "count": 3,
+     "pages": 15,
+     "start": 33
+    },
+    {
+     "no": 4,
+     "title": "보물이 숨겨진 곳을 알려 줘",
+     "count": 3,
+     "pages": 15,
+     "start": 48
+    },
+    {
+     "no": 5,
+     "title": "슈퍼스타 북극곰 스피노",
+     "count": 2,
+     "pages": 10,
+     "start": 63
+    }
+   ],
+   "updatedAt": 1797051889056,
+   "createdAt": 1797050554126,
+   "intro": ""
+  },
+  {
+   "id": "bmxjxj1oeipzwv",
+   "title": "팥빙수 눈사람 펑펑5",
+   "author": "나은 동화, 보람 그림",
+   "publisher": "창비",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjxj1oeipzwv.jpg",
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "비밀 붕어빵",
+     "count": 3,
+     "pages": 18,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "여울이의 어린 시절이 궁금해",
+     "count": 3,
+     "pages": 16,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "팥빙수산 꼭대기가 궁금해",
+     "count": 4,
+     "pages": 17,
+     "start": 36
+    },
+    {
+     "no": 4,
+     "title": "루이 브라유가 궁금해",
+     "count": 3,
+     "pages": 15,
+     "start": 53
+    },
+    {
+     "no": 5,
+     "title": "눈 오는 날의 기적",
+     "count": 2,
+     "pages": 9,
+     "start": 68
+    }
+   ],
+   "updatedAt": 1797051968360,
+   "createdAt": 1797050600511,
+   "intro": ""
+  },
+  {
    "id": "bmx1wlo26rg9ff",
    "title": "피터팬",
    "author": "원작 제임스 매슈 배리, 글 양태석, 그림 한송이",
@@ -2226,7 +2738,7 @@
      "start": 115
     }
    ],
-   "updatedAt": 1796467787830,
+   "updatedAt": 1797039945570,
    "createdAt": 1795960652046,
    "intro": ""
   },
@@ -2306,6 +2818,72 @@
    ],
    "updatedAt": 1796541727578,
    "createdAt": 1796535658623,
+   "intro": ""
+  },
+  {
+   "id": "bmxdmqt325ji36",
+   "title": "할머니는 1학년",
+   "author": "김인자 글, 조미애 그림",
+   "publisher": "내인생의책",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxdmqt325ji36.jpg",
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 4,
+     "pages": 27,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797045407332,
+   "createdAt": 1796669689790,
+   "intro": ""
+  },
+  {
+   "id": "bmxjxt6uysrt3s",
+   "title": "행복한 왕자",
+   "author": "오스카 와일드 글, 조르주 르루안 그림",
+   "publisher": "어린이 작가정신",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjxt6uysrt3s.jpg",
+   "count": 5,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 5,
+     "pages": 32,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797051224353,
+   "createdAt": 1797051073787,
+   "intro": ""
+  },
+  {
+   "id": "bmxjxzb5kfwotu",
+   "title": "행복한 청소부",
+   "author": "모니카 페트 글, 안토니 보라틴스키 그림",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjxzb5kfwotu.jpg",
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "count": 4,
+     "pages": 29,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797052031332,
+   "createdAt": 1797051359288,
    "intro": ""
   },
   {
@@ -2766,6 +3344,70 @@
    ],
    "updatedAt": 1796390938892,
    "createdAt": 1796133948123,
+   "intro": ""
+  },
+  {
+   "id": "bmxjy1lelptjee",
+   "title": "두근두근 팡팡 행운 사용법",
+   "author": "고수산나 글, 이수현 그림",
+   "publisher": "그린북",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjy1lelptjee.jpg",
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "오늘도 꽝이다, 꽝!",
+     "count": 2,
+     "pages": 11,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "행운복권 세 장",
+     "count": 2,
+     "pages": 13,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "나도 이제 행운아야",
+     "count": 2,
+     "pages": 9,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "세번째 행운 복권을 긁자",
+     "count": 2,
+     "pages": 13,
+     "start": 35
+    },
+    {
+     "no": 5,
+     "title": "엄마, 미안해요, 정말로",
+     "count": 2,
+     "pages": 13,
+     "start": 48
+    },
+    {
+     "no": 6,
+     "title": "줬다 뺐는게 어디 있냐?",
+     "count": 2,
+     "pages": 8,
+     "start": 61
+    },
+    {
+     "no": 7,
+     "title": "진짜 행운",
+     "count": 2,
+     "pages": 8,
+     "start": 69
+    }
+   ],
+   "updatedAt": 1797051880924,
+   "createdAt": 1797051465885,
    "intro": ""
   },
   {
@@ -4120,6 +4762,112 @@
    "intro": ""
   },
   {
+   "id": "bmxdmqa9zhqqj9",
+   "title": "엽기과학자 프래니10 - 두꺼비 바이러스에 걸린 프래니",
+   "author": "짐 벤튼 글·그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxdmqa9zhqqj9.jpg",
+   "count": 27,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 11,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "이고르의 새로운 취미",
+     "count": 2,
+     "pages": 23,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "돌이킬 수 없는 우정",
+     "count": 3,
+     "pages": 14,
+     "start": 36
+    },
+    {
+     "no": 4,
+     "title": "진짜 문제는",
+     "count": 2,
+     "pages": 4,
+     "start": 50
+    },
+    {
+     "no": 5,
+     "title": "기분 분리하기",
+     "count": 2,
+     "pages": 15,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "아무것도 하고 싶지 않아",
+     "count": 2,
+     "pages": 12,
+     "start": 69
+    },
+    {
+     "no": 7,
+     "title": "이런 기분 처음이야",
+     "count": 2,
+     "pages": 5,
+     "start": 81
+    },
+    {
+     "no": 8,
+     "title": "난 너의 의무감이야",
+     "count": 2,
+     "pages": 22,
+     "start": 86
+    },
+    {
+     "no": 9,
+     "title": "흩어진 기분을 잡아라!",
+     "count": 2,
+     "pages": 22,
+     "start": 108
+    },
+    {
+     "no": 10,
+     "title": "꼭꼭 숨어라",
+     "count": 2,
+     "pages": 9,
+     "start": 130
+    },
+    {
+     "no": 11,
+     "title": "모든 재료가 어우러진 수프처럼",
+     "count": 2,
+     "pages": 29,
+     "start": 139
+    },
+    {
+     "no": 12,
+     "title": "치료제 모기",
+     "count": 2,
+     "pages": 10,
+     "start": 168
+    },
+    {
+     "no": 13,
+     "title": "마지막 실험",
+     "count": 2,
+     "pages": 10,
+     "start": 178
+    }
+   ],
+   "updatedAt": 1797045355316,
+   "createdAt": 1796669665415,
+   "intro": ""
+  },
+  {
    "id": "bmxdmjs6cyg3g9",
    "title": "엽기과학자 프래니3- 투명인간이 된 프래니",
    "author": "짐 벤트 글·그림",
@@ -4392,6 +5140,620 @@
    ],
    "updatedAt": 1796670881600,
    "createdAt": 1796669406559,
+   "intro": ""
+  },
+  {
+   "id": "bmxdmlr5vsqnqn",
+   "title": "엽기과학자 프래니5 - 지구 최후의 날 시한폭탄",
+   "author": "짐 벤트 글·그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxdmlr5vsqnqn.jpg",
+   "count": 38,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 4,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "얼굴을 잃어버린 프래니",
+     "count": 2,
+     "pages": 5,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "엄마는 알고 있다",
+     "count": 2,
+     "pages": 5,
+     "start": 11
+    },
+    {
+     "no": 4,
+     "title": "텔레비전을 이용하라",
+     "count": 3,
+     "pages": 6,
+     "start": 16
+    },
+    {
+     "no": 5,
+     "title": "텔레비전이 시키는 대로",
+     "count": 2,
+     "pages": 4,
+     "start": 22
+    },
+    {
+     "no": 6,
+     "title": "지구 최후의 날",
+     "count": 2,
+     "pages": 5,
+     "start": 26
+    },
+    {
+     "no": 7,
+     "title": "하필이면 그걸 삼키다니",
+     "count": 3,
+     "pages": 13,
+     "start": 31
+    },
+    {
+     "no": 8,
+     "title": "이고르, 네가 폭탄을 삼켰어",
+     "count": 3,
+     "pages": 4,
+     "start": 44
+    },
+    {
+     "no": 9,
+     "title": "내가 가는 길이 지저분하더라도",
+     "count": 3,
+     "pages": 7,
+     "start": 48
+    },
+    {
+     "no": 10,
+     "title": "이고르 콧구멍 속으로",
+     "count": 2,
+     "pages": 4,
+     "start": 55
+    },
+    {
+     "no": 11,
+     "title": "깊고 깜깜한 목구멍",
+     "count": 2,
+     "pages": 4,
+     "start": 59
+    },
+    {
+     "no": 12,
+     "title": "무슨 배 속이 이래?",
+     "count": 2,
+     "pages": 2,
+     "start": 63
+    },
+    {
+     "no": 13,
+     "title": "껌, 껌, 껌 온통 껌이야",
+     "count": 2,
+     "pages": 6,
+     "start": 65
+    },
+    {
+     "no": 14,
+     "title": "나사돌리개가 앞길을 막는구나",
+     "count": 2,
+     "pages": 6,
+     "start": 71
+    },
+    {
+     "no": 15,
+     "title": "텔레비전 채널을 돌려라",
+     "count": 2,
+     "pages": 14,
+     "start": 77
+    },
+    {
+     "no": 16,
+     "title": "이고르, 참지 않아도 돼!",
+     "count": 2,
+     "pages": 11,
+     "start": 91
+    },
+    {
+     "no": 17,
+     "title": "위험한 물건들을 없애자",
+     "count": 2,
+     "pages": 8,
+     "start": 102
+    }
+   ],
+   "updatedAt": 1797041169733,
+   "createdAt": 1796669454019,
+   "intro": ""
+  },
+  {
+   "id": "bmxdmmt1u3q5ln",
+   "title": "엽기과학자 프래니6 - 복제로봇과 프래니의 대결",
+   "author": "짐 벤튼 글·그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxdmmt1u3q5ln.jpg",
+   "count": 41,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 4,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "프래니의 즐거운 학교생활",
+     "count": 2,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "과외는 힘들어",
+     "count": 2,
+     "pages": 4,
+     "start": 14
+    },
+    {
+     "no": 4,
+     "title": "너무너무 바빠",
+     "count": 4,
+     "pages": 9,
+     "start": 18
+    },
+    {
+     "no": 5,
+     "title": "협동해서 일하자",
+     "count": 4,
+     "pages": 5,
+     "start": 27
+    },
+    {
+     "no": 6,
+     "title": "과외를 위한 놀라운 계획",
+     "count": 2,
+     "pages": 3,
+     "start": 32
+    },
+    {
+     "no": 7,
+     "title": "내가 하나, 둘, 셋, 넷이야",
+     "count": 4,
+     "pages": 6,
+     "start": 35
+    },
+    {
+     "no": 8,
+     "title": "프래니로봇들이 다 알아서 해",
+     "count": 3,
+     "pages": 7,
+     "start": 41
+    },
+    {
+     "no": 9,
+     "title": "우리는 최고가 될 수 있어요",
+     "count": 2,
+     "pages": 6,
+     "start": 48
+    },
+    {
+     "no": 10,
+     "title": "프래니를 꼼짝 못 하게 만들자",
+     "count": 2,
+     "pages": 6,
+     "start": 54
+    },
+    {
+     "no": 11,
+     "title": "샌드위치로 만들어 줄까",
+     "count": 2,
+     "pages": 11,
+     "start": 60
+    },
+    {
+     "no": 12,
+     "title": "칼보다 더 센 무기는 뭘까",
+     "count": 3,
+     "pages": 7,
+     "start": 71
+    },
+    {
+     "no": 13,
+     "title": "더 높이 차 봐",
+     "count": 2,
+     "pages": 6,
+     "start": 78
+    },
+    {
+     "no": 14,
+     "title": "특별 요리법으로 물리치다",
+     "count": 3,
+     "pages": 12,
+     "start": 84
+    },
+    {
+     "no": 15,
+     "title": "오이절임은 언제나 곁들여야 해",
+     "count": 2,
+     "pages": 4,
+     "start": 96
+    },
+    {
+     "no": 16,
+     "title": "엄마랑 마음이 통했어",
+     "count": 2,
+     "pages": 5,
+     "start": 100
+    }
+   ],
+   "updatedAt": 1797042559067,
+   "createdAt": 1796669503122,
+   "intro": ""
+  },
+  {
+   "id": "bmxdmnn2nqd9de",
+   "title": "엽기과학자 프래니7 - 반장선거에 나간 프래니",
+   "author": "짐 벤튼 글, 짐 벤튼 그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxdmnn2nqd9de.jpg",
+   "count": 43,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 11,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "구멍 뚫린 의자",
+     "count": 2,
+     "pages": 11,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "슬슬 시작해 볼까",
+     "count": 3,
+     "pages": 9,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "이렇게 좋은 생각을 아무도 몰라 주다니",
+     "count": 3,
+     "pages": 6,
+     "start": 33
+    },
+    {
+     "no": 5,
+     "title": "너희들이 바라는 걸 다 들어주지",
+     "count": 2,
+     "pages": 6,
+     "start": 39
+    },
+    {
+     "no": 6,
+     "title": "걸음아, 나 살려라",
+     "count": 3,
+     "pages": 7,
+     "start": 45
+    },
+    {
+     "no": 7,
+     "title": "꿰매 보자, 꿰매 보자",
+     "count": 2,
+     "pages": 6,
+     "start": 52
+    },
+    {
+     "no": 8,
+     "title": "알쏭달쏭한 녀석을 만들어 보자",
+     "count": 4,
+     "pages": 15,
+     "start": 58
+    },
+    {
+     "no": 9,
+     "title": "위풍당당 프래니",
+     "count": 4,
+     "pages": 9,
+     "start": 73
+    },
+    {
+     "no": 10,
+     "title": "내친김에 더 나아가 볼까",
+     "count": 3,
+     "pages": 8,
+     "start": 82
+    },
+    {
+     "no": 11,
+     "title": "본다, 본다, 너를 본다",
+     "count": 4,
+     "pages": 9,
+     "start": 90
+    },
+    {
+     "no": 12,
+     "title": "가만히 누워서 천리를 본다네",
+     "count": 2,
+     "pages": 9,
+     "start": 99
+    },
+    {
+     "no": 13,
+     "title": "세상의 왕이 될 거야",
+     "count": 3,
+     "pages": 7,
+     "start": 108
+    },
+    {
+     "no": 14,
+     "title": "어서 나를 구해 줘!",
+     "count": 3,
+     "pages": 15,
+     "start": 115
+    },
+    {
+     "no": 15,
+     "title": "정치가 적성에 안 맞았을 뿐이야",
+     "count": 3,
+     "pages": 9,
+     "start": 130
+    }
+   ],
+   "updatedAt": 1797043684868,
+   "createdAt": 1796669542031,
+   "intro": ""
+  },
+  {
+   "id": "bmxdmommmtnogu",
+   "title": "엽기과학자 프래니8 - 머리카락 괴물의 습격",
+   "author": "짐 벤트 글·그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxdmommmtnogu.jpg",
+   "count": 37,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 4,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "엄마는 괴상한 걸 좋아하셔",
+     "count": 2,
+     "pages": 19,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "화장품 발사기",
+     "count": 2,
+     "pages": 3,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "손톱이 자라는 매니큐어",
+     "count": 3,
+     "pages": 5,
+     "start": 28
+    },
+    {
+     "no": 5,
+     "title": "장대처럼 높은 구두",
+     "count": 2,
+     "pages": 6,
+     "start": 33
+    },
+    {
+     "no": 6,
+     "title": "꼼틀꼼틀 꽁지 머리",
+     "count": 3,
+     "pages": 10,
+     "start": 39
+    },
+    {
+     "no": 7,
+     "title": "이건 엄마도 좋아하실 거야",
+     "count": 2,
+     "pages": 4,
+     "start": 49
+    },
+    {
+     "no": 8,
+     "title": "욕심 많은 머리카락",
+     "count": 2,
+     "pages": 4,
+     "start": 53
+    },
+    {
+     "no": 9,
+     "title": "어쩌다 이 꼴이 된 걸까",
+     "count": 3,
+     "pages": 12,
+     "start": 57
+    },
+    {
+     "no": 10,
+     "title": "머리카락 조랑말",
+     "count": 3,
+     "pages": 13,
+     "start": 69
+    },
+    {
+     "no": 11,
+     "title": "이고르는 최고의 조수야",
+     "count": 3,
+     "pages": 5,
+     "start": 82
+    },
+    {
+     "no": 12,
+     "title": "누가 감히 내 털을 잡아당겨?",
+     "count": 3,
+     "pages": 7,
+     "start": 87
+    },
+    {
+     "no": 13,
+     "title": "머리카락 돼지 땋기",
+     "count": 4,
+     "pages": 11,
+     "start": 94
+    },
+    {
+     "no": 14,
+     "title": "지금 그대로도 멋져",
+     "count": 3,
+     "pages": 11,
+     "start": 105
+    }
+   ],
+   "updatedAt": 1797044241888,
+   "createdAt": 1796669588111,
+   "intro": ""
+  },
+  {
+   "id": "bmxdmpfn09v1dz",
+   "title": "엽기과학자 프래니9 - 재앙을 부르는 악마의 머핀",
+   "author": "짐 벤튼 글·그림",
+   "publisher": "사파리",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxdmpfn09v1dz.jpg",
+   "count": 37,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엽기 과학자 프래니의 집",
+     "count": 2,
+     "pages": 7,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "오븐 준비 완료",
+     "count": 2,
+     "pages": 11,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "실패한 과자 판매",
+     "count": 2,
+     "pages": 12,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "쿠키 굽기쯤이야",
+     "count": 2,
+     "pages": 5,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "제빵 로봇 만들기",
+     "count": 3,
+     "pages": 11,
+     "start": 37
+    },
+    {
+     "no": 6,
+     "title": "세상 최고의 머핀",
+     "count": 3,
+     "pages": 10,
+     "start": 48
+    },
+    {
+     "no": 7,
+     "title": "머핀이 가져온 행운",
+     "count": 2,
+     "pages": 6,
+     "start": 58
+    },
+    {
+     "no": 8,
+     "title": "머핀을 더 많이 만들려면",
+     "count": 2,
+     "pages": 3,
+     "start": 64
+    },
+    {
+     "no": 9,
+     "title": "머핀맨의 제빵소",
+     "count": 2,
+     "pages": 3,
+     "start": 67
+    },
+    {
+     "no": 10,
+     "title": "머핀에 푹 빠진 아이들",
+     "count": 3,
+     "pages": 12,
+     "start": 70
+    },
+    {
+     "no": 11,
+     "title": "좋은 게 좋은 것이 아닐 수도",
+     "count": 3,
+     "pages": 20,
+     "start": 82
+    },
+    {
+     "no": 12,
+     "title": "똑똑한 아이는 주저앉지 않아",
+     "count": 3,
+     "pages": 7,
+     "start": 102
+    },
+    {
+     "no": 13,
+     "title": "아주 특별한 헬멧",
+     "count": 2,
+     "pages": 15,
+     "start": 109
+    },
+    {
+     "no": 14,
+     "title": "머핀맨과의 작별",
+     "count": 4,
+     "pages": 12,
+     "start": 124
+    },
+    {
+     "no": 15,
+     "title": "이제 난 가마일 뿐",
+     "count": 2,
+     "pages": 9,
+     "start": 136
+    }
+   ],
+   "updatedAt": 1797044788933,
+   "createdAt": 1796669625708,
    "intro": ""
   },
   {
@@ -4959,6 +6321,91 @@
    ],
    "updatedAt": 1796565144148,
    "createdAt": 1796564971006,
+   "intro": ""
+  },
+  {
+   "id": "bmxbnavwi039vi",
+   "title": "이상한 무인 사진관",
+   "author": "서아람 글, 안병현 그림",
+   "publisher": "리곰스쿨",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxbnavwi039vi.jpg",
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "나이를 바꿔 주는 어른 네 컷",
+     "count": 4,
+     "pages": 23,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "‘좋아요’ 생성 인싸 포토",
+     "count": 3,
+     "pages": 12,
+     "start": 30
+    },
+    {
+     "no": 3,
+     "title": "K-제사에 끌려온 초등학생, 과연 조상님 귀신은 나타날 것인가?",
+     "count": 2,
+     "pages": 6,
+     "start": 42
+    },
+    {
+     "no": 4,
+     "title": "키 커지는 롱롱 필름",
+     "count": 3,
+     "pages": 20,
+     "start": 48
+    },
+    {
+     "no": 5,
+     "title": "집사 전용 캣 스마일",
+     "count": 4,
+     "pages": 25,
+     "start": 68
+    },
+    {
+     "no": 6,
+     "title": "셀프 편집 패밀리 포토샵",
+     "count": 2,
+     "pages": 1,
+     "start": 93
+    },
+    {
+     "no": 7,
+     "title": "무인 사진관",
+     "count": 4,
+     "pages": 18,
+     "start": 94
+    },
+    {
+     "no": 8,
+     "title": "렌즈를 보고 웃어 주세요, 브이!",
+     "count": 2,
+     "pages": 6,
+     "start": 112
+    },
+    {
+     "no": 9,
+     "title": "레전드 프로게이머 폴라로이드",
+     "count": 4,
+     "pages": 24,
+     "start": 118
+    },
+    {
+     "no": 10,
+     "title": "커플 탄생 러브러브 머그잔",
+     "count": 4,
+     "pages": 27,
+     "start": 142
+    }
+   ],
+   "updatedAt": 1796550328898,
+   "createdAt": 1796549694211,
    "intro": ""
   },
   {
@@ -5816,6 +7263,1092 @@
    ],
    "updatedAt": 1796390903592,
    "createdAt": 1796157890728,
+   "intro": ""
+  },
+  {
+   "id": "bmxjuvofx882tk",
+   "title": "처음 한국사1 - 선사시대와 고조선",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjuvofx882tk.jpg",
+   "count": 40,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "두 발로 걷고 불을 사용하다",
+     "count": 2,
+     "pages": 2,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "돌로 간단한 도구를 만들다",
+     "count": 2,
+     "pages": 2,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "삶의 보금자리, 동굴",
+     "count": 2,
+     "pages": 4,
+     "start": 8
+    },
+    {
+     "no": 4,
+     "title": "구석기 사람들은 날쌘 사냥꾼",
+     "count": 2,
+     "pages": 8,
+     "start": 12
+    },
+    {
+     "no": 5,
+     "title": "강가에 움집을 짓고 살다",
+     "count": 2,
+     "pages": 3,
+     "start": 20
+    },
+    {
+     "no": 6,
+     "title": "농사를 지으며 풍요로워진 식탁",
+     "count": 2,
+     "pages": 3,
+     "start": 23
+    },
+    {
+     "no": 7,
+     "title": "그릇을 만들고 옷감을 짜다",
+     "count": 2,
+     "pages": 2,
+     "start": 26
+    },
+    {
+     "no": 8,
+     "title": "불평등이 생기기 시작하다",
+     "count": 2,
+     "pages": 6,
+     "start": 28
+    },
+    {
+     "no": 9,
+     "title": "청동기 시대가 열리다",
+     "count": 2,
+     "pages": 3,
+     "start": 34
+    },
+    {
+     "no": 10,
+     "title": "전쟁이 시작되다",
+     "count": 2,
+     "pages": 2,
+     "start": 37
+    },
+    {
+     "no": 11,
+     "title": "고인돌의 주인들",
+     "count": 2,
+     "pages": 5,
+     "start": 39
+    },
+    {
+     "no": 12,
+     "title": "한반도의 첫 나라, 고조선",
+     "count": 2,
+     "pages": 2,
+     "start": 44
+    },
+    {
+     "no": 13,
+     "title": "고조선을 세운 단군왕검",
+     "count": 2,
+     "pages": 3,
+     "start": 46
+    },
+    {
+     "no": 14,
+     "title": "계급과 사회 질서가 생기다",
+     "count": 2,
+     "pages": 2,
+     "start": 49
+    },
+    {
+     "no": 15,
+     "title": "북방의 새로운 강자, 고조선",
+     "count": 2,
+     "pages": 3,
+     "start": 51
+    },
+    {
+     "no": 16,
+     "title": "고조선 사람들의 의식주",
+     "count": 2,
+     "pages": 10,
+     "start": 54
+    },
+    {
+     "no": 17,
+     "title": "가축을 귀하게 여긴 나라, 부여",
+     "count": 2,
+     "pages": 4,
+     "start": 64
+    },
+    {
+     "no": 18,
+     "title": "소금의 나라, 옥저",
+     "count": 2,
+     "pages": 1,
+     "start": 68
+    },
+    {
+     "no": 19,
+     "title": "활과 말의 나라, 동예",
+     "count": 2,
+     "pages": 1,
+     "start": 69
+    },
+    {
+     "no": 20,
+     "title": "한반도 남쪽에 자리 잡은 삼한",
+     "count": 2,
+     "pages": 6,
+     "start": 70
+    }
+   ],
+   "updatedAt": 1797050413242,
+   "createdAt": 1797046151037,
+   "intro": ""
+  },
+  {
+   "id": "bmxjthorv7m4g9",
+   "title": "처음 한국사10 - 대한민국",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjthorv7m4g9.jpg",
+   "count": 44,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "꿈처럼 다가온 해방",
+     "count": 3,
+     "pages": 5,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "미군과 소련군이 들어오다",
+     "count": 3,
+     "pages": 3,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "신탁 통치 찬반 운동",
+     "count": 5,
+     "pages": 4,
+     "start": 12
+    },
+    {
+     "no": 4,
+     "title": "분단으로 치닫는 남북한",
+     "count": 3,
+     "pages": 4,
+     "start": 16
+    },
+    {
+     "no": 5,
+     "title": "대한민국을 수립하다",
+     "count": 3,
+     "pages": 8,
+     "start": 20
+    },
+    {
+     "no": 6,
+     "title": "분단 이후 더 심해진 좌우 대립",
+     "count": 3,
+     "pages": 6,
+     "start": 28
+    },
+    {
+     "no": 7,
+     "title": "유엔군과 중국군의 참전",
+     "count": 4,
+     "pages": 6,
+     "start": 34
+    },
+    {
+     "no": 8,
+     "title": "어두운 죽음의 시대",
+     "count": 2,
+     "pages": 2,
+     "start": 40
+    },
+    {
+     "no": 9,
+     "title": "독재자가 된 이승만과 김일성",
+     "count": 5,
+     "pages": 8,
+     "start": 42
+    },
+    {
+     "no": 10,
+     "title": "한국의 첫 민주 정부",
+     "count": 3,
+     "pages": 3,
+     "start": 50
+    },
+    {
+     "no": 11,
+     "title": "군화발에 짓밟힌 민주주의",
+     "count": 10,
+     "pages": 75,
+     "start": 53
+    }
+   ],
+   "updatedAt": 1797046797207,
+   "createdAt": 1797043818667,
+   "intro": ""
+  },
+  {
+   "id": "bmxjuudlk5gqwf",
+   "title": "처음 한국사2 - 삼국시대",
+   "author": "김정호·이석근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjuudlk5gqwf.jpg",
+   "count": 43,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "위기에 빠진 백제",
+     "count": 2,
+     "pages": 3,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "당과 손을 잡은 신라",
+     "count": 2,
+     "pages": 3,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "전쟁의 막이 오르다",
+     "count": 2,
+     "pages": 1,
+     "start": 10
+    },
+    {
+     "no": 4,
+     "title": "백제 부흥군, 전의를 불태우다!",
+     "count": 2,
+     "pages": 3,
+     "start": 11
+    },
+    {
+     "no": 5,
+     "title": "불타는 평양성",
+     "count": 2,
+     "pages": 3,
+     "start": 14
+    },
+    {
+     "no": 6,
+     "title": "신라, 삼국을 통일하다!",
+     "count": 2,
+     "pages": 7,
+     "start": 17
+    },
+    {
+     "no": 7,
+     "title": "삼국을 통일한 문무왕의 고민",
+     "count": 2,
+     "pages": 2,
+     "start": 24
+    },
+    {
+     "no": 8,
+     "title": "왕권을 튼튼하게 만든 신문왕",
+     "count": 2,
+     "pages": 4,
+     "start": 26
+    },
+    {
+     "no": 9,
+     "title": "해적을 물리친 해상왕 장보고",
+     "count": 2,
+     "pages": 2,
+     "start": 30
+    },
+    {
+     "no": 10,
+     "title": "신라를 해상 강국으로 이끈 신라 배",
+     "count": 2,
+     "pages": 6,
+     "start": 32
+    },
+    {
+     "no": 11,
+     "title": "고구려 땅에서 발해가 일어나다",
+     "count": 2,
+     "pages": 3,
+     "start": 38
+    },
+    {
+     "no": 12,
+     "title": "당의 콧대를 꺾은 무왕",
+     "count": 2,
+     "pages": 2,
+     "start": 41
+    },
+    {
+     "no": 13,
+     "title": "해상 무역으로 강대국이 된 발해",
+     "count": 2,
+     "pages": 2,
+     "start": 43
+    },
+    {
+     "no": 14,
+     "title": "바다 동쪽의 융성한 나라",
+     "count": 2,
+     "pages": 7,
+     "start": 45
+    },
+    {
+     "no": 15,
+     "title": "사치스러운 생활을 한 진골 귀족",
+     "count": 2,
+     "pages": 2,
+     "start": 52
+    },
+    {
+     "no": 16,
+     "title": "발해는 여러 종족이 모여 사는 국가",
+     "count": 3,
+     "pages": 10,
+     "start": 54
+    },
+    {
+     "no": 17,
+     "title": "서민들도 불교를 믿다",
+     "count": 2,
+     "pages": 3,
+     "start": 64
+    },
+    {
+     "no": 18,
+     "title": "불국사와 석굴암을 지은 김대성",
+     "count": 2,
+     "pages": 3,
+     "start": 67
+    },
+    {
+     "no": 19,
+     "title": "대재앙을 극복하기 위한 노력",
+     "count": 2,
+     "pages": 3,
+     "start": 70
+    },
+    {
+     "no": 20,
+     "title": "문화 발전에 기여한 6두품",
+     "count": 2,
+     "pages": 2,
+     "start": 73
+    },
+    {
+     "no": 21,
+     "title": "발해의 불교문화",
+     "count": 2,
+     "pages": 5,
+     "start": 75
+    }
+   ],
+   "updatedAt": 1797049983109,
+   "createdAt": 1797046090329,
+   "intro": ""
+  },
+  {
+   "id": "bmxjuspa3wiwlj",
+   "title": "처음 한국사3 - 남북국시대",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjuspa3wiwlj.jpg",
+   "count": 43,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "위기에 빠진 백제",
+     "count": 2,
+     "pages": 3,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "당과 손을 잡은 신라",
+     "count": 2,
+     "pages": 3,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "전쟁의 막이 오르다",
+     "count": 2,
+     "pages": 1,
+     "start": 10
+    },
+    {
+     "no": 4,
+     "title": "백제 부흥군, 전의를 불태우다!",
+     "count": 2,
+     "pages": 3,
+     "start": 11
+    },
+    {
+     "no": 5,
+     "title": "불타는 평양성",
+     "count": 2,
+     "pages": 3,
+     "start": 14
+    },
+    {
+     "no": 6,
+     "title": "신라, 삼국을 통일하다!",
+     "count": 2,
+     "pages": 7,
+     "start": 17
+    },
+    {
+     "no": 7,
+     "title": "삼국을 통일한 문무왕의 고민",
+     "count": 2,
+     "pages": 2,
+     "start": 24
+    },
+    {
+     "no": 8,
+     "title": "왕권을 튼튼하게 만든 신문왕",
+     "count": 2,
+     "pages": 4,
+     "start": 26
+    },
+    {
+     "no": 9,
+     "title": "해적을 물리친 해상왕 장보고",
+     "count": 2,
+     "pages": 2,
+     "start": 30
+    },
+    {
+     "no": 10,
+     "title": "신라를 해상 강국으로 이끈 신라 배",
+     "count": 2,
+     "pages": 6,
+     "start": 32
+    },
+    {
+     "no": 11,
+     "title": "고구려 땅에서 발해가 일어나다",
+     "count": 2,
+     "pages": 3,
+     "start": 38
+    },
+    {
+     "no": 12,
+     "title": "당의 콧대를 꺾은 무왕",
+     "count": 2,
+     "pages": 2,
+     "start": 41
+    },
+    {
+     "no": 13,
+     "title": "해상 무역으로 강대국이 된 발해",
+     "count": 2,
+     "pages": 2,
+     "start": 43
+    },
+    {
+     "no": 14,
+     "title": "바다 동쪽의 융성한 나라",
+     "count": 2,
+     "pages": 7,
+     "start": 45
+    },
+    {
+     "no": 15,
+     "title": "사치스러운 생활을 한 진골 귀족",
+     "count": 2,
+     "pages": 2,
+     "start": 52
+    },
+    {
+     "no": 16,
+     "title": "발해는 여러 종족이 모여 사는 국가",
+     "count": 3,
+     "pages": 10,
+     "start": 54
+    },
+    {
+     "no": 17,
+     "title": "서민들도 불교를 믿다",
+     "count": 2,
+     "pages": 3,
+     "start": 64
+    },
+    {
+     "no": 18,
+     "title": "불국사와 석굴암을 지은 김대성",
+     "count": 2,
+     "pages": 3,
+     "start": 67
+    },
+    {
+     "no": 19,
+     "title": "대재앙을 극복하기 위한 노력",
+     "count": 2,
+     "pages": 3,
+     "start": 70
+    },
+    {
+     "no": 20,
+     "title": "문화 발전에 기여한 6두품",
+     "count": 2,
+     "pages": 2,
+     "start": 73
+    },
+    {
+     "no": 21,
+     "title": "발해의 불교문화",
+     "count": 2,
+     "pages": 5,
+     "start": 75
+    }
+   ],
+   "updatedAt": 1797049703539,
+   "createdAt": 1797046012155,
+   "intro": ""
+  },
+  {
+   "id": "bmxjurhjm11od7",
+   "title": "처음 한국사4 - 고려시대",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjurhjm11od7.jpg",
+   "count": 41,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "고려의 성립",
+     "count": 2,
+     "pages": 2,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "천년 왕국 신라의 몰락",
+     "count": 2,
+     "pages": 2,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "다시 세 나라로",
+     "count": 2,
+     "pages": 3,
+     "start": 8
+    },
+    {
+     "no": 4,
+     "title": "왕건이 고려를 세우다",
+     "count": 2,
+     "pages": 4,
+     "start": 11
+    },
+    {
+     "no": 5,
+     "title": "고려가 후삼국을 통일하다",
+     "count": 2,
+     "pages": 5,
+     "start": 15
+    },
+    {
+     "no": 6,
+     "title": "나라의 모습이 갖추어지다",
+     "count": 2,
+     "pages": 2,
+     "start": 20
+    },
+    {
+     "no": 7,
+     "title": "왕권을 강화한 광종",
+     "count": 2,
+     "pages": 2,
+     "start": 22
+    },
+    {
+     "no": 8,
+     "title": "유교를 통치 이념으로 삼은 성종",
+     "count": 3,
+     "pages": 8,
+     "start": 24
+    },
+    {
+     "no": 9,
+     "title": "과거로 특권층이 된 문벌 귀족",
+     "count": 2,
+     "pages": 2,
+     "start": 32
+    },
+    {
+     "no": 10,
+     "title": "신라 지배층과 문벌 귀족의 차이",
+     "count": 2,
+     "pages": 2,
+     "start": 34
+    },
+    {
+     "no": 11,
+     "title": "문벌 귀족은 사치를 좋아해",
+     "count": 2,
+     "pages": 8,
+     "start": 36
+    },
+    {
+     "no": 12,
+     "title": "문벌 귀족을 위협한 묘청의 난",
+     "count": 2,
+     "pages": 3,
+     "start": 44
+    },
+    {
+     "no": 13,
+     "title": "젊은 문신에게 뺨을 맞은 대장군",
+     "count": 2,
+     "pages": 3,
+     "start": 47
+    },
+    {
+     "no": 14,
+     "title": "무신들의 나라가 된 고려",
+     "count": 2,
+     "pages": 3,
+     "start": 50
+    },
+    {
+     "no": 15,
+     "title": "신분 해방을 외치며 봉기한 만적",
+     "count": 2,
+     "pages": 7,
+     "start": 53
+    },
+    {
+     "no": 16,
+     "title": "거란과 여진의 침략을 막아 내다",
+     "count": 2,
+     "pages": 3,
+     "start": 60
+    },
+    {
+     "no": 17,
+     "title": "몽골 제국의 침략이 시작되다",
+     "count": 2,
+     "pages": 3,
+     "start": 63
+    },
+    {
+     "no": 18,
+     "title": "황제의 사위가 된 고려 왕",
+     "count": 2,
+     "pages": 3,
+     "start": 66
+    },
+    {
+     "no": 19,
+     "title": "무너져 가는 고려 왕조",
+     "count": 4,
+     "pages": 65,
+     "start": 69
+    }
+   ],
+   "updatedAt": 1797049514870,
+   "createdAt": 1797045955474,
+   "intro": ""
+  },
+  {
+   "id": "bmxjuljnj7q72z",
+   "title": "처음 한국사5 - 조선시대1",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjuljnj7q72z.jpg",
+   "count": 30,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "고려 멸망의 시작, 위화도 회군",
+     "count": 2,
+     "pages": 2,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "갈림길에 선 정몽주와 정도전",
+     "count": 2,
+     "pages": 4,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "신진 사대부가 조선을 건국하다",
+     "count": 2,
+     "pages": 8,
+     "start": 12
+    },
+    {
+     "no": 4,
+     "title": "명 황제가 정한 이름, 조선",
+     "count": 2,
+     "pages": 2,
+     "start": 20
+    },
+    {
+     "no": 5,
+     "title": "한양을 도읍으로 삼다",
+     "count": 2,
+     "pages": 3,
+     "start": 22
+    },
+    {
+     "no": 6,
+     "title": "유교 이념이 담긴 계획도시, 한양",
+     "count": 2,
+     "pages": 3,
+     "start": 25
+    },
+    {
+     "no": 7,
+     "title": "조선 남자들의 신분증, 호패",
+     "count": 2,
+     "pages": 8,
+     "start": 28
+    },
+    {
+     "no": 8,
+     "title": "형제들을 죽이고 왕위에 오른 태종",
+     "count": 2,
+     "pages": 4,
+     "start": 36
+    },
+    {
+     "no": 9,
+     "title": "태종이 신문고를 둔 까닭",
+     "count": 2,
+     "pages": 2,
+     "start": 40
+    },
+    {
+     "no": 10,
+     "title": "말썽꾸러기 왕세자 양녕 대군",
+     "count": 2,
+     "pages": 4,
+     "start": 42
+    },
+    {
+     "no": 11,
+     "title": "조선 최고의 성군 세종",
+     "count": 2,
+     "pages": 2,
+     "start": 46
+    },
+    {
+     "no": 12,
+     "title": "백성들을 위해 만든 훈민정음",
+     "count": 2,
+     "pages": 3,
+     "start": 48
+    },
+    {
+     "no": 13,
+     "title": "경제생활의 새로운 표준, 도량형",
+     "count": 2,
+     "pages": 3,
+     "start": 51
+    },
+    {
+     "no": 14,
+     "title": "책을 펴내 백성들을 이롭게 하다 • 62\"",
+     "count": 4,
+     "pages": 58,
+     "start": 54
+    }
+   ],
+   "updatedAt": 1797049205897,
+   "createdAt": 1797045678271,
+   "intro": ""
+  },
+  {
+   "id": "bmxjui6ix8aar4",
+   "title": "처음 한국사6 - 조선시대2",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjui6ix8aar4.jpg",
+   "count": 37,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "다시 만난 훈구파와 사림파",
+     "count": 2,
+     "pages": 3,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "군자의 나라를 만들자",
+     "count": 2,
+     "pages": 2,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "조광조가 왕이 되려 한다고?",
+     "count": 2,
+     "pages": 3,
+     "start": 11
+    },
+    {
+     "no": 4,
+     "title": "외척들의 세상이 되다",
+     "count": 2,
+     "pages": 3,
+     "start": 14
+    },
+    {
+     "no": 5,
+     "title": "큰 스승 이황과 이미",
+     "count": 2,
+     "pages": 2,
+     "start": 17
+    },
+    {
+     "no": 6,
+     "title": "동인과 서인으로 갈라선 사림파",
+     "count": 2,
+     "pages": 7,
+     "start": 19
+    },
+    {
+     "no": 7,
+     "title": "전쟁의 먹구름이 다가오다",
+     "count": 2,
+     "pages": 2,
+     "start": 26
+    },
+    {
+     "no": 8,
+     "title": "물밀듯이 쳐들어온 일본군",
+     "count": 2,
+     "pages": 4,
+     "start": 28
+    },
+    {
+     "no": 9,
+     "title": "이순신과 의병의 활약",
+     "count": 2,
+     "pages": 2,
+     "start": 32
+    },
+    {
+     "no": 10,
+     "title": "전세를 역전시킨 명장들",
+     "count": 2,
+     "pages": 3,
+     "start": 34
+    },
+    {
+     "no": 11,
+     "title": "명 구원군이 도착하다",
+     "count": 2,
+     "pages": 2,
+     "start": 37
+    },
+    {
+     "no": 12,
+     "title": "이순신의 마지막 전투, 노량 해전",
+     "count": 3,
+     "pages": 9,
+     "start": 39
+    },
+    {
+     "no": 13,
+     "title": "서자 출신 광해군의 고민",
+     "count": 2,
+     "pages": 4,
+     "start": 48
+    },
+    {
+     "no": 14,
+     "title": "광해군을 몰아낸 서인",
+     "count": 2,
+     "pages": 1,
+     "start": 52
+    },
+    {
+     "no": 15,
+     "title": "형제의 나라에서 신하의 나라로",
+     "count": 2,
+     "pages": 3,
+     "start": 53
+    },
+    {
+     "no": 16,
+     "title": "청 태종에게 무릎 꿇은 인조",
+     "count": 2,
+     "pages": 2,
+     "start": 56
+    },
+    {
+     "no": 17,
+     "title": "청에 복수하겠노라!",
+     "count": 4,
+     "pages": 58,
+     "start": 58
+    }
+   ],
+   "updatedAt": 1797047847105,
+   "createdAt": 1797045521289,
+   "intro": ""
+  },
+  {
+   "id": "bmxjtvkubnxl6s",
+   "title": "처음 한국사8 - 개항기와 대한제국",
+   "author": "김정호·이희근 글, 한용욱 그림",
+   "publisher": "주니어RHK",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxjtvkubnxl6s.jpg",
+   "count": 33,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "흔들리는 조선",
+     "count": 2,
+     "pages": 2,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "세도 정치와 지배층의 부패",
+     "count": 2,
+     "pages": 3,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "분노한 평안도 농민들의 봉기",
+     "count": 2,
+     "pages": 3,
+     "start": 9
+    },
+    {
+     "no": 4,
+     "title": "전국적으로 일어선 농민들",
+     "count": 2,
+     "pages": 2,
+     "start": 12
+    },
+    {
+     "no": 5,
+     "title": "개혁에 나서는 흥선 대원군",
+     "count": 2,
+     "pages": 3,
+     "start": 14
+    },
+    {
+     "no": 6,
+     "title": "병인양요와 신미양요",
+     "count": 3,
+     "pages": 7,
+     "start": 17
+    },
+    {
+     "no": 7,
+     "title": "나라의 문을 열다",
+     "count": 2,
+     "pages": 2,
+     "start": 24
+    },
+    {
+     "no": 8,
+     "title": "쇄국이냐, 개항이냐",
+     "count": 2,
+     "pages": 3,
+     "start": 26
+    },
+    {
+     "no": 9,
+     "title": "운요호 사건과 강화도 조약",
+     "count": 2,
+     "pages": 3,
+     "start": 29
+    },
+    {
+     "no": 10,
+     "title": "서양 여러 나라와 맺은 조약",
+     "count": 2,
+     "pages": 6,
+     "start": 32
+    },
+    {
+     "no": 11,
+     "title": "조선 근대화의 길",
+     "count": 2,
+     "pages": 2,
+     "start": 38
+    },
+    {
+     "no": 12,
+     "title": "개화 정책을 추진하다",
+     "count": 2,
+     "pages": 4,
+     "start": 40
+    },
+    {
+     "no": 13,
+     "title": "양반들의 위정척사 운동",
+     "count": 2,
+     "pages": 2,
+     "start": 44
+    },
+    {
+     "no": 14,
+     "title": "구식 군인들의 반란, 임오군란",
+     "count": 2,
+     "pages": 5,
+     "start": 46
+    },
+    {
+     "no": 15,
+     "title": "개화파의 3일 천하, 갑신정변",
+     "count": 4,
+     "pages": 65,
+     "start": 51
+    }
+   ],
+   "updatedAt": 1797047467759,
+   "createdAt": 1797044466755,
    "intro": ""
   },
   {
