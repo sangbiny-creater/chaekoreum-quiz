@@ -340,8 +340,16 @@ function filteredBooks(){
   if (q) list = list.filter(b=>[b.title,b.author,b.publisher].some(x=>flatText(x).includes(q)));
   return list;
 }
-// 도서목록은 처음에 BOOK_PAGE권만 그리고, 아래로 내려 끝에 가까워지면 다음 BOOK_PAGE권을 붙인다 (책이 많아져도 처음 화면이 빠르게)
+// 도서목록은 처음에 약 BOOK_PAGE권만 그리고, 아래로 내려 끝에 가까워지면 다음 묶음을 붙인다 (책이 많아져도 처음 화면이 빠르게)
+// 한 묶음은 한 줄 칸 수의 배수로 맞춘다: 6칸이면 96권, 5칸이면 100권, 4칸이면 100권 (마지막 줄이 비지 않게)
 const BOOK_PAGE = 100;
+function gridCols(grid){
+  const n = grid.isConnected ? getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length : 0;
+  if (n) return n;
+  const w = innerWidth;   // 아직 화면에 붙기 전에는 style.css 기준으로 어림
+  return w >= 1024 ? 6 : w >= 768 ? 4 : Math.max(1, Math.floor((w - 16) / 132));
+}
+const pageSize = grid => { const c = gridCols(grid); return Math.max(c, Math.floor(BOOK_PAGE / c) * c); };
 function bookGrid(){
   const list = filteredBooks();
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
@@ -349,17 +357,23 @@ function bookGrid(){
   const grid = h("div",{class:"bl-grid"});
   const sentinel = h("div",{class:"bl-more","aria-hidden":"true"});
   let shown = 0, io = null;
-  const more = () => {
-    grid.append(...list.slice(shown, shown+BOOK_PAGE).map(b=>h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
-      coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author))));
-    shown += BOOK_PAGE;
+  const card = b => h("a",{class:"bl-card",href:"#book/"+encodeURIComponent(b.id)},
+    coverEl(b,{fav:true}), h("div",{class:"t"},b.title), h("div",{class:"a"},b.author));
+  // 보이는 책을 upto권으로 맞춘다 (모자라면 붙이고, 넘치면 뒤에서 뺀다)
+  const showTo = upto => {
+    upto = Math.min(upto, list.length);
+    if (upto > shown) grid.append(...list.slice(shown, upto).map(card));
+    else while (grid.children.length > upto) grid.lastElementChild.remove();
+    shown = upto;
     if (shown >= list.length){ if (io) io.disconnect(); sentinel.remove(); }
   };
+  const more = () => showTo(shown + pageSize(grid));
   more();
   if (shown < list.length){
     if ("IntersectionObserver" in window){
       io = new IntersectionObserver(es=>{ if (!sentinel.isConnected) return io.disconnect(); if (es.some(e=>e.isIntersecting)) more(); }, {rootMargin:"600px 0px"});
-      setTimeout(()=>{ if (sentinel.isConnected) io.observe(sentinel); });
+      // 화면에 붙은 뒤 실제 칸 수로 첫 묶음을 다시 맞추고 나서 스크롤을 지켜본다
+      setTimeout(()=>{ if (!grid.isConnected) return; showTo(pageSize(grid)); if (sentinel.isConnected) io.observe(sentinel); });
     } else { while (shown < list.length) more(); }
   }
   return h("div",null, grid, sentinel);
