@@ -54,7 +54,8 @@ def main(dump: Path):
         if not qf.exists():
             print(f"- 건너뜀(문제 없음): {b.get('title', bid)}")
             continue
-        items = load(qf).get("items", [])
+        # 도서DB에서 '게시'를 끈 문제(off)는 내보내지 않는다
+        items = [q for q in load(qf).get("items", []) if not q.get("off")]
         if not items or not all(is_mc(q) for q in items):
             print(f"- 건너뜀(4지선다가 아닌 문제 있음): {b.get('title', bid)}")
             continue
