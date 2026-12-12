@@ -115,6 +115,233 @@
    "intro": ""
   },
   {
+   "id": "bmxjz58tcsi8cm",
+   "title": "개냥이 수사대1 - 토깽이 박물관 도난사건",
+   "author": "이승민 글, 하민석 그림",
+   "publisher": "위즈덤하우스",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjz58tcsi8cm.jpg",
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "count": 2,
+     "pages": 4,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "개냥이 수사대",
+     "count": 2,
+     "pages": 6,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "사라진 유물",
+     "count": 2,
+     "pages": 6,
+     "start": 12
+    },
+    {
+     "no": 4,
+     "title": "단서를 찾아라",
+     "count": 2,
+     "pages": 12,
+     "start": 18
+    },
+    {
+     "no": 5,
+     "title": "용의자는 넷",
+     "count": 2,
+     "pages": 12,
+     "start": 30
+    },
+    {
+     "no": 6,
+     "title": "호리병은 어디에?",
+     "count": 2,
+     "pages": 8,
+     "start": 42
+    },
+    {
+     "no": 7,
+     "title": "진짜 범인은 바로 당신!",
+     "count": 2,
+     "pages": 15,
+     "start": 50
+    },
+    {
+     "no": 8,
+     "title": "숨 막히는 추격전",
+     "count": 2,
+     "pages": 11,
+     "start": 65
+    },
+    {
+     "no": 9,
+     "title": "에필로그",
+     "count": 2,
+     "pages": 2,
+     "start": 76
+    }
+   ],
+   "updatedAt": 1797059202355,
+   "createdAt": 1797053315808,
+   "intro": ""
+  },
+  {
+   "id": "bmxjz6pdvgzxag",
+   "title": "개냥이 수사대2 - 두더지가족의 수상한외출",
+   "author": "이승민 글, 하민석 그림",
+   "publisher": "위즈덤하우스",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxjz6pdvgzxag.jpg",
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "하루의 시작은 평범했으나",
+     "count": 2,
+     "pages": 8,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "두더지 가족의 수상한 외출",
+     "count": 2,
+     "pages": 23,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "두더지 가족의 슬픈 비밀",
+     "count": 2,
+     "pages": 8,
+     "start": 38
+    },
+    {
+     "no": 4,
+     "title": "결정적인 단서를 찾아라!",
+     "count": 2,
+     "pages": 7,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "범인은 누구지?",
+     "count": 2,
+     "pages": 9,
+     "start": 53
+    },
+    {
+     "no": 6,
+     "title": "백만장자 라비의 저택",
+     "count": 2,
+     "pages": 11,
+     "start": 62
+    },
+    {
+     "no": 7,
+     "title": "셋째 두더지 두리를 찾아라!",
+     "count": 2,
+     "pages": 10,
+     "start": 73
+    },
+    {
+     "no": 8,
+     "title": "반전의 반전의 결말",
+     "count": 2,
+     "pages": 9,
+     "start": 83
+    },
+    {
+     "no": 9,
+     "title": "다시 만난 두더지 가족",
+     "count": 2,
+     "pages": 4,
+     "start": 92
+    },
+    {
+     "no": 10,
+     "title": "에필로그",
+     "count": 2,
+     "pages": 2,
+     "start": 96
+    }
+   ],
+   "updatedAt": 1797059588851,
+   "createdAt": 1797053383939,
+   "intro": ""
+  },
+  {
+   "id": "bmxk1n19kzwoma",
+   "title": "개냥이 수사대3 - 사라진 박쥐섬의 보물",
+   "author": "이승민 글, 하민석 그림",
+   "publisher": "위즈덤하우스",
+   "lang": "ko",
+   "grade": "g12",
+   "cover": "covers/bmxk1n19kzwoma.jpg",
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "count": 2,
+     "pages": 2,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "환상의 박쥐 섬으로",
+     "count": 2,
+     "pages": 12,
+     "start": 4
+    },
+    {
+     "no": 3,
+     "title": "박쥐 신전 투어",
+     "count": 2,
+     "pages": 5,
+     "start": 16
+    },
+    {
+     "no": 4,
+     "title": "사라진 박쥐 섬의 보물",
+     "count": 2,
+     "pages": 12,
+     "start": 21
+    },
+    {
+     "no": 5,
+     "title": "박쥐 신전의 3가지 함정",
+     "count": 2,
+     "pages": 12,
+     "start": 33
+    },
+    {
+     "no": 6,
+     "title": "레드몽키의 정체",
+     "count": 2,
+     "pages": 12,
+     "start": 45
+    },
+    {
+     "no": 7,
+     "title": "위기에 빠진 개냥이 수사대",
+     "count": 3,
+     "pages": 26,
+     "start": 57
+    }
+   ],
+   "updatedAt": 1797059726267,
+   "createdAt": 1797057505065,
+   "intro": ""
+  },
+  {
    "id": "bmxbitw7xmayir",
    "title": "꿈이 사라진 날",
    "author": "류원정 글, 하꿈고 그림",
