@@ -341,7 +341,7 @@ function filteredBooks(){
   return list;
 }
 // 도서목록은 처음에 BOOK_PAGE권만 그리고, 아래로 내려 끝에 가까워지면 다음 BOOK_PAGE권을 붙인다 (책이 많아져도 처음 화면이 빠르게)
-const BOOK_PAGE = 24;
+const BOOK_PAGE = 100;
 function bookGrid(){
   const list = filteredBooks();
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
