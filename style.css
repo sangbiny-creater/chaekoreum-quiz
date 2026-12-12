@@ -296,9 +296,13 @@ dialog.settings::backdrop{background:rgba(20,40,25,.45)}
 
 .bd-play{margin-top:22px;padding-top:20px;border-top:2px solid var(--surface-2)}
 .bd-play .btn.big{min-width:300px}
-.bd-set{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:17px;font-family:var(--f-menu);font-weight:800;color:var(--ink-2)}
-.bd-set b{color:var(--accent);font-weight:900;margin-left:6px}
-.bd-set .gear{width:40px;height:40px}
+.bd-set{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:12px;font-size:17px;font-family:var(--f-menu);font-weight:800;color:var(--ink-2);padding:0}
+.bd-set .set-row{display:inline-flex;align-items:center;gap:8px;border:0;background:none;cursor:pointer;font:inherit;color:inherit;padding:6px 10px;margin-left:-10px;border-radius:12px;transition:background .15s}
+.bd-set .set-row:hover,.bd-set .set-row:focus-visible{background:var(--surface-2)}
+.bd-set .set-row .v{color:var(--accent);font-weight:900;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.bd-set .set-row .chev{color:var(--accent);font-size:20px;line-height:1}
+.bd-set .set-best{margin:6px 0 0;font-size:15px;color:var(--ink-3)}
+.set-h h2 small{font-size:14px;font-weight:700;color:var(--ink-3)}
 /* 설정 창: 장 목록 */
 .range{display:grid;gap:10px}
 .all-pill{justify-self:start}

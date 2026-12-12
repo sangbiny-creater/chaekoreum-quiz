@@ -496,12 +496,15 @@ function renderBook(b){
         h("div",{class:"bd-play"},
           h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
           h("div",{class:"bd-set"},
-            h("span",null, `${sm.range} ${sm.n}문제`, best ? h("b",null,` 최근 ${best.score}/${best.total}`) : null),
-            h("button",{class:"gear",type:"button","aria-label":"문제 설정 바꾸기",title:"문제 설정",onclick:()=>openSettings(b)},
-              iconImg("settings","gear-img"), h("span",{class:"gear-fallback","aria-hidden":"true"},"⚙")))))));
+            h("button",{type:"button",class:"set-row","aria-label":`출제범위 ${sm.range}, 눌러서 바꾸기`,onclick:()=>openSettings(b,"range")},
+              h("span",{class:"k"},"출제범위:"), h("span",{class:"v"}, sm.range), h("span",{class:"chev","aria-hidden":"true"},"›")),
+            h("button",{type:"button",class:"set-row","aria-label":`문제수 ${sm.n}문제, 눌러서 바꾸기`,onclick:()=>openSettings(b,"count")},
+              h("span",{class:"k"},"문제수:"), h("span",{class:"v"}, `${sm.n}문제`), h("span",{class:"chev","aria-hidden":"true"},"›")),
+            best ? h("p",{class:"set-best"}, `최근 ${best.score}/${best.total}`) : null)))));
 }
 /* ---------- 02 문제 설정 ---------- */
-function openSettings(b){
+// mode: "range" = 출제범위만, "count" = 문제수만
+function openSettings(b, mode){
   const draft = {chs:new Set(S.sel.chs), want:S.sel.want};
   const dlg = h("dialog",{class:"settings"});
   const close = () => { dlg.close(); dlg.remove(); };
@@ -512,13 +515,12 @@ function openSettings(b){
     const cur = Math.min(draft.want, pool);
     dlg.replaceChildren(h("form",{method:"dialog",class:"set-in",onsubmit:e=>{ e.preventDefault(); if (!draft.chs.size) return;
         S.sel = {bookId:b.id, chs:draft.chs, want:draft.want}; close(); renderBook(b); }},
-      h("div",{class:"set-h"}, h("h2",null, iconImg("settings"), "문제 설정"), h("button",{type:"button",class:"x",onclick:close,"aria-label":"닫기"},"✕")),
-      h("h3",null, iconImg("count"), "문제 개수"),
-      pool ? h("div",{class:"pills"}, opts.map(n=>h("button",{type:"button",class:"pill","aria-pressed":String(cur===n || (n===pool && draft.want>=pool)),
+      h("div",{class:"set-h"}, h("h2",null, iconImg(mode==="count"?"count":"range"), mode==="count" ? "문제수" : "출제범위", mode==="count" ? null : h("small",null," (장 선택 · 여러 개 가능)")),
+        h("button",{type:"button",class:"x",onclick:close,"aria-label":"닫기"},"✕")),
+      mode==="count" ? (pool ? h("div",{class:"pills"}, opts.map(n=>h("button",{type:"button",class:"pill","aria-pressed":String(cur===n || (n===pool && draft.want>=pool)),
         onclick:()=>{ draft.want = n===pool ? Infinity : n; draw(); }}, n===pool && !COUNT_OPTS.includes(n) ? `모두 ${n}문제` : `${n}문제`)))
-        : h("p",{class:"small muted"},"출제 범위를 먼저 골라 주세요."),
-      h("h3",null, iconImg("range"), "출제 범위 ", h("small",null,"(장 선택 · 여러 개 가능)")),
-      h("div",{class:"range"},
+        : h("p",{class:"small muted"},"출제범위를 먼저 골라 주세요.")) : null,
+      mode==="count" ? null : h("div",{class:"range"},
         h("button",{type:"button",class:"pill all-pill","aria-pressed":String(allOn),onclick:()=>{ draft.chs = allOn ? new Set() : new Set(b.chapters.map(c=>c.no)); draw(); }},`전체 (${b.count}문제)`),
         h("div",{class:"ch-pills"}, b.chapters.map(c=>h("button",{type:"button",class:"pill ch-pill","aria-pressed":String(!allOn && draft.chs.has(c.no)),
           onclick:()=>{ if (allOn) draft.chs = new Set([c.no]); else if (draft.chs.has(c.no)) draft.chs.delete(c.no); else draft.chs.add(c.no); draw(); }},
@@ -531,6 +533,7 @@ function openSettings(b){
   draw();
   document.body.append(dlg); dlg.showModal();
   dlg.addEventListener("click", e=>{ if (e.target===dlg) close(); });
+  dlg.addEventListener("close", ()=>dlg.remove());
 }
 /* ---------- 문제 고르기 ---------- */
 // 고른 챕터마다 쪽수 비율대로 문제 수를 나눠 고르게 낸다 (예: 5챕터가 10%·30%·20%·20%·20%이고 10문제면 1·3·2·2·2).
