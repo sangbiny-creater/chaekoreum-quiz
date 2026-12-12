@@ -497,9 +497,9 @@ function renderBook(b){
           h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
           h("div",{class:"bd-set"},
             h("button",{type:"button",class:"set-row","aria-label":`출제범위 ${sm.range}, 눌러서 바꾸기`,onclick:()=>openSettings(b,"range")},
-              h("span",{class:"k"},"출제범위:"), h("span",{class:"v"}, sm.range), h("span",{class:"chev","aria-hidden":"true"},"›")),
+              h("span",{class:"k"},"출제범위:"), h("span",{class:"v"}, sm.range)),
             h("button",{type:"button",class:"set-row","aria-label":`문제수 ${sm.n}문제, 눌러서 바꾸기`,onclick:()=>openSettings(b,"count")},
-              h("span",{class:"k"},"문제수:"), h("span",{class:"v"}, `${sm.n}문제`), h("span",{class:"chev","aria-hidden":"true"},"›")),
+              h("span",{class:"k"},"문제수:"), h("span",{class:"v"}, `${sm.n}문제`)),
             best ? h("p",{class:"set-best"}, `최근 ${best.score}/${best.total}`) : null)))));
 }
 /* ---------- 02 문제 설정 ---------- */

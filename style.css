@@ -300,7 +300,6 @@ dialog.settings::backdrop{background:rgba(20,40,25,.45)}
 .bd-set .set-row{display:inline-flex;align-items:center;gap:8px;border:0;background:none;cursor:pointer;font:inherit;color:inherit;padding:6px 10px;margin-left:-10px;border-radius:12px;transition:background .15s}
 .bd-set .set-row:hover,.bd-set .set-row:focus-visible{background:var(--surface-2)}
 .bd-set .set-row .v{color:var(--accent);font-weight:900;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
-.bd-set .set-row .chev{color:var(--accent);font-size:20px;line-height:1}
 .bd-set .set-best{margin:6px 0 0;font-size:15px;color:var(--ink-3)}
 .set-h h2 small{font-size:14px;font-weight:700;color:var(--ink-3)}
 /* 설정 창: 장 목록 */
