@@ -23,7 +23,7 @@ GRADE_ORDER = ["pre", "g12", "g34", "g56"]
 META_KEYS = ["id", "title", "author", "publisher", "lang", "grade", "cover", "count", "chapters",
              "updatedAt", "createdAt", "intro"]
 Q_KEYS = ["id", "chapter", "no", "question", "choices", "answer", "d", "p"]
-CH_KEYS = ["no", "title", "count", "pages", "start"]
+CH_KEYS = ["no", "title", "label", "count", "pages", "start"]
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{4,64}$")
 PUBLISH_PATHS = ["data", "covers", "books", "sitemap.xml", "llms.txt", "index.html", "guide"]
 

@@ -13,91 +13,104 @@
    "title": "요주의 인물",
    "count": 3,
    "pages": 10,
-   "start": 3
+   "start": 3,
+   "label": "1"
   },
   {
    "no": 3,
    "title": "움푹",
    "count": 3,
    "pages": 11,
-   "start": 13
+   "start": 13,
+   "label": "2"
   },
   {
    "no": 4,
    "title": "헛된 기대",
    "count": 1,
    "pages": 8,
-   "start": 24
+   "start": 24,
+   "label": "3"
   },
   {
    "no": 5,
    "title": "잘못된 공약",
    "count": 2,
    "pages": 9,
-   "start": 32
+   "start": 32,
+   "label": "4"
   },
   {
    "no": 6,
    "title": "제자리멀리뛰기",
    "count": 2,
    "pages": 11,
-   "start": 41
+   "start": 41,
+   "label": "5"
   },
   {
    "no": 7,
    "title": "숨바꼭질",
    "count": 3,
    "pages": 17,
-   "start": 52
+   "start": 52,
+   "label": "6"
   },
   {
    "no": 8,
    "title": "꿈 사진",
    "count": 4,
    "pages": 14,
-   "start": 69
+   "start": 69,
+   "label": "7"
   },
   {
    "no": 9,
    "title": "비밀 초대",
    "count": 3,
    "pages": 11,
-   "start": 83
+   "start": 83,
+   "label": "8"
   },
   {
    "no": 10,
    "title": "딱, 한발",
    "count": 3,
    "pages": 14,
-   "start": 94
+   "start": 94,
+   "label": "9"
   },
   {
    "no": 11,
    "title": "구교사 · 이찬",
    "count": 3,
    "pages": 9,
-   "start": 108
+   "start": 108,
+   "label": "10"
   },
   {
    "no": 12,
    "title": "친구는 무슨",
    "count": 2,
    "pages": 11,
-   "start": 117
+   "start": 117,
+   "label": "11"
   },
   {
    "no": 13,
    "title": "비상벨 · 정후",
    "count": 5,
    "pages": 21,
-   "start": 128
+   "start": 128,
+   "label": "12"
   },
   {
    "no": 14,
    "title": "최대한 멀리",
    "count": 4,
    "pages": 10,
-   "start": 149
+   "start": 149,
+   "label": "13"
   }
  ],
  "updatedAt": 1796386520521,

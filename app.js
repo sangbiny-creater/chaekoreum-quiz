@@ -479,11 +479,31 @@ const COUNT_OPTS = [5, 10, 20];
 // 아이콘 그림 (GPT로 만든 그림이 img/ 에 있으면 쓰고, 없으면 글자만)
 function safeImg(src, attrs){ const im = h("img", {alt:"", ...attrs}); im.addEventListener("error", ()=>im.remove()); im.src = src; return im; }
 const iconImg = (name, cls) => safeImg(`img/ic-${name}.png`, {class:"ico "+(cls||""), "aria-hidden":"true"});
+// 장 이름: 책에 인쇄된 번호를 그대로 쓰고, 번호 없는 앞·뒤 부분(프롤로그·차례·에필로그 등)과 0장은 숫자 대신 이름으로 보인다.
+// 도서DB가 장마다 label을 실어 보내면 그것을 쓰고, 없으면 장 제목으로 짐작한다.
+const CH_HEAD = /프롤로그|들어가(?:며|는\s*(?:글|말))|머리말|여는\s*글|차례|목차|prologue/i;
+const CH_TAIL = /에필로그|나오며|맺음말|닫는\s*글|작가의\s*말|글쓴이의\s*말|epilogue/i;
+const chLabelCache = new WeakMap();
+function chLabels(b){
+  if (chLabelCache.has(b)) return chLabelCache.get(b);
+  const chs = (b.chapters||[]).slice().sort((x,y)=>x.no-y.no), m = {};
+  let lead = 0; while (lead<chs.length && (chs[lead].no===0 || CH_HEAD.test(chs[lead].title||""))) lead++;
+  let tail = chs.length; while (tail>lead && CH_TAIL.test(chs[tail-1].title||"")) tail--;
+  const off = chs.slice(0, lead).filter(c=>c.no>0).length;
+  chs.forEach((c,i)=>{
+    if (c.label!=null && String(c.label).trim()) m[c.no] = String(c.label).trim();
+    else if (i<lead || i>=tail){ const k = String(c.title||"").match(i<lead?CH_HEAD:CH_TAIL); m[c.no] = k ? k[0].replace(/\s+/g," ") : "시작"; }
+    else m[c.no] = String(c.no - off);
+  });
+  chLabelCache.set(b, m); return m;
+}
+const chLabel = (b, no) => chLabels(b)[no] ?? String(no);
+const chName = (b, no) => { const l = chLabel(b, no); return /^\d+$/.test(l) ? l+"장" : l; };
 function selSummary(b, sel){
   const chs = b.chapters.filter(c=>sel.chs.has(c.no));
   const pool = b.questions.filter(q=>sel.chs.has(q.chapter)).length;
   const n = Math.min(sel.want, pool);
-  const range = chs.length===b.chapters.length ? "전체" : chs.length===1 ? `${chs[0].no}장` : chs.map(c=>c.no+"장").join("·");
+  const range = chs.length===b.chapters.length ? "전체" : chs.length===1 ? chName(b, chs[0].no) : chs.map(c=>chName(b, c.no)).join("·");
   return {chs:chs.map(c=>c.no), pool, n, range};
 }
 async function bookView(id){
@@ -538,8 +558,8 @@ function openSettings(b, mode){
         h("button",{type:"button",class:"pill all-pill","aria-pressed":String(allOn),onclick:()=>{ draft.chs = allOn ? new Set() : new Set(b.chapters.map(c=>c.no)); draw(); }},`전체 (${b.count}문제)`),
         h("div",{class:"ch-pills"}, b.chapters.map(c=>h("button",{type:"button",class:"pill ch-pill","aria-pressed":String(!allOn && draft.chs.has(c.no)),
           onclick:()=>{ if (allOn) draft.chs = new Set([c.no]); else if (draft.chs.has(c.no)) draft.chs.delete(c.no); else draft.chs.add(c.no); draw(); }},
-          h("b",null,`${c.no}장`), h("span",null, chTitle(c)), h("small",null,`${c.count}문제`))))),
-      h("p",{class:"small muted set-sum"}, draft.chs.size ? `${allOn?"전체":[...draft.chs].sort((a,b)=>a-b).map(n=>n+"장").join(", ")}에서 ${Math.min(draft.want,pool)}문제를 내요` : "장을 하나 이상 골라 주세요"),
+          h("b",null,chName(b, c.no)), h("span",null, chTitle(c)===chLabel(b, c.no) ? "" : chTitle(c)), h("small",null,`${c.count}문제`))))),
+      h("p",{class:"small muted set-sum"}, draft.chs.size ? `${allOn?"전체":[...draft.chs].sort((x,y)=>x-y).map(n=>chName(b, n)).join(", ")}에서 ${Math.min(draft.want,pool)}문제를 내요` : "장을 하나 이상 골라 주세요"),
       h("div",{class:"set-btns"},
         h("button",{type:"button",class:"btn",onclick:close},"취소"),
         h("button",{type:"submit",class:"btn primary",disabled:!draft.chs.size},"적용하기"))));
@@ -601,7 +621,7 @@ async function startPlay(id, part, n, onlyIds){
   const qs = onlyIds ? pool.filter(q=>onlyIds.includes(q.id)) : drawQuestions(b, pool, count);
   if (!qs.length) return bookView(id);
   const key = partKey(b, chs);
-  const label = key==="all" ? "전체" : chs.length===1 ? `${chs[0]}장 ${(b.chapters.find(c=>c.no===chs[0])||{}).title||""}` : chs.length<=4 ? chs.map(n=>n+"장").join("·") : `${chs.length}개 장`;
+  const label = key==="all" ? "전체" : chs.length===1 ? `${chName(b, chs[0])} ${(t=>t===chLabel(b, chs[0])?"":t)((b.chapters.find(c=>c.no===chs[0])||{}).title||"")}`.trim() : chs.length<=4 ? chs.map(n=>chName(b, n)).join("·") : `${chs.length}개 장`;
   S.sel = {bookId:b.id, chs:new Set(chs), want:(S.sel&&S.sel.bookId===b.id&&S.sel.want)||count};
   S.play = {
     book:b, part:key, n:count, label, retry: !!onlyIds,
@@ -1191,7 +1211,7 @@ function wrongTab(byId){
   return h("div",{class:"wn"}, list.map(([id,ids])=>{ const b = byId[id]; const open = !!S.wrongOpen[id];
     const qbox = h("div",{class:"wn-qs"});
     if (open) loadBook(id).then(bk=>{ const qs = bk.questions.filter(q=>ids.includes(q.id));
-      qbox.replaceChildren(...qs.map(q=>h("div",{class:"rv"}, h("div",{class:"small muted"}, `${q.chapter}장`), h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))); }).catch(()=>{});
+      qbox.replaceChildren(...qs.map(q=>h("div",{class:"rv"}, h("div",{class:"small muted"}, chName(bk, q.chapter)), h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))); }).catch(()=>{});
     return h("div",{class:"wn-card"+(open?" open":"")},
       h("div",{class:"wn-top"}, h("a",{href:"#book/"+encodeURIComponent(id)}, coverEl(b)),
         h("div",{class:"wn-t"}, h("b",null,b.title), h("span",{class:"small muted"}, `틀린 문제 ${ids.length}개`)),
