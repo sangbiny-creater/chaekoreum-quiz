@@ -6,7 +6,7 @@
 //  저장: opts.save({v:2, items:[{k,i,j,f,b,wall,s}], av, face, floor, wallp, outfit}) → 사용자 문서 room 필드
 //  사기: opts.buy(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장. 팔기는 없다.
 //  평소에는 방을 구경만 하고(빈 바닥을 누르면 아이가 걸어감), '꾸미기'를 눌러야 물건을 옮긴다.
-import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf } from "./room-catalog.js?v=20261213g";
+import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf } from "./room-catalog.js?v=20261213h";
 
 const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=1";
 const VM = 78.5, WALLH = 2.3 * VM, WT = 0.12, SLAB = 12;
@@ -340,7 +340,7 @@ export async function roomView(app, opts) {
     panel.replaceChildren(...[
       el("div", { class: "rm-topsrow" },
         el("div", { class: "rm-tops", role: "tablist" }, CATS.map((c) => el("button", { type: "button", role: "tab", "aria-selected": String(c.id === UI.top), class: topsWith.has(c.id) ? null : "dim",
-          onclick: () => { UI.top = c.id; UI.sub = "all"; drawPanel(); } }, c.name))),
+          onclick: () => { UI.top = c.id; UI.sub = "all"; drawPanel(); } }, c.name.replace(/\s+/g, "")))),
         el("button", { type: "button", class: "rm-own-tg", "aria-pressed": String(mine), onclick: () => { UI.mine = !UI.mine; drawPanel(); },
           title: "누를 때마다 전체 ↔ 보유중" }, el("span", { class: mine ? null : "on" }, "전체"), el("span", { class: mine ? "on" : null }, "보유중"))),
       cat.subs.length > 1 ? el("div", { class: "rm-subs" }, [{ id: "all", name: "전체" }, ...cat.subs].map((s) => el("button", { type: "button", class: "pill", "aria-pressed": String(UI.sub === s.id),

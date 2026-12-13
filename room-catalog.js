@@ -17,12 +17,13 @@ export const CATS = [
     { id: "plant", name: "화분", place: "floor" },
     { id: "rug", name: "러그", place: "flat" },
     { id: "etc", name: "장식", place: "floor" }] },
-  { id: "wall", name: "벽 꾸미기", subs: [
+  { id: "wall", name: "벽꾸미기", subs: [
     { id: "window", name: "창문", place: "wall" },
     { id: "curtain", name: "커튼", place: "cover" },
     { id: "frame", name: "액자·벽장식", place: "wall" }] },
-  { id: "room", name: "벽지·바닥", subs: [
-    { id: "wallpaper", name: "벽지", place: "walltex" },
+  { id: "wallp", name: "벽지", subs: [
+    { id: "wallpaper", name: "벽지", place: "walltex" }] },
+  { id: "floor", name: "바닥", subs: [
     { id: "flooring", name: "바닥재", place: "floortex" }] },
   { id: "pet", name: "펫", subs: [
     { id: "pet", name: "펫", place: "pet" },
