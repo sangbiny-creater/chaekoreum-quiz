@@ -71,8 +71,8 @@ export const DEFAULT_ITEMS = [
   { id: "floor_basic", name: "기본 나무 바닥", cat: "flooring", price: 0, level: 0, img: "floor.webp", starter: 1 },
   { id: "outfit_basic", name: "기본 옷", cat: "outfit", price: 0, level: 0, img: "avatar.webp", starter: 1 },
 ];
-// 방 크기: [읽은 책 수, 한 변 칸 수]. 읽은 책 = 문제가 있는 모든 챕터를 한 번 이상 푼 책 (points.js POLICY.roomSizes 와 처음 값이 같음)
-export const DEFAULT_SIZES = [[0, 4], [3, 5], [6, 6], [10, 7], [15, 8], [22, 9], [30, 10]];
+// 방 크기: [읽은 책 수, 한 변 칸 수]. 읽은 책 = 10문제 이상·정답률 60% 이상 (points.js readBooks, POLICY.roomSizes 와 처음 값이 같음)
+export const DEFAULT_SIZES = [[0, 4], [10, 5], [30, 6], [50, 7], [75, 8], [100, 9], [140, 10]];
 // 되팔 때 돌려주는 비율 (산 값 × 비율, 내림)
 export const DEFAULT_SELL_RATE = 0.5;
 export const MAX_ROOM = 10;

@@ -7,6 +7,8 @@
 //           streak: { d: "마지막으로 푼 날", n: 연속 일수 },
 //           retro: { at, before, after } }        (예전 기록 소급 지급 표시)
 export const POLICY = {
+  // 한 판에 이만큼 이상 풀었을 때만 포인트를 계산한다. 적게 푼 판은 포인트도, 시도 횟수도, 꾸준함 기록도 없음
+  minQ: 10,
   // 챕터 첫 시도 정답률(10% 단위 내림) → 포인트. 위에서부터 처음 맞는 줄
   firstTry: [[100, 25], [90, 20], [80, 15], [70, 10]],
   // 두 번째 시도 = (이번 정답률을 첫 시도에서 받았다면 받았을 P) − (첫 시도에 실제로 받은 P) − 5, 0보다 작으면 0
@@ -16,8 +18,10 @@ export const POLICY = {
   streak: { bonus: [[3, 10], [7, 30]], repeat: 7 },
   // 하루에 받을 수 있는 포인트 (보너스 포함)
   dailyMax: 300,
-  // 방 크기: [읽은 책 수, 한 변 칸 수]. 읽은 책 = 문제가 있는 모든 챕터를 한 번 이상 푼 책
-  roomSizes: [[0, 4], [3, 5], [6, 6], [10, 7], [15, 8], [22, 9], [30, 10]],
+  // 읽은 책: 그 책에서 문제를 minQ개 이상 풀고 정답률 minPct% 이상 (아래 readBooks 참고)
+  readRule: { minQ: 10, minPct: 60 },
+  // 방 크기: [읽은 책 수, 한 변 칸 수]
+  roomSizes: [[0, 4], [10, 5], [30, 6], [50, 7], [75, 8], [100, 9], [140, 10]],
 };
 
 /* ---------- 정답률 → 포인트 ---------- */
@@ -43,8 +47,10 @@ export function normPts(v) {
 
 // 한 판(틀린 문제 다시 풀기 제외)을 포인트 상태 st 에 더한다. st 를 바로 고친다.
 //  chs = { 장번호: [맞힌 수, 낸 문제 수] }, at = 푼 시각(ms)
-//  돌려주는 값: { gained, lines:[{no,pct,tries,p}], bonus:{days,p}|null, capped }
+//  돌려주는 값: { gained, lines:[{no,pct,tries,p}], bonus:{days,p}|null, capped, short(문제가 minQ개보다 적어서 계산 안 함) }
 export function applyPlay(st, bookId, chs, at) {
+  const asked = Object.values(chs || {}).reduce((s, v) => s + ((v && v[1]) || 0), 0);
+  if (asked < POLICY.minQ) return { gained: 0, raw: 0, lines: [], bonus: null, capped: false, short: true, asked };
   const book = st.ch[bookId] || (st.ch[bookId] = {});
   const lines = []; let raw = 0;
   for (const [no, v] of Object.entries(chs || {})) {
@@ -78,13 +84,29 @@ export function applyPlay(st, bookId, chs, at) {
 }
 
 /* ---------- 읽은 책 · 방 크기 ---------- */
-// 문제가 있는 챕터를 모두 한 번 이상 푼 책
-export function isBookRead(st, b) {
-  const chs = (b.chapters || []).filter((c) => c.count == null || c.count > 0);
-  const done = st && st.ch && st.ch[b.id];
-  return !!(chs.length && done && chs.every((c) => done[c.no] && done[c.no][0] >= 1));
+// 읽은 책 = 아래 둘 중 하나를 만족한 책 (틀린 문제 다시 풀기는 기록에 없어서 세지 않음)
+//  1) 한 판에 minQ문제 이상 풀고 정답률 minPct% 이상
+//  2) 여러 판을 합쳐 서로 다른 문제 minQ개 이상을 풀고, 각 문제를 처음 풀었을 때의 정답률이 minPct% 이상
+//     (같은 문제를 다시 푼 것은 세지 않음. 챕터별로 나눠 푼 아이도 인정)
+//  plays = 푼 기록 [{bookId, score, total, qids?, wrongIds?, at}] (오래된 것부터)
+export function readBooks(plays, rule = POLICY.readRule) {
+  const minQ = rule.minQ, minPct = rule.minPct, ok = new Set(), seen = {};
+  for (const p of (plays || []).slice().sort((a, b) => (a.at || 0) - (b.at || 0))) {
+    if (!p || !p.bookId) continue;
+    const t = p.total || 0, sc = p.score || 0;
+    if (t >= minQ && sc * 100 >= minPct * t) ok.add(p.bookId);
+    if (Array.isArray(p.qids)) {
+      const m = seen[p.bookId] || (seen[p.bookId] = new Map()), wrong = new Set(p.wrongIds || []);
+      p.qids.forEach((q) => { if (!m.has(q)) m.set(q, !wrong.has(q)); });
+    }
+  }
+  for (const [bid, m] of Object.entries(seen)) {
+    const n = m.size, right = [...m.values()].filter(Boolean).length;
+    if (n >= minQ && right * 100 >= minPct * n) ok.add(bid);
+  }
+  return ok;
 }
-export const readCount = (st, books) => (books || []).filter((b) => isBookRead(st, b)).length;
+export const readCount = (plays, rule) => readBooks(plays, rule).size;
 //  sizes 를 주면 그걸 씀 (백오피스 '내 방' 탭에서 고친 site/room 의 sizes)
 export function roomSize(nRead, sizes = POLICY.roomSizes) { let n = sizes[0][1]; for (const [need, size] of sizes) if (nRead >= need) n = Math.max(n, size); return n; }
 export function nextRoom(nRead, sizes = POLICY.roomSizes) { const cur = roomSize(nRead, sizes); const x = sizes.find(([need, size]) => need > nRead && size > cur); return x ? { need: x[0], size: x[1], left: x[0] - nRead } : null; }

@@ -1,7 +1,7 @@
 import * as F from "./fb.js?v=20261204e";
-import * as PT from "./points.js?v=20261213b";
-import { roomView } from "./room.js?v=20261213j";
-import * as RC from "./room-catalog.js?v=20261213f";
+import * as PT from "./points.js?v=20261213d";
+import { roomView } from "./room.js?v=20261213m";
+import * as RC from "./room-catalog.js?v=20261213g";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 const NUMS = ["①","②","③","④"];
@@ -47,7 +47,7 @@ const ptsState = () => PT.normPts(A.cur && A.cur.pts);
 // 남은 포인트 = 받은 포인트 − 가게에서 쓴 포인트
 const points = () => PT.balanceOf(A.cur && A.cur.pts);
 // 방 크기를 정하는 '읽은 책' = 문제가 있는 모든 챕터를 한 번 이상 푼 책 (사이트에 있는 책만)
-const roomReadCount = () => PT.readCount(ptsState(), S.books || []);
+const roomReadCount = () => PT.readCount(playLog());
 // 방 설정 (아이템·가격·방 크기 기준): 백오피스가 고친 Firestore site/room, 없으면 room-catalog.js 기본값. 5분에 한 번만 다시 읽음
 async function roomConfig(){
   if (S.roomCfg && Date.now() - S.roomCfgAt < 300000) return S.roomCfg;
@@ -674,6 +674,7 @@ document.addEventListener("keydown", e=>{
 function ptBox(p){
   const r = p.pt;
   if (p.retry || !r) return h("div",{class:"pt-box none"}, h("p",null, "틀린 문제 다시 풀기는 포인트가 없어요. 새 문제로 다시 풀면 받을 수 있어요."));
+  if (r.short) return h("div",{class:"pt-box none"}, h("p",null, `포인트는 한 번에 ${PT.POLICY.minQ}문제 이상 풀었을 때만 받아요. 이번에는 ${r.asked}문제를 풀었어요.`));
   const tryName = n => n===1 ? "첫 도전" : n===2 ? "두 번째 도전" : `${n}번째 도전`;
   const rows = r.lines.slice().sort((a,b)=>a.no-b.no).map(x=>h("li",null,
     h("span",{class:"pt-ch"}, chText(p.book, x.no)),

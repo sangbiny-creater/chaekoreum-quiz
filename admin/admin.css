@@ -111,3 +111,6 @@ label.f select{border:1px solid var(--line);border-radius:10px;padding:9px 11px;
 .rm-cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
 .rm-cats ul{margin:4px 0 0;padding-left:18px}
 @media(max-width:900px){.rm-split{grid-template-columns:1fr}.rm-form{position:static}}
+
+.rm-view{margin-bottom:14px}
+.rm-rules{margin:6px 0 0;padding-left:20px;display:grid;gap:4px;font-size:14px}

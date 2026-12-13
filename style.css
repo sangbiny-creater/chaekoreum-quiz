@@ -633,11 +633,11 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .rm-stage.deco{border-color:#ff9f7f;background:linear-gradient(#ffe7dc,#fffaf6 72%)}
 .rm-world .it.sel{filter:drop-shadow(0 0 3px #ff7a59) drop-shadow(0 0 2px #ff7a59)}
 .rm-world svg{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-.rm-deco{position:absolute;right:10px;top:10px;z-index:3;font:inherit;font-weight:800;font-size:15px;min-height:40px;padding:6px 16px;border-radius:999px;border:2px solid #1F5D3A;background:#fff;color:#1F5D3A;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.rm-deco{position:absolute;left:10px;bottom:10px;z-index:3;font:inherit;font-weight:800;font-size:15px;min-height:40px;padding:6px 16px;border-radius:999px;border:2px solid #1F5D3A;background:#fff;color:#1F5D3A;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.08)}
 .rm-deco::before{content:"✏️ "}
 .rm-deco[aria-pressed=true]{background:#ff7a59;border-color:#ff7a59;color:#fff}
 .rm-deco[aria-pressed=true]::before{content:"✓ "}
-.rm-zoom{position:absolute;right:10px;bottom:10px;z-index:3;display:grid;gap:6px}
+.rm-zoom{position:absolute;right:10px;bottom:10px;z-index:3;display:flex;gap:6px}
 .rm-zoom button{width:40px;height:40px;font:inherit;font-size:24px;font-weight:800;line-height:1;border-radius:12px;border:2px solid #1F5D3A;background:#fff;color:#1F5D3A;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.08)}
 .rm-zoom button:disabled{opacity:.35;cursor:default}
 .rm-stage.zoomed{cursor:grab}.rm-stage.zoomed:active{cursor:grabbing}

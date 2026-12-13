@@ -6,7 +6,7 @@
 //  저장: opts.save({v:2, items:[{k,i,j,f,b,wall,s}], av, face, floor, wallp, outfit}) → 사용자 문서 room 필드
 //  사기: opts.buy(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장. 팔기는 없다.
 //  평소에는 방을 구경만 하고(빈 바닥을 누르면 아이가 걸어감), '꾸미기'를 눌러야 물건을 옮긴다.
-import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf } from "./room-catalog.js?v=20261213f";
+import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf } from "./room-catalog.js?v=20261213g";
 
 const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=1";
 const VM = 78.5, WALLH = 2.3 * VM, WT = 0.12, SLAB = 12;
@@ -258,7 +258,7 @@ export async function roomView(app, opts) {
   function setDeco(on) {
     deco = on; if (!on) sel = null;
     stage.classList.toggle("deco", on);
-    decoBtn.setAttribute("aria-pressed", String(on)); decoBtn.textContent = on ? "다 꾸몄어요" : "꾸미기";
+    decoBtn.setAttribute("aria-pressed", String(on)); decoBtn.textContent = on ? "완료" : "꾸미기";
     draw();
   }
   // 고른 가구 바로 위(자리가 없으면 아래)에 돌리기·넣기. 방 틀 밖으로 나가지 않게 맞춘다.
@@ -277,7 +277,7 @@ export async function roomView(app, opts) {
   function drawBars() {
     ptsEl.textContent = fmtP(opts.balance());
     hint.textContent = deco
-      ? "가구를 끌어서 옮겨요. 가구를 누르면 옆에 '돌리기'와 '넣기'가 나와요. 다 꾸몄으면 '다 꾸몄어요'를 눌러요."
+      ? "가구를 끌어서 옮겨요. 가구를 누르면 옆에 '돌리기'와 '넣기'가 나와요. 다 꾸몄으면 '완료'를 눌러요."
       : "빈 바닥을 누르면 내가 걸어가요. 가구를 옮기려면 '꾸미기'를 눌러요.";
     placeFloat();
   }
@@ -306,7 +306,7 @@ export async function roomView(app, opts) {
       const o = { k: it.id, id: uid++ };
       if (!findSpot(o)) { toast(noSpot(it)); return; }
       S.items.push(o); sel = o;
-      if (!deco) { deco = true; stage.classList.add("deco"); decoBtn.setAttribute("aria-pressed", "true"); decoBtn.textContent = "다 꾸몄어요"; }
+      if (!deco) { deco = true; stage.classList.add("deco"); decoBtn.setAttribute("aria-pressed", "true"); decoBtn.textContent = "완료"; }
       stage.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
     save(); draw(); drawPanel();
