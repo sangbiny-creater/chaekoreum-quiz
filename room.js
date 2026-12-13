@@ -334,7 +334,7 @@ export async function roomView(app, opts) {
         el("span", { class: "rm-ci" }, el("img", { src: U(it.img), alt: "", loading: "lazy" })),
         el("span", { class: "rm-cn" }, it.name),
         el("span", { class: "rm-cp" }, price),
-        have ? el("span", { class: "rm-own", title: placed ? `방에 ${usedN(it.id)}개 놓음` : inUse(it) ? "쓰는 중" : null }, `${have}개 있음`) : null,
+        have ? el("span", { class: "rm-own", title: placed ? `방에 ${usedN(it.id)}개 놓음` : inUse(it) ? "쓰는 중" : null }, `${have}개`) : null,
         el("div", { class: "rm-cb" }, put, buy));
     };
     panel.replaceChildren(...[

@@ -657,8 +657,8 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .rm-tops button{font:inherit;font-size:15px;font-weight:700;padding:8px 7px;border:0;background:none;border-bottom:3px solid transparent;margin-bottom:-2px;cursor:pointer;white-space:nowrap;min-height:44px;color:#555}
 .rm-tops button[aria-selected=true]{color:#1F5D3A;border-bottom-color:#1F5D3A}
 .rm-tops button.dim{color:#bbb}
-.rm-own-tg{flex:none;display:flex;margin-bottom:6px;padding:3px;border-radius:999px;border:1.5px solid #d9cdbb;background:#faf6f0;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
-.rm-own-tg span{padding:4px 8px;border-radius:999px;color:#9a8b78}
+.rm-own-tg{flex:none;display:grid;grid-template-columns:1fr 1fr;margin-bottom:6px;padding:3px;border-radius:999px;border:1.5px solid #d9cdbb;background:#faf6f0;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.rm-own-tg span{text-align:center;padding:4px 8px;border-radius:999px;color:#9a8b78}
 .rm-own-tg span.on{background:#1F5D3A;color:#fff}
 .rm-subs{display:flex;gap:6px;flex-wrap:wrap}
 .rm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
