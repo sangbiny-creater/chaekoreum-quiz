@@ -1,6 +1,6 @@
 import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261213b";
-import { roomView } from "./room.js?v=20261213g";
+import { roomView } from "./room.js?v=20261213h";
 import * as RC from "./room-catalog.js?v=20261213f";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
@@ -1082,18 +1082,29 @@ function saveResult(p){
 /* ---------- 내 방 (#room): room.js 가 그린다. 방은 사용자 문서의 room, 산 물건은 inv {아이템id: 개수}, 쓴 포인트는 pts.spent ---------- */
 const invOf = () => (A.cur && A.cur.inv && typeof A.cur.inv==="object") ? A.cur.inv : {};
 function syncProfileList(keys){ const pf = A.profiles.find(x=>x.id===A.cur.id); if (pf) keys.forEach(k=>pf[k] = A.cur[k]); }
+// 시험 모드: 관리자 계정(admins/{이메일} 문서가 있는 계정)의 '최상빈' 사용자만. 포인트·단계 상관없이 사고, 방 크기를 직접 고른다.
+const TEST_NAME = "최상빈";
+async function isAdminUser(){
+  if (A.adminChecked===A.user?.uid) return A.isAdmin;
+  let ok = false;
+  try{ if (A.user?.email){ const s = await fs.getDoc(fs.doc(F.db, "admins", A.user.email)); ok = s.exists(); } }catch{}
+  A.adminChecked = A.user?.uid; A.isAdmin = ok; return ok;
+}
 async function roomPage(){
   if (!profile()) return show(h("section",{class:"booklist"}, ...needLogin("내 방")));
   const cfg = await roomConfig();
+  const test = profile() && profile().name===TEST_NAME && await isAdminUser();
   if (!profile() || S.nav!=="room") return;
   const nRead = roomReadCount();
   const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
   const lv = growth(totalStars(new Set(Object.keys(byId))), solvedCount(), [...readBookIds()].filter(id=>byId[id]).length);
   const pid = A.cur.id;
   const same = () => A.cur && A.cur.id===pid;
+  const tKey = "rmTestSize:"+pid, tSize = test ? Number(localStorage.getItem(tKey))||0 : 0;
   roomView(app, {
     name: profile().name, nRead, stage: lv.stage, config: cfg,
-    size: PT.roomSize(nRead, cfg.sizes), next: PT.nextRoom(nRead, cfg.sizes),
+    size: tSize || PT.roomSize(nRead, cfg.sizes), next: tSize ? null : PT.nextRoom(nRead, cfg.sizes),
+    test: test ? { sizes: [...new Set(cfg.sizes.map(x=>x[1]))].sort((a,b)=>a-b), setSize: n => { localStorage.setItem(tKey, String(n)); roomPage(); } } : null,
     saved: A.cur.room || null,
     balance: () => points(),
     inv: () => invOf(),
@@ -1101,6 +1112,9 @@ async function roomPage(){
     buy: async it => {
       if (!same()) return {ok:false, msg:"사용자가 바뀌었어요"};
       if (!it.price) return {ok:false, msg:"기본으로 있는 물건이에요"};
+      if (test){ const inv = {...invOf(), [it.id]: (invOf()[it.id]||0) + 1};
+        try{ await fs.updateDoc(profRef(pid), {inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
+        A.cur.inv = inv; syncProfileList(["inv"]); return {ok:true, free:true}; }
       if ((it.level||0) > lv.stage) return {ok:false, msg:`${RC.stageText(it.level)}부터 살 수 있어요`};
       if (points() < it.price) return {ok:false, msg:`포인트가 ${it.price - points()}P 모자라요`};
       const st = ptsState(); st.spent = (st.spent||0) + it.price;

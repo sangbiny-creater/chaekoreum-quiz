@@ -36,6 +36,14 @@ export async function roomView(app, opts) {
   const K = (id) => byId[id];
   const itemImg = (o) => { const it = K(o.k); return o.b && it.back ? it.back : it.img; };
 
+  /* ---------- 시험 모드: 방 크기 칩을 누르면 다른 크기들이 나온다 ---------- */
+  function sizePick() {
+    const menu = el("div", { class: "rm-sizes", hidden: true, role: "menu" }, opts.test.sizes.map((m) =>
+      el("button", { type: "button", role: "menuitem", class: m === n ? "on" : null, onclick: () => { menu.hidden = true; if (m !== n) opts.test.setSize(m); } }, `${m}×${m}`)));
+    const btn = el("button", { type: "button", class: "rm-size rm-size-b", "aria-haspopup": "menu", onclick: (e) => { e.stopPropagation(); menu.hidden = !menu.hidden; } }, `${n}×${n} ▾`);
+    document.addEventListener("click", function off(e) { if (!btn.isConnected) return document.removeEventListener("click", off); if (!menu.contains(e.target)) menu.hidden = true; });
+    return el("span", { class: "rm-size-w" }, btn, menu);
+  }
   /* ---------- 화면 ---------- */
   // PC·패드: 왼쪽에 방(미니룸), 오른쪽에 물건 목록. 방 틀은 방 비율에 맞춰 양옆이 뜨지 않게 한다.
   const stage = el("div", { class: "rm-stage" }), world = el("div", { class: "rm-world" });
@@ -47,7 +55,8 @@ export async function roomView(app, opts) {
   const ptsEl = el("b", null, fmtP(opts.balance()));
   const panel = el("div", { class: "rm-panel" });
   const toastEl = el("div", { class: "rm-toast", role: "status" });
-  const grow = next
+  const grow = opts.test ? el("div", { class: "rm-grow" }, el("span", null, "시험 모드: 방 크기를 직접 고르고, 포인트·단계와 상관없이 살 수 있어요. 포인트는 줄지 않아요."))
+    : next
     ? el("div", { class: "rm-grow" }, el("span", null, `읽은 책 ${opts.nRead}권 · `, el("b", null, `${next.left}권`), ` 더 읽으면 ${next.size}×${next.size} 방으로 넓어져요`),
         el("div", { class: "rm-bar", "aria-hidden": "true" }, el("i", { style: `width:${Math.round(Math.min(1, opts.nRead / next.need) * 100)}%` })))
     : el("div", { class: "rm-grow" }, el("span", null, `읽은 책 ${opts.nRead}권 · 가장 큰 방이에요!`));
@@ -55,7 +64,8 @@ export async function roomView(app, opts) {
   app.replaceChildren(el("section", { class: "room-page" },
     el("div", { class: "rm-head" },
       el("h1", null, `${opts.name}의 방`),
-      el("span", { class: "rm-size", title: "읽은 책이 늘면 넓어져요" }, `${n}×${n}`),
+      opts.test ? sizePick() : el("span", { class: "rm-size", title: "읽은 책이 늘면 넓어져요" }, `${n}×${n}`),
+      opts.test ? el("span", { class: "rm-test" }, "시험 모드") : null,
       el("span", { class: "rm-lv" }, stageText(opts.stage)),
       el("span", { class: "rm-pts" }, "포인트 ", ptsEl, "P")),
     el("div", { class: "rm-body" },
@@ -262,10 +272,10 @@ export async function roomView(app, opts) {
 
   /* ---------- 사기 · 배치 ---------- */
   async function buyItem(it) {
-    if (!confirm(`${it.name}을(를) ${fmtP(it.price)}P에 살까요?`)) return;
+    if (!opts.test && !confirm(`${it.name}을(를) ${fmtP(it.price)}P에 살까요?`)) return;
     const r = await opts.buy(it);
     if (!r.ok) { toast(r.msg); return; }
-    toast(`${it.name}을(를) 샀어요! -${fmtP(it.price)}P`);
+    toast(r.free ? `${it.name}을(를) 받았어요 (시험 모드, 포인트 그대로)` : `${it.name}을(를) 샀어요! -${fmtP(it.price)}P`);
     draw(); drawPanel();
   }
   function useItem(it) {
@@ -294,12 +304,12 @@ export async function roomView(app, opts) {
     const list = visible.filter((it) => SUBS[it.cat] && SUBS[it.cat].top === UI.top && (UI.sub === "all" || it.cat === UI.sub))
       .sort((a, b) => (a.level || 0) - (b.level || 0) || (a.price || 0) - (b.price || 0));
     const card = (it) => {
-      const lock = (it.level || 0) > opts.stage, have = owned(it.id), placed = isPlaced(it);
+      const lock = !opts.test && (it.level || 0) > opts.stage, have = owned(it.id), placed = isPlaced(it);
       const status = have ? (placed ? `${have}개 중 ${usedN(it.id)}개 놓음` : inUse(it) ? "쓰는 중" : "가지고 있어요") : lock ? `🔒 ${stageText(it.level)}` : "";
       const put = have ? el("button", { type: "button", class: "rm-b put", disabled: placed ? left(it.id) <= 0 : inUse(it), onclick: () => useItem(it),
         title: placed && left(it.id) <= 0 ? "가진 것을 모두 놓았어요" : null }, "배치") : null;
-      const buy = it.price ? el("button", { type: "button", class: "rm-b buy", disabled: lock || opts.balance() < it.price, onclick: () => buyItem(it),
-        title: lock ? `${stageText(it.level)}부터 살 수 있어요` : opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, `구매 ${fmtP(it.price)}P`) : null;
+      const buy = it.price ? el("button", { type: "button", class: "rm-b buy", disabled: lock || (!opts.test && opts.balance() < it.price), onclick: () => buyItem(it),
+        title: lock ? `${stageText(it.level)}부터 살 수 있어요` : !opts.test && opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, `구매 ${fmtP(it.price)}P`) : null;
       return el("div", { class: "rm-card" + (lock && !have ? " lock" : "") + (have ? " have" : "") },
         el("span", { class: "rm-ci" }, el("img", { src: U(it.img), alt: "", loading: "lazy" })),
         el("span", { class: "rm-cn" }, it.name),

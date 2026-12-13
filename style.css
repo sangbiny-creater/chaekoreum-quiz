@@ -612,6 +612,13 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .rm-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
 .rm-head h1{margin:0 6px 0 0;font-size:clamp(24px,3vw,30px);font-weight:900}
 .rm-size{font-weight:800;color:#1F5D3A;background:#E7F2EA;border-radius:999px;padding:3px 12px;font-size:15px}
+.rm-size-w{position:relative;display:inline-flex}
+.rm-size-b{font:inherit;cursor:pointer;border:1.5px solid #9CC9AA;min-height:32px}
+.rm-sizes{position:absolute;left:0;top:calc(100% + 4px);z-index:20;display:grid;gap:2px;padding:6px;background:#fff;border:1.5px solid #cfe3d4;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.rm-sizes[hidden]{display:none}
+.rm-sizes button{font:inherit;font-weight:800;font-size:15px;padding:6px 18px;border:0;border-radius:8px;background:none;cursor:pointer;color:#1F5D3A;white-space:nowrap}
+.rm-sizes button:hover{background:#E7F2EA}.rm-sizes button.on{background:#1F5D3A;color:#fff}
+.rm-test{font-size:12px;font-weight:800;color:#b3261e;background:#FDECEA;border-radius:999px;padding:3px 10px}
 .rm-lv{font-weight:700;color:#6b4ea0;background:#F1ECFA;border-radius:999px;padding:3px 12px;font-size:15px}
 .rm-pts{font-weight:700;background:#FFF6D6;border:1.5px solid #F7C948;border-radius:999px;padding:2px 12px;font-size:15px;margin-left:auto}.rm-pts b{color:#C27C00}
 /* 왼쪽 방(미니룸) + 오른쪽 목록 */
