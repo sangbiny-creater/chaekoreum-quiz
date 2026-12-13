@@ -92,6 +92,8 @@ export async function roomView(app, opts) {
     ["floor", "wallp", "outfit"].forEach((k) => { if (d[k] && K(d[k])) S[k] = d[k]; });
   }
   const N = () => S.n * 2;
+  // 아바타 발 위치(칸 단위)는 바닥 안쪽에만: 뒤쪽 벽에서 0.5칸, 앞쪽 바닥 끝에서 1.2칸(몸이 바닥 밖으로 삐져나오지 않게)
+  const avClamp = (v) => Math.max(0.5, Math.min(N() - 1.2, +v || 0.5));
   const owned = (id) => { const it = K(id); return it ? (it.starter || 0) + ((opts.inv()[id]) || 0) : 0; };
   const usedN = (id) => S.items.filter((o) => o.k === id).length;
   const left = (id) => owned(id) - usedN(id);
@@ -155,7 +157,7 @@ export async function roomView(app, opts) {
     const cnt = {}; S.items = S.items.filter((o) => (cnt[o.k] = (cnt[o.k] || 0) + 1) <= owned(o.k));
     S.items = S.items.filter((o) => placeOf(K(o.k)) !== "cover" || S.items.some((w) => isWindow(K(w.k)) && w.wall === o.wall && w.s === o.s));
     ["floor", "wallp", "outfit"].forEach((k) => { if (!owned(S[k])) S[k] = defaultOf(ITEMS, k === "floor" ? "flooring" : k === "wallp" ? "wallpaper" : "outfit"); });
-    S.av = [Math.min(S.av[0], 2 * n - 0.5), Math.min(S.av[1], 2 * n - 0.5)];
+    S.av = S.av.map(avClamp);
     if (saved && S.items.length < before) setTimeout(() => toast("방에 못 놓는 물건은 목록으로 돌아갔어요"), 300);
   }
   /* ---------- 그리기 ---------- */
@@ -251,7 +253,7 @@ export async function roomView(app, opts) {
   function avBox() { const f = tex("outfit"); const [x, y] = P(S.av[0], S.av[1]); const h = 1.25 * VM, w = h / (AR[f] || 602 / 300);
     return { left: ox + x - w / 2 + "px", top: oy + y - h + 4 + "px", width: w + "px", height: h + "px", zIndex: 100 + Math.round((S.av[0] + S.av[1] - 1) * 10), transform: S.face ? "scaleX(-1)" : "" }; }
   function drawAvatar() { avEl = img(tex("outfit"), 0, 0, 0, 0, 0); Object.assign(avEl.style, avBox()); }
-  const placeAvatar = () => Object.assign(avEl.style, avBox());
+  const placeAvatar = () => { S.av = S.av.map(avClamp); Object.assign(avEl.style, avBox()); };
   let tt; function toast(m) { toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2000); }
 
   /* ---------- 꾸미기 · 고른 가구 옆 버튼 2개 ---------- */
@@ -368,8 +370,7 @@ export async function roomView(app, opts) {
   function walkTarget(x, y) {
     const [gi, gj] = toGrid(x, y); const i = Math.floor(gi), j = Math.floor(gj);
     if (i < 0 || j < 0 || i >= N() || j >= N()) return;
-    if (blocked(i, j)) { toast("물건이 있어서 갈 수 없어요"); return; }
-    walkTo(i + 0.5, j + 0.5);
+    walkTo(avClamp(i + 0.5), avClamp(j + 0.5));
   }
   function walkTo(ti, tj) {
     cancelAnimationFrame(walk);
