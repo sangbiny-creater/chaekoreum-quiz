@@ -60,9 +60,9 @@ export async function roomView(app, opts) {
   const toastEl = el("div", { class: "rm-toast", role: "status" });
   const grow = opts.test ? el("div", { class: "rm-grow" }, el("span", null, "시험 모드: 방 크기를 직접 고르고, 포인트·단계와 상관없이 살 수 있어요. 포인트는 줄지 않아요."))
     : next
-    ? el("div", { class: "rm-grow" }, el("span", null, `읽은 책 ${opts.nRead}권 · `, el("b", null, `${next.left}권`), ` 더 읽으면 ${next.size}×${next.size} 방으로 넓어져요`),
+    ? el("div", { class: "rm-grow" }, el("span", null, `[10문제/정답률 60% 이상] 읽은 책 ${opts.nRead}권 · `, el("b", null, `${next.left}권`), ` 더 읽으면 ${next.size}×${next.size} 방으로 넓어져요`),
         el("div", { class: "rm-bar", "aria-hidden": "true" }, el("i", { style: `width:${Math.round(Math.min(1, opts.nRead / next.need) * 100)}%` })))
-    : el("div", { class: "rm-grow" }, el("span", null, `읽은 책 ${opts.nRead}권 · 가장 큰 방이에요!`));
+    : el("div", { class: "rm-grow" }, el("span", null, `[10문제/정답률 60% 이상] 읽은 책 ${opts.nRead}권 · 가장 큰 방이에요!`));
   const hint = el("p", { class: "rm-hint small" });
   app.replaceChildren(el("section", { class: "room-page" },
     el("div", { class: "rm-head" },
