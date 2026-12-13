@@ -2,7 +2,7 @@
 //  저장: Firestore site/room { items, sizes:[{need,size}], sellRate, updatedAt } — 누구나 읽기, 관리자만 쓰기 (firestore.rules site/{key})
 //  분류는 room-catalog.js 의 CATS 를 사이트와 똑같이 쓴다. 그림 파일은 img/room/ 에 Claude가 올린다(여기서는 파일 이름만 고름).
 import * as F from "../fb.js?v=20261204c";
-import * as RC from "../room-catalog.js?v=20261213h";
+import * as RC from "../room-catalog.js?v=20261214b";
 import * as PT from "../points.js?v=20261213d";
 const { fs } = F;
 let H, toast, app;
@@ -96,7 +96,7 @@ export async function roomAdminView() {
     h("div", { class: "note" }, "아이들이 포인트로 사는 방 꾸미기 아이템과 방 크기 기준이에요. 아래에서 고친 뒤 '저장하기'를 누르면 사이트 가게에 바로(5분 안) 반영돼요. 새 그림 파일은 Claude가 img/room/ 에 올리고, 여기서는 파일 이름을 골라요."),
     saveBar, itemCard, sizeCard, catCard, retroCard());
 }
-const PLACE_TEXT = { floor: "바닥에 놓는 가구", flat: "바닥에 까는 것 (가구와 겹쳐도 됨)", wall: "벽에 거는 것", cover: "창문 위에 다는 것", floortex: "바닥 전체를 바꿈", walltex: "벽 전체를 바꿈", avatar: "아바타가 입는 옷", pet: "바닥 한 칸, 살짝 움직임" };
+const PLACE_TEXT = { floor: "바닥에 놓는 가구", flat: "바닥에 까는 것 (가구와 겹쳐도 됨)", wall: "벽에 거는 것", cover: "창문 위에 다는 것", floortex: "바닥 전체를 바꿈", walltex: "벽 전체를 바꿈", avatar: "아바타 그림을 바꿈 (머리·옷)", pet: "바닥 한 칸, 살짝 움직임" };
 
 function itemForm(it, mark) {
   const h = H, pl = RC.placeOf(it);

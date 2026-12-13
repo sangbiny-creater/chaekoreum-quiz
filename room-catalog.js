@@ -4,7 +4,7 @@
 
 // 분류: 큰 분류(탭) → 작은 분류(칩). 작은 분류마다 놓는 방식(place)이 정해져 있다
 //  place: floor = 바닥에 놓는 가구 · flat = 바닥에 까는 것(러그, 다른 가구와 겹쳐도 됨) · wall = 벽에 거는 것 · cover = 창문 위에 다는 것(커튼)
-//         floortex = 바닥재(바닥 전체) · walltex = 벽지(벽 전체) · avatar = 옷(아바타 그림을 바꿈) · pet = 펫(바닥 한 칸, 살짝 움직임)
+//         floortex = 바닥재(바닥 전체) · walltex = 벽지(벽 전체) · avatar = 아바타 머리·옷(아바타 그림 전체를 바꿈) · pet = 펫(바닥 한 칸, 살짝 움직임)
 export const CATS = [
   { id: "furniture", name: "가구", subs: [
     { id: "bed", name: "침대", place: "floor" },
@@ -28,7 +28,8 @@ export const CATS = [
   { id: "pet", name: "펫", subs: [
     { id: "pet", name: "펫", place: "pet" },
     { id: "pethouse", name: "펫 집", place: "floor" }] },
-  { id: "outfit", name: "옷", subs: [
+  { id: "avatar", name: "아바타", subs: [
+    { id: "hair", name: "머리", place: "avatar" },
     { id: "outfit", name: "옷", place: "avatar" }] },
 ];
 export const SUBS = Object.fromEntries(CATS.flatMap((c) => c.subs.map((s) => [s.id, { ...s, top: c.id, topName: c.name }])));
@@ -71,8 +72,8 @@ export const DEFAULT_ITEMS = [
   { id: "wall_basic", name: "기본 벽지", cat: "wallpaper", price: 0, level: 0, img: "wall.webp", starter: 1 },
   { id: "floor_basic", name: "기본 나무 바닥", cat: "flooring", price: 0, level: 0, img: "floor.webp", starter: 1 },
   { id: "outfit_basic", name: "기본 옷", cat: "outfit", price: 0, level: 0, img: "avatar.webp", starter: 1 },
-  { id: "avatar_girl", name: "갈색 단발머리", cat: "outfit", price: 0, level: 0, img: "avatar_girl.webp", starter: 1 },
-  { id: "avatar_boy", name: "까만 짧은 머리", cat: "outfit", price: 0, level: 0, img: "avatar_boy.webp", starter: 1 },
+  { id: "avatar_girl", name: "갈색 단발머리", cat: "hair", price: 0, level: 0, img: "avatar_girl.webp", starter: 1 },
+  { id: "avatar_boy", name: "까만 짧은 머리", cat: "hair", price: 0, level: 0, img: "avatar_boy.webp", starter: 1 },
 ];
 // 방 크기: [읽은 책 수, 한 변 칸 수]. 읽은 책 = 10문제 이상·정답률 60% 이상 (points.js readBooks, POLICY.roomSizes 와 처음 값이 같음)
 export const DEFAULT_SIZES = [[0, 4], [10, 5], [30, 6], [50, 7], [75, 8], [100, 9], [140, 10]];
