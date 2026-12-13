@@ -252,7 +252,7 @@ export async function roomView(app, opts) {
   }
   let avEl;
   function avBox() { const f = tex("outfit"); const [x, y] = P(S.av[0], S.av[1]); const h = 1.25 * VM, w = h / (AR[f] || 602 / 300);
-    return { left: ox + x - w / 2 + "px", top: oy + y - h + 4 + "px", width: w + "px", height: h + "px", zIndex: 100 + Math.round((S.av[0] + S.av[1] - 1) * 10), transform: S.face ? "scaleX(-1)" : "" }; }
+    return { left: ox + x - w / 2 + "px", top: oy + y - h + 4 + "px", width: w + "px", height: h + "px", zIndex: 5000,  /* 가구 뒤에 숨지 않게 늘 맨 앞 */ transform: S.face ? "scaleX(-1)" : "" }; }
   function drawAvatar() { avEl = img(tex("outfit"), 0, 0, 0, 0, 0); Object.assign(avEl.style, avBox()); }
   const placeAvatar = () => { S.av = S.av.map(avClamp); Object.assign(avEl.style, avBox()); };
   let tt; function toast(m) { toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2000); }
