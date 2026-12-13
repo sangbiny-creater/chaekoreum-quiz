@@ -10,55 +10,62 @@
  "chapters": [
   {
    "no": 1,
-   "title": "깨진 거울 조각",
+   "title": "1 깨진 거울 조각",
+   "label": "1",
    "count": 3,
    "pages": 9,
    "start": 3
   },
   {
    "no": 2,
-   "title": "카이와 게르다",
+   "title": "2 카이와 게르다",
+   "label": "2",
    "count": 4,
    "pages": 22,
    "start": 12
   },
   {
    "no": 3,
-   "title": "요술쟁이 할머니의 꽃밭",
+   "title": "3 요술쟁이 할머니의 꽃밭",
+   "label": "3",
    "count": 3,
    "pages": 19,
    "start": 34
   },
   {
    "no": 4,
-   "title": "똑똑한 공주와 까마귀",
+   "title": "4 똑똑한 공주와 까마귀",
+   "label": "4",
    "count": 3,
    "pages": 18,
    "start": 53
   },
   {
    "no": 5,
-   "title": "산적의 딸",
+   "title": "5 산적의 딸",
+   "label": "5",
    "count": 4,
    "pages": 17,
    "start": 71
   },
   {
    "no": 6,
-   "title": "라플란드 할머니와 핀란드 할머니",
+   "title": "6 라플란드 할머니와 핀란드 할머니",
+   "label": "6",
    "count": 3,
    "pages": 13,
    "start": 88
   },
   {
    "no": 7,
-   "title": "눈의 여왕의 성",
+   "title": "7 눈의 여왕의 성",
+   "label": "7",
    "count": 4,
    "pages": 19,
    "start": 101
   }
  ],
- "updatedAt": 1796390938892,
+ "updatedAt": 1797139349930,
  "createdAt": 1796133948123,
  "intro": "",
  "questions": [

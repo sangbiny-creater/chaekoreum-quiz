@@ -10,62 +10,70 @@
  "chapters": [
   {
    "no": 1,
-   "title": "떠나 버린 시건방",
+   "title": "1 떠나 버린 시건방",
+   "label": "1",
    "count": 2,
    "pages": 8,
    "start": 3
   },
   {
    "no": 2,
-   "title": "뜻밖의 선물",
+   "title": "2 뜻밖의 선물",
+   "label": "2",
    "count": 4,
    "pages": 22,
    "start": 11
   },
   {
    "no": 3,
-   "title": "두 개의 태양",
+   "title": "3 두 개의 태양",
+   "label": "3",
    "count": 2,
    "pages": 14,
    "start": 33
   },
   {
    "no": 4,
-   "title": "시건방, 초능력자가 되다?!",
+   "title": "4 시건방, 초능력자가 되다?!",
+   "label": "4",
    "count": 2,
    "pages": 12,
    "start": 47
   },
   {
    "no": 5,
-   "title": "초능력의 비밀",
+   "title": "5 초능력의 비밀",
+   "label": "5",
    "count": 3,
    "pages": 10,
    "start": 59
   },
   {
    "no": 6,
-   "title": "시건방의 손",
+   "title": "6 시건방의 손",
+   "label": "6",
    "count": 3,
    "pages": 14,
    "start": 69
   },
   {
    "no": 7,
-   "title": "안녕, 새우등 마을",
+   "title": "7 안녕, 새우등 마을",
+   "label": "7",
    "count": 2,
    "pages": 12,
    "start": 83
   },
   {
    "no": 8,
-   "title": "일 년 후",
+   "title": "8 일 년 후",
+   "label": "8",
    "count": 3,
    "pages": 16,
    "start": 95
   }
  ],
- "updatedAt": 1796367500000,
+ "updatedAt": 1797139349930,
  "createdAt": 1796365063208,
  "intro": "",
  "questions": [

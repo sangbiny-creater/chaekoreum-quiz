@@ -10,90 +10,102 @@
  "chapters": [
   {
    "no": 1,
-   "title": "웬디네 가족",
+   "title": "1 욬디네 가족",
+   "label": "1",
    "count": 3,
    "pages": 9,
    "start": 3
   },
   {
    "no": 2,
-   "title": "피터 팬의 그림자",
+   "title": "2 피터 팬의 그림자",
+   "label": "2",
    "count": 3,
    "pages": 8,
    "start": 12
   },
   {
    "no": 3,
-   "title": "네버랜드로 날아간 아이들",
+   "title": "3 네버랜드로 날아간 아이들",
+   "label": "3",
    "count": 3,
    "pages": 14,
    "start": 20
   },
   {
    "no": 4,
-   "title": "위기에 빠진 웬디",
+   "title": "4 위기에 빠진 욬디",
+   "label": "4",
    "count": 3,
    "pages": 9,
    "start": 34
   },
   {
    "no": 5,
-   "title": "엄마가 된 웬디",
+   "title": "5 엄마가 된 욬디",
+   "label": "5",
    "count": 2,
    "pages": 6,
    "start": 43
   },
   {
    "no": 6,
-   "title": "인어의 호수",
+   "title": "6 인어의 호수",
+   "label": "6",
    "count": 3,
    "pages": 11,
    "start": 49
   },
   {
    "no": 7,
-   "title": "환상의 새",
+   "title": "7 환상의 새",
+   "label": "7",
    "count": 3,
    "pages": 9,
    "start": 60
   },
   {
    "no": 8,
-   "title": "웬디가 들려준 이야기",
+   "title": "8 욬디가 들려준 이야기",
+   "label": "8",
    "count": 4,
    "pages": 12,
    "start": 69
   },
   {
    "no": 9,
-   "title": "해적에게 잡힌 아이들",
+   "title": "9 해적에게 잡힌 아이들",
+   "label": "9",
    "count": 3,
    "pages": 11,
    "start": 81
   },
   {
    "no": 10,
-   "title": "후크의 해적선",
+   "title": "10 후크의 해적선",
+   "label": "10",
    "count": 3,
    "pages": 7,
    "start": 92
   },
   {
    "no": 11,
-   "title": "피터와 후크의 마지막 싸움",
+   "title": "11 피터와 후크의 마지막 싸움",
+   "label": "11",
    "count": 3,
    "pages": 16,
    "start": 99
   },
   {
    "no": 12,
-   "title": "집으로 돌아온 아이들",
+   "title": "12 집으로 돌아온 아이들",
+   "label": "12",
    "count": 3,
    "pages": 12,
    "start": 115
   }
  ],
- "updatedAt": 1797039945570,
+ "updatedAt": 1797139349930,
  "createdAt": 1795960652046,
  "intro": "",
  "questions": [

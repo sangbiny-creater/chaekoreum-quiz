@@ -6,18 +6,20 @@
  "lang": "en",
  "grade": "g34",
  "cover": "covers/bmx39xat7sgr1q.jpg",
- "count": 20,
+ "count": 19,
  "chapters": [
   {
    "no": 1,
    "title": "Before Lunch",
-   "count": 3,
+   "label": "1",
+   "count": 2,
    "pages": 8,
    "start": 4
   },
   {
    "no": 2,
    "title": "Jump, Beasts! Jump!",
+   "label": "2",
    "count": 2,
    "pages": 6,
    "start": 12
@@ -25,6 +27,7 @@
   {
    "no": 3,
    "title": "Disaster",
+   "label": "3",
    "count": 2,
    "pages": 5,
    "start": 18
@@ -32,6 +35,7 @@
   {
    "no": 4,
    "title": "Mud Bath",
+   "label": "4",
    "count": 2,
    "pages": 6,
    "start": 23
@@ -39,6 +43,7 @@
   {
    "no": 5,
    "title": "Ha-Ha",
+   "label": "5",
    "count": 2,
    "pages": 7,
    "start": 29
@@ -46,6 +51,7 @@
   {
    "no": 6,
    "title": "Spick-and-Span",
+   "label": "6",
    "count": 2,
    "pages": 7,
    "start": 36
@@ -53,6 +59,7 @@
   {
    "no": 7,
    "title": "Hi, There",
+   "label": "7",
    "count": 3,
    "pages": 17,
    "start": 43
@@ -60,6 +67,7 @@
   {
    "no": 8,
    "title": "Tiptoe",
+   "label": "8",
    "count": 2,
    "pages": 10,
    "start": 60
@@ -67,312 +75,298 @@
   {
    "no": 9,
    "title": "After Lunch",
+   "label": "9",
    "count": 2,
    "pages": 5,
    "start": 70
   }
  ],
- "updatedAt": 1796150651093,
+ "updatedAt": 1797100000000,
  "createdAt": 1796043495932,
  "intro": "",
  "questions": [
   {
-   "id": "xfco5xf7j5jvwp",
+   "id": "x6d9e2aeb4wk8f",
    "chapter": 1,
    "no": 1,
-   "question": "On the way home from the grocery store, what led Jack and Annie to the magic tree house?",
+   "question": "Why did Jack and Annie run into the Frog Creek woods?",
    "choices": [
-    "A small deerlike gazelle",
-    "A tall giraffe in the woods",
-    "A lion cub lost near the store",
-    "Morgan waving from a window"
+    "To follow a deerlike animal",
+    "To look for Morgan le Fay",
+    "To get home faster",
+    "To find a lost rabbit"
    ],
    "answer": 0,
    "d": 1,
    "p": 5
   },
   {
-   "id": "xt723t92gknf0o",
+   "id": "x6d9e2aebsgspe",
    "chapter": 1,
    "no": 2,
-   "question": "Why did Morgan give Jack and Annie a new riddle and a book about Africa?",
+   "question": "Why are Jack and Annie solving Morgan's riddles?",
    "choices": [
-    "To help them find a pet lion",
-    "To help them become Master Librarians",
-    "To help them study hard for a school test",
-    "To help the Masai find honey"
+    "To meet a lion in Africa",
+    "To get a new tree house",
+    "To become Master Librarians",
+    "To find hidden treasure"
    ],
-   "answer": 1,
+   "answer": 2,
    "d": 2,
    "p": 7
   },
   {
-   "id": "xxqvvuwrvkolwj",
-   "chapter": 1,
-   "no": 3,
-   "question": "Before the tree house spun away to Africa, what did Morgan warn them to watch out for?",
-   "choices": [
-    "The river",
-    "The hyenas",
-    "The lions",
-    "The bees"
-   ],
-   "answer": 2,
-   "d": 1,
-   "p": 10
-  },
-  {
-   "id": "xc9bduauxh76d4",
+   "id": "x6d9e2aeb66a0x",
    "chapter": 2,
    "no": 1,
-   "question": "When they arrived in Africa, why were so many animals gathered by the river?",
+   "question": "Why were so many animals gathered by the river?",
    "choices": [
-    "They were sleeping by the water",
-    "They were hiding from a storm",
-    "They had to cross the river",
-    "They were waiting for people"
+    "They were hiding from lions",
+    "They came for a drink",
+    "They were going to sleep",
+    "They were migrating to Kenya"
    ],
-   "answer": 2,
+   "answer": 3,
    "d": 2,
-   "p": 14
+   "p": 13
   },
   {
-   "id": "x8viunk5uh8e3a",
+   "id": "x6d9e2aeb6g3qg",
    "chapter": 2,
    "no": 2,
-   "question": "Why did Annie run off toward the river?",
+   "question": "Why did Annie want to go down to the river?",
    "choices": [
-    "She wanted to help the animals",
-    "She saw the lions by the water",
-    "She wanted to go for a swim",
-    "She wanted to find the riddle"
+    "To take a cool bath",
+    "To help the beasts migrate",
+    "To look for the lions",
+    "To read Morgan's riddle"
    ],
-   "answer": 0,
+   "answer": 1,
    "d": 1,
    "p": 15
   },
   {
-   "id": "x4z16y454ng5qc",
+   "id": "x6d9e2aeb8w99y",
    "chapter": 3,
    "no": 1,
-   "question": "From reading the Africa book, what did Jack learn about how the zebras, wildebeests, and gazelles live?",
+   "question": "What did Jack learn from the book about lions and giraffes?",
    "choices": [
-    "Each one follows the one before",
-    "They all fight over the green grass",
-    "They never cross the river",
-    "Each animal lives all alone"
-   ],
-   "answer": 0,
-   "d": 2,
-   "p": 20
-  },
-  {
-   "id": "x20uv0db12gspj",
-   "chapter": 3,
-   "no": 2,
-   "question": "While Jack was reading about the animals, what disaster happened?",
-   "choices": [
-    "Jack dropped the book in the river",
-    "The tree house spun away",
-    "A big lion chased after Jack",
-    "Annie suddenly disappeared"
+    "Lions hunt giraffes first",
+    "Lions are scared of zebras",
+    "Lions sleep under giraffes",
+    "Lions tend to avoid giraffes"
    ],
    "answer": 3,
+   "d": 2,
+   "p": 19
+  },
+  {
+   "id": "x6d9e2aeb8fkpr",
+   "chapter": 3,
+   "no": 3,
+   "question": "What disaster happened while Jack was reading his book?",
+   "choices": [
+    "A lion chased the zebras",
+    "Annie vanished at the river",
+    "Jack lost the Africa book",
+    "The tree house disappeared"
+   ],
+   "answer": 1,
    "d": 1,
    "p": 21
   },
   {
-   "id": "xu7bsv8kzsn6er",
+   "id": "x6d9e2aeb3t708",
    "chapter": 4,
    "no": 1,
-   "question": "What had happened to Annie at the riverbank?",
+   "question": "What had happened to Annie at the river?",
    "choices": [
-    "She slipped into a deep pool of mud",
-    "She got stuck high up in a tall tree",
-    "She fell into the river with the zebras",
-    "She was caught by the laughing hyenas"
+    "She fell into a pool of mud",
+    "She fell into the river",
+    "She was chased by a lion",
+    "She got stuck in a tree"
    ],
    "answer": 0,
    "d": 1,
    "p": 23
   },
   {
-   "id": "x0gc0wzz7uzefp",
+   "id": "x6d9e2aebmz58q",
    "chapter": 4,
    "no": 2,
-   "question": "How did Annie finally get out of the mudhole?",
+   "question": "Why did Annie get so angry that she let go of the branch?",
    "choices": [
-    "Jack jumped in and carried her",
-    "The wildebeests pushed her out",
-    "An elephant pulled her out",
-    "She lunged for the tree roots"
+    "The wildebeests were too loud",
+    "A vulture thought she was dying",
+    "Jack told her to let go",
+    "The branch started to break"
    ],
-   "answer": 3,
+   "answer": 1,
    "d": 2,
    "p": 26
   },
   {
-   "id": "x8y08n2jpts604",
+   "id": "x6d9e2aeba3afd",
    "chapter": 5,
    "no": 1,
-   "question": "Right after getting out of the mud, how did Annie keep the wildebeests from getting stuck too?",
+   "question": "How did Annie keep the wildebeests away from the mudhole?",
    "choices": [
-    "She scared them back across",
-    "She waved them to a sandy spot",
-    "She filled the mudhole with sand",
-    "She asked Jack to build a bridge"
+    "She yelled until they swam back",
+    "She threw sticks at them",
+    "She waved them to a clear spot",
+    "She asked Jack to block them"
    ],
-   "answer": 1,
+   "answer": 2,
    "d": 2,
    "p": 29
   },
   {
-   "id": "x7ozff7m6jo92v",
+   "id": "x6d9e2aebv69p1",
    "chapter": 5,
-   "no": 2,
-   "question": "How did Jack and Annie get the laughing hyenas to run away?",
+   "no": 3,
+   "question": "How did Jack and Annie get rid of the laughing hyenas?",
    "choices": [
-    "They hid in the tall grass",
-    "They climbed into the tree house",
-    "They threw their sandwiches",
-    "They made monster faces at them"
+    "They threw mud at them",
+    "They ran back to the tree",
+    "They hid behind a zebra",
+    "They made monster faces"
    ],
    "answer": 3,
-   "d": 2,
+   "d": 1,
    "p": 32
   },
   {
-   "id": "xhfa43003snbfh",
+   "id": "x6d9e2aebyuxyz",
    "chapter": 6,
-   "no": 1,
-   "question": "At the pond, how did the elephant help Jack and Annie?",
+   "no": 2,
+   "question": "How did Jack and Annie get clean?",
    "choices": [
-    "It led them to the beehive",
-    "It washed off the mud with water",
-    "It carried them on its back",
-    "It scared the hungry lions far away"
+    "A giraffe licked them",
+    "An elephant sprayed them",
+    "It rained on them",
+    "They washed in the river"
    ],
    "answer": 1,
    "d": 1,
    "p": 38
   },
   {
-   "id": "xiwyckb5iastgi",
+   "id": "x6d9e2aebfpmgd",
    "chapter": 6,
-   "no": 2,
-   "question": "Why did Annie follow the little gray bird into the forest even though Jack didn't want to?",
+   "no": 3,
+   "question": "Why did Annie follow the little gray bird into the forest?",
    "choices": [
-    "She felt the bird needed help",
-    "She was hungry and wanted food",
-    "She thought it would find the lions",
-    "She was lost and needed the way"
+    "Jack told her to follow it",
+    "It flew toward the tree house",
+    "She wanted to catch it",
+    "She felt it needed their help"
    ],
-   "answer": 0,
+   "answer": 3,
    "d": 2,
    "p": 41
   },
   {
-   "id": "x7e2mpe5o3qh90",
+   "id": "x6d9e2aebiuiww",
    "chapter": 7,
    "no": 1,
-   "question": "What does the honey guide bird do with the Masai people?",
+   "question": "What did the honey guide want Jack and Annie to do?",
    "choices": [
-    "It warns them about lions",
-    "It leads them to beehives",
-    "It carries their messages",
-    "It sings the children to sleep"
+    "Fix her broken nest",
+    "Find her lost babies",
+    "Feed her some bread",
+    "Scatter the bees for her"
    ],
-   "answer": 1,
+   "answer": 3,
    "d": 2,
    "p": 46
   },
   {
-   "id": "xc3b1akfpoq7om",
+   "id": "x6d9e2aebynv40",
    "chapter": 7,
-   "no": 2,
-   "question": "When the Masai warrior appeared after they took the honey, what did Jack and Annie do?",
+   "no": 3,
+   "question": "What did Jack make to show the Masai warrior they came in peace?",
    "choices": [
-    "They ran back to the tree house fast",
-    "They hid behind the trees",
-    "They shared sandwiches with him",
-    "They gave him their book"
+    "A jar of jelly and crackers",
+    "A peanut butter honey sandwich",
+    "A cup of cool pond water",
+    "A bunch of sweet berries"
    ],
-   "answer": 2,
-   "d": 2,
+   "answer": 1,
+   "d": 1,
    "p": 52
   },
   {
-   "id": "x964hds0oiv1x5",
+   "id": "x6d9e2aeb2dlyd",
    "chapter": 7,
-   "no": 3,
-   "question": "On the way back, where did Jack and Annie finally find the lions?",
+   "no": 5,
+   "question": "When Jack said chasing birds was silly, what did Annie remind him?",
    "choices": [
-    "Hiding deep in the forest",
-    "Swimming across the wide river",
-    "Sleeping under the tree house",
-    "Chasing the gazelles"
-   ],
-   "answer": 2,
-   "d": 1,
-   "p": 58
-  },
-  {
-   "id": "xf2l1ne5jmmq9w",
-   "chapter": 8,
-   "no": 1,
-   "question": "When the big lion woke up and stared at Jack, why did Jack decide to walk under the giraffe?",
-   "choices": [
-    "He read that lions avoid giraffes",
-    "The giraffe was his friend",
-    "He knew giraffes run faster than lions",
-    "Annie told him to hide there"
-   ],
-   "answer": 0,
-   "d": 3,
-   "p": 65
-  },
-  {
-   "id": "xodz1es6zif657",
-   "chapter": 8,
-   "no": 2,
-   "question": "After they escaped into the tree house, what was the answer to Morgan's riddle?",
-   "choices": [
-    "Lion",
-    "Honey",
-    "Gold",
-    "Giraffe"
+    "The bird saved them from bees",
+    "The bird gave them the answer",
+    "The bird found the lions",
+    "The bird showed the way home"
    ],
    "answer": 1,
    "d": 2,
-   "p": 69
+   "p": 56
   },
   {
-   "id": "xlnhhf8km877nz",
+   "id": "x6d9e2aebz75ue",
+   "chapter": 8,
+   "no": 3,
+   "question": "How did Jack and Annie get past the lion to the rope ladder?",
+   "choices": [
+    "They scared it with monster faces",
+    "They walked under a giraffe",
+    "They ran past the sleeping lions",
+    "They hid behind a zebra"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 65
+  },
+  {
+   "id": "x6d9e2aeb1dc10",
+   "chapter": 8,
+   "no": 4,
+   "question": "Why did Jack think walking under a giraffe would keep them safe?",
+   "choices": [
+    "The giraffe was friendly to them",
+    "Giraffes can run very fast",
+    "He read that lions avoid giraffes",
+    "Giraffes can see very far"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 65
+  },
+  {
+   "id": "x6d9e2aebto98g",
    "chapter": 9,
    "no": 1,
-   "question": "Back home, why did Annie say the giraffe was \"the true honey\" on that trip?",
+   "question": "Why did Annie call the giraffe the true honey of the trip?",
    "choices": [
-    "It was the color of honey",
-    "It ate sweet honey from the beehive",
-    "It gave them a honeycomb",
-    "It was golden with danger around it"
+    "It was the tallest animal",
+    "It ate the honeycomb",
+    "It gave them sweet honey",
+    "It was sweet with danger around"
    ],
    "answer": 3,
-   "d": 3,
+   "d": 2,
    "p": 71
   },
   {
-   "id": "x1w1rb1wvkat34",
+   "id": "x6d9e2aebl29as",
    "chapter": 9,
    "no": 2,
-   "question": "Why weren't Jack and Annie hungry for lunch when they got home?",
+   "question": "Why weren't Jack and Annie hungry for lunch at home?",
    "choices": [
-    "They were too scared to eat",
-    "They ate snacks at the corner store",
-    "They ate a picnic with the warrior",
-    "Mom forgot to make lunch"
+    "They had a picnic in Africa",
+    "They ate at the grocery store",
+    "They ate the whole honeycomb",
+    "Mom gave them a late breakfast"
    ],
-   "answer": 2,
+   "answer": 0,
    "d": 1,
    "p": 71
   }

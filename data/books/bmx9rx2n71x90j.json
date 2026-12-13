@@ -10,83 +10,94 @@
  "chapters": [
   {
    "no": 1,
-   "title": "우더링 하이츠의 방문객",
+   "title": "1 우더링 하이츠의 방문객",
+   "label": "1",
    "count": 3,
    "pages": 12,
    "start": 3
   },
   {
    "no": 2,
-   "title": "무서운 꿈",
+   "title": "2 무서운 꿈",
+   "label": "2",
    "count": 2,
    "pages": 10,
    "start": 15
   },
   {
    "no": 3,
-   "title": "캐서린과 히스클리프",
+   "title": "3 캐서린과 히스클리프",
+   "label": "3",
    "count": 4,
    "pages": 16,
    "start": 25
   },
   {
    "no": 4,
-   "title": "흔들리는 마음",
+   "title": "4 흔들리는 마음",
+   "label": "4",
    "count": 3,
    "pages": 11,
    "start": 41
   },
   {
    "no": 5,
-   "title": "다시 혼란 속으로",
+   "title": "5 다시 혼란 속으로",
+   "label": "5",
    "count": 3,
    "pages": 15,
    "start": 52
   },
   {
    "no": 6,
-   "title": "꺼져 가는 불꽃",
+   "title": "6 꺼져 가는 불꽃",
+   "label": "6",
    "count": 2,
    "pages": 8,
    "start": 67
   },
   {
    "no": 7,
-   "title": "히스클리프의 슬픔",
+   "title": "7 히스클리프의 슬픔",
+   "label": "7",
    "count": 3,
    "pages": 11,
    "start": 75
   },
   {
    "no": 8,
-   "title": "이사벨라의 아들",
+   "title": "8 이사벨라의 아들",
+   "label": "8",
    "count": 2,
    "pages": 12,
    "start": 86
   },
   {
    "no": 9,
-   "title": "또 다른 사랑",
+   "title": "9 또 다른 사랑",
+   "label": "9",
    "count": 2,
    "pages": 7,
    "start": 98
   },
   {
    "no": 10,
-   "title": "납치와 결혼",
+   "title": "10 납치와 결혼",
+   "label": "10",
    "count": 4,
    "pages": 16,
    "start": 105
   },
   {
    "no": 11,
-   "title": "다시 찾아온 평화",
+   "title": "11 다시 찾아온 평화",
+   "label": "11",
    "count": 3,
    "pages": 9,
    "start": 121
   }
  ],
- "updatedAt": 1796439634882,
+ "updatedAt": 1797139349930,
  "createdAt": 1796436515491,
  "intro": "",
  "questions": [

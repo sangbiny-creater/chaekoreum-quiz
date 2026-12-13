@@ -10,76 +10,86 @@
  "chapters": [
   {
    "no": 1,
-   "title": "북극 바다에서 만난 남자",
+   "title": "1 북극 바다에서 만난 남자",
+   "label": "1",
    "count": 3,
    "pages": 12,
    "start": 3
   },
   {
    "no": 2,
-   "title": "제네바에서 보낸 시절",
+   "title": "2 제네바에서 보낸 시절",
+   "label": "2",
    "count": 3,
    "pages": 12,
    "start": 15
   },
   {
    "no": 3,
-   "title": "생명의 비밀을 찾아서",
+   "title": "3 생명의 비밀을 찾아서",
+   "label": "3",
    "count": 3,
    "pages": 11,
    "start": 27
   },
   {
    "no": 4,
-   "title": "괴물의 탄생",
+   "title": "4 괴물의 탄생",
+   "label": "4",
    "count": 3,
    "pages": 16,
    "start": 38
   },
   {
    "no": 5,
-   "title": "누가 동생을 죽였을까?",
+   "title": "5 누가 동생을 죽였을까?",
+   "label": "5",
    "count": 3,
    "pages": 17,
    "start": 54
   },
   {
    "no": 6,
-   "title": "괴물의 간절한 소원",
+   "title": "6 괴물의 간절한 소원",
+   "label": "6",
    "count": 3,
    "pages": 15,
    "start": 71
   },
   {
    "no": 7,
-   "title": "고민에 빠진 빅토르",
+   "title": "7 고민에 빠진 빅토르",
+   "label": "7",
    "count": 3,
    "pages": 11,
    "start": 86
   },
   {
    "no": 8,
-   "title": "약속을 어긴 대가",
+   "title": "8 약속을 어긴 대가",
+   "label": "8",
    "count": 3,
    "pages": 13,
    "start": 97
   },
   {
    "no": 9,
-   "title": "끝없는 복수의 길",
+   "title": "9 끝없는 복수의 길",
+   "label": "9",
    "count": 3,
    "pages": 12,
    "start": 110
   },
   {
    "no": 10,
-   "title": "프랑켄슈타인의 죽음과 괴물의 고백",
+   "title": "10 프랑켄슈타인의 죽음과 괴물의 고백",
+   "label": "10",
    "count": 3,
    "pages": 15,
    "start": 122
   }
  ],
- "updatedAt": 1796390912441,
+ "updatedAt": 1797139349930,
  "createdAt": 1796156995599,
  "intro": "",
  "questions": [

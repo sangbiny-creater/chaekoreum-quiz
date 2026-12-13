@@ -1356,132 +1356,150 @@
    "chapters": [
     {
      "no": 1,
-     "title": "아무도 없어",
+     "title": "1 아무도 없어",
+     "label": "1",
      "count": 2,
      "pages": 5,
      "start": 3
     },
     {
      "no": 2,
-     "title": "황무지의 저택",
+     "title": "2 황무지의 저택",
+     "label": "2",
      "count": 1,
      "pages": 6,
      "start": 8
     },
     {
      "no": 3,
-     "title": "하녀 마사",
+     "title": "3 하녀 마사",
+     "label": "3",
      "count": 2,
      "pages": 7,
      "start": 14
     },
     {
      "no": 4,
-     "title": "외톨이 메리",
+     "title": "4 외톨이 메리",
+     "label": "4",
      "count": 2,
      "pages": 6,
      "start": 21
     },
     {
      "no": 5,
-     "title": "누군가 울고 있어!",
+     "title": "5 누군가 울고 있어!",
+     "label": "5",
      "count": 2,
      "pages": 4,
      "start": 27
     },
     {
      "no": 6,
-     "title": "비 오는 날의 저택 탐험",
+     "title": "6 비 오는 날의 저택 탐험",
+     "label": "6",
      "count": 1,
      "pages": 5,
      "start": 31
     },
     {
      "no": 7,
-     "title": "화원의 열쇠",
+     "title": "7 화원의 열쇠",
+     "label": "7",
      "count": 3,
      "pages": 9,
      "start": 36
     },
     {
      "no": 8,
-     "title": "울음소리의 정체",
+     "title": "8 울음소리의 정체",
+     "label": "8",
      "count": 2,
      "pages": 7,
      "start": 45
     },
     {
      "no": 9,
-     "title": "한밤중의 수다",
+     "title": "9 한밤중의 수다",
+     "label": "9",
      "count": 2,
      "pages": 9,
      "start": 52
     },
     {
      "no": 10,
-     "title": "비밀 이야기",
+     "title": "10 비밀 이야기",
+     "label": "10",
      "count": 2,
      "pages": 7,
      "start": 61
     },
     {
      "no": 11,
-     "title": "꼬마 라자",
+     "title": "11 꼬마 라자",
+     "label": "11",
      "count": 2,
      "pages": 8,
      "start": 68
     },
     {
      "no": 12,
-     "title": "봄이 왔어!",
+     "title": "12 봄이 왔어!",
+     "label": "12",
      "count": 3,
      "pages": 11,
      "start": 76
     },
     {
      "no": 13,
-     "title": "두 번 다시 안 올 거야!",
+     "title": "13 두 번 다시 안 올 거야!",
+     "label": "13",
      "count": 3,
      "pages": 10,
      "start": 87
     },
     {
      "no": 14,
-     "title": "디콘과 만난 콜린",
+     "title": "14 디콘과 만난 콜린",
+     "label": "14",
      "count": 2,
      "pages": 7,
      "start": 97
     },
     {
      "no": 15,
-     "title": "신비한 마법",
+     "title": "15 신비한 마법",
+     "label": "15",
      "count": 2,
      "pages": 7,
      "start": 104
     },
     {
      "no": 16,
-     "title": "내가 누군지 알아?",
+     "title": "16 내가 누군지 알아?",
+     "label": "16",
      "count": 2,
      "pages": 7,
      "start": 111
     },
     {
      "no": 17,
-     "title": "꼬르륵꼬르륵, 배가 고파!",
+     "title": "17 꼬르륵꼬르륵, 배가 고파!",
+     "label": "17",
      "count": 2,
      "pages": 4,
      "start": 118
     },
     {
      "no": 18,
-     "title": "비밀의 화원에서",
+     "title": "18 비밀의 화원에서",
+     "label": "18",
      "count": 2,
      "pages": 7,
      "start": 122
     }
    ],
-   "updatedAt": 1796428228023,
+   "updatedAt": 1797139349930,
    "createdAt": 1796389315884,
    "intro": ""
   },
@@ -1844,125 +1862,142 @@
    "chapters": [
     {
      "no": 1,
-     "title": "날아간 집",
+     "title": "1 날아간 집",
+     "label": "1",
      "count": 2,
      "pages": 4,
      "start": 3
     },
     {
      "no": 2,
-     "title": "먼치킨의 나라",
+     "title": "2 먼치킨의 나라",
+     "label": "2",
      "count": 2,
      "pages": 8,
      "start": 7
     },
     {
      "no": 3,
-     "title": "지혜가 갖고 싶은 허수아비",
+     "title": "3 지혜가 갖고 싶은 허수아비",
+     "label": "3",
      "count": 1,
      "pages": 3,
      "start": 15
     },
     {
      "no": 4,
-     "title": "양철 나무꾼",
+     "title": "4 양철 나무꾼",
+     "label": "4",
      "count": 2,
      "pages": 6,
      "start": 18
     },
     {
      "no": 5,
-     "title": "겁쟁이 사자",
+     "title": "5 겁쟁이 사자",
+     "label": "5",
      "count": 1,
      "pages": 6,
      "start": 24
     },
     {
      "no": 6,
-     "title": "괴물 칼리다",
+     "title": "6 괴물 칼리다",
+     "label": "6",
      "count": 2,
      "pages": 11,
      "start": 30
     },
     {
      "no": 7,
-     "title": "죽음의 꽃밭",
+     "title": "7 죽음의 꽃밭",
+     "label": "7",
      "count": 2,
      "pages": 9,
      "start": 41
     },
     {
      "no": 8,
-     "title": "에메랄드 시",
+     "title": "8 에메랄드 시",
+     "label": "8",
      "count": 2,
      "pages": 11,
      "start": 50
     },
     {
      "no": 9,
-     "title": "저마다 다르게 나타난 오즈",
+     "title": "9 저마다 다르게 나타난 오즈",
+     "label": "9",
      "count": 1,
      "pages": 5,
      "start": 61
     },
     {
      "no": 10,
-     "title": "서쪽 마녀",
+     "title": "10 서쪽 마녀",
+     "label": "10",
      "count": 3,
      "pages": 11,
      "start": 66
     },
     {
      "no": 11,
-     "title": "날개 달린 원숭이",
+     "title": "11 날개 달린 원숭이",
+     "label": "11",
      "count": 1,
      "pages": 6,
      "start": 77
     },
     {
      "no": 12,
-     "title": "오즈의 정체",
+     "title": "12 오즈의 정체",
+     "label": "12",
      "count": 3,
      "pages": 9,
      "start": 83
     },
     {
      "no": 13,
-     "title": "기구를 만들다",
+     "title": "13 기구를 만들다",
+     "label": "13",
      "count": 2,
      "pages": 8,
      "start": 92
     },
     {
      "no": 14,
-     "title": "문지기 나무",
+     "title": "14 문지기 나무",
+     "label": "14",
      "count": 1,
      "pages": 5,
      "start": 100
     },
     {
      "no": 15,
-     "title": "도자기 나라 공주님",
+     "title": "15 도자기 나라 공주님",
+     "label": "15",
      "count": 1,
      "pages": 8,
      "start": 105
     },
     {
      "no": 16,
-     "title": "동물의 왕",
+     "title": "16 동물의 왕",
+     "label": "16",
      "count": 2,
      "pages": 7,
      "start": 113
     },
     {
      "no": 17,
-     "title": "남쪽 마녀",
+     "title": "17 남쪽 마녀",
+     "label": "17",
      "count": 3,
      "pages": 9,
      "start": 120
     }
    ],
-   "updatedAt": 1796437596141,
+   "updatedAt": 1797139349930,
    "createdAt": 1796435255519,
    "intro": ""
   },
@@ -2990,90 +3025,102 @@
    "chapters": [
     {
      "no": 1,
-     "title": "웬디네 가족",
+     "title": "1 욬디네 가족",
+     "label": "1",
      "count": 3,
      "pages": 9,
      "start": 3
     },
     {
      "no": 2,
-     "title": "피터 팬의 그림자",
+     "title": "2 피터 팬의 그림자",
+     "label": "2",
      "count": 3,
      "pages": 8,
      "start": 12
     },
     {
      "no": 3,
-     "title": "네버랜드로 날아간 아이들",
+     "title": "3 네버랜드로 날아간 아이들",
+     "label": "3",
      "count": 3,
      "pages": 14,
      "start": 20
     },
     {
      "no": 4,
-     "title": "위기에 빠진 웬디",
+     "title": "4 위기에 빠진 욬디",
+     "label": "4",
      "count": 3,
      "pages": 9,
      "start": 34
     },
     {
      "no": 5,
-     "title": "엄마가 된 웬디",
+     "title": "5 엄마가 된 욬디",
+     "label": "5",
      "count": 2,
      "pages": 6,
      "start": 43
     },
     {
      "no": 6,
-     "title": "인어의 호수",
+     "title": "6 인어의 호수",
+     "label": "6",
      "count": 3,
      "pages": 11,
      "start": 49
     },
     {
      "no": 7,
-     "title": "환상의 새",
+     "title": "7 환상의 새",
+     "label": "7",
      "count": 3,
      "pages": 9,
      "start": 60
     },
     {
      "no": 8,
-     "title": "웬디가 들려준 이야기",
+     "title": "8 욬디가 들려준 이야기",
+     "label": "8",
      "count": 4,
      "pages": 12,
      "start": 69
     },
     {
      "no": 9,
-     "title": "해적에게 잡힌 아이들",
+     "title": "9 해적에게 잡힌 아이들",
+     "label": "9",
      "count": 3,
      "pages": 11,
      "start": 81
     },
     {
      "no": 10,
-     "title": "후크의 해적선",
+     "title": "10 후크의 해적선",
+     "label": "10",
      "count": 3,
      "pages": 7,
      "start": 92
     },
     {
      "no": 11,
-     "title": "피터와 후크의 마지막 싸움",
+     "title": "11 피터와 후크의 마지막 싸움",
+     "label": "11",
      "count": 3,
      "pages": 16,
      "start": 99
     },
     {
      "no": 12,
-     "title": "집으로 돌아온 아이들",
+     "title": "12 집으로 돌아온 아이들",
+     "label": "12",
      "count": 3,
      "pages": 12,
      "start": 115
     }
    ],
-   "updatedAt": 1797039945570,
+   "updatedAt": 1797139349930,
    "createdAt": 1795960652046,
    "intro": ""
   },
@@ -3315,18 +3362,20 @@
    "lang": "en",
    "grade": "g34",
    "cover": "covers/bmx39xat7sgr1q.jpg",
-   "count": 20,
+   "count": 19,
    "chapters": [
     {
      "no": 1,
      "title": "Before Lunch",
-     "count": 3,
+     "label": "1",
+     "count": 2,
      "pages": 8,
      "start": 4
     },
     {
      "no": 2,
      "title": "Jump, Beasts! Jump!",
+     "label": "2",
      "count": 2,
      "pages": 6,
      "start": 12
@@ -3334,6 +3383,7 @@
     {
      "no": 3,
      "title": "Disaster",
+     "label": "3",
      "count": 2,
      "pages": 5,
      "start": 18
@@ -3341,6 +3391,7 @@
     {
      "no": 4,
      "title": "Mud Bath",
+     "label": "4",
      "count": 2,
      "pages": 6,
      "start": 23
@@ -3348,6 +3399,7 @@
     {
      "no": 5,
      "title": "Ha-Ha",
+     "label": "5",
      "count": 2,
      "pages": 7,
      "start": 29
@@ -3355,6 +3407,7 @@
     {
      "no": 6,
      "title": "Spick-and-Span",
+     "label": "6",
      "count": 2,
      "pages": 7,
      "start": 36
@@ -3362,6 +3415,7 @@
     {
      "no": 7,
      "title": "Hi, There",
+     "label": "7",
      "count": 3,
      "pages": 17,
      "start": 43
@@ -3369,6 +3423,7 @@
     {
      "no": 8,
      "title": "Tiptoe",
+     "label": "8",
      "count": 2,
      "pages": 10,
      "start": 60
@@ -3376,12 +3431,13 @@
     {
      "no": 9,
      "title": "After Lunch",
+     "label": "9",
      "count": 2,
      "pages": 5,
      "start": 70
     }
    ],
-   "updatedAt": 1796150651093,
+   "updatedAt": 1797100000000,
    "createdAt": 1796043495932,
    "intro": ""
   },
@@ -3393,11 +3449,12 @@
    "lang": "en",
    "grade": "g34",
    "cover": "covers/bmx37erx2iq0p0.jpg",
-   "count": 25,
+   "count": 35,
    "chapters": [
     {
      "no": 1,
      "title": "Meet the Pain",
+     "label": "1",
      "count": 2,
      "pages": 2,
      "start": 4
@@ -3405,82 +3462,93 @@
     {
      "no": 2,
      "title": "Meet the Great One",
-     "count": 1,
+     "label": "2",
+     "count": 2,
      "pages": 2,
      "start": 6
     },
     {
      "no": 3,
-     "title": "Mr. Soupy",
-     "count": 3,
+     "title": "One: Mr. Soupy",
+     "label": "3",
+     "count": 4,
      "pages": 13,
      "start": 8
     },
     {
      "no": 4,
-     "title": "Soccer Doc",
-     "count": 3,
+     "title": "Two: Soccer Doc",
+     "label": "4",
+     "count": 4,
      "pages": 16,
      "start": 21
     },
     {
      "no": 5,
-     "title": "The Great Pretender",
-     "count": 3,
+     "title": "Three: The Great Pretender",
+     "label": "5",
+     "count": 4,
      "pages": 14,
      "start": 37
     },
     {
      "no": 6,
-     "title": "Party Girl",
-     "count": 3,
+     "title": "Four: Party Girl",
+     "label": "6",
+     "count": 4,
      "pages": 24,
      "start": 51
     },
     {
      "no": 7,
-     "title": "Olive One",
+     "title": "Five: Olive One",
+     "label": "7",
      "count": 2,
      "pages": 8,
      "start": 75
     },
     {
      "no": 8,
-     "title": "Olive Two",
-     "count": 2,
+     "title": "Six: Olive Two",
+     "label": "8",
+     "count": 3,
      "pages": 10,
      "start": 83
     },
     {
      "no": 9,
-     "title": "Weirdo on Wheels",
-     "count": 3,
+     "title": "Seven: Weirdo on Wheels",
+     "label": "9",
+     "count": 4,
      "pages": 15,
      "start": 93
     },
     {
      "no": 10,
      "title": "The Last Word from the Great One",
-     "count": 1,
+     "label": "10",
+     "count": 2,
      "pages": 4,
      "start": 108
     },
     {
      "no": 11,
      "title": "The Last Word from the Pain",
-     "count": 1,
+     "label": "11",
+     "count": 2,
      "pages": 4,
      "start": 112
     },
     {
      "no": 12,
      "title": "The Last Word from Fluzzy",
-     "count": 1,
+     "label": "12",
+     "count": 2,
      "pages": 3,
      "start": 116
     }
    ],
-   "updatedAt": 1796040494843,
+   "updatedAt": 1797139349930,
    "createdAt": 1796039272406,
    "intro": ""
   },
@@ -3651,55 +3719,62 @@
    "chapters": [
     {
      "no": 1,
-     "title": "깨진 거울 조각",
+     "title": "1 깨진 거울 조각",
+     "label": "1",
      "count": 3,
      "pages": 9,
      "start": 3
     },
     {
      "no": 2,
-     "title": "카이와 게르다",
+     "title": "2 카이와 게르다",
+     "label": "2",
      "count": 4,
      "pages": 22,
      "start": 12
     },
     {
      "no": 3,
-     "title": "요술쟁이 할머니의 꽃밭",
+     "title": "3 요술쟁이 할머니의 꽃밭",
+     "label": "3",
      "count": 3,
      "pages": 19,
      "start": 34
     },
     {
      "no": 4,
-     "title": "똑똑한 공주와 까마귀",
+     "title": "4 똑똑한 공주와 까마귀",
+     "label": "4",
      "count": 3,
      "pages": 18,
      "start": 53
     },
     {
      "no": 5,
-     "title": "산적의 딸",
+     "title": "5 산적의 딸",
+     "label": "5",
      "count": 4,
      "pages": 17,
      "start": 71
     },
     {
      "no": 6,
-     "title": "라플란드 할머니와 핀란드 할머니",
+     "title": "6 라플란드 할머니와 핀란드 할머니",
+     "label": "6",
      "count": 3,
      "pages": 13,
      "start": 88
     },
     {
      "no": 7,
-     "title": "눈의 여왕의 성",
+     "title": "7 눈의 여왕의 성",
+     "label": "7",
      "count": 4,
      "pages": 19,
      "start": 101
     }
    ],
-   "updatedAt": 1796390938892,
+   "updatedAt": 1797139349930,
    "createdAt": 1796133948123,
    "intro": ""
   },
@@ -4939,97 +5014,110 @@
    "chapters": [
     {
      "no": 1,
-     "title": "알프스로 온 하이디",
+     "title": "1 알프스로 온 하이디",
+     "label": "1",
      "count": 3,
      "pages": 7,
      "start": 3
     },
     {
      "no": 2,
-     "title": "할아버지의 오두막",
+     "title": "2 할아버지의 오두막",
+     "label": "2",
      "count": 2,
      "pages": 7,
      "start": 10
     },
     {
      "no": 3,
-     "title": "산 위의 목장",
+     "title": "3 산 위의 목장",
+     "label": "3",
      "count": 3,
      "pages": 10,
      "start": 17
     },
     {
      "no": 4,
-     "title": "페터의 할머니",
+     "title": "4 페터의 할머니",
+     "label": "4",
      "count": 3,
      "pages": 11,
      "start": 27
     },
     {
      "no": 5,
-     "title": "프랑크푸르트로",
+     "title": "5 프랑크푸르트로",
+     "label": "5",
      "count": 3,
      "pages": 10,
      "start": 38
     },
     {
      "no": 6,
-     "title": "제제만 씨 집에 도착하다",
+     "title": "6 제제만 씨 집에 도착하다",
+     "label": "6",
      "count": 3,
      "pages": 10,
      "start": 48
     },
     {
      "no": 7,
-     "title": "날마다 대소동",
+     "title": "7 날마다 대소동",
+     "label": "7",
      "count": 3,
      "pages": 10,
      "start": 58
     },
     {
      "no": 8,
-     "title": "클라라의 아버지",
+     "title": "8 클라라의 아버지",
+     "label": "8",
      "count": 3,
      "pages": 11,
      "start": 68
     },
     {
      "no": 9,
-     "title": "클라라의 할머니",
+     "title": "9 클라라의 할머니",
+     "label": "9",
      "count": 3,
      "pages": 8,
      "start": 79
     },
     {
      "no": 10,
-     "title": "유령 소동",
+     "title": "10 유령 소동",
+     "label": "10",
      "count": 3,
      "pages": 8,
      "start": 87
     },
     {
      "no": 11,
-     "title": "하이디, 알프스로 돌아오다",
+     "title": "11 하이디, 알프스로 돌아오다",
+     "label": "11",
      "count": 3,
      "pages": 11,
      "start": 95
     },
     {
      "no": 12,
-     "title": "할아버지의 화해",
+     "title": "12 할아버지의 화해",
+     "label": "12",
      "count": 3,
      "pages": 8,
      "start": 106
     },
     {
      "no": 13,
-     "title": "알프스에 온 클라라",
+     "title": "13 알프스에 온 클라라",
+     "label": "13",
      "count": 4,
      "pages": 15,
      "start": 114
     }
    ],
-   "updatedAt": 1796447765192,
+   "updatedAt": 1797139349930,
    "createdAt": 1796445316486,
    "intro": ""
   },
@@ -6225,103 +6313,117 @@
     {
      "no": 1,
      "title": "프롤로그",
+     "label": "프롤로그",
      "count": 2,
      "pages": 5,
      "start": 4
     },
     {
      "no": 2,
-     "title": "반지기라 불리는 아이",
+     "title": "1. 반지기라 불리는 아이",
+     "label": "1",
      "count": 2,
      "pages": 10,
      "start": 9
     },
     {
      "no": 3,
-     "title": "조신선과 무쇠 말",
+     "title": "2. 조신선과 무쇠 말",
+     "label": "2",
      "count": 3,
      "pages": 8,
      "start": 19
     },
     {
      "no": 4,
-     "title": "종이학을 타고 하늘로",
+     "title": "3. 종이학을 타고 하늘로",
+     "label": "3",
      "count": 3,
      "pages": 8,
      "start": 27
     },
     {
      "no": 5,
-     "title": "요괴 객주 호원각",
+     "title": "4. 요괴 객주 호원각",
+     "label": "4",
      "count": 2,
      "pages": 12,
      "start": 35
     },
     {
      "no": 6,
-     "title": "중노미가 된 호리",
+     "title": "5. 중노미가 된 호리",
+     "label": "5",
      "count": 3,
      "pages": 12,
      "start": 47
     },
     {
      "no": 7,
-     "title": "귀물각지기 깡철 아재",
+     "title": "6. 귀물각지기 깡철 아재",
+     "label": "6",
      "count": 3,
      "pages": 9,
      "start": 59
     },
     {
      "no": 8,
-     "title": "엄마를 닮은 끝방 손님",
+     "title": "7. 엄마를 닮은 끝방 손님",
+     "label": "7",
      "count": 3,
      "pages": 9,
      "start": 68
     },
     {
      "no": 9,
-     "title": "뜻밖의 손님",
+     "title": "8. 뜻밖의 손님",
+     "label": "8",
      "count": 3,
      "pages": 9,
      "start": 77
     },
     {
      "no": 10,
-     "title": "둔갑술 수련",
+     "title": "9. 둔갑술 수련",
+     "label": "9",
      "count": 3,
      "pages": 9,
      "start": 86
     },
     {
      "no": 11,
-     "title": "거래각지기 사 서기",
+     "title": "10. 거래각지기 사 서기",
+     "label": "10",
      "count": 2,
      "pages": 7,
      "start": 95
     },
     {
      "no": 12,
-     "title": "신물각의 꽃 도둑",
+     "title": "11. 신물각의 꽃 도둑",
+     "label": "11",
      "count": 4,
      "pages": 13,
      "start": 102
     },
     {
      "no": 13,
-     "title": "불타는 호원각",
+     "title": "12. 불타는 호원각",
+     "label": "12",
      "count": 4,
      "pages": 10,
      "start": 115
     },
     {
      "no": 14,
-     "title": "호리가 속한 세계",
+     "title": "13. 호리가 속한 세계",
+     "label": "13",
      "count": 5,
      "pages": 12,
      "start": 125
     }
    ],
-   "updatedAt": 1796469719440,
+   "updatedAt": 1797139349930,
    "createdAt": 1796368166801,
    "intro": ""
   },
@@ -6512,77 +6614,63 @@
    "count": 31,
    "chapters": [
     {
-     "no": 1,
+     "no": 2,
      "title": "늘었다 줄었다 친구 컴퍼스",
+     "label": "1",
      "count": 4,
      "pages": 24,
      "start": 7
     },
     {
-     "no": 2,
-     "title": "변신 아이돌 포토카드",
-     "count": 2,
-     "pages": 3,
-     "start": 31
-    },
-    {
      "no": 3,
-     "title": "무인 문구점",
-     "count": 3,
-     "pages": 21,
-     "start": 34
+     "title": "변신 아이돌 포토카드",
+     "label": "2",
+     "count": 5,
+     "pages": 24,
+     "start": 31
     },
     {
      "no": 4,
      "title": "아인슈타인 천재 샤프",
-     "count": 2,
-     "pages": 3,
+     "label": "3",
+     "count": 6,
+     "pages": 25,
      "start": 55
     },
     {
-     "no": 6,
-     "title": "웃는 얼굴을 보여 주면 문이 열려요!",
-     "count": 4,
-     "pages": 21,
-     "start": 59
-    },
-    {
-     "no": 7,
+     "no": 5,
      "title": "쓱쓱싹싹 슈퍼 지우개",
+     "label": "4",
      "count": 4,
      "pages": 24,
      "start": 80
     },
     {
-     "no": 8,
+     "no": 6,
      "title": "나와라 돈돈돈 지갑",
+     "label": "5",
      "count": 4,
      "pages": 24,
      "start": 104
     },
     {
-     "no": 9,
+     "no": 7,
      "title": "통했다 이심전심 헤드폰",
-     "count": 2,
-     "pages": 5,
+     "label": "6",
+     "count": 4,
+     "pages": 18,
      "start": 128
     },
     {
-     "no": 10,
-     "title": "무인 문구점 웃는 얼굴을 보여 주면 문이 열려요!",
-     "count": 2,
-     "pages": 13,
-     "start": 133
-    },
-    {
-     "no": 11,
+     "no": 8,
      "title": "초능력 티처몬 카드",
+     "label": "7",
      "count": 4,
-     "pages": 31,
+     "pages": 24,
      "start": 146
     }
    ],
-   "updatedAt": 1796549043339,
+   "updatedAt": 1797138818152,
    "createdAt": 1796548035395,
    "intro": ""
   },
@@ -7123,83 +7211,94 @@
    "chapters": [
     {
      "no": 1,
-     "title": "마치가 네 자매",
+     "title": "1 마치가 네 자매",
+     "label": "1",
      "count": 3,
      "pages": 11,
      "start": 3
     },
     {
      "no": 2,
-     "title": "멋진 크리스마스",
+     "title": "2 멋진 크리스마스",
+     "label": "2",
      "count": 2,
      "pages": 8,
      "start": 14
     },
     {
      "no": 3,
-     "title": "첫 무도회",
+     "title": "3 첫 무도회",
+     "label": "3",
      "count": 3,
      "pages": 15,
      "start": 22
     },
     {
      "no": 4,
-     "title": "이웃과의 왕래",
+     "title": "4 이웃과의 왕래",
+     "label": "4",
      "count": 2,
      "pages": 15,
      "start": 37
     },
     {
      "no": 5,
-     "title": "베스와 피아노",
+     "title": "5 베스와 피아노",
+     "label": "5",
      "count": 2,
      "pages": 12,
      "start": 52
     },
     {
      "no": 6,
-     "title": "라임 사건",
+     "title": "6 라임 사건",
+     "label": "6",
      "count": 2,
      "pages": 14,
      "start": 64
     },
     {
      "no": 7,
-     "title": "조와 에이미의 충돌",
+     "title": "7 조와 에이미의 충돌",
+     "label": "7",
      "count": 3,
      "pages": 19,
      "start": 78
     },
     {
      "no": 8,
-     "title": "메그의 성장",
+     "title": "8 메그의 성장",
+     "label": "8",
      "count": 2,
      "pages": 11,
      "start": 97
     },
     {
      "no": 9,
-     "title": "슬픈 소식",
+     "title": "9 슬픈 소식",
+     "label": "9",
      "count": 2,
      "pages": 6,
      "start": 108
     },
     {
      "no": 10,
-     "title": "작은 천사",
+     "title": "10 작은 천사",
+     "label": "10",
      "count": 3,
      "pages": 9,
      "start": 114
     },
     {
      "no": 11,
-     "title": "다시 돌아온 크리스마스",
+     "title": "11 다시 돌아온 크리스마스",
+     "label": "11",
      "count": 2,
      "pages": 7,
      "start": 123
     }
    ],
-   "updatedAt": 1796390882209,
+   "updatedAt": 1797139349930,
    "createdAt": 1796214432840,
    "intro": ""
   },
@@ -7293,7 +7392,8 @@
    "chapters": [
     {
      "no": 1,
-     "title": "시오니 언덕의 모글리",
+     "title": "1장 시오니 언덕의 모글리",
+     "label": "1",
      "count": 3,
      "pages": 20,
      "start": 3
@@ -7301,6 +7401,7 @@
     {
      "no": 2,
      "title": "2장 정글에는 법칙이 있다",
+     "label": "2",
      "count": 2,
      "pages": 12,
      "start": 23
@@ -7308,20 +7409,23 @@
     {
      "no": 3,
      "title": "3장 숲속의 선생님, 발루",
+     "label": "3",
      "count": 3,
      "pages": 14,
      "start": 35
     },
     {
      "no": 4,
-     "title": "모글리, 어디 있니?",
+     "title": "4장 모글리, 어디 있니?",
+     "label": "4",
      "count": 3,
      "pages": 16,
      "start": 49
     },
     {
      "no": 5,
-     "title": "모글리를 찾아서",
+     "title": "5장 모글리를 찾아서",
+     "label": "5",
      "count": 2,
      "pages": 12,
      "start": 65
@@ -7329,40 +7433,45 @@
     {
      "no": 6,
      "title": "6장 차가운 도시의 대전투",
+     "label": "6",
      "count": 3,
      "pages": 18,
      "start": 77
     },
     {
      "no": 7,
-     "title": "붉은 꽃을 찾아라",
+     "title": "7장 붉은 꽃을 찾아라",
+     "label": "7",
      "count": 4,
      "pages": 22,
      "start": 95
     },
     {
      "no": 8,
-     "title": "마을로 돌아간 모글리",
+     "title": "8장 마을로 돌아간 모글리",
+     "label": "8",
      "count": 3,
      "pages": 14,
      "start": 117
     },
     {
      "no": 9,
-     "title": "시어 칸과의 결투",
+     "title": "9장 시어 칸과의 결투",
+     "label": "9",
      "count": 3,
      "pages": 14,
      "start": 131
     },
     {
      "no": 10,
-     "title": "정글의 왕, 모글리",
+     "title": "10장 정글의 왕, 모글리",
+     "label": "10",
      "count": 3,
      "pages": 18,
      "start": 145
     }
    ],
-   "updatedAt": 1796468409580,
+   "updatedAt": 1797139349930,
    "createdAt": 1796125662919,
    "intro": ""
   },
@@ -7477,62 +7586,70 @@
    "chapters": [
     {
      "no": 1,
-     "title": "운 좋은 손님",
+     "title": "1장 운 좋은 손님",
+     "label": "1",
      "count": 2,
      "pages": 10,
      "start": 4
     },
     {
      "no": 2,
-     "title": "악당이 나타났다",
+     "title": "2장 악당이 나타났다",
+     "label": "2",
      "count": 2,
      "pages": 8,
      "start": 14
     },
     {
      "no": 3,
-     "title": "진짜로 변신",
+     "title": "3장 진짜로 변신",
+     "label": "3",
      "count": 2,
      "pages": 13,
      "start": 22
     },
     {
      "no": 4,
-     "title": "내가 나라는 증거",
+     "title": "4장 내가 나라는 증거",
+     "label": "4",
      "count": 4,
      "pages": 24,
      "start": 35
     },
     {
      "no": 5,
-     "title": "변신 벨트의 비밀",
+     "title": "5장 변신 벨트의 비밀",
+     "label": "5",
      "count": 4,
      "pages": 20,
      "start": 59
     },
     {
      "no": 6,
-     "title": "영웅이 되려면",
+     "title": "6장 영웅이 되려면",
+     "label": "6",
      "count": 2,
      "pages": 12,
      "start": 79
     },
     {
      "no": 7,
-     "title": "정의로운 복수",
+     "title": "7장 정의로운 복수",
+     "label": "7",
      "count": 2,
      "pages": 10,
      "start": 91
     },
     {
      "no": 8,
-     "title": "안녕, 선더 가면",
+     "title": "8장 안녕, 선더 가면",
+     "label": "8",
      "count": 2,
      "pages": 13,
      "start": 101
     }
    ],
-   "updatedAt": 1796530019357,
+   "updatedAt": 1797139349930,
    "createdAt": 1796514227222,
    "intro": ""
   },
@@ -8733,62 +8850,70 @@
    "chapters": [
     {
      "no": 1,
-     "title": "떠나 버린 시건방",
+     "title": "1 떠나 버린 시건방",
+     "label": "1",
      "count": 2,
      "pages": 8,
      "start": 3
     },
     {
      "no": 2,
-     "title": "뜻밖의 선물",
+     "title": "2 뜻밖의 선물",
+     "label": "2",
      "count": 4,
      "pages": 22,
      "start": 11
     },
     {
      "no": 3,
-     "title": "두 개의 태양",
+     "title": "3 두 개의 태양",
+     "label": "3",
      "count": 2,
      "pages": 14,
      "start": 33
     },
     {
      "no": 4,
-     "title": "시건방, 초능력자가 되다?!",
+     "title": "4 시건방, 초능력자가 되다?!",
+     "label": "4",
      "count": 2,
      "pages": 12,
      "start": 47
     },
     {
      "no": 5,
-     "title": "초능력의 비밀",
+     "title": "5 초능력의 비밀",
+     "label": "5",
      "count": 3,
      "pages": 10,
      "start": 59
     },
     {
      "no": 6,
-     "title": "시건방의 손",
+     "title": "6 시건방의 손",
+     "label": "6",
      "count": 3,
      "pages": 14,
      "start": 69
     },
     {
      "no": 7,
-     "title": "안녕, 새우등 마을",
+     "title": "7 안녕, 새우등 마을",
+     "label": "7",
      "count": 2,
      "pages": 12,
      "start": 83
     },
     {
      "no": 8,
-     "title": "일 년 후",
+     "title": "8 일 년 후",
+     "label": "8",
      "count": 3,
      "pages": 16,
      "start": 95
     }
    ],
-   "updatedAt": 1796367500000,
+   "updatedAt": 1797139349930,
    "createdAt": 1796365063208,
    "intro": ""
   },
@@ -9200,83 +9325,94 @@
    "chapters": [
     {
      "no": 1,
-     "title": "우더링 하이츠의 방문객",
+     "title": "1 우더링 하이츠의 방문객",
+     "label": "1",
      "count": 3,
      "pages": 12,
      "start": 3
     },
     {
      "no": 2,
-     "title": "무서운 꿈",
+     "title": "2 무서운 꿈",
+     "label": "2",
      "count": 2,
      "pages": 10,
      "start": 15
     },
     {
      "no": 3,
-     "title": "캐서린과 히스클리프",
+     "title": "3 캐서린과 히스클리프",
+     "label": "3",
      "count": 4,
      "pages": 16,
      "start": 25
     },
     {
      "no": 4,
-     "title": "흔들리는 마음",
+     "title": "4 흔들리는 마음",
+     "label": "4",
      "count": 3,
      "pages": 11,
      "start": 41
     },
     {
      "no": 5,
-     "title": "다시 혼란 속으로",
+     "title": "5 다시 혼란 속으로",
+     "label": "5",
      "count": 3,
      "pages": 15,
      "start": 52
     },
     {
      "no": 6,
-     "title": "꺼져 가는 불꽃",
+     "title": "6 꺼져 가는 불꽃",
+     "label": "6",
      "count": 2,
      "pages": 8,
      "start": 67
     },
     {
      "no": 7,
-     "title": "히스클리프의 슬픔",
+     "title": "7 히스클리프의 슬픔",
+     "label": "7",
      "count": 3,
      "pages": 11,
      "start": 75
     },
     {
      "no": 8,
-     "title": "이사벨라의 아들",
+     "title": "8 이사벨라의 아들",
+     "label": "8",
      "count": 2,
      "pages": 12,
      "start": 86
     },
     {
      "no": 9,
-     "title": "또 다른 사랑",
+     "title": "9 또 다른 사랑",
+     "label": "9",
      "count": 2,
      "pages": 7,
      "start": 98
     },
     {
      "no": 10,
-     "title": "납치와 결혼",
+     "title": "10 납치와 결혼",
+     "label": "10",
      "count": 4,
      "pages": 16,
      "start": 105
     },
     {
      "no": 11,
-     "title": "다시 찾아온 평화",
+     "title": "11 다시 찾아온 평화",
+     "label": "11",
      "count": 3,
      "pages": 9,
      "start": 121
     }
    ],
-   "updatedAt": 1796439634882,
+   "updatedAt": 1797139349930,
    "createdAt": 1796436515491,
    "intro": ""
   },
@@ -9292,76 +9428,86 @@
    "chapters": [
     {
      "no": 1,
-     "title": "북극 바다에서 만난 남자",
+     "title": "1 북극 바다에서 만난 남자",
+     "label": "1",
      "count": 3,
      "pages": 12,
      "start": 3
     },
     {
      "no": 2,
-     "title": "제네바에서 보낸 시절",
+     "title": "2 제네바에서 보낸 시절",
+     "label": "2",
      "count": 3,
      "pages": 12,
      "start": 15
     },
     {
      "no": 3,
-     "title": "생명의 비밀을 찾아서",
+     "title": "3 생명의 비밀을 찾아서",
+     "label": "3",
      "count": 3,
      "pages": 11,
      "start": 27
     },
     {
      "no": 4,
-     "title": "괴물의 탄생",
+     "title": "4 괴물의 탄생",
+     "label": "4",
      "count": 3,
      "pages": 16,
      "start": 38
     },
     {
      "no": 5,
-     "title": "누가 동생을 죽였을까?",
+     "title": "5 누가 동생을 죽였을까?",
+     "label": "5",
      "count": 3,
      "pages": 17,
      "start": 54
     },
     {
      "no": 6,
-     "title": "괴물의 간절한 소원",
+     "title": "6 괴물의 간절한 소원",
+     "label": "6",
      "count": 3,
      "pages": 15,
      "start": 71
     },
     {
      "no": 7,
-     "title": "고민에 빠진 빅토르",
+     "title": "7 고민에 빠진 빅토르",
+     "label": "7",
      "count": 3,
      "pages": 11,
      "start": 86
     },
     {
      "no": 8,
-     "title": "약속을 어긴 대가",
+     "title": "8 약속을 어긴 대가",
+     "label": "8",
      "count": 3,
      "pages": 13,
      "start": 97
     },
     {
      "no": 9,
-     "title": "끝없는 복수의 길",
+     "title": "9 끝없는 복수의 길",
+     "label": "9",
      "count": 3,
      "pages": 12,
      "start": 110
     },
     {
      "no": 10,
-     "title": "프랑켄슈타인의 죽음과 괴물의 고백",
+     "title": "10 프랑켄슈타인의 죽음과 괴물의 고백",
+     "label": "10",
      "count": 3,
      "pages": 15,
      "start": 122
     }
    ],
-   "updatedAt": 1796390912441,
+   "updatedAt": 1797139349930,
    "createdAt": 1796156995599,
    "intro": ""
   },
@@ -9462,49 +9608,56 @@
    "chapters": [
     {
      "no": 1,
-     "title": "닭장 문 닫기",
+     "title": "1 닭장 문 닫기",
+     "label": "1",
      "count": 2,
      "pages": 6,
      "start": 3
     },
     {
      "no": 2,
-     "title": "자고새",
+     "title": "2 자고새",
+     "label": "2",
      "count": 1,
      "pages": 5,
      "start": 9
     },
     {
      "no": 3,
-     "title": "무서운 꿈",
+     "title": "3 무서운 꿈",
+     "label": "3",
      "count": 1,
      "pages": 3,
      "start": 14
     },
     {
      "no": 4,
-     "title": "오줌싸개",
+     "title": "4 오줌싸개",
+     "label": "4",
      "count": 1,
      "pages": 3,
      "start": 17
     },
     {
      "no": 5,
-     "title": "요강",
+     "title": "5 요강",
+     "label": "5",
      "count": 1,
      "pages": 9,
      "start": 20
     },
     {
      "no": 6,
-     "title": "멜론과 토끼",
+     "title": "6 멜론과 토끼",
+     "label": "6",
      "count": 1,
      "pages": 3,
      "start": 29
     },
     {
      "no": 7,
-     "title": "곡괭이",
+     "title": "7 곡괭이",
+     "label": "7",
      "count": 2,
      "pages": 4,
      "start": 32
@@ -9512,117 +9665,133 @@
     {
      "no": 8,
      "title": "8 사냥총",
+     "label": "8",
      "count": 1,
      "pages": 8,
      "start": 36
     },
     {
      "no": 9,
-     "title": "나팔",
+     "title": "9 나팔",
+     "label": "9",
      "count": 2,
      "pages": 4,
      "start": 44
     },
     {
      "no": 10,
-     "title": "오노린 할멈",
+     "title": "10 오노린 할멈",
+     "label": "10",
      "count": 1,
      "pages": 6,
      "start": 48
     },
     {
      "no": 11,
-     "title": "냄비",
+     "title": "11 냄비",
+     "label": "11",
      "count": 1,
      "pages": 8,
      "start": 54
     },
     {
      "no": 12,
-     "title": "아가트",
+     "title": "12 아가트",
+     "label": "12",
      "count": 2,
      "pages": 5,
      "start": 62
     },
     {
      "no": 13,
-     "title": "홍당무가 하는 일",
+     "title": "13 홍당무가 하는 일",
+     "label": "13",
      "count": 1,
      "pages": 6,
      "start": 67
     },
     {
      "no": 14,
-     "title": "오는 길, 가는 길",
+     "title": "14 오는 길, 가는 길",
+     "label": "14",
      "count": 1,
      "pages": 4,
      "start": 73
     },
     {
      "no": 15,
-     "title": "펜대",
+     "title": "15 펜대",
+     "label": "15",
      "count": 2,
      "pages": 6,
      "start": 77
     },
     {
      "no": 16,
-     "title": "아빠와 주고받은 편지",
+     "title": "16 아빠와 주고받은 편지",
+     "label": "16",
      "count": 1,
      "pages": 9,
      "start": 83
     },
     {
      "no": 17,
-     "title": "대부",
+     "title": "17 대부",
+     "label": "17",
      "count": 2,
      "pages": 6,
      "start": 92
     },
     {
      "no": 18,
-     "title": "샘",
+     "title": "18 샘",
+     "label": "18",
      "count": 2,
      "pages": 5,
      "start": 98
     },
     {
      "no": 19,
-     "title": "지렁이",
+     "title": "19 지렁이",
+     "label": "19",
      "count": 2,
      "pages": 5,
      "start": 103
     },
     {
      "no": 20,
-     "title": "결혼식 놀이",
+     "title": "20 결혼식 놀이",
+     "label": "20",
      "count": 1,
      "pages": 7,
      "start": 108
     },
     {
      "no": 21,
-     "title": "낚싯바늘",
+     "title": "21 낚싯바늘",
+     "label": "21",
      "count": 1,
      "pages": 7,
      "start": 115
     },
     {
      "no": 22,
-     "title": "반항",
+     "title": "22 반항",
+     "label": "22",
      "count": 2,
      "pages": 6,
      "start": 122
     },
     {
      "no": 23,
-     "title": "마지막 말",
+     "title": "23 마지막 말",
+     "label": "23",
      "count": 2,
      "pages": 9,
      "start": 128
     }
    ],
-   "updatedAt": 1796469557772,
+   "updatedAt": 1797139349930,
    "createdAt": 1796132141308,
    "intro": ""
   }

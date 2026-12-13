@@ -6,11 +6,12 @@
  "lang": "en",
  "grade": "g34",
  "cover": "covers/bmx37erx2iq0p0.jpg",
- "count": 25,
+ "count": 35,
  "chapters": [
   {
    "no": 1,
    "title": "Meet the Pain",
+   "label": "1",
    "count": 2,
    "pages": 2,
    "start": 4
@@ -18,459 +19,620 @@
   {
    "no": 2,
    "title": "Meet the Great One",
-   "count": 1,
+   "label": "2",
+   "count": 2,
    "pages": 2,
    "start": 6
   },
   {
    "no": 3,
-   "title": "Mr. Soupy",
-   "count": 3,
+   "title": "One: Mr. Soupy",
+   "label": "3",
+   "count": 4,
    "pages": 13,
    "start": 8
   },
   {
    "no": 4,
-   "title": "Soccer Doc",
-   "count": 3,
+   "title": "Two: Soccer Doc",
+   "label": "4",
+   "count": 4,
    "pages": 16,
    "start": 21
   },
   {
    "no": 5,
-   "title": "The Great Pretender",
-   "count": 3,
+   "title": "Three: The Great Pretender",
+   "label": "5",
+   "count": 4,
    "pages": 14,
    "start": 37
   },
   {
    "no": 6,
-   "title": "Party Girl",
-   "count": 3,
+   "title": "Four: Party Girl",
+   "label": "6",
+   "count": 4,
    "pages": 24,
    "start": 51
   },
   {
    "no": 7,
-   "title": "Olive One",
+   "title": "Five: Olive One",
+   "label": "7",
    "count": 2,
    "pages": 8,
    "start": 75
   },
   {
    "no": 8,
-   "title": "Olive Two",
-   "count": 2,
+   "title": "Six: Olive Two",
+   "label": "8",
+   "count": 3,
    "pages": 10,
    "start": 83
   },
   {
    "no": 9,
-   "title": "Weirdo on Wheels",
-   "count": 3,
+   "title": "Seven: Weirdo on Wheels",
+   "label": "9",
+   "count": 4,
    "pages": 15,
    "start": 93
   },
   {
    "no": 10,
    "title": "The Last Word from the Great One",
-   "count": 1,
+   "label": "10",
+   "count": 2,
    "pages": 4,
    "start": 108
   },
   {
    "no": 11,
    "title": "The Last Word from the Pain",
-   "count": 1,
+   "label": "11",
+   "count": 2,
    "pages": 4,
    "start": 112
   },
   {
    "no": 12,
    "title": "The Last Word from Fluzzy",
-   "count": 1,
+   "label": "12",
+   "count": 2,
    "pages": 3,
    "start": 116
   }
  ],
- "updatedAt": 1796040494843,
+ "updatedAt": 1797139349930,
  "createdAt": 1796039272406,
  "intro": "",
  "questions": [
   {
-   "id": "xeev3j19ggziko",
+   "id": "x6d9e2aebwc2bl",
    "chapter": 1,
    "no": 1,
    "question": "Why does Jake call his sister \"the Great One\"?",
    "choices": [
-    "Because she is very tall",
-    "Because she thinks she's so great",
-    "Because she is the oldest in school",
-    "Because Mom gave her that name"
+    "She is the tallest in school",
+    "She is the best at sports",
+    "Mom and Dad call her that",
+    "She thinks she's so great"
    ],
-   "answer": 1,
+   "answer": 3,
    "d": 1,
    "p": 4
   },
   {
-   "id": "x28rf0gizycamx",
+   "id": "x6d9e2aebnizv4",
    "chapter": 1,
    "no": 2,
-   "question": "At the start of the book, how does Jake feel about how Mom and Dad treat his sister?",
+   "question": "At the start of the book, how does Jake think Mom and Dad treat his sister?",
    "choices": [
-    "He thinks they love her more",
-    "He thinks they treat them the same",
-    "He thinks they are too strict with her",
-    "He thinks they forget about her"
+    "They forget about her a lot",
+    "They love her more than him",
+    "They treat her like a baby",
+    "They are too strict with her"
    ],
-   "answer": 0,
+   "answer": 1,
    "d": 2,
    "p": 4
   },
   {
-   "id": "x005e3qmpxiey6",
+   "id": "x6d9e2aeboigua",
    "chapter": 2,
    "no": 1,
    "question": "Why does Abigail call her brother \"the Pain\"?",
    "choices": [
-    "Because he always cries at the barber shop",
-    "Because she thinks that's what he is",
-    "Because he hurts himself all the time",
-    "Because he plays goalie on the soccer team"
+    "He has a pain in his tummy",
+    "That's what he is to her",
+    "He gets hurt all the time",
+    "Mom gave him that name"
    ],
    "answer": 1,
    "d": 1,
    "p": 6
   },
   {
-   "id": "xa5l23602froso",
+   "id": "x6d9e2aebgixxt",
+   "chapter": 2,
+   "no": 2,
+   "question": "What do Jake and Abigail both secretly think about Mom and Dad?",
+   "choices": [
+    "They love the other one more",
+    "They like Fluzzy best of all",
+    "They are too busy for them",
+    "They want a new baby"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 6
+  },
+  {
+   "id": "x6d9e2aeb0hf43",
    "chapter": 3,
    "no": 1,
-   "question": "Why was the Pain wearing big earmuffs to Mr. Soupy's shop on a warm day?",
+   "question": "Why was the Pain wearing earmuffs on a warm day in May?",
    "choices": [
-    "He didn't want to hear the singing",
-    "He was scared of losing his ears",
-    "He was cold on the way there",
-    "He wanted to look like a pilot"
+    "He had a cold in his ears",
+    "He didn't like Mr. Soupy's singing",
+    "He was scared of haircuts",
+    "He was getting ready for winter"
    ],
-   "answer": 1,
+   "answer": 2,
    "d": 1,
    "p": 12
   },
   {
-   "id": "x1a1pbyxyguhha",
+   "id": "x6d9e2aeb72o06",
    "chapter": 3,
-   "no": 2,
-   "question": "How did the Great One help the Pain finally get his haircut at Mr. Soupy's?",
+   "no": 4,
+   "question": "After three weeks, why did the Pain stop wanting a ponytail?",
    "choices": [
-    "She held his hand the whole time",
-    "She asked for only a little cut",
-    "She made him cardboard ears",
-    "She let him wear Grandma's earmuffs"
+    "Mom said it looked silly",
+    "It would take all summer",
+    "Fluzzy kept playing with it",
+    "His hair got all tangled"
    ],
-   "answer": 2,
+   "answer": 1,
    "d": 2,
    "p": 16
   },
   {
-   "id": "xjjs8vx0rk5sio",
+   "id": "x6d9e2aebb1z7h",
    "chapter": 3,
-   "no": 3,
+   "no": 5,
+   "question": "How did the Great One finally help the Pain get his haircut?",
+   "choices": [
+    "She held his hand the whole time",
+    "She sang along with Mr. Soupy",
+    "She lent him her earmuffs",
+    "She made him cardboard ears"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 16
+  },
+  {
+   "id": "x6d9e2aebyjp5k",
+   "chapter": 3,
+   "no": 7,
    "question": "After the haircut, why does the Pain say his sister must like him?",
    "choices": [
-    "Because she let him keep her markers",
-    "Because she made him ears to help him",
-    "Because she laughed at his joke",
-    "Because she gave him barrettes"
+    "She gave him her best markers",
+    "She let him keep his hair",
+    "She made him ears to help him",
+    "She laughed at all his jokes"
    ],
-   "answer": 1,
+   "answer": 2,
    "d": 3,
    "p": 19
   },
   {
-   "id": "x4gh4mj9am5u55",
+   "id": "x6d9e2aeb01q5g",
    "chapter": 4,
    "no": 1,
-   "question": "In the soccer league, why did Jake hate playing goalie?",
+   "question": "What happened when a dog ran onto the field in Jake's first game?",
    "choices": [
-    "Justin always got to play",
-    "His team kept losing",
-    "The gloves were too big",
-    "The coach yelled at him"
+    "Jake caught the dog",
+    "The dog ran off with the ball",
+    "The other team scored a goal",
+    "The game was stopped"
    ],
-   "answer": 1,
+   "answer": 2,
    "d": 1,
-   "p": 30
+   "p": 26
   },
   {
-   "id": "x2t0fqkntl5odt",
+   "id": "x6d9e2aebu7fyv",
    "chapter": 4,
-   "no": 2,
+   "no": 3,
    "question": "What did Grandma say that helped Jake see his goalie playing in a new way?",
    "choices": [
-    "A good goalie lets none in",
-    "He should try a new sport",
+    "He stops half of the goals",
     "Winning is all that matters",
-    "He stops half of the goals"
+    "He should try a new sport",
+    "Goalies don't need to run"
    ],
-   "answer": 3,
+   "answer": 0,
    "d": 2,
    "p": 30
   },
   {
-   "id": "xdjmmrr4rh0xst",
+   "id": "x6d9e2aeby4w35",
    "chapter": 4,
-   "no": 3,
-   "question": "After Justin and Jake told Soccer Doc it wasn't fair, what changed on the team?",
+   "no": 4,
+   "question": "Why was Jake surprised when Justin said he wanted to play goalie?",
    "choices": [
-    "Jake became the only goalie",
-    "The team got a new coach",
-    "Everyone took turns in every position",
-    "Justin quit the team and never came back"
+    "Justin's dad was the coach",
+    "Jake wanted any spot but goalie",
+    "Justin always watched squirrels",
+    "Jake was the best goalie"
    ],
-   "answer": 2,
+   "answer": 1,
+   "d": 3,
+   "p": 33
+  },
+  {
+   "id": "x6d9e2aebk8lwb",
+   "chapter": 4,
+   "no": 6,
+   "question": "After Justin told Soccer Doc it wasn't fair, what changed on the team?",
+   "choices": [
+    "The team got a new coach",
+    "Everyone took turns at every spot",
+    "Jake had to sit on the bench",
+    "Justin became the only goalie"
+   ],
+   "answer": 1,
    "d": 2,
    "p": 35
   },
   {
-   "id": "xgcix8vatp98ws",
+   "id": "x6d9e2aebulfiu",
    "chapter": 5,
    "no": 1,
    "question": "What secret does the Great One want to keep from her friends?",
    "choices": [
-    "She is afraid of the dark",
-    "She failed a math test",
-    "She sleeps with a teddy bear",
-    "She can't ride a bike"
+    "She can't swim very well",
+    "She can't ride a bike",
+    "She is scared of the dark",
+    "She sleeps with a stuffed bear"
    ],
-   "answer": 3,
+   "answer": 1,
    "d": 1,
    "p": 37
   },
   {
-   "id": "x79tgjnrercgbg",
+   "id": "x6d9e2aeb50fyn",
    "chapter": 5,
-   "no": 2,
-   "question": "When her friends raced to Sasha's house on bikes, how did the Great One get there first on her blades?",
+   "no": 3,
+   "question": "How did the Great One get to Sasha's house before her friends on bikes?",
    "choices": [
-    "She skated super fast",
-    "She took a shortcut",
-    "She borrowed Jake's bike to ride there",
-    "Mom drove her there in the car"
+    "She borrowed Jake's bike",
+    "Mom drove her there in the car",
+    "She took a secret shortcut",
+    "She skated super fast"
    ],
-   "answer": 3,
+   "answer": 1,
    "d": 2,
    "p": 44
   },
   {
-   "id": "xoci2y0tt9ys2e",
+   "id": "x6d9e2aeb9h3tx",
    "chapter": 5,
-   "no": 3,
-   "question": "At night, why did the Great One call Emily on the phone?",
+   "no": 5,
+   "question": "Late at night, why did the Great One call Emily on the phone?",
    "choices": [
-    "To tell Emily the truth about her bike",
-    "To ask about homework",
     "To invite her to a party",
-    "To complain about Jake's sneezing all day"
+    "To say she won the race",
+    "To tell the truth about her bike",
+    "To ask about the homework"
    ],
-   "answer": 0,
+   "answer": 2,
    "d": 2,
    "p": 46
   },
   {
-   "id": "xodiq3rcbuc0le",
+   "id": "x6d9e2aebjjte1",
+   "chapter": 5,
+   "no": 8,
+   "question": "Why didn't Jake need to spy when the Great One called Emily again?",
+   "choices": [
+    "Emily called him first",
+    "He knew she'd tell the truth",
+    "Mom told him what she'd say",
+    "He was too sleepy to listen"
+   ],
+   "answer": 1,
+   "d": 3,
+   "p": 50
+  },
+  {
+   "id": "x6d9e2aeb5rhu2",
    "chapter": 6,
    "no": 1,
    "question": "Why was the Great One so excited about Saturday night?",
    "choices": [
-    "She was having her first sleepover",
-    "She was going to bake at Grandma's",
-    "She was riding her bike to Sasha's",
-    "Her aunt was bringing a new baby"
+    "Her first sleepover party",
+    "Her real birthday picnic",
+    "A movie night with Dad",
+    "A trip to Grandma's house"
    ],
    "answer": 0,
    "d": 1,
    "p": 51
   },
   {
-   "id": "xzy2fm6vn1rcw1",
+   "id": "x6d9e2aebwz068",
    "chapter": 6,
-   "no": 2,
-   "question": "Why did the Great One's party end up with only one friend?",
+   "no": 3,
+   "question": "Why did the Great One's sleepover party start falling apart?",
    "choices": [
-    "Jake was sick and had germs",
     "She forgot to send invitations",
-    "Her friends were angry at her",
-    "Olive scared all of the guests"
+    "Mom said it was too late",
+    "Jake got sick with germs",
+    "Her friends were mad at her"
    ],
-   "answer": 0,
+   "answer": 2,
    "d": 2,
    "p": 59
   },
   {
-   "id": "x6d9yuq6qwmc1f",
+   "id": "x6d9e2aebcpjh0",
    "chapter": 6,
-   "no": 3,
+   "no": 6,
    "question": "Why did Emily want to go home before the sleepover?",
    "choices": [
+    "She felt sick with a fever",
     "She had never slept over before",
-    "The Pain played tricks on her",
-    "She was sick with a fever",
-    "She was scared of Fluzzy the cat"
+    "The Pain was mean to her",
+    "She didn't like the cake"
    ],
-   "answer": 0,
+   "answer": 1,
    "d": 3,
    "p": 72
   },
   {
-   "id": "xxnf8qmnjobddr",
+   "id": "x6d9e2aebtvrlw",
+   "chapter": 6,
+   "no": 7,
+   "question": "The morning after the party, what did the Pain tell his sister?",
+   "choices": [
+    "He'd make her a new crown",
+    "He'd come to her next party",
+    "He'd never tease her again",
+    "He'd eat her chocolate cake"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 73
+  },
+  {
+   "id": "x6d9e2aeb0fiqo",
    "chapter": 7,
    "no": 1,
-   "question": "Who turned out to be \"Olive\" that Aunt Diana left with the family?",
+   "question": "Before Aunt Diana came, why did the Great One line up baby toys?",
    "choices": [
-    "A fluffy gray cat",
-    "A tiny baby cousin",
-    "A big stuffed doll",
-    "A scruffy old dog"
+    "She wanted to give them away",
+    "She wanted to play with Jake",
+    "She thought she'd babysit a baby",
+    "She was cleaning up her room"
    ],
-   "answer": 3,
+   "answer": 2,
+   "d": 1,
+   "p": 75
+  },
+  {
+   "id": "x6d9e2aebpg4lu",
+   "chapter": 7,
+   "no": 3,
+   "question": "Who turned out to be Olive?",
+   "choices": [
+    "A scruffy old dog",
+    "A tiny baby girl",
+    "A new friend for Fluzzy",
+    "Aunt Diana's little cat"
+   ],
+   "answer": 0,
    "d": 1,
    "p": 80
   },
   {
-   "id": "xmsd2u4tkbwi6b",
-   "chapter": 7,
-   "no": 2,
-   "question": "Why was the Great One surprised when she met Olive?",
-   "choices": [
-    "She thought she'd babysit a baby",
-    "She thought Olive was a cat",
-    "She was afraid of all dogs",
-    "She thought Olive was a tasty snack"
-   ],
-   "answer": 0,
-   "d": 2,
-   "p": 81
-  },
-  {
-   "id": "x9ltxh8rils8uf",
+   "id": "x6d9e2aebck7ou",
    "chapter": 8,
    "no": 1,
-   "question": "What did Jake and his friends try to do because Olive smelled bad?",
+   "question": "Why did Jake and Justin try to brush Olive's teeth?",
    "choices": [
-    "Brush her teeth and give her a bath",
-    "Take her for a long walk in the rain",
-    "Keep her outside in the yard all day",
-    "Spray her with Mom's perfume"
+    "Aunt Diana asked them to",
+    "Olive ate Jake's candy",
+    "Olive had a toothache",
+    "Olive had bad dog breath"
    ],
-   "answer": 0,
+   "answer": 3,
    "d": 1,
-   "p": 85
+   "p": 83
   },
   {
-   "id": "x6b2ddb0tun7t2",
+   "id": "x6d9e2aebepxl0",
    "chapter": 8,
-   "no": 2,
-   "question": "When Aunt Diana called, how did Jake describe the day with Olive?",
+   "no": 3,
+   "question": "Why did Dad end up hosing Olive off in the yard?",
    "choices": [
-    "He said Olive ran away from them",
-    "He told her all about the mess",
-    "He kept the shampoo mess a secret",
-    "He said Olive slept all day long"
+    "She jumped in the bathtub",
+    "Dylan spilled juice on her",
+    "Jake used people shampoo on her",
+    "She rolled in the mud"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 88
+  },
+  {
+   "id": "x6d9e2aebovb7p",
+   "chapter": 8,
+   "no": 5,
+   "question": "When Aunt Diana called, what did Jake say they did that day?",
+   "choices": [
+    "Today we went to the park",
+    "Today we played fetch",
+    "Today we played dentist",
+    "Today we went swimming"
    ],
    "answer": 2,
    "d": 2,
    "p": 91
   },
   {
-   "id": "x9hik2jsjln6he",
+   "id": "x6d9e2aeb6p234",
    "chapter": 9,
    "no": 1,
-   "question": "How did Mitchell help the Great One learn to ride a bike?",
+   "question": "When Mom asked who wanted a bike ride, what excuse did the Great One give?",
    "choices": [
-    "He told her to watch videos",
-    "He put training wheels on the bike",
-    "He taught her step by step",
-    "He bought her a brand-new bike"
+    "She'd play with the baby",
+    "She felt carsick",
+    "She was too tired",
+    "Her bike was broken"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 96
+  },
+  {
+   "id": "x6d9e2aebj4l7p",
+   "chapter": 9,
+   "no": 3,
+   "question": "Why did the Great One fall the first time Mitchell let go?",
+   "choices": [
+    "She looked at her feet",
+    "The seat was too high",
+    "She stopped pedaling",
+    "She closed her eyes"
    ],
    "answer": 2,
    "d": 2,
    "p": 103
   },
   {
-   "id": "xg3s9fo731liow",
+   "id": "x6d9e2aeb84w7s",
    "chapter": 9,
-   "no": 2,
-   "question": "When the Great One thought about giving up, what made her try again?",
+   "no": 5,
+   "question": "When she wanted to give up, what made the Great One try again?",
    "choices": [
-    "Mitchell promised her candy",
-    "Mom said she must not quit",
-    "She wanted to ride with her friends",
-    "Grandma told her to keep going alone"
+    "Wanting to prove the Pain wrong",
+    "Aunt Diana cheered for her",
+    "Mom said she couldn't quit",
+    "Mitchell promised her a treat"
    ],
-   "answer": 2,
-   "d": 2,
+   "answer": 0,
+   "d": 3,
    "p": 104
   },
   {
-   "id": "xelbgsfv407c0l",
+   "id": "x6d9e2aebwe7kd",
    "chapter": 9,
-   "no": 3,
-   "question": "How did the Pain react when he saw his sister riding her bike?",
+   "no": 6,
+   "question": "What did the Pain call his sister when he saw her riding?",
    "choices": [
-    "He cried",
-    "He asked to ride with her quietly",
-    "He called her a weirdo on wheels",
-    "He ignored her"
+    "A little twig",
+    "A big bowl of soup",
+    "A weirdo on wheels",
+    "A great pretender"
    ],
    "answer": 2,
    "d": 1,
    "p": 105
   },
   {
-   "id": "x66ddhek0u4gfw",
+   "id": "x6d9e2aebzg67y",
    "chapter": 10,
    "no": 1,
    "question": "On the rainy Saturday, why did the Great One get mad at the Pain?",
    "choices": [
-    "He ate the cake she was saving for her party",
-    "He took her markers without asking",
-    "He hid Fluzzy the cat in his room all day",
-    "He broke her new bike by riding it in the rain"
+    "He broke her new bike",
+    "He took her markers",
+    "He hid Fluzzy in his room",
+    "He ate her birthday cake"
    ],
    "answer": 1,
    "d": 1,
    "p": 108
   },
   {
-   "id": "xsx5rhmpc7qew9",
+   "id": "x6d9e2aeb5pakv",
+   "chapter": 10,
+   "no": 2,
+   "question": "What did the Pain do when she told him to give the markers back?",
+   "choices": [
+    "He said sorry and gave them back",
+    "He threw them and laughed",
+    "He hid them under his bed",
+    "He ran to tell Mom"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 108
+  },
+  {
+   "id": "x6d9e2aebl2b3r",
    "chapter": 11,
    "no": 1,
-   "question": "When his sister called him a pain, what did the Pain call her back?",
+   "question": "What did the Pain call his sister back this time?",
    "choices": [
-    "A silly weirdo on wheels",
-    "A big old bossy princess",
+    "A weirdo on wheels",
+    "A little twig",
     "A big bowl of spider soup",
-    "A great big pain in the neck"
+    "A great big pain"
    ],
    "answer": 2,
    "d": 1,
    "p": 112
   },
   {
-   "id": "xu6uf0m8vkitwx",
+   "id": "x6d9e2aebmpoh0",
+   "chapter": 11,
+   "no": 3,
+   "question": "What happened after he called her spider poop soup?",
+   "choices": [
+    "She laughed and hugged him",
+    "She got mad and chased him",
+    "She went to her room",
+    "She called Mom for help"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 113
+  },
+  {
+   "id": "x6d9e2aeb1h80v",
    "chapter": 12,
    "no": 1,
    "question": "How does Fluzzy the cat feel about the brother and sister chasing each other?",
    "choices": [
-    "Fluzzy is angry and runs away",
-    "Fluzzy thinks it's a fun game",
-    "Fluzzy is scared and hides",
-    "Fluzzy wants them to be quiet"
+    "It scares him a lot",
+    "It makes him want to hide",
+    "It gives him a headache",
+    "It's his favorite game"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 116
+  },
+  {
+   "id": "x6d9e2aebokwet",
+   "chapter": 12,
+   "no": 3,
+   "question": "What does Fluzzy's last word show about the brother and sister?",
+   "choices": [
+    "They will never fight again",
+    "They fight but have fun",
+    "They only play with Fluzzy",
+    "They don't like each other"
    ],
    "answer": 1,
    "d": 2,
-   "p": 116
+   "p": 117
   }
  ]
 }

@@ -10,62 +10,70 @@
  "chapters": [
   {
    "no": 1,
-   "title": "운 좋은 손님",
+   "title": "1장 운 좋은 손님",
+   "label": "1",
    "count": 2,
    "pages": 10,
    "start": 4
   },
   {
    "no": 2,
-   "title": "악당이 나타났다",
+   "title": "2장 악당이 나타났다",
+   "label": "2",
    "count": 2,
    "pages": 8,
    "start": 14
   },
   {
    "no": 3,
-   "title": "진짜로 변신",
+   "title": "3장 진짜로 변신",
+   "label": "3",
    "count": 2,
    "pages": 13,
    "start": 22
   },
   {
    "no": 4,
-   "title": "내가 나라는 증거",
+   "title": "4장 내가 나라는 증거",
+   "label": "4",
    "count": 4,
    "pages": 24,
    "start": 35
   },
   {
    "no": 5,
-   "title": "변신 벨트의 비밀",
+   "title": "5장 변신 벨트의 비밀",
+   "label": "5",
    "count": 4,
    "pages": 20,
    "start": 59
   },
   {
    "no": 6,
-   "title": "영웅이 되려면",
+   "title": "6장 영웅이 되려면",
+   "label": "6",
    "count": 2,
    "pages": 12,
    "start": 79
   },
   {
    "no": 7,
-   "title": "정의로운 복수",
+   "title": "7장 정의로운 복수",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 91
   },
   {
    "no": 8,
-   "title": "안녕, 선더 가면",
+   "title": "8장 안녕, 선더 가면",
+   "label": "8",
    "count": 2,
    "pages": 13,
    "start": 101
   }
  ],
- "updatedAt": 1796530019357,
+ "updatedAt": 1797139349930,
  "createdAt": 1796514227222,
  "intro": "",
  "questions": [

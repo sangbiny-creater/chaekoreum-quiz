@@ -10,83 +10,94 @@
  "chapters": [
   {
    "no": 1,
-   "title": "마치가 네 자매",
+   "title": "1 마치가 네 자매",
+   "label": "1",
    "count": 3,
    "pages": 11,
    "start": 3
   },
   {
    "no": 2,
-   "title": "멋진 크리스마스",
+   "title": "2 멋진 크리스마스",
+   "label": "2",
    "count": 2,
    "pages": 8,
    "start": 14
   },
   {
    "no": 3,
-   "title": "첫 무도회",
+   "title": "3 첫 무도회",
+   "label": "3",
    "count": 3,
    "pages": 15,
    "start": 22
   },
   {
    "no": 4,
-   "title": "이웃과의 왕래",
+   "title": "4 이웃과의 왕래",
+   "label": "4",
    "count": 2,
    "pages": 15,
    "start": 37
   },
   {
    "no": 5,
-   "title": "베스와 피아노",
+   "title": "5 베스와 피아노",
+   "label": "5",
    "count": 2,
    "pages": 12,
    "start": 52
   },
   {
    "no": 6,
-   "title": "라임 사건",
+   "title": "6 라임 사건",
+   "label": "6",
    "count": 2,
    "pages": 14,
    "start": 64
   },
   {
    "no": 7,
-   "title": "조와 에이미의 충돌",
+   "title": "7 조와 에이미의 충돌",
+   "label": "7",
    "count": 3,
    "pages": 19,
    "start": 78
   },
   {
    "no": 8,
-   "title": "메그의 성장",
+   "title": "8 메그의 성장",
+   "label": "8",
    "count": 2,
    "pages": 11,
    "start": 97
   },
   {
    "no": 9,
-   "title": "슬픈 소식",
+   "title": "9 슬픈 소식",
+   "label": "9",
    "count": 2,
    "pages": 6,
    "start": 108
   },
   {
    "no": 10,
-   "title": "작은 천사",
+   "title": "10 작은 천사",
+   "label": "10",
    "count": 3,
    "pages": 9,
    "start": 114
   },
   {
    "no": 11,
-   "title": "다시 돌아온 크리스마스",
+   "title": "11 다시 돌아온 크리스마스",
+   "label": "11",
    "count": 2,
    "pages": 7,
    "start": 123
   }
  ],
- "updatedAt": 1796390882209,
+ "updatedAt": 1797139349930,
  "createdAt": 1796214432840,
  "intro": "",
  "questions": [

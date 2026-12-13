@@ -10,7 +10,8 @@
  "chapters": [
   {
    "no": 1,
-   "title": "시오니 언덕의 모글리",
+   "title": "1장 시오니 언덕의 모글리",
+   "label": "1",
    "count": 3,
    "pages": 20,
    "start": 3
@@ -18,6 +19,7 @@
   {
    "no": 2,
    "title": "2장 정글에는 법칙이 있다",
+   "label": "2",
    "count": 2,
    "pages": 12,
    "start": 23
@@ -25,20 +27,23 @@
   {
    "no": 3,
    "title": "3장 숲속의 선생님, 발루",
+   "label": "3",
    "count": 3,
    "pages": 14,
    "start": 35
   },
   {
    "no": 4,
-   "title": "모글리, 어디 있니?",
+   "title": "4장 모글리, 어디 있니?",
+   "label": "4",
    "count": 3,
    "pages": 16,
    "start": 49
   },
   {
    "no": 5,
-   "title": "모글리를 찾아서",
+   "title": "5장 모글리를 찾아서",
+   "label": "5",
    "count": 2,
    "pages": 12,
    "start": 65
@@ -46,40 +51,45 @@
   {
    "no": 6,
    "title": "6장 차가운 도시의 대전투",
+   "label": "6",
    "count": 3,
    "pages": 18,
    "start": 77
   },
   {
    "no": 7,
-   "title": "붉은 꽃을 찾아라",
+   "title": "7장 붉은 꽃을 찾아라",
+   "label": "7",
    "count": 4,
    "pages": 22,
    "start": 95
   },
   {
    "no": 8,
-   "title": "마을로 돌아간 모글리",
+   "title": "8장 마을로 돌아간 모글리",
+   "label": "8",
    "count": 3,
    "pages": 14,
    "start": 117
   },
   {
    "no": 9,
-   "title": "시어 칸과의 결투",
+   "title": "9장 시어 칸과의 결투",
+   "label": "9",
    "count": 3,
    "pages": 14,
    "start": 131
   },
   {
    "no": 10,
-   "title": "정글의 왕, 모글리",
+   "title": "10장 정글의 왕, 모글리",
+   "label": "10",
    "count": 3,
    "pages": 18,
    "start": 145
   }
  ],
- "updatedAt": 1796468409580,
+ "updatedAt": 1797139349930,
  "createdAt": 1796125662919,
  "intro": "",
  "questions": [
