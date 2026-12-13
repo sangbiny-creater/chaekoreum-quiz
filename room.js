@@ -5,7 +5,7 @@
 //  방 크기(한 변 칸 수)는 app.js 가 읽은 책 수로 정해서 넘긴다. 아이가 직접 바꾸지 않는다.
 //  저장: opts.save({v:2, items:[{k,i,j,f,b,wall,s}], av, face, floor, wallp, outfit}) → 사용자 문서 room 필드
 //  사기·팔기: opts.buy(item) / opts.sell(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장
-import { CATS, SUBS, placeOf, isPlaced, stageText, sellPrice, defaultOf } from "./room-catalog.js?v=20261213b";
+import { CATS, SUBS, placeOf, isPlaced, stageText, sellPrice, defaultOf } from "./room-catalog.js?v=20261213e";
 
 const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=1";
 const VM = 78.5, WALLH = 2.3 * VM, WT = 0.12, SLAB = 12;

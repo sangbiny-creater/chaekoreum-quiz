@@ -1,7 +1,7 @@
 import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261213b";
-import { roomView } from "./room.js?v=20261213c";
-import * as RC from "./room-catalog.js?v=20261213b";
+import { roomView } from "./room.js?v=20261213e";
+import * as RC from "./room-catalog.js?v=20261213e";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 const NUMS = ["①","②","③","④"];
