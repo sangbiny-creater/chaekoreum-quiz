@@ -51,7 +51,10 @@ export async function roomView(app, opts) {
   const floatBar = el("div", { class: "rm-float", hidden: true },
     el("button", { type: "button", onclick: () => rotate(), "aria-label": "돌리기", title: "돌리기" }, el("span", { "aria-hidden": "true" }, "↻"), "돌리기"),
     el("button", { type: "button", onclick: () => putBack(), "aria-label": "넣기", title: "넣기" }, el("span", { "aria-hidden": "true" }, "↓"), "넣기"));
-  stage.append(world, decoBtn, floatBar);
+  const zoomIn = el("button", { type: "button", "aria-label": "크게 보기", onclick: () => zoomBy(1.25) }, "+");
+  const zoomOut = el("button", { type: "button", "aria-label": "작게 보기", onclick: () => zoomBy(1 / 1.25) }, "−");
+  const zoomBar = el("div", { class: "rm-zoom" }, zoomIn, zoomOut);
+  stage.append(world, decoBtn, floatBar, zoomBar);
   const ptsEl = el("b", null, fmtP(opts.balance()));
   const panel = el("div", { class: "rm-panel" });
   const toastEl = el("div", { class: "rm-toast", role: "status" });
@@ -74,7 +77,7 @@ export async function roomView(app, opts) {
     toastEl));
 
   /* ---------- 상태 ---------- */
-  let uid = 1, sel = null, deco = false, scale = 1, tx = 0, ty = 0, ox = 0, oy = 0, WW = 0, WH = 0, walk = null;
+  let uid = 1, sel = null, deco = false, scale = 1, tx = 0, ty = 0, zoom = null, panX = 0, panY = 0, ox = 0, oy = 0, WW = 0, WH = 0, walk = null;
   const S = { n, items: [], av: [3.5, 4.5], face: 0, floor: defaultOf(ITEMS, "flooring"), wallp: defaultOf(ITEMS, "wallpaper"), outfit: defaultOf(ITEMS, "outfit") };
   const saved = opts.saved && Array.isArray(opts.saved.items) ? opts.saved : null;
   {
@@ -160,11 +163,28 @@ export async function roomView(app, opts) {
     ox = S.n * TW / 2 + 30; oy = WALLH + 24;
     WW = S.n * TW + 60; WH = oy + S.n * TH + SLAB + 24;
     world.style.width = WW + "px"; world.style.height = WH + "px";
-    stage.style.aspectRatio = `${WW} / ${WH}`;
-    const sw = stage.clientWidth, sh = stage.clientHeight;
-    scale = Math.min(sw / WW, sh / WH) || 1;
-    tx = (sw - WW * scale) / 2; ty = (sh - WH * scale) / 2;
+    place();
+  }
+  // 방 틀(.rm-stage)은 방 크기와 상관없이 늘 같은 크기. 처음엔 방 전체가 보이고(가장 작게),
+  // '+'로 4×4 방이 틀을 꽉 채우는 배율까지 크게 볼 수 있다. 크게 보면 끌어서 보는 곳을 옮긴다.
+  const fitS = () => Math.min(stage.clientWidth / WW, stage.clientHeight / WH) || 1;
+  const maxS = () => { const w4 = 4 * TW + 60, h4 = WALLH + 24 + 4 * TH + SLAB + 24; return Math.max(fitS(), Math.min(stage.clientWidth / w4, stage.clientHeight / h4)); };
+  function place() {
+    const sw = stage.clientWidth, sh = stage.clientHeight, lo = fitS(), hi = maxS();
+    scale = Math.min(hi, Math.max(lo, zoom || lo));
+    const mx = Math.max(0, (WW * scale - sw) / 2), my = Math.max(0, (WH * scale - sh) / 2);
+    panX = Math.max(-mx, Math.min(mx, panX)); panY = Math.max(-my, Math.min(my, panY));
+    tx = (sw - WW * scale) / 2 + panX; ty = (sh - WH * scale) / 2 + panY;
     world.style.transform = `translate(${tx}px,${ty}px) scale(${scale})`;
+    stage.scrollLeft = 0; stage.scrollTop = 0;
+    zoomIn.disabled = scale >= hi - 1e-6; zoomOut.disabled = scale <= lo + 1e-6;
+    stage.classList.toggle("zoomed", scale > lo + 1e-6);
+  }
+  function zoomBy(f) {
+    const old = scale; zoom = Math.min(maxS(), Math.max(fitS(), scale * f));
+    if (zoom <= fitS() + 1e-6) zoom = null;
+    const now = zoom || fitS(); panX *= now / old; panY *= now / old;
+    place(); placeFloat();
   }
   function img(src, x, y, w, h, z, extra) {
     const e = document.createElement("img"); e.src = U(src); e.alt = ""; e.draggable = false;
@@ -305,15 +325,16 @@ export async function roomView(app, opts) {
       .sort((a, b) => (a.level || 0) - (b.level || 0) || (a.price || 0) - (b.price || 0));
     const card = (it) => {
       const lock = !opts.test && (it.level || 0) > opts.stage, have = owned(it.id), placed = isPlaced(it);
-      const status = have ? (placed ? `${have}개 중 ${usedN(it.id)}개 놓음` : inUse(it) ? "쓰는 중" : "가지고 있어요") : lock ? `🔒 ${stageText(it.level)}` : "";
+      const price = lock ? `🔒 ${it.level}단계` : it.price ? `${fmtP(it.price)}P` : "기본";
       const put = have ? el("button", { type: "button", class: "rm-b put", disabled: placed ? left(it.id) <= 0 : inUse(it), onclick: () => useItem(it),
         title: placed && left(it.id) <= 0 ? "가진 것을 모두 놓았어요" : null }, "배치") : null;
       const buy = it.price ? el("button", { type: "button", class: "rm-b buy", disabled: lock || (!opts.test && opts.balance() < it.price), onclick: () => buyItem(it),
-        title: lock ? `${stageText(it.level)}부터 살 수 있어요` : !opts.test && opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, `구매 ${fmtP(it.price)}P`) : null;
+        title: lock ? `${stageText(it.level)}부터 살 수 있어요` : !opts.test && opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, "구매하기") : null;
       return el("div", { class: "rm-card" + (lock && !have ? " lock" : "") + (have ? " have" : "") },
         el("span", { class: "rm-ci" }, el("img", { src: U(it.img), alt: "", loading: "lazy" })),
         el("span", { class: "rm-cn" }, it.name),
-        el("span", { class: "rm-cs" }, status || "\u00a0"),
+        el("span", { class: "rm-cp" }, price),
+        have ? el("span", { class: "rm-own", title: placed ? `방에 ${usedN(it.id)}개 놓음` : inUse(it) ? "쓰는 중" : null }, `${have}개 있음`) : null,
         el("div", { class: "rm-cb" }, put, buy));
     };
     panel.replaceChildren(...[
@@ -367,11 +388,11 @@ export async function roomView(app, opts) {
   let drag = null;
   stage.addEventListener("pointerdown", (e) => {
     const t = e.target.closest(".it"); const [x, y] = toWorld(e);
-    if (e.target.closest(".rm-float,.rm-deco")) return;
+    if (e.target.closest(".rm-float,.rm-deco,.rm-zoom")) return;
+    const floor = () => { stage.setPointerCapture(e.pointerId); return { floor: true, sx: e.clientX, sy: e.clientY, x, y, px: panX, py: panY }; };
     if (t && !deco) {
       const orig = S.items.find((o) => o.id == t.dataset.id);
-      if (orig && isFlat(K(orig.k))) { drag = { floor: true, sx: e.clientX, sy: e.clientY, x, y }; return; }
-      drag = { look: orig, sx: e.clientX, sy: e.clientY }; return;
+      drag = floor(); if (orig && !isFlat(K(orig.k))) drag.look = orig; return;
     }
     if (t) {
       const orig = S.items.find((o) => o.id == t.dataset.id); if (!orig) return;
@@ -381,10 +402,15 @@ export async function roomView(app, opts) {
       drag = { o, orig, x, y, sx: e.clientX, sy: e.clientY, moved: false, oi: o.wall ? 0 : gi - o.i, oj: o.wall ? 0 : gj - o.j, ni: o.i, nj: o.j, nw: o.wall, ns: o.s, ok: true };
       return;
     }
-    drag = { floor: true, sx: e.clientX, sy: e.clientY, x, y };
+    drag = floor();
   });
   stage.addEventListener("pointermove", (e) => {
-    if (!drag || drag.floor || drag.look) return;
+    if (!drag) return;
+    if (drag.floor) {  // 빈 곳을 누른 채 움직이면 보는 곳 옮기기
+      const dx = e.clientX - drag.sx, dy = e.clientY - drag.sy;
+      if (!drag.pan && Math.hypot(dx, dy) < 6) return;
+      drag.pan = true; panX = drag.px + dx; panY = drag.py + dy; place(); placeFloat(); return;
+    }
     if (!drag.moved && Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) < 6) return;
     if (!drag.moved) floatBar.hidden = true;
     drag.moved = true; const o = drag.o; const [x, y] = toWorld(e);
@@ -401,12 +427,12 @@ export async function roomView(app, opts) {
   });
   function end(e) {
     if (!drag) return; const d = drag; drag = null;
+    if (d.floor && d.pan) return;
     if (d.look) {
-      if (d.look && K(d.look.k).cat === "frame" && Math.hypot(e.clientX - d.sx, e.clientY - d.sy) < 8) toast("책을 다 읽고 받은 스티커가 여기에 걸려요");
+      if (K(d.look.k).cat === "frame") toast("책을 다 읽고 받은 스티커가 여기에 걸려요");
       return;
     }
     if (d.floor) {
-      if (Math.hypot(e.clientX - d.sx, e.clientY - d.sy) > 8) return;
       if (sel) { sel = null; draw(); }
       walkTarget(d.x, d.y); return;
     }
