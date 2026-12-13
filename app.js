@@ -499,11 +499,14 @@ function chLabels(b){
 }
 const chLabel = (b, no) => chLabels(b)[no] ?? String(no);
 const chName = (b, no) => { const l = chLabel(b, no); return /^\d+$/.test(l) ? l+"장" : l; };
+// 화면에는 책 목차 제목을 그대로 보인다(번호가 인쇄된 책은 제목에 번호가 들어 있다). 제목이 없을 때만 장 이름을 쓴다.
+const chText = (b, no) => String((b.chapters.find(c=>c.no===no)||{}).title||"").trim() || chName(b, no);
+const rangeText = (b, nos) => nos.length===1 ? chText(b, nos[0]) : `목차 ${nos.length}개`;
 function selSummary(b, sel){
   const chs = b.chapters.filter(c=>sel.chs.has(c.no));
   const pool = b.questions.filter(q=>sel.chs.has(q.chapter)).length;
   const n = Math.min(sel.want, pool);
-  const range = chs.length===b.chapters.length ? "전체" : chs.length===1 ? chName(b, chs[0].no) : chs.map(c=>chName(b, c.no)).join("·");
+  const range = chs.length===b.chapters.length ? "전체" : rangeText(b, chs.map(c=>c.no));
   return {chs:chs.map(c=>c.no), pool, n, range};
 }
 async function bookView(id){
@@ -513,7 +516,6 @@ async function bookView(id){
   renderBook(b);
 }
 /* ---------- 01 도서 상세 ---------- */
-const chTitle = c => String(c.title||"").replace(/^\s*\d+\s*장[.:\s]*/,"");
 function renderBook(b){
   const sel = S.sel, sm = selSummary(b, sel);
   const part = sm.chs.length ? partKey(b, sm.chs) : "all";
@@ -530,10 +532,10 @@ function renderBook(b){
         h("div",{class:"bd-play"},
           h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
           h("div",{class:"bd-set"},
-            h("button",{type:"button",class:"set-row","aria-label":`출제범위 ${sm.range}, 눌러서 바꾸기`,onclick:()=>openSettings(b,"range")},
-              h("span",{class:"k"},"출제범위:"), h("span",{class:"v"}, sm.range)),
             h("button",{type:"button",class:"set-row","aria-label":`문제수 ${sm.n}문제, 눌러서 바꾸기`,onclick:()=>openSettings(b,"count")},
               h("span",{class:"k"},"문제수:"), h("span",{class:"v"}, `${sm.n}문제`)),
+            h("button",{type:"button",class:"set-row","aria-label":`출제범위 ${sm.range}, 눌러서 바꾸기`,onclick:()=>openSettings(b,"range")},
+              h("span",{class:"k"},"출제범위:"), h("span",{class:"v"}, sm.range)),
             best ? h("p",{class:"set-best"}, `최근 ${best.score}/${best.total}`) : null)))));
 }
 /* ---------- 02 문제 설정 ---------- */
@@ -549,7 +551,7 @@ function openSettings(b, mode){
     const cur = Math.min(draft.want, pool);
     dlg.replaceChildren(h("form",{method:"dialog",class:"set-in",onsubmit:e=>{ e.preventDefault(); if (!draft.chs.size) return;
         S.sel = {bookId:b.id, chs:draft.chs, want:draft.want}; close(); renderBook(b); }},
-      h("div",{class:"set-h"}, h("h2",null, iconImg(mode==="count"?"count":"range"), mode==="count" ? "문제수" : "출제범위", mode==="count" ? null : h("small",null," (장 선택 · 여러 개 가능)")),
+      h("div",{class:"set-h"}, h("h2",null, iconImg(mode==="count"?"count":"range"), mode==="count" ? "문제수" : "출제범위", mode==="count" ? null : h("small",null," (목차 선택 · 여러 개 가능)")),
         h("button",{type:"button",class:"x",onclick:close,"aria-label":"닫기"},"✕")),
       mode==="count" ? (pool ? h("div",{class:"pills"}, opts.map(n=>h("button",{type:"button",class:"pill","aria-pressed":String(cur===n || (n===pool && draft.want>=pool)),
         onclick:()=>{ draft.want = n===pool ? Infinity : n; draw(); }}, n===pool && !COUNT_OPTS.includes(n) ? `모두 ${n}문제` : `${n}문제`)))
@@ -558,8 +560,8 @@ function openSettings(b, mode){
         h("button",{type:"button",class:"pill all-pill","aria-pressed":String(allOn),onclick:()=>{ draft.chs = allOn ? new Set() : new Set(b.chapters.map(c=>c.no)); draw(); }},`전체 (${b.count}문제)`),
         h("div",{class:"ch-pills"}, b.chapters.map(c=>h("button",{type:"button",class:"pill ch-pill","aria-pressed":String(!allOn && draft.chs.has(c.no)),
           onclick:()=>{ if (allOn) draft.chs = new Set([c.no]); else if (draft.chs.has(c.no)) draft.chs.delete(c.no); else draft.chs.add(c.no); draw(); }},
-          h("b",null,chName(b, c.no)), h("span",null, chTitle(c)===chLabel(b, c.no) ? "" : chTitle(c)), h("small",null,`${c.count}문제`))))),
-      h("p",{class:"small muted set-sum"}, draft.chs.size ? `${allOn?"전체":[...draft.chs].sort((x,y)=>x-y).map(n=>chName(b, n)).join(", ")}에서 ${Math.min(draft.want,pool)}문제를 내요` : "장을 하나 이상 골라 주세요"),
+          h("span",null, chText(b, c.no)), h("small",null,`${c.count}문제`))))),
+      h("p",{class:"small muted set-sum"}, draft.chs.size ? `${allOn?"전체":rangeText(b, [...draft.chs].sort((x,y)=>x-y))}에서 ${Math.min(draft.want,pool)}문제를 내요` : "목차를 하나 이상 골라 주세요"),
       h("div",{class:"set-btns"},
         h("button",{type:"button",class:"btn",onclick:close},"취소"),
         h("button",{type:"submit",class:"btn primary",disabled:!draft.chs.size},"적용하기"))));
@@ -621,7 +623,7 @@ async function startPlay(id, part, n, onlyIds){
   const qs = onlyIds ? pool.filter(q=>onlyIds.includes(q.id)) : drawQuestions(b, pool, count);
   if (!qs.length) return bookView(id);
   const key = partKey(b, chs);
-  const label = key==="all" ? "전체" : chs.length===1 ? `${chName(b, chs[0])} ${(t=>t===chLabel(b, chs[0])?"":t)((b.chapters.find(c=>c.no===chs[0])||{}).title||"")}`.trim() : chs.length<=4 ? chs.map(n=>chName(b, n)).join("·") : `${chs.length}개 장`;
+  const label = key==="all" ? "전체" : chs.length===1 ? chText(b, chs[0]) : `목차 ${chs.length}개`;
   S.sel = {bookId:b.id, chs:new Set(chs), want:(S.sel&&S.sel.bookId===b.id&&S.sel.want)||count};
   S.play = {
     book:b, part:key, n:count, label, retry: !!onlyIds,
@@ -1211,7 +1213,7 @@ function wrongTab(byId){
   return h("div",{class:"wn"}, list.map(([id,ids])=>{ const b = byId[id]; const open = !!S.wrongOpen[id];
     const qbox = h("div",{class:"wn-qs"});
     if (open) loadBook(id).then(bk=>{ const qs = bk.questions.filter(q=>ids.includes(q.id));
-      qbox.replaceChildren(...qs.map(q=>h("div",{class:"rv"}, h("div",{class:"small muted"}, chName(bk, q.chapter)), h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))); }).catch(()=>{});
+      qbox.replaceChildren(...qs.map(q=>h("div",{class:"rv"}, h("div",{class:"small muted"}, chText(bk, q.chapter)), h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))); }).catch(()=>{});
     return h("div",{class:"wn-card"+(open?" open":"")},
       h("div",{class:"wn-top"}, h("a",{href:"#book/"+encodeURIComponent(id)}, coverEl(b)),
         h("div",{class:"wn-t"}, h("b",null,b.title), h("span",{class:"small muted"}, `틀린 문제 ${ids.length}개`)),
