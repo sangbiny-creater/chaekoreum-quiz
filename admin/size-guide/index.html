@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>가구 크기 가이드</title>
+<meta name="claude:search" content="어린이 방 꾸미기 게임의 가구 크기 기준표입니다. 8m×8m 아이소메트릭 방에 침대, 소파, 긴 소파, 식탁, 원탁, 책장, 냉장고, TV장, 강아지집, 고양이집, 어항 같은 가구를 실제 치수의 회색 블록 모형으로 배치하고, 번호별 치수와 차지하는 칸 수를 표로 보여 줍니다. 그림을 그리기 전 크기를 맞추는 설계 가이드입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style>
+.pagetabs{display:flex;gap:4px;padding:10px max(16px,4vw) 0}.pagetabs a{font-weight:700;text-decoration:none;color:inherit;padding:8px 16px;border-radius:999px;border:2px solid transparent;min-height:40px;display:inline-flex;align-items:center}.pagetabs a[aria-current]{background:#e8663d;color:#fff}.pagetabs a:not([aria-current]){border-color:currentColor;opacity:.7}.pagetabs a:not([aria-current]):hover{opacity:1}
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#1f1d22);--card:light-dark(#fff,#2a2730);--ink:light-dark(#2b2622,#efe9e2);--soft:light-dark(#6f665e,#b8aea4);--line:light-dark(#e2dbd2,#3d3844);--acc:#e8663d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;overflow-x:clip}
+header,section{padding:18px max(16px,4vw)}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 8px}
+h2{font-size:20px;margin:0 0 10px}
+p{margin:0 0 6px;max-width:72ch;color:var(--soft)}
+.ref{color:var(--acc);font-weight:700}
+#stage{background:#fbfaf8;border-block:1px solid var(--line);padding:8px 0}
+#stage svg{display:block;width:100%;height:auto;max-height:86vh}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{font-size:13px;color:var(--soft);font-weight:700}
+td.n{font-weight:800;color:var(--acc)}
+tr.base td{background:light-dark(#fff3ea,#3a2c25)}
+.grp td{background:light-dark(#efe9e1,#26232b);font-weight:800;color:var(--soft);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>가구 크기 가이드</h1>
+  <p>8m × 8m 큰 방에 가구를 실제 치수의 회색 모형으로 놓았어요. 바닥의 진한 선은 1m, 옅은 선은 0.5m(한 칸)예요.</p>
+  <p><span class="ref">주황색 줄</span>은 지금 그림이 잘 맞는 기준 가구(침대, 독서 소파, 의자)예요. 다른 가구는 모두 이 셋과 같은 축척이에요. 아이 키는 약 1.2m예요.</p>
+</header>
+<div id="stage"><svg id="svg" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<section>
+  <h2>치수표</h2>
+  <div class="scroll"><table><thead><tr><th>번호</th><th>가구</th><th>폭 × 깊이 × 높이 (m)</th><th>차지하는 칸 (0.5m)</th><th>메모</th></tr></thead><tbody id="tb"></tbody></table></div>
+</section>
+<script>
+{
+const U=56,V=U*78.5/64; // px per metre: horizontal half-tile, vertical
+const ROOM=8,WALL=2.3;
+const P=(x,y,z)=>[(x-y)*U,(x+y)*U/2-z*V];
+const C={g:['#ececec','#d3d3d3','#b9b9b9'],soft:['#f1e6e6','#dccaca','#c4b0b0'],glass:['#dff1f8','#c3e3ef','#a9d2e2'],dark:['#6d6d6d','#545454','#444'],wood:['#efe6da','#d9cbb8','#c2b29c']};
+const parts=[],items=[];let cur=null;
+function F(name,dims,note,base){cur={name,dims,note,base,parts:[]};items.push(cur);return cur}
+function box(x0,x1,y0,y1,z0,z1,c='g'){const p={t:'box',x0,x1,y0,y1,z0,z1,c,it:cur};parts.push(p);cur.parts.push(p);return p}
+function roofY(x0,x1,y0,y1,z0,z1,c='wood'){const p={t:'roof',x0,x1,y0,y1,z0,z1,c,it:cur};parts.push(p);cur.parts.push(p)}
+function cyl(cx,cy,r,z0,z1,c='g'){const p={t:'cyl',cx,cy,r,x0:cx-r,x1:cx+r,y0:cy-r,y1:cy+r,z0,z1,c,it:cur};parts.push(p);cur.parts.push(p)}
+// decal on a visible face: f='y' (front, faces lower-left, at y) or 'x' (side, faces lower-right, at x)
+function dec(f,at,a0,a1,z0,z1,c='dark'){const e=0.004;const p=f==='y'?{t:'dec',f,x0:a0,x1:a1,y0:at,y1:at+e,z0,z1,c,it:cur}:{t:'dec',f,x0:at,x1:at+e,y0:a0,y1:a1,z0,z1,c,it:cur};parts.push(p);cur.parts.push(p)}
+const legs=(x0,x1,y0,y1,z,t=0.05,c='g')=>{box(x0,x0+t,y0,y0+t,0,z,c);box(x1-t,x1,y0,y0+t,0,z,c);box(x0,x0+t,y1-t,y1,0,z,c);box(x1-t,x1,y1-t,y1,0,z,c)};
+
+// ---------- builders (x = along the right wall, y = along the left wall) ----------
+function bed(x,y){F('침대','1.0 × 2.0 × 0.9','머리판 0.9m, 매트리스 윗면 0.5m',1);
+  box(x,x+1,y+0.08,y+2,0,0.32,'wood');box(x+0.04,x+0.96,y+0.1,y+1.98,0.32,0.5,'soft');
+  box(x,x+1,y,y+0.08,0,0.9,'wood');box(x+0.2,x+0.8,y+0.15,y+0.45,0.5,0.6,'soft')}
+function armchair(x,y,face){F('독서 소파 (1인)','0.9 × 0.85 × 0.8','앉는 높이 0.42m',1);seat(x,y,0.9,0.85,face)}
+function longsofa(x,y,face){F('긴 소파 (3인)','2.0 × 0.85 × 0.8','앉는 높이 0.42m',0);seat(x,y,face==='x-'?0.85:2.0,face==='x-'?2.0:0.85,face)}
+function seat(x,y,w,d,face){ // face: 'y+' front looks lower-left, 'x-' front looks upper-left (back toward viewer)
+  box(x,x+w,y,y+d,0,0.42,'soft');
+  if(face==='y+'){box(x,x+w,y,y+0.2,0.42,0.8,'soft');box(x,x+0.15,y+0.2,y+d,0.42,0.62,'soft');box(x+w-0.15,x+w,y+0.2,y+d,0.42,0.62,'soft')}
+  else{box(x+w-0.2,x+w,y,y+d,0.42,0.8,'soft');box(x,x+w-0.2,y,y+0.15,0.42,0.62,'soft');box(x,x+w-0.2,y+d-0.15,y+d,0.42,0.62,'soft')}}
+function chair(x,y,back,name='의자',isBase=1){F(name,'0.45 × 0.45 × 0.85','앉는 높이 0.45m, 등받이 0.85m',isBase);
+  legs(x,x+0.45,y,y+0.45,0.42,0.04,'wood');box(x,x+0.45,y,y+0.45,0.42,0.47,'soft');
+  if(back==='y-')box(x,x+0.45,y,y+0.05,0.47,0.85,'wood');
+  if(back==='y+')box(x,x+0.45,y+0.4,y+0.45,0.47,0.85,'wood');
+  if(back==='x-')box(x,x+0.05,y,y+0.45,0.47,0.85,'wood');
+  if(back==='x+')box(x+0.4,x+0.45,y,y+0.45,0.47,0.85,'wood')}
+function rtable(x,y,w,d,h,name,dims,note){F(name,dims,note,0);legs(x,x+w,y,y+d,h-0.04,0.06,'wood');box(x,x+w,y,y+d,h-0.04,h,'wood')}
+function roundtable(cx,cy){F('원탁','지름 0.9 × 높이 0.72','가운데 기둥 하나',0);cyl(cx,cy,0.25,0,0.03,'wood');cyl(cx,cy,0.05,0.03,0.69,'wood');cyl(cx,cy,0.45,0.69,0.72,'wood')}
+function shelf(x,y){F('책장 (어린이)','1.0 × 0.3 × 0.8','3칸, 앞면이 왼쪽 아래를 봄 (지금 그림보다 낮고 넓게)',0);
+  box(x,x+1,y,y+0.3,0,0.8,'wood');for(const[z0,z1]of[[0.05,0.27],[0.3,0.52],[0.55,0.76]])dec('y',y+0.3,x+0.05,x+0.95,z0,z1,'g')}
+function bigshelf(x,y){F('큰 책장','1.0 × 0.35 × 1.8','5칸, 앞면이 오른쪽 아래를 봄',0);
+  box(x,x+0.35,y,y+1,0,1.8,'wood');for(let k=0;k<5;k++){const z0=0.05+k*0.35;dec('x',x+0.35,y+0.05,y+0.95,z0,z0+0.3,'g')}}
+function fridge(x,y){F('냉장고','0.7 × 0.7 × 1.8','문이 오른쪽 아래를 봄',0);
+  box(x,x+0.7,y,y+0.7,0,1.8,'g');dec('x',x+0.7,y+0.03,y+0.67,1.22,1.24);dec('x',x+0.7,y+0.55,y+0.59,1.3,1.6);dec('x',x+0.7,y+0.55,y+0.59,0.6,1.1)}
+function counter(x,y){F('주방 조리대','0.6 × 1.2 × 0.85','싱크대, 문이 오른쪽 아래를 봄',0);
+  box(x,x+0.6,y,y+1.2,0,0.85,'g');box(x,x+0.62,y,y+1.2,0.85,0.89,'wood');dec('x',x+0.6,y+0.05,y+0.58,0.08,0.78,'g');dec('x',x+0.6,y+0.62,y+1.15,0.08,0.78,'g')}
+function tvstand(x,y){F('TV장 + TV','장 0.4 × 1.4 × 0.5 / TV 1.1 × 0.65','TV는 장 위, 화면이 오른쪽 아래를 봄',0);
+  box(x,x+0.4,y,y+1.4,0,0.5,'wood');dec('x',x+0.4,y+0.08,y+0.66,0.08,0.42,'g');dec('x',x+0.4,y+0.74,y+1.32,0.08,0.42,'g');
+  box(x+0.12,x+0.24,y+0.55,y+0.85,0.5,0.53,'dark');box(x+0.16,x+0.2,y+0.65,y+0.75,0.53,0.62,'dark');box(x+0.15,x+0.21,y+0.15,y+1.25,0.62,1.27,'dark')}
+function doghouse(x,y){F('강아지집','0.7 × 0.9 × 0.8','입구가 왼쪽 아래를 봄',0);
+  box(x,x+0.7,y,y+0.9,0,0.5,'wood');roofY(x-0.05,x+0.75,y-0.05,y+0.95,0.5,0.82,'g');dec('y',y+0.9,x+0.2,x+0.5,0,0.38)}
+function cathouse(x,y){F('고양이집','0.5 × 0.5 × 0.55','둥근 구멍, 지붕 있음',0);
+  box(x,x+0.5,y,y+0.5,0,0.36,'soft');roofY(x-0.03,x+0.53,y-0.03,y+0.53,0.36,0.56,'g');dec('y',y+0.5,x+0.15,x+0.35,0.06,0.26)}
+function fishtank(x,y){F('어항 + 받침장','0.6 × 0.3 × 1.1','받침 0.7m 위에 어항 0.4m',0);
+  box(x,x+0.6,y,y+0.3,0,0.7,'wood');box(x,x+0.6,y,y+0.3,0.7,1.1,'glass');box(x,x+0.6,y,y+0.3,1.1,1.12,'dark')}
+function wardrobe(x,y){F('옷장','1.0 × 0.55 × 1.8','문 두 짝',0);box(x,x+1,y,y+0.55,0,1.8,'wood');dec('y',y+0.55,x+0.495,x+0.505,0.05,1.75);dec('y',y+0.55,x+0.42,x+0.46,0.8,1.0);dec('y',y+0.55,x+0.54,x+0.58,0.8,1.0)}
+function dresser(x,y){F('서랍장','0.45 × 0.8 × 0.9','서랍 3칸, 앞이 오른쪽 아래를 봄',0);box(x,x+0.45,y,y+0.8,0,0.9,'wood');
+  for(const z of[0.08,0.36,0.64])dec('x',x+0.45,y+0.05,y+0.75,z,z+0.24,'g')}
+function toybox(x,y){F('장난감 상자','0.7 × 0.4 × 0.45','뚜껑 있음',0);box(x,x+0.7,y,y+0.4,0,0.4,'soft');box(x-0.01,x+0.71,y-0.01,y+0.41,0.4,0.45,'wood')}
+function desk(x,y){F('책상','1.0 × 0.55 × 0.75','왼쪽에 서랍장 (지금 그림과 같음)',0);box(x,x+0.36,y+0.02,y+0.53,0,0.71,'wood');box(x+0.95,x+1,y,y+0.05,0,0.71,'wood');box(x+0.95,x+1,y+0.5,y+0.55,0,0.71,'wood');box(x,x+1,y,y+0.55,0.71,0.75,'wood')}
+function piano(x,y){F('피아노 + 의자','1.4 × 0.6 × 1.2 / 의자 0.6 × 0.35 × 0.45','건반이 왼쪽 아래를 봄',0);
+  box(x,x+1.4,y,y+0.45,0,1.2,'dark');box(x,x+1.4,y+0.45,y+0.65,0.68,0.76,'dark');dec('y',y+0.65,x+0.1,x+1.3,0.72,0.76,'g');
+  box(x+0.4,x+1.0,y+0.85,y+1.2,0,0.45,'dark')}
+function bunk(x,y){F('2층 침대','1.0 × 2.0 × 1.6','사다리 포함',0);
+  const t=0.07;box(x,x+t,y,y+t,0,1.6,'wood');box(x+1-t,x+1,y,y+t,0,1.6,'wood');box(x,x+t,y+2-t,y+2,0,1.6,'wood');box(x+1-t,x+1,y+2-t,y+2,0,1.6,'wood');
+  box(x+t,x+1-t,y+t,y+2-t,0.2,0.35,'wood');box(x+t,x+1-t,y+t,y+2-t,0.35,0.5,'soft');
+  box(x+t,x+1-t,y+t,y+2-t,1.0,1.12,'wood');box(x+t,x+1-t,y+t,y+2-t,1.12,1.25,'soft');
+  box(x+t,x+1-t,y+1.6,y+1.65,1.25,1.5,'wood')}
+function dining(x,y){rtable(x,y,0.8,1.4,0.75,'식탁','0.8 × 1.4 × 0.75','의자 4개와 함께');
+  chair(x-0.55,y+0.2,'x-','식탁 의자',0);chair(x-0.55,y+0.75,'x-','식탁 의자',0);chair(x+0.9,y+0.2,'x+','식탁 의자',0);chair(x+0.9,y+0.75,'x+','식탁 의자',0)}
+
+// ---------- layout in an 8 m room ----------
+wardrobe(0.2,0);bed(1.5,0);desk(2.9,0);chair(3.45,0.62,'y+','의자 (책상용)',1);shelf(4.35,0);fishtank(5.55,0);piano(6.3,0);
+dresser(0,0.9);bigshelf(0,1.85);toybox(1.65,2.2);
+fridge(0,3.1);counter(0,3.9);dining(1.55,3.45);
+tvstand(0,5.6);longsofa(2.55,5.4,'x-');rtable(1.05,5.85,0.5,1.0,0.4,'거실 테이블 (낮은)','0.5 × 1.0 × 0.4','소파 앞');armchair(1.0,7.1,'y+');
+roundtable(4.6,3.6);chair(4.38,2.65,'y-','원탁 의자',0);chair(4.38,4.1,'y+','원탁 의자',0);
+doghouse(6.6,3.0);cathouse(7.2,4.6);bunk(6.8,5.9);
+cur={name:'아이 (키 1.2m)',parts:[]};const kid={x:3.9,y:5.0};
+
+// ---------- draw ----------
+const svg=document.getElementById('svg');
+const pts=a=>a.map(p=>{const[x,y]=P(...p);return x.toFixed(1)+','+y.toFixed(1)}).join(' ');
+let out='';
+// floor
+out+=`<polygon points="${pts([[0,0,0],[ROOM,0,0],[ROOM,ROOM,0],[0,ROOM,0]])}" fill="#efe7dc" stroke="#a89a88" stroke-width="1.5"/>`;
+for(let a=0;a<=ROOM*2;a++){const m=a%2===0;const k=a/2;
+  out+=`<polyline points="${pts([[k,0,0],[k,ROOM,0]])}" stroke="#8d7c68" stroke-opacity="${m?.35:.14}" fill="none"/><polyline points="${pts([[0,k,0],[ROOM,k,0]])}" stroke="#8d7c68" stroke-opacity="${m?.35:.14}" fill="none"/>`}
+// walls
+out+=`<polygon points="${pts([[0,0,0],[0,ROOM,0],[0,ROOM,WALL],[0,0,WALL]])}" fill="#f3efe9" stroke="#a89a88" stroke-width="1.5"/>`;
+out+=`<polygon points="${pts([[0,0,0],[ROOM,0,0],[ROOM,0,WALL],[0,0,WALL]])}" fill="#faf7f2" stroke="#a89a88" stroke-width="1.5"/>`;
+for(let k=1;k<ROOM;k++){out+=`<text x="${P(k,0,WALL)[0]}" y="${P(k,0,WALL)[1]-6}" font-size="12" fill="#8d7c68" text-anchor="middle">${k}m</text>`}
+out+=`<polyline points="${pts([[0,0,1],[0,0.4,1]])}" stroke="#8d7c68"/><text x="${P(0,0.5,1)[0]-6}" y="${P(0,0.5,1)[1]}" font-size="12" fill="#8d7c68" text-anchor="end">1m</text>`;
+out+=`<polyline points="${pts([[0,0,2.3],[0,0.4,2.3]])}" stroke="#8d7c68"/><text x="${P(0,0.5,2.3)[0]-6}" y="${P(0,0.5,2.3)[1]}" font-size="12" fill="#8d7c68" text-anchor="end">벽 2.3m</text>`;
+
+// painter's order: a is behind b if separated on any axis toward the viewer
+const E=1e-6;
+const behind=(a,b)=>a.x1<=b.x0+E||a.y1<=b.y0+E||a.z1<=b.z0+E;
+const order=[],state=new Map();
+function visit(p){if(state.get(p)===2)return;if(state.get(p)===1)return;state.set(p,1);
+  for(const q of parts){if(q!==p&&behind(q,p)&&!behind(p,q))visit(q)}state.set(p,2);order.push(p)}
+parts.forEach(visit);
+const kidZ={x0:kid.x-0.15,x1:kid.x+0.15,y0:kid.y-0.15,y1:kid.y+0.15,z0:0,z1:1.2};
+function face(a,c,w=1.2){return `<polygon points="${pts(a)}" fill="${c}" stroke="#4d4d4d" stroke-width="${w}" stroke-linejoin="round"/>`}
+function drawPart(p){const c=C[p.c];
+  if(p.t==='box'||p.t==='dec'){const{x0,x1,y0,y1,z0,z1}=p;
+    if(p.t==='dec'){return p.f==='y'?face([[x0,y1,z1],[x1,y1,z1],[x1,y1,z0],[x0,y1,z0]],c[1],0.8):face([[x1,y0,z1],[x1,y1,z1],[x1,y1,z0],[x1,y0,z0]],c[2],0.8)}
+    return face([[x0,y1,z1],[x1,y1,z1],[x1,y1,z0],[x0,y1,z0]],c[1])+face([[x1,y0,z1],[x1,y1,z1],[x1,y1,z0],[x1,y0,z0]],c[2])+face([[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]],c[0])}
+  if(p.t==='roof'){const{x0,x1,y0,y1,z0,z1}=p,xm=(x0+x1)/2;
+    return face([[x0,y0,z0],[xm,y0,z1],[xm,y1,z1],[x0,y1,z0]],c[0])+face([[xm,y0,z1],[x1,y0,z0],[x1,y1,z0],[xm,y1,z1]],c[2])+face([[x0,y1,z0],[xm,y1,z1],[x1,y1,z0]],c[1])}
+  if(p.t==='cyl'){const N=36,top=[],bot=[];for(let i=0;i<N;i++){const t=i/N*2*Math.PI;top.push([p.cx+p.r*Math.cos(t),p.cy+p.r*Math.sin(t),p.z1]);bot.push([p.cx+p.r*Math.cos(t),p.cy+p.r*Math.sin(t),p.z0])}
+    // side: hull of both ellipses = front half of bottom + back half of top
+    const side=[];for(let i=0;i<=N/2;i++){const t=-Math.PI/4+i/N*2*Math.PI;side.push([p.cx+p.r*Math.cos(t),p.cy+p.r*Math.sin(t),p.z0])}
+    for(let i=N/2;i>=0;i--){const t=-Math.PI/4+i/N*2*Math.PI;side.push([p.cx+p.r*Math.cos(t),p.cy+p.r*Math.sin(t),p.z1])}
+    return face(side,c[1])+face(top,c[0])}
+  return''}
+let kidDone=false;
+for(const p of order){
+  if(!kidDone&&!behind(p,kidZ)&&behind(kidZ,p)){out+=kidSvg();kidDone=true}
+  out+=drawPart(p)}
+if(!kidDone)out+=kidSvg();
+function kidSvg(){const h=1.2*V,w=h*300/602,[x,y]=P(kid.x,kid.y,0);return `<ellipse cx="${x}" cy="${y}" rx="${w*0.35}" ry="${w*0.15}" fill="#000" opacity=".15"/><image href="../../img/room/avatar.webp?v=1" x="${x-w/2}" y="${y-h+3}" width="${w}" height="${h}"/>`}
+// number badges
+const groups=[];const seen=new Map();
+items.forEach(it=>{if(!it.parts.length)return;let k=it.name;if(!seen.has(k)){seen.set(k,groups.length+1);groups.push(it)}it.no=seen.get(k)});
+for(const it of items){if(!it.parts.length)continue;
+  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9,z1=-1e9;for(const p of it.parts){x0=Math.min(x0,p.x0);x1=Math.max(x1,p.x1);y0=Math.min(y0,p.y0);y1=Math.max(y1,p.y1);z1=Math.max(z1,p.z1)}
+  const[bx,by]=P((x0+x1)/2,(y0+y1)/2,z1);
+  out+=`<g><circle cx="${bx}" cy="${by-16}" r="11" fill="${it.base?'#e8663d':'#3c3c3c'}" stroke="#fff" stroke-width="2"/><text x="${bx}" y="${by-12}" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">${it.no}</text></g>`}
+// view box
+const corners=[P(0,ROOM,0),P(ROOM,0,0),P(ROOM,ROOM,0),P(0,0,WALL)];
+const minX=Math.min(...corners.map(c=>c[0]))-30,maxX=Math.max(...corners.map(c=>c[0]))+30,minY=Math.min(...corners.map(c=>c[1]))-30,maxY=Math.max(...corners.map(c=>c[1]))+20;
+svg.setAttribute('viewBox',`${minX} ${minY} ${maxX-minX} ${maxY-minY}`);
+svg.innerHTML=`<g font-family="Pretendard,system-ui,sans-serif">${out}</g>`;
+// table
+const cells=s=>{const v=s.split('/')[0].split('×').map(t=>parseFloat(t.replace(/[^0-9.]/g,'')));if(s.startsWith('지름')){const d=parseFloat(s.replace(/[^0-9.]/g,''));const c=Math.ceil(d/0.5-1e-9);return c+' × '+c}return Math.ceil(v[0]/0.5-1e-9)+' × '+Math.ceil(v[1]/0.5-1e-9)};
+document.getElementById('tb').innerHTML=groups.map(it=>`<tr class="${it.base?'base':''}"><td class="n">${it.no}</td><td>${it.name}${it.base?' (기준)':''}</td><td>${it.dims}</td><td>${cells(it.dims)}</td><td>${it.note}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

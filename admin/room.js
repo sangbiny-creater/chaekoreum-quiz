@@ -36,9 +36,13 @@ async function saveCfg() {
 export async function roomAdminView() {
   if (!R.cfg) { app.replaceChildren(H("p", { class: "muted center" }, "불러오는 중…")); try { await loadCfg(); } catch (e) { return app.replaceChildren(H("p", { class: "center" }, F.errText(e))); } }
   const c = R.cfg, h = H;
-  const sub = h("div", { class: "rm-tops rm-view" }, [["set", "아이템·설정"], ["rules", "방 기준 모음"]].map(([id, t]) =>
+  const sub = h("div", { class: "rm-tops rm-view" }, [["set", "아이템·설정"], ["rules", "방 기준 모음"], ["sizes", "가구 크기 가이드"]].map(([id, t]) =>
     h("button", { type: "button", class: "btn" + (R.view === id ? " primary" : ""), onclick: () => { R.view = id; roomAdminView(); } }, t)));
   if (R.view === "rules") return app.replaceChildren(sub, rulesView(c));
+  if (R.view === "sizes") return app.replaceChildren(sub,
+    h("div", { class: "note" }, "가구를 실제 치수(1칸 0.5m)로 그린 회색 모형이에요. 새 가구 그림의 크기를 정할 때 기준으로 써요. 기준 가구는 침대·독서 소파·의자예요."),
+    h("iframe", { src: "size-guide/index.html?v=1", class: "rm-guide", title: "가구 크기 가이드" }),
+    h("p", { class: "small" }, h("a", { href: "size-guide/index.html", target: "_blank", rel: "noopener" }, "새 창에서 크게 보기")));
   const saveBar = h("div", { class: "rm-save" + (R.dirty ? " on" : "") },
     h("span", null, R.dirty ? "저장하지 않은 변경이 있어요" : R.saved ? "저장된 설정을 쓰는 중" : "아직 저장한 적 없음 — 사이트는 기본값(room-catalog.js)을 써요"),
     h("button", { class: "btn", type: "button", disabled: !R.dirty, onclick: async () => { R.cfg = null; R.dirty = false; roomAdminView(); } }, "되돌리기"),
