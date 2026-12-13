@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GPT로 받은 '한 장에 10개' 그림(배경 #FF00FF 또는 #00FF00)을 하나씩 잘라 투명 배경 webp 로 만든다.
+"""GPT로 받은 '한 장에 10개' 그림(흰 배경, 또는 #FF00FF·#00FF00 배경)을 하나씩 잘라 투명 배경 webp 로 만든다.
 
   python3 tools/crop_sheet.py <그림.png> <이름앞> [--cols 5 --rows 2] [--out img/room] [--width 420]
 
@@ -36,6 +36,38 @@ def key_out(rgb, bg, lo=60, hi=150):
     return np.clip(fg, 0, 255).astype(np.uint8), (a * 255).astype(np.uint8)
 
 
+def key_white(rgb, min_hole):
+    """흰 배경: 바깥과 이어진 흰 영역 + 가구 안에 갇힌 큰 흰 틈(책상 다리 사이 등)을 배경으로 본다.
+    가구는 진한 테두리가 있어서 크림색·흰 가구도 바깥 흰색과 이어지지 않는다."""
+    mn, mx = rgb.min(-1).astype(int), rgb.max(-1).astype(int)
+    neutral = (mn >= 244) & (mx - mn <= 8)
+    lab, n = ndimage.label(neutral)
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    sizes = ndimage.sum(neutral, lab, range(1, n + 1))
+    dark = rgb.min(-1) < 170
+    keep = []
+    for k in range(n):
+        if (k + 1) in border: keep.append(k + 1); continue
+        if sizes[k] < min_hole: continue
+        # 안쪽 흰 틈은 둘레 대부분이 진한 테두리일 때만 배경(책상 다리 사이). 이불·시트의 흰 면은 둘레가 옅은 그림자라 남긴다.
+        sl = ndimage.find_objects((lab == k + 1).astype(int))[0]
+        sl = tuple(slice(max(0, q.start - 4), q.stop + 4) for q in sl)
+        h = lab[sl] == k + 1
+        ring = ndimage.binary_dilation(h, iterations=3) & ~h & ~neutral[sl]
+        if ring.sum() and dark[sl][ring].mean() > 0.55: keep.append(k + 1)
+    bgm = np.isin(lab, keep)
+    a = np.where(bgm, 0.0, 1.0)
+    # 배경과 맞닿은 2px 띠: 흰색과 섞인 테두리를 반투명으로 풀어 흰 테두리가 남지 않게
+    band = ndimage.binary_dilation(bgm, iterations=2) & ~bgm
+    f = rgb.astype(np.float32)
+    ab = np.clip((252 - f.min(-1)) / 140, 0, 1)
+    a = np.where(band, ab, a)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        un = (f - (1 - a[..., None]) * 255) / np.maximum(a[..., None], 1e-3)
+    fg = np.where(band[..., None], np.clip(un, 0, 255), f)
+    return fg.astype(np.uint8), (a * 255).astype(np.uint8)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("sheet"); p.add_argument("prefix")
@@ -50,7 +82,12 @@ def main():
     corners = np.concatenate([rgb[:8, :8].reshape(-1, 3), rgb[:8, -8:].reshape(-1, 3), rgb[-8:, :8].reshape(-1, 3), rgb[-8:, -8:].reshape(-1, 3)])
     bg = tuple(int(x) for x in np.median(corners, 0))
     print(f"배경색 {bg} ({W}×{H})")
-    fg, alpha = key_out(rgb, bg)
+    white = min(bg) >= 235 and max(bg) - min(bg) <= 10
+    if white:
+        print("흰 배경 — 테두리 기준으로 자릅니다")
+        fg, alpha = key_white(rgb, min_hole=W * H * 0.0003)
+    else:
+        fg, alpha = key_out(rgb, bg)
     mask = alpha > 40
     lab, n = ndimage.label(mask)
     if not n: sys.exit("그림을 찾지 못했어요")
