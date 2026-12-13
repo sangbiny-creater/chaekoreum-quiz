@@ -4,8 +4,9 @@
 //  그림 비율은 그림 파일에서 바로 읽는다 → 새 그림으로 바꿔도 코드를 고칠 필요 없음.
 //  방 크기(한 변 칸 수)는 app.js 가 읽은 책 수로 정해서 넘긴다. 아이가 직접 바꾸지 않는다.
 //  저장: opts.save({v:2, items:[{k,i,j,f,b,wall,s}], av, face, floor, wallp, outfit}) → 사용자 문서 room 필드
-//  사기·팔기: opts.buy(item) / opts.sell(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장
-import { CATS, SUBS, placeOf, isPlaced, stageText, sellPrice, defaultOf } from "./room-catalog.js?v=20261213f";
+//  사기: opts.buy(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장. 팔기는 없다.
+//  평소에는 방을 구경만 하고(빈 바닥을 누르면 아이가 걸어감), '꾸미기'를 눌러야 물건을 옮긴다.
+import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf } from "./room-catalog.js?v=20261213f";
 
 const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=1";
 const VM = 78.5, WALLH = 2.3 * VM, WT = 0.12, SLAB = 12;
@@ -36,29 +37,34 @@ export async function roomView(app, opts) {
   const itemImg = (o) => { const it = K(o.k); return o.b && it.back ? it.back : it.img; };
 
   /* ---------- 화면 ---------- */
+  // PC·패드: 왼쪽에 방(미니룸), 오른쪽에 물건 목록. 방 틀은 방 비율에 맞춰 양옆이 뜨지 않게 한다.
   const stage = el("div", { class: "rm-stage" }), world = el("div", { class: "rm-world" });
-  stage.append(world);
+  const decoBtn = el("button", { type: "button", class: "rm-deco", "aria-pressed": "false", onclick: () => setDeco(!deco) }, "꾸미기");
+  const floatBar = el("div", { class: "rm-float", hidden: true },
+    el("button", { type: "button", onclick: () => rotate(), "aria-label": "돌리기", title: "돌리기" }, el("span", { "aria-hidden": "true" }, "↻"), "돌리기"),
+    el("button", { type: "button", onclick: () => putBack(), "aria-label": "넣기", title: "넣기" }, el("span", { "aria-hidden": "true" }, "↓"), "넣기"));
+  stage.append(world, decoBtn, floatBar);
   const ptsEl = el("b", null, fmtP(opts.balance()));
-  const toolBar = el("div", { class: "rm-tools", hidden: true });
-  const pvBar = el("div", { class: "rm-pv", hidden: true, role: "region", "aria-label": "미리보기" });
   const panel = el("div", { class: "rm-panel" });
   const toastEl = el("div", { class: "rm-toast", role: "status" });
   const grow = next
     ? el("div", { class: "rm-grow" }, el("span", null, `읽은 책 ${opts.nRead}권 · `, el("b", null, `${next.left}권`), ` 더 읽으면 ${next.size}×${next.size} 방으로 넓어져요`),
         el("div", { class: "rm-bar", "aria-hidden": "true" }, el("i", { style: `width:${Math.round(Math.min(1, opts.nRead / next.need) * 100)}%` })))
     : el("div", { class: "rm-grow" }, el("span", null, `읽은 책 ${opts.nRead}권 · 가장 큰 방이에요!`));
+  const hint = el("p", { class: "rm-hint small" });
   app.replaceChildren(el("section", { class: "room-page" },
     el("div", { class: "rm-head" },
       el("h1", null, `${opts.name}의 방`),
       el("span", { class: "rm-size", title: "읽은 책이 늘면 넓어져요" }, `${n}×${n}`),
       el("span", { class: "rm-lv" }, stageText(opts.stage)),
       el("span", { class: "rm-pts" }, "포인트 ", ptsEl, "P")),
-    grow,
-    el("p", { class: "rm-hint small muted" }, "가구를 끌어서 옮겨요. 가구를 누르면 돌리거나 넣거나 팔 수 있어요. 빈 바닥을 누르면 내가 걸어가요. 가게에서 사기 전에 '방에 놓아 보기'로 먼저 어울리는지 볼 수 있어요."),
-    stage, toolBar, pvBar, panel, toastEl));
+    el("div", { class: "rm-body" },
+      el("div", { class: "rm-left" }, el("div", { class: "rm-frame" }, stage), hint, grow),
+      panel),
+    toastEl));
 
   /* ---------- 상태 ---------- */
-  let uid = 1, sel = null, pv = null, scale = 1, ox = 0, oy = 0, WW = 0, WH = 0, walk = null;
+  let uid = 1, sel = null, deco = false, scale = 1, tx = 0, ty = 0, ox = 0, oy = 0, WW = 0, WH = 0, walk = null;
   const S = { n, items: [], av: [3.5, 4.5], face: 0, floor: defaultOf(ITEMS, "flooring"), wallp: defaultOf(ITEMS, "wallpaper"), outfit: defaultOf(ITEMS, "outfit") };
   const saved = opts.saved && Array.isArray(opts.saved.items) ? opts.saved : null;
   {
@@ -74,19 +80,17 @@ export async function roomView(app, opts) {
   }
   const N = () => S.n * 2;
   const owned = (id) => { const it = K(id); return it ? (it.starter || 0) + ((opts.inv()[id]) || 0) : 0; };
-  const usedN = (id) => S.items.filter((o) => o.k === id && !o.pv).length;
+  const usedN = (id) => S.items.filter((o) => o.k === id).length;
   const left = (id) => owned(id) - usedN(id);
-  const bought = (id) => (opts.inv()[id]) || 0;
-  let saveT = null;
+    let saveT = null;
   function save() {
     clearTimeout(saveT);
     saveT = setTimeout(() => {
-      const items = S.items.filter((o) => !o.pv).map((o) => { const x = {}; FIELDS.forEach((k) => { if (o[k] != null) x[k] = o[k]; }); return x; });
+      const items = S.items.map((o) => { const x = {}; FIELDS.forEach((k) => { if (o[k] != null) x[k] = o[k]; }); return x; });
       opts.save({ v: 2, items, av: [Math.round(S.av[0] * 100) / 100, Math.round(S.av[1] * 100) / 100], face: S.face ? 1 : 0, floor: S.floor, wallp: S.wallp, outfit: S.outfit });
     }, 700);
   }
-  // 미리보기 중이면 그 그림으로
-  const tex = (k) => (pv && pv.tex === k ? pv.item.img : K(S[k]).img);
+  const tex = (k) => K(S[k]).img;
 
   /* ---------- 자리 계산 ---------- */
   const P = (i, j) => [(i - j) * TW / 4, (i + j) * TH / 4];
@@ -139,16 +143,18 @@ export async function roomView(app, opts) {
     S.items = S.items.filter((o) => placeOf(K(o.k)) !== "cover" || S.items.some((w) => isWindow(K(w.k)) && w.wall === o.wall && w.s === o.s));
     ["floor", "wallp", "outfit"].forEach((k) => { if (!owned(S[k])) S[k] = defaultOf(ITEMS, k === "floor" ? "flooring" : k === "wallp" ? "wallpaper" : "outfit"); });
     S.av = [Math.min(S.av[0], 2 * n - 0.5), Math.min(S.av[1], 2 * n - 0.5)];
-    if (saved && S.items.length < before) setTimeout(() => toast("방에 못 놓는 물건은 내 물건으로 돌아갔어요"), 300);
+    if (saved && S.items.length < before) setTimeout(() => toast("방에 못 놓는 물건은 목록으로 돌아갔어요"), 300);
   }
   /* ---------- 그리기 ---------- */
   function layout() {
     ox = S.n * TW / 2 + 30; oy = WALLH + 24;
     WW = S.n * TW + 60; WH = oy + S.n * TH + SLAB + 24;
     world.style.width = WW + "px"; world.style.height = WH + "px";
+    stage.style.aspectRatio = `${WW} / ${WH}`;
     const sw = stage.clientWidth, sh = stage.clientHeight;
-    scale = Math.min(sw / WW, sh / WH, 1.6) || 1;
-    world.style.transform = `translate(${(sw - WW * scale) / 2}px,${(sh - WH * scale) / 2}px) scale(${scale})`;
+    scale = Math.min(sw / WW, sh / WH) || 1;
+    tx = (sw - WW * scale) / 2; ty = (sh - WH * scale) / 2;
+    world.style.transform = `translate(${tx}px,${ty}px) scale(${scale})`;
   }
   function img(src, x, y, w, h, z, extra) {
     const e = document.createElement("img"); e.src = U(src); e.alt = ""; e.draggable = false;
@@ -209,150 +215,107 @@ export async function roomView(app, opts) {
   }
   function drawItem(o) {
     const b = itemBox(o), it = K(o.k);
-    o.el = img(itemImg(o), b.x, b.y, b.w, b.h, b.z, (e) => { e.className = "it" + (sel === o ? " sel" : "") + (o.pv ? " pv" : "") + (placeOf(it) === "pet" ? " pet" : ""); e.style.transform = b.t; e.dataset.id = o.id; e.alt = it.name; });
+    o.el = img(itemImg(o), b.x, b.y, b.w, b.h, b.z, (e) => { e.className = "it" + (sel === o ? " sel" : "") + (placeOf(it) === "pet" ? " pet" : ""); e.style.transform = b.t; e.dataset.id = o.id; e.alt = it.name; });
   }
   let avEl;
   function avBox() { const f = tex("outfit"); const [x, y] = P(S.av[0], S.av[1]); const h = 1.25 * VM, w = h / (AR[f] || 602 / 300);
     return { left: ox + x - w / 2 + "px", top: oy + y - h + 4 + "px", width: w + "px", height: h + "px", zIndex: 100 + Math.round((S.av[0] + S.av[1] - 1) * 10), transform: S.face ? "scaleX(-1)" : "" }; }
-  function drawAvatar() { avEl = img(tex("outfit"), 0, 0, 0, 0, 0, (e) => { if (pv && pv.tex === "outfit") e.className = "pv"; }); Object.assign(avEl.style, avBox()); }
+  function drawAvatar() { avEl = img(tex("outfit"), 0, 0, 0, 0, 0); Object.assign(avEl.style, avBox()); }
   const placeAvatar = () => Object.assign(avEl.style, avBox());
   let tt; function toast(m) { toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2000); }
 
-  /* ---------- 선택 도구 · 미리보기 막대 ---------- */
+  /* ---------- 꾸미기 · 고른 가구 옆 버튼 2개 ---------- */
+  function setDeco(on) {
+    deco = on; if (!on) sel = null;
+    stage.classList.toggle("deco", on);
+    decoBtn.setAttribute("aria-pressed", String(on)); decoBtn.textContent = on ? "다 꾸몄어요" : "꾸미기";
+    draw();
+  }
+  // 고른 가구 바로 위(자리가 없으면 아래)에 돌리기·넣기. 방 틀 밖으로 나가지 않게 맞춘다.
+  function placeFloat() {
+    const b = sel && sel.el && itemBox(sel);
+    floatBar.hidden = !b;
+    if (!b) return;
+    const L = tx + b.x * scale, T = ty + b.y * scale, R = L + b.w * scale, B = T + b.h * scale;
+    const fw = floatBar.offsetWidth, fh = floatBar.offsetHeight, sw = stage.clientWidth, sh = stage.clientHeight;
+    let x = (L + R) / 2 - fw / 2, y = T - fh - 6;
+    if (y < 6) y = B + 6;
+    if (y + fh > sh - 6) y = Math.max(6, (T + B) / 2 - fh / 2);
+    x = Math.max(6, Math.min(sw - fw - 6, x));
+    floatBar.style.left = x + "px"; floatBar.style.top = y + "px";
+  }
   function drawBars() {
     ptsEl.textContent = fmtP(opts.balance());
-    toolBar.hidden = !sel || !!pv;
-    if (sel && !pv) {
-      const it = K(sel.k), canSell = bought(sel.k) > 0 && it.price > 0;
-      toolBar.replaceChildren(el("span", { class: "rm-tname" }, it.name),
-        el("button", { type: "button", class: "btn sm", onclick: rotate }, "돌리기"),
-        el("button", { type: "button", class: "btn sm", onclick: putBack }, "넣기"),
-        canSell ? el("button", { type: "button", class: "btn sm", onclick: () => sellOne(it, sel) }, `팔기 +${fmtP(sellPrice(it, cfg.sellRate))}P`) : null,
-        el("button", { type: "button", class: "btn sm ghost", onclick: () => { sel = null; draw(); }, "aria-label": "선택 풀기" }, "✕"));
-    }
-    pvBar.hidden = !pv;
-    if (pv) {
-      const it = pv.item, lock = (it.level || 0) > opts.stage, short = it.price - opts.balance();
-      pvBar.replaceChildren(
-        el("img", { src: U(it.img), alt: "" }),
-        el("div", { class: "rm-pv-t" }, el("small", null, "미리보기"), el("b", null, it.name), el("span", null, `${fmtP(it.price)}P`)),
-        el("p", { class: "small" }, lock ? `🔒 ${stageText(it.level)}부터 살 수 있어요` : short > 0 ? `포인트가 ${fmtP(short)}P 모자라요` : pv.obj ? "끌어서 자리를 바꿔 볼 수 있어요" : "방에 어떻게 보이는지 확인해 보세요"),
-        el("div", { class: "rm-pv-b" },
-          el("button", { type: "button", class: "btn sm", onclick: endPreview }, "그만두기"),
-          el("button", { type: "button", class: "btn primary sm", disabled: lock || short > 0, onclick: () => buyItem(it, true) }, `${fmtP(it.price)}P에 사기`)));
-    }
+    hint.textContent = deco
+      ? "가구를 끌어서 옮겨요. 가구를 누르면 옆에 '돌리기'와 '넣기'가 나와요. 다 꾸몄으면 '다 꾸몄어요'를 눌러요."
+      : "빈 바닥을 누르면 내가 걸어가요. 가구를 옮기려면 '꾸미기'를 눌러요.";
+    placeFloat();
   }
   function rotate() {
     if (!sel) return; const it = K(sel.k);
     if (sel.wall) { const side = sel.wall === "L" ? "R" : "L"; const cs = isWindow(it) ? curtainsOf(sel) : []; if (wallFree(sel, side, sel.s)) { sel.wall = side; cs.forEach((c) => c.wall = side); } else { toast("반대쪽 벽에 자리가 없어요"); return; } }
     else if (it.back) { const m = ((sel.f ? 1 : 0) + (sel.b ? 2 : 0) + 1) % 4; sel.f = m & 1; sel.b = m >> 1; }
     else { if (fits(sel, sel.i, sel.j, !sel.f)) sel.f = sel.f ? 0 : 1; else { toast("돌리기엔 자리가 좁아요"); return; } }
-    if (!sel.pv) save(); draw();
+    save(); draw();
   }
   function putBack() { if (!sel) return; const cs = isWindow(K(sel.k)) ? curtainsOf(sel) : []; S.items = S.items.filter((o) => o !== sel && !cs.includes(o)); sel = null; save(); draw(); drawPanel(); }
 
-  /* ---------- 사기 · 팔기 · 미리보기 ---------- */
-  function startPreview(it) {
-    endPreview(true);
-    const place = placeOf(it);
-    if (place === "floortex" || place === "walltex" || place === "avatar") pv = { item: it, tex: place === "floortex" ? "floor" : place === "walltex" ? "wallp" : "outfit" };
-    else {
-      const o = { k: it.id, id: uid++, pv: true };
-      if (!findSpot(o)) { toast(noSpot(it)); return; }
-      S.items.push(o); pv = { item: it, obj: o }; sel = o;
-    }
-    draw(); stage.scrollIntoView({ behavior: "smooth", block: "center" });
-  }
-  function endPreview(quiet) {
-    if (!pv) return;
-    if (pv.obj) { S.items = S.items.filter((o) => o !== pv.obj); if (sel === pv.obj) sel = null; }
-    pv = null; if (!quiet) draw();
-  }
-  async function buyItem(it, fromPreview) {
+  /* ---------- 사기 · 배치 ---------- */
+  async function buyItem(it) {
+    if (!confirm(`${it.name}을(를) ${fmtP(it.price)}P에 살까요?`)) return;
     const r = await opts.buy(it);
     if (!r.ok) { toast(r.msg); return; }
     toast(`${it.name}을(를) 샀어요! -${fmtP(it.price)}P`);
-    if (fromPreview && pv) {
-      if (pv.obj) { delete pv.obj.pv; sel = pv.obj; }
-      else S[pv.tex] = it.id;
-      pv = null; save();
-    }
     draw(); drawPanel();
-  }
-  async function sellOne(it, placedObj) {
-    const price = sellPrice(it, cfg.sellRate);
-    if (!confirm(`${it.name} 1개를 ${fmtP(price)}P에 팔까요?\n(산 값 ${fmtP(it.price)}P의 ${Math.round(cfg.sellRate * 100)}%를 돌려받아요)`)) return;
-    const r = await opts.sell(it);
-    if (!r.ok) { toast(r.msg); return; }
-    if (placedObj) { const cs = isWindow(it) ? curtainsOf(placedObj) : []; S.items = S.items.filter((o) => o !== placedObj && !cs.includes(o)); if (sel === placedObj) sel = null; }
-    else if (left(it.id) < 0) { const o = [...S.items].reverse().find((x) => x.k === it.id); if (o) S.items = S.items.filter((x) => x !== o); }
-    ["floor", "wallp", "outfit"].forEach((k) => { if (!owned(S[k])) S[k] = defaultOf(ITEMS, k === "floor" ? "flooring" : k === "wallp" ? "wallpaper" : "outfit"); });
-    toast(`${it.name}을(를) 팔았어요. +${fmtP(price)}P`);
-    save(); draw(); drawPanel();
   }
   function useItem(it) {
     const place = placeOf(it);
     if (place === "floortex") S.floor = it.id; else if (place === "walltex") S.wallp = it.id; else if (place === "avatar") S.outfit = it.id;
     else {
-      if (left(it.id) <= 0) { toast("남은 것이 없어요. 방에 있는 것을 '넣기' 하거나 가게에서 더 사요"); return; }
+      if (left(it.id) <= 0) { toast("남은 것이 없어요. 방에 있는 것을 '넣기' 하거나 더 사요"); return; }
       const o = { k: it.id, id: uid++ };
       if (!findSpot(o)) { toast(noSpot(it)); return; }
       S.items.push(o); sel = o;
+      if (!deco) { deco = true; stage.classList.add("deco"); decoBtn.setAttribute("aria-pressed", "true"); decoBtn.textContent = "다 꾸몄어요"; }
+      stage.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
     save(); draw(); drawPanel();
   }
 
-  /* ---------- 아래 칸: 내 물건 / 가게 ---------- */
-  const UI = { mode: "shop", top: "furniture", sub: "all", pick: null };
+  /* ---------- 오른쪽 목록: 분류 줄 + 전체/보유중, 칸마다 '배치'·'구매' ---------- */
+  const UI = { mine: false, top: "furniture", sub: "all" };
   const inUse = (it) => S.floor === it.id || S.wallp === it.id || S.outfit === it.id;
-  const sizeText = (it) => { const p = placeOf(it); return ["floor", "flat", "pet"].includes(p) ? `바닥 ${(it.w || 1) / 2}m × ${(it.h || 1) / 2}m` : p === "wall" || p === "cover" ? "벽에 걸어요" : p === "avatar" ? "입는 옷" : "방 전체"; };
   function drawPanel() {
-    const mine = UI.mode === "mine";
+    const mine = UI.mine;
     const visible = ITEMS.filter((it) => mine ? owned(it.id) > 0 : !it.hidden);
     const topsWith = new Set(visible.map((it) => SUBS[it.cat] && SUBS[it.cat].top));
     if (!CATS.some((c) => c.id === UI.top)) UI.top = CATS[0].id;
     const cat = CATS.find((c) => c.id === UI.top);
     const list = visible.filter((it) => SUBS[it.cat] && SUBS[it.cat].top === UI.top && (UI.sub === "all" || it.cat === UI.sub))
       .sort((a, b) => (a.level || 0) - (b.level || 0) || (a.price || 0) - (b.price || 0));
-    const pick = UI.pick && K(UI.pick);
     const card = (it) => {
-      const lock = (it.level || 0) > opts.stage, have = owned(it.id), lf = left(it.id);
-      return el("button", { type: "button", class: "rm-card" + (UI.pick === it.id ? " on" : "") + (lock && !mine ? " lock" : ""), onclick: () => { UI.pick = UI.pick === it.id ? null : it.id; drawPanel(); } },
+      const lock = (it.level || 0) > opts.stage, have = owned(it.id), placed = isPlaced(it);
+      const status = have ? (placed ? `${have}개 중 ${usedN(it.id)}개 놓음` : inUse(it) ? "쓰는 중" : "가지고 있어요") : lock ? `🔒 ${stageText(it.level)}` : "";
+      const put = have ? el("button", { type: "button", class: "rm-b put", disabled: placed ? left(it.id) <= 0 : inUse(it), onclick: () => useItem(it),
+        title: placed && left(it.id) <= 0 ? "가진 것을 모두 놓았어요" : null }, "배치") : null;
+      const buy = it.price ? el("button", { type: "button", class: "rm-b buy", disabled: lock || opts.balance() < it.price, onclick: () => buyItem(it),
+        title: lock ? `${stageText(it.level)}부터 살 수 있어요` : opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, `구매 ${fmtP(it.price)}P`) : null;
+      return el("div", { class: "rm-card" + (lock && !have ? " lock" : "") + (have ? " have" : "") },
         el("span", { class: "rm-ci" }, el("img", { src: U(it.img), alt: "", loading: "lazy" })),
         el("span", { class: "rm-cn" }, it.name),
-        mine ? el("span", { class: "rm-cp" }, isPlaced(it) ? `${lf}개 남음` : inUse(it) ? "쓰는 중" : "")
-             : el("span", { class: "rm-cp" }, lock ? `🔒 ${it.level}단계` : it.price ? `${fmtP(it.price)}P` : "무료"),
-        !mine && have ? el("span", { class: "rm-own" }, `${have}개 있음`) : null);
+        el("span", { class: "rm-cs" }, status || "\u00a0"),
+        el("div", { class: "rm-cb" }, put, buy));
     };
-    let detail = null;
-    if (pick) {
-      const lock = (pick.level || 0) > opts.stage, short = pick.price - opts.balance(), place = placeOf(pick);
-      const tryLabel = place === "avatar" ? "입어 보기" : place === "floortex" || place === "walltex" ? "방에 발라 보기" : "방에 놓아 보기";
-      const canSell = bought(pick.id) > 0 && pick.price > 0 && (isPlaced(pick) ? left(pick.id) > 0 : !(inUse(pick) && owned(pick.id) <= 1));
-      detail = el("div", { class: "rm-detail" },
-        el("img", { src: U(pick.img), alt: "" }),
-        el("div", { class: "rm-dt" },
-          el("b", null, pick.name),
-          el("span", { class: "small muted" }, `${SUBS[pick.cat] ? SUBS[pick.cat].topName + " › " + SUBS[pick.cat].name : ""} · ${sizeText(pick)}`),
-          pick.desc ? el("span", { class: "small" }, pick.desc) : null,
-          el("span", { class: "small" }, mine ? `가진 것 ${owned(pick.id)}개${isPlaced(pick) ? ` · 방에 ${usedN(pick.id)}개` : ""}` : lock ? `🔒 ${stageText(pick.level)}부터 살 수 있어요` : pick.price ? `${fmtP(pick.price)}P${owned(pick.id) ? ` · 지금 ${owned(pick.id)}개 있음` : ""}` : "무료")),
-        el("div", { class: "rm-db" }, mine
-          ? [el("button", { type: "button", class: "btn primary sm", disabled: isPlaced(pick) ? left(pick.id) <= 0 : inUse(pick), onclick: () => useItem(pick) }, isPlaced(pick) ? "방에 꺼내기" : place === "avatar" ? "입기" : "바꾸기"),
-             canSell ? el("button", { type: "button", class: "btn sm", onclick: () => sellOne(pick) }, `팔기 +${fmtP(sellPrice(pick, cfg.sellRate))}P`) : null]
-          : [el("button", { type: "button", class: "btn sm", onclick: () => startPreview(pick) }, tryLabel),
-             el("button", { type: "button", class: "btn primary sm", disabled: lock || !pick.price || short > 0, onclick: () => buyItem(pick, false), title: short > 0 ? `포인트가 ${short}P 모자라요` : null }, pick.price ? `${fmtP(pick.price)}P에 사기` : "기본으로 있어요")]));
-    }
     panel.replaceChildren(...[
-      el("div", { class: "rm-mode", role: "tablist" },
-        el("button", { type: "button", role: "tab", "aria-selected": String(!mine), onclick: () => { UI.mode = "shop"; UI.pick = null; drawPanel(); } }, "🛒 가게"),
-        el("button", { type: "button", role: "tab", "aria-selected": String(mine), onclick: () => { UI.mode = "mine"; UI.pick = null; drawPanel(); } }, "🎒 내 물건")),
-      el("div", { class: "rm-tops", role: "tablist" }, CATS.map((c) => el("button", { type: "button", role: "tab", "aria-selected": String(c.id === UI.top), class: topsWith.has(c.id) ? null : "dim",
-        onclick: () => { UI.top = c.id; UI.sub = "all"; UI.pick = null; drawPanel(); } }, c.name))),
+      el("div", { class: "rm-topsrow" },
+        el("div", { class: "rm-tops", role: "tablist" }, CATS.map((c) => el("button", { type: "button", role: "tab", "aria-selected": String(c.id === UI.top), class: topsWith.has(c.id) ? null : "dim",
+          onclick: () => { UI.top = c.id; UI.sub = "all"; drawPanel(); } }, c.name))),
+        el("button", { type: "button", class: "rm-own-tg", "aria-pressed": String(mine), onclick: () => { UI.mine = !UI.mine; drawPanel(); },
+          title: "누를 때마다 전체 ↔ 보유중" }, el("span", { class: mine ? null : "on" }, "전체"), el("span", { class: mine ? "on" : null }, "보유중"))),
       cat.subs.length > 1 ? el("div", { class: "rm-subs" }, [{ id: "all", name: "전체" }, ...cat.subs].map((s) => el("button", { type: "button", class: "pill", "aria-pressed": String(UI.sub === s.id),
-        onclick: () => { UI.sub = s.id; UI.pick = null; drawPanel(); } }, s.name))) : null,
-      detail,
+        onclick: () => { UI.sub = s.id; drawPanel(); } }, s.name))) : null,
       list.length ? el("div", { class: "rm-grid" }, list.map(card))
-        : el("p", { class: "rm-empty small muted" }, mine ? "이 분류에는 가진 물건이 없어요. 가게에서 골라 보세요." : UI.top === "pet" ? "펫은 곧 들어와요. 높은 단계가 되면 살 수 있어요!" : "곧 새 물건이 들어와요.")].filter(Boolean));
+        : el("p", { class: "rm-empty small muted" }, mine ? "이 분류에는 가진 물건이 없어요. '전체'를 눌러 골라 보세요." : UI.top === "pet" ? "펫은 곧 들어와요. 높은 단계가 되면 살 수 있어요!" : "곧 새 물건이 들어와요.")].filter(Boolean));
   }
 
   /* ---------- 끌기 · 걷기 ---------- */
@@ -394,9 +357,14 @@ export async function roomView(app, opts) {
   let drag = null;
   stage.addEventListener("pointerdown", (e) => {
     const t = e.target.closest(".it"); const [x, y] = toWorld(e);
+    if (e.target.closest(".rm-float,.rm-deco")) return;
+    if (t && !deco) {
+      const orig = S.items.find((o) => o.id == t.dataset.id);
+      if (orig && isFlat(K(orig.k))) { drag = { floor: true, sx: e.clientX, sy: e.clientY, x, y }; return; }
+      drag = { look: orig, sx: e.clientX, sy: e.clientY }; return;
+    }
     if (t) {
       const orig = S.items.find((o) => o.id == t.dataset.id); if (!orig) return;
-      if (pv && pv.obj && orig !== pv.obj) { drag = { floor: true, sx: e.clientX, sy: e.clientY, x, y }; return; }
       const o = isCover(K(orig.k)) && S.items.find((w) => isWindow(K(w.k)) && w.wall === orig.wall && w.s === orig.s) || orig;
       e.preventDefault(); stage.setPointerCapture(e.pointerId);
       const [gi, gj] = toGrid(x, y);
@@ -406,8 +374,9 @@ export async function roomView(app, opts) {
     drag = { floor: true, sx: e.clientX, sy: e.clientY, x, y };
   });
   stage.addEventListener("pointermove", (e) => {
-    if (!drag || drag.floor) return;
+    if (!drag || drag.floor || drag.look) return;
     if (!drag.moved && Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) < 6) return;
+    if (!drag.moved) floatBar.hidden = true;
     drag.moved = true; const o = drag.o; const [x, y] = toWorld(e);
     if (o.wall) {
       const [side, s] = nearestWall(x, y); drag.nw = side; drag.ns = s; drag.ok = wallFree(o, side, s);
@@ -422,22 +391,24 @@ export async function roomView(app, opts) {
   });
   function end(e) {
     if (!drag) return; const d = drag; drag = null;
+    if (d.look) {
+      if (d.look && K(d.look.k).cat === "frame" && Math.hypot(e.clientX - d.sx, e.clientY - d.sy) < 8) toast("책을 다 읽고 받은 스티커가 여기에 걸려요");
+      return;
+    }
     if (d.floor) {
       if (Math.hypot(e.clientX - d.sx, e.clientY - d.sy) > 8) return;
-      if (sel && !pv) { sel = null; draw(); }
+      if (sel) { sel = null; draw(); }
       walkTarget(d.x, d.y); return;
     }
     const o = d.o, it = K(o.k);
-    if (!d.moved && isFlat(it)) { if (!pv) sel = o; draw(); walkTarget(d.x, d.y); return; }
-    if (!d.moved) { if (!pv) sel = sel === d.orig ? null : d.orig; draw();
-      if (sel && it.cat === "frame") toast("책을 다 읽고 받은 스티커가 여기에 걸려요"); return; }
-    if (d.ok) { if (o.wall) { const cs = isWindow(it) ? curtainsOf(o) : []; o.wall = d.nw; o.s = d.ns; cs.forEach((c) => { c.wall = d.nw; c.s = d.ns; }); } else { o.i = d.ni; o.j = d.nj; } if (!o.pv) save(); }
+    if (!d.moved) { sel = sel === d.orig ? null : d.orig; draw(); return; }
+    if (d.ok) { if (o.wall) { const cs = isWindow(it) ? curtainsOf(o) : []; o.wall = d.nw; o.s = d.ns; cs.forEach((c) => { c.wall = d.nw; c.s = d.ns; }); } else { o.i = d.ni; o.j = d.nj; } save(); }
     else toast("여기에는 놓을 수 없어요");
     sel = o; draw();
   }
   stage.addEventListener("pointerup", end);
   stage.addEventListener("pointercancel", () => { drag = null; draw(); });
-  const onKey = (e) => { if (!stage.isConnected) return document.removeEventListener("keydown", onKey); if (e.key === "Escape") { if (pv) endPreview(); else if (sel) { sel = null; draw(); } } };
+  const onKey = (e) => { if (!stage.isConnected) return document.removeEventListener("keydown", onKey); if (e.key === "Escape") { if (sel) { sel = null; draw(); } else if (deco) setDeco(false); } };
   document.addEventListener("keydown", onKey);
   const ro = new ResizeObserver(() => { if (!stage.isConnected) return ro.disconnect(); draw(); });
   ro.observe(stage);

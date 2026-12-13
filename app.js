@@ -1,6 +1,6 @@
 import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261213b";
-import { roomView } from "./room.js?v=20261213f";
+import { roomView } from "./room.js?v=20261213g";
 import * as RC from "./room-catalog.js?v=20261213f";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
@@ -1105,16 +1105,6 @@ async function roomPage(){
       if (points() < it.price) return {ok:false, msg:`포인트가 ${it.price - points()}P 모자라요`};
       const st = ptsState(); st.spent = (st.spent||0) + it.price;
       const inv = {...invOf(), [it.id]: (invOf()[it.id]||0) + 1};
-      try{ await fs.updateDoc(profRef(pid), {pts:st, inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
-      A.cur.pts = st; A.cur.inv = inv; syncProfileList(["pts","inv"]); renderHeader(S.nav);
-      return {ok:true};
-    },
-    sell: async it => {
-      if (!same()) return {ok:false, msg:"사용자가 바뀌었어요"};
-      const have = invOf()[it.id]||0; if (!have) return {ok:false, msg:"처음부터 있던 물건은 팔 수 없어요"};
-      const back = RC.sellPrice(it, cfg.sellRate);
-      const st = ptsState(); st.spent = Math.max(0, (st.spent||0) - back);
-      const inv = {...invOf()}; if (have > 1) inv[it.id] = have - 1; else delete inv[it.id];
       try{ await fs.updateDoc(profRef(pid), {pts:st, inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
       A.cur.pts = st; A.cur.inv = inv; syncProfileList(["pts","inv"]); renderHeader(S.nav);
       return {ok:true};
