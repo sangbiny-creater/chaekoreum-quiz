@@ -60,20 +60,21 @@ export async function roomView(app, opts) {
   const toastEl = el("div", { class: "rm-toast", role: "status" });
   const grow = opts.test ? el("div", { class: "rm-grow" }, el("span", null, "시험 모드: 방 크기를 직접 고르고, 포인트·단계와 상관없이 살 수 있어요. 포인트는 줄지 않아요."))
     : next
-    ? el("div", { class: "rm-grow" }, el("span", null, `[10문제/정답률 60% 이상] 읽은 책 ${opts.nRead}권 · `, el("b", null, `${next.left}권`), ` 더 읽으면 ${next.size}×${next.size} 방으로 넓어져요`),
-        el("div", { class: "rm-bar", "aria-hidden": "true" }, el("i", { style: `width:${Math.round(Math.min(1, opts.nRead / next.need) * 100)}%` })))
+    ? el("div", { class: "rm-grow" }, el("span", null, `[10문제/정답률 60% 이상] 읽은 책 ${opts.nRead}권 · `, el("b", null, `${next.left}권`), ` 더 읽으면 ${next.size}×${next.size} 방으로 넓어져요`))
     : el("div", { class: "rm-grow" }, el("span", null, `[10문제/정답률 60% 이상] 읽은 책 ${opts.nRead}권 · 가장 큰 방이에요!`));
-  const hint = el("p", { class: "rm-hint small" });
-  app.replaceChildren(el("section", { class: "room-page" },
-    el("div", { class: "rm-head" },
+  // 왼쪽은 방만(화면에 붙어 있음), 오른쪽에 이름·단계·포인트 → 물건 목록 → 읽은 책 문구. 내려도 오른쪽만 움직인다.
+  const head = el("div", { class: "rm-head" },
       el("h1", null, `${opts.name}의 방`),
       opts.test ? sizePick() : el("span", { class: "rm-size", title: "읽은 책이 늘면 넓어져요" }, `${n}×${n}`),
       opts.test ? el("span", { class: "rm-test" }, "시험 모드") : null,
       el("span", { class: "rm-lv" }, stageText(opts.stage)),
-      el("span", { class: "rm-pts" }, "포인트 ", ptsEl, "P")),
+      el("span", { class: "rm-pts" }, "포인트 ", ptsEl, "P"));
+  const topH = () => { const t = document.querySelector("header.top"); document.documentElement.style.setProperty("--rmTop", (t ? t.offsetHeight : 0) + "px"); };
+  topH();
+  app.replaceChildren(el("section", { class: "room-page" },
     el("div", { class: "rm-body" },
-      el("div", { class: "rm-left" }, el("div", { class: "rm-frame" }, stage), hint, grow),
-      panel),
+      el("div", { class: "rm-left" }, el("div", { class: "rm-frame" }, stage)),
+      el("div", { class: "rm-right" }, head, panel, grow)),
     toastEl));
 
   /* ---------- 상태 ---------- */
@@ -278,9 +279,6 @@ export async function roomView(app, opts) {
   }
   function drawBars() {
     ptsEl.textContent = fmtP(opts.balance());
-    hint.textContent = deco
-      ? "가구를 끌어서 옮겨요. 가구를 누르면 옆에 '돌리기'와 '넣기'가 나와요. 다 꾸몄으면 '완료'를 눌러요."
-      : "빈 바닥을 누르면 내가 걸어가요. 가구를 옮기려면 '꾸미기'를 눌러요.";
     placeFloat();
   }
   function rotate() {
@@ -381,7 +379,7 @@ export async function roomView(app, opts) {
       if (!stage.isConnected) return;
       const dt = (now - last) / 1000; last = now;
       const di = ti - S.av[0], dj = tj - S.av[1], dist = Math.hypot(di, dj), v = 6 * dt;
-      if (dist <= v) { S.av = [ti, tj]; placeAvatar(); save(); return; }
+      if (!(dist > Math.max(v, 1e-3))) { S.av = [ti, tj]; placeAvatar(); save(); return; }
       S.av = [S.av[0] + di / dist * v, S.av[1] + dj / dist * v]; placeAvatar(); walk = requestAnimationFrame(step);
     };
     walk = requestAnimationFrame(step);
