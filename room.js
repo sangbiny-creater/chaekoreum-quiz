@@ -69,7 +69,9 @@ export async function roomView(app, opts) {
       opts.test ? el("span", { class: "rm-test" }, "시험 모드") : null,
       el("span", { class: "rm-lv" }, stageText(opts.stage)),
       el("span", { class: "rm-pts" }, "포인트 ", ptsEl, "P"));
-  const topH = () => { const t = document.querySelector("header.top"); document.documentElement.style.setProperty("--rmTop", (t ? t.offsetHeight : 0) + "px"); };
+  // 방 틀은 원래 자리 그대로 붙어 있게: 위 메뉴 높이 + 본문 위 여백
+  const topH = () => { const t = document.querySelector("header.top"); const pt = parseFloat(getComputedStyle(app).paddingTop) || 0;
+    document.documentElement.style.setProperty("--rmTop", (t ? t.offsetHeight : 0) + pt + "px"); };
   topH();
   app.replaceChildren(el("section", { class: "room-page" },
     el("div", { class: "rm-body" },

@@ -608,7 +608,9 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .pt-list .pt-try{color:#777;font-size:13px}
 .pt-list .pt-p{color:#C27C00}.pt-list .pt-p.zero{color:#aaa}
 .pt-list li.bonus{color:#1F5D3A;font-weight:700}
-.room-page{display:flex;flex-direction:column;gap:10px;padding-bottom:16px;position:relative}
+.room-page{display:flex;flex-direction:column;gap:10px;padding-bottom:0;position:relative}
+/* 방 틀이 늘 같은 자리에 있도록: 오른쪽 목록 아래에 여분 여백을 두지 않는다(여백이 있으면 짧은 분류에서 틀이 위로 밀림) */
+body.is-room .wrap{padding-bottom:0}
 .rm-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
 .rm-head h1{margin:0 6px 0 0;font-size:clamp(24px,3vw,30px);font-weight:900}
 .rm-size{font-weight:800;color:#1F5D3A;background:#E7F2EA;border-radius:999px;padding:3px 12px;font-size:15px}
@@ -623,11 +625,11 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .rm-pts{font-weight:700;background:#FFF6D6;border:1.5px solid #F7C948;border-radius:999px;padding:2px 12px;font-size:15px;margin-left:auto}.rm-pts b{color:#C27C00}
 /* 왼쪽 방(미니룸) + 오른쪽 목록 */
 .rm-body{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr);gap:16px;align-items:start}
-.rm-left{position:sticky;top:calc(var(--rmTop,80px) + 10px)}
+.rm-left{position:sticky;top:var(--rmTop,88px)}
 .rm-right{display:grid;gap:12px;align-content:start;min-width:0}
 .rm-right .rm-head{gap:6px 8px}.rm-right .rm-head h1{font-size:clamp(20px,2.2vw,26px);margin-right:2px}
 .rm-frame{padding:10px;border-radius:22px;background:#EAF3F8;border:2px solid #B9D3E2;box-shadow:inset 0 0 0 4px #fff,0 2px 0 #D5E5EE}
-.rm-stage{position:relative;overflow:hidden;overflow:clip;width:100%;aspect-ratio:1.15;height:calc(100vh - var(--rmTop,80px) - 52px);height:calc(100dvh - var(--rmTop,80px) - 52px);min-height:340px;max-height:none;aspect-ratio:auto;touch-action:none;border-radius:14px;border:2px dashed #C6DCE9;background:linear-gradient(#cfe7f3,#f7fbfd 72%)}
+.rm-stage{position:relative;overflow:hidden;overflow:clip;width:100%;aspect-ratio:1.15;height:calc(100vh - var(--rmTop,88px) - 44px);height:calc(100dvh - var(--rmTop,88px) - 44px);min-height:340px;max-height:none;aspect-ratio:auto;touch-action:none;border-radius:14px;border:2px dashed #C6DCE9;background:linear-gradient(#cfe7f3,#f7fbfd 72%)}
 .rm-world{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-select:none}
 .rm-world img{position:absolute;pointer-events:none;-webkit-user-drag:none}
 .rm-world .it{pointer-events:auto;cursor:default}
@@ -661,6 +663,7 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .rm-own-tg span{text-align:center;padding:4px 8px;border-radius:999px;color:#9a8b78}
 .rm-own-tg span.on{background:#1F5D3A;color:#fff}
 .rm-subs{display:flex;gap:6px;flex-wrap:wrap}
+.rm-subs .pill{min-width:0;font-size:clamp(13px,1.25vw,15px);padding:5px 12px;border-width:1.5px}
 .rm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
 .rm-card{position:relative;display:grid;justify-items:center;align-content:start;gap:2px;padding:8px 6px;background:#faf6f0;border:1.5px solid #eadfce;border-radius:14px;text-align:center}
 .rm-card.have{background:#F2F8F3;border-color:#C9E2CF}
