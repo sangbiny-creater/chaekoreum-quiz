@@ -1,4 +1,7 @@
 import * as F from "./fb.js?v=20261204e";
+import * as PT from "./points.js?v=20261213b";
+import { roomView } from "./room.js?v=20261213c";
+import * as RC from "./room-catalog.js?v=20261213b";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 const NUMS = ["①","②","③","④"];
@@ -36,9 +39,23 @@ function readBookIds(){
   Object.keys(solved()).forEach(id=>ids.add(id));
   return ids;
 }
-// 포인트: 처음으로 맞힌 문제마다 1P. 같은 문제를 다시 맞혀도 더하지 않는다
+// 처음으로 맞힌 문제 (오답노트·읽은 책·단계 계산에 씀)
 function solved(){ const v = A.cur && A.cur.solved; return v && typeof v==="object" ? v : {}; }
-const points = () => Object.values(solved()).reduce((s,ids)=>s + (Array.isArray(ids)?ids.length:0), 0);
+const solvedCount = () => Object.values(solved()).reduce((s,ids)=>s + (Array.isArray(ids)?ids.length:0), 0);
+// 포인트: 챕터 첫 시도 정답률로 받는다 (정책 숫자는 points.js 의 POLICY). 사용자 문서의 pts 필드
+const ptsState = () => PT.normPts(A.cur && A.cur.pts);
+// 남은 포인트 = 받은 포인트 − 가게에서 쓴 포인트
+const points = () => PT.balanceOf(A.cur && A.cur.pts);
+// 방 크기를 정하는 '읽은 책' = 문제가 있는 모든 챕터를 한 번 이상 푼 책 (사이트에 있는 책만)
+const roomReadCount = () => PT.readCount(ptsState(), S.books || []);
+// 방 설정 (아이템·가격·방 크기 기준): 백오피스가 고친 Firestore site/room, 없으면 room-catalog.js 기본값. 5분에 한 번만 다시 읽음
+async function roomConfig(){
+  if (S.roomCfg && Date.now() - S.roomCfgAt < 300000) return S.roomCfg;
+  let d = null;
+  try{ if (F.READY && F.db){ const s = await F.fs.getDoc(F.fs.doc(F.db, "site", "room")); d = s.exists() ? s.data() : null; } }catch{}
+  S.roomCfg = RC.normConfig(d); S.roomCfgAt = Date.now();
+  return S.roomCfg;
+}
 // 별: 한 번 풀 때 맞힌 비율로 90% 이상 3개, 70% 이상 2개, 40% 이상 1개
 const starsOf = (score, total) => { if (!total) return 0; const r = score/total; return r >= .9 ? 3 : r >= .7 ? 2 : r >= .4 ? 1 : 0; };
 // 책마다 가장 마지막으로 푼 판의 별 (틀린 문제 다시 풀기는 기록에 없어서 빠진다). 모은 별 = 책별 마지막 별의 합
@@ -46,7 +63,7 @@ function bookStars(){ const m = {}; playLog().forEach(x=>{ if (x && x.bookId && 
 const totalStars = (ids) => { const m = bookStars(); return Object.entries(m).filter(([id])=>!ids || ids.has(id)).reduce((s,[,n])=>s+n, 0); };
 const starRow = (n, cls) => h("span",{class:"star-row"+(cls?" "+cls:""),role:"img","aria-label":`별 ${n}개`}, [0,1,2].map(i=>h("i",{class:i<n?"on":null,"aria-hidden":"true"},"★")));
 function wrongNote(){ const v = A.cur && A.cur.wrong; return v && typeof v==="object" ? v : {}; }
-// 단계: 별과 누적 포인트를 둘 다 넘어야 올라가요. Lv: 그 단계에 들어간 뒤 읽은 책 10권마다 1씩 (기준 탭 admin/guide.js 와 같게)
+// 단계: 별과 '처음 맞힌 문제 수'를 둘 다 넘어야 올라가요 (포인트 정책이 바뀌어도 단계 기준은 예전 그대로 맞힌 문제 수). Lv: 그 단계에 들어간 뒤 읽은 책 10권마다 1씩 (기준 탭 admin/guide.js 와 같게)
 const STAGES = [[0,0,"씨앗"],[30,270,"새싹"],[90,810,"떡잎"],[210,1890,"잎새"],[390,3120,"꽃송이"],[600,4800,"열매"],[800,6400,"꿈나무"],[1100,8500,"큰나무"],[1500,11000,"아름드리"]];
 const LV_BOOKS = 10;
 function stageOf(stars, pts){ let i = 0; STAGES.forEach(([s,p],k)=>{ if (stars>=s && pts>=p) i = k; }); return i; }
@@ -176,15 +193,17 @@ async function route(){
   const qs = new URLSearchParams(query||"");
   if (S.books == null || S.loadErr || Date.now() - (S.booksAt||0) > BOOKS_TTL) await loadBooks();
   window.scrollTo(0,0);
-  const nav = parts[0]==="books"||parts[0]==="book" ? "books" : parts[0]==="shelf" ? "shelf" : parts[0]==="log" ? "log" : parts[0]==="play"||parts[0]==="account"||parts[0]==="terms"||parts[0]==="privacy" ? "" : "home";
+  const nav = parts[0]==="books"||parts[0]==="book" ? "books" : parts[0]==="shelf" ? "shelf" : parts[0]==="room" ? "room" : parts[0]==="log" ? "log" : parts[0]==="play"||parts[0]==="account"||parts[0]==="terms"||parts[0]==="privacy" ? "" : "home";
   S.nav = nav; renderHeader(nav);
   document.body.classList.toggle("is-home", nav==="home");
+  document.body.classList.toggle("is-room", nav==="room");
   if (parts[0]==="account") return accountView();
   if (parts[0]==="terms" || parts[0]==="privacy") return legalView(parts[0]);
   if (parts[0]==="book" && parts[1]) return bookView(parts[1]);
   if (parts[0]==="play" && parts[1]) return startPlay(parts[1], parts[2]||"all", parseInt(parts[3],10)||0);
   if (parts[0]==="books"){ if (qs.has("q")) S.filter.q = qs.get("q"); if (qs.has("sort")) S.filter.sort = qs.get("sort"); return listView(); }
   if (parts[0]==="shelf") return shelfView();
+  if (parts[0]==="room") return roomPage();
   if (parts[0]==="log") return logView();
   landingView();
 }
@@ -192,12 +211,13 @@ async function route(){
 /* ---------- 머리글: 로고 · 메뉴 · 가입하기/로그인 또는 사용자(아바타 + 이름) ---------- */
 function renderHeader(active){
   const p = profile();
-  const nav = [["home","홈","#"],["books","도서목록","#books"],["shelf","내 책장","#shelf"],["log","독서기록","#log"]];
+  // '내 방'은 사용자를 고른(로그인한) 아이에게만 보인다
+  const nav = [["home","홈","#"],["books","도서목록","#books"],["shelf","내 책장","#shelf"], p ? ["room","내 방","#room"] : null,["log","독서기록","#log"]].filter(Boolean);
   document.getElementById("topNav").replaceChildren(...nav.map(([k,l,href])=>
     h("a",{href, class:"nav-a", "aria-current":active===k?"page":null}, l)));
   const box = document.getElementById("topUser");
   if (!A.inited) return box.replaceChildren();
-  if (p) return box.replaceChildren(userMenu(p));
+  if (p) return box.replaceChildren(h("a",{class:"pt-chip",href:"#room","aria-label":`포인트 ${points()}P, 내 방으로 가기`}, h("span",{class:"pt-i","aria-hidden":"true"},"P"), h("b",null, points().toLocaleString("ko-KR"))), userMenu(p));
   if (A.user) return box.replaceChildren(h("button",{class:"btn primary sm",type:"button",onclick:()=>afterLogin()},
     F.providerOf(A.user)==="email" && !A.user.emailVerified ? "이메일 인증하기" : "사용자 고르기"));
   box.replaceChildren(h("div",{class:"auth-btns"},
@@ -235,7 +255,7 @@ function landingView(){
   const p = profile();
   const read = readBookIds();
   const nRead = [...read].filter(id=>S.books.some(b=>b.id===id)).length;
-  const lv = growth(totalStars(new Set(S.books.map(b=>b.id))), points(), nRead);
+  const lv = growth(totalStars(new Set(S.books.map(b=>b.id))), solvedCount(), nRead);
   const search = h("form",{class:"hero-search",role:"search",onsubmit:e=>{ e.preventDefault(); location.hash = "books?q="+encodeURIComponent(e.target.q.value.trim()); }},
     h("span",{class:"i","aria-hidden":"true"}, ICONS.search),
     h("input",{name:"q",type:"search",placeholder:"책 제목, 작가명으로 검색해 보세요.","aria-label":"책 검색"}),
@@ -464,10 +484,7 @@ function shelfView(){
 /* ---------- 책 화면: 챕터와 문제 수 고르기 ---------- */
 const COUNT_STEPS = [5, 10, 15, 20];
 const partKey = (b, chs) => chs.length===b.chapters.length ? "all" : chs.slice().sort((x,y)=>x-y).join(",");
-function partChapters(b, part){
-  if (part==="all") return b.chapters.map(c=>c.no);
-  return String(part).split(",").map(Number).filter(n=>b.chapters.some(c=>c.no===n));
-}
+const partChapters = PT.partChapters;
 // 같은 책·같은 챕터 조합에서 가장 좋은 기록 (문제 수가 달라도 맞힌 비율이 가장 높은 것)
 // 그 범위를 가장 최근에 끝까지 푼 결과 (틀린 문제 다시 풀기는 제외)
 function bestOf(bookId, part){
@@ -575,28 +592,8 @@ function openSettings(b, mode){
 // 고른 챕터마다 쪽수 비율대로 문제 수를 나눠 고르게 낸다 (예: 5챕터가 10%·30%·20%·20%·20%이고 10문제면 1·3·2·2·2).
 //  챕터가 하나뿐이면 그 챕터를 앞·중간·뒷부분 셋으로 나눠 같은 방식으로 낸다.
 //  어려운 문제(d=3)는 전체의 4분의 1쯤 되게 같은 챕터 안에서 바꿔 맞추고, 이야기 순서대로 낸다.
-function shareOut(n, groups){
-  // 큰 나머지 방식: 비율대로 나눈 몫을 먼저 주고, 남은 문제는 나머지가 큰 묶음부터. 문제가 모자란 묶음은 다른 묶음이 채운다
-  const W = groups.reduce((s,g)=>s+g.w,0) || 1;
-  const q = groups.map(g=>Math.min(g.list.length, Math.floor(n*g.w/W)));
-  const rem = groups.map((g,i)=>({i, r:n*g.w/W - Math.floor(n*g.w/W)})).sort((a,b)=>b.r-a.r || b.i-a.i);
-  let left = n - q.reduce((s,x)=>s+x,0);
-  while (left > 0){
-    const open = rem.filter(x=>q[x.i] < groups[x.i].list.length); if (!open.length) break;
-    for (const x of open){ if (!left) break; q[x.i]++; left--; }
-  }
-  return q;
-}
-function questionGroups(b, pool){
-  const chs = [...new Set(pool.map(q=>q.chapter))];
-  if (chs.length > 1) return chs.map(no=>{ const c = b.chapters.find(x=>x.no===no) || {}; const list = pool.filter(q=>q.chapter===no);
-    return {w: c.pages || list.length, list}; });
-  // 챕터 하나: 쪽 위치(p)로 앞·중간·뒤 셋으로 (위치가 없으면 문제 순서로)
-  const c = b.chapters.find(x=>x.no===chs[0]) || {};
-  const hasP = pool.every(q=>typeof q.p==="number") && c.pages;
-  const pos = (q,i) => hasP ? (q.p - (c.start||0)) / c.pages : i / pool.length;
-  return [0,1,2].map(k=>({w:1, list:pool.filter((q,i)=>Math.min(2, Math.floor(pos(q,i)*3))===k)})).filter(g=>g.list.length);
-}
+// shareOut · questionGroups 는 points.js 에 있다 (예전 기록 포인트 소급 계산도 같은 방식을 써야 해서)
+const { shareOut, questionGroups } = PT;
 function drawQuestions(b, pool, n){
   if (n >= pool.length) return pool.slice();
   const groups = questionGroups(b, pool);
@@ -673,12 +670,28 @@ document.addEventListener("keydown", e=>{
   else if (e.key==="ArrowLeft") move(-1);
 });
 
+// 결과 화면의 받은 포인트 칸: 챕터마다 몇 번째 시도·정답률·포인트, 꾸준함 보너스, 하루 한도
+function ptBox(p){
+  const r = p.pt;
+  if (p.retry || !r) return h("div",{class:"pt-box none"}, h("p",null, "틀린 문제 다시 풀기는 포인트가 없어요. 새 문제로 다시 풀면 받을 수 있어요."));
+  const tryName = n => n===1 ? "첫 도전" : n===2 ? "두 번째 도전" : `${n}번째 도전`;
+  const rows = r.lines.slice().sort((a,b)=>a.no-b.no).map(x=>h("li",null,
+    h("span",{class:"pt-ch"}, chText(p.book, x.no)),
+    h("span",{class:"pt-try"}, `${tryName(x.tries)} · ${x.pct}%`),
+    h("b",{class:"pt-p"+(x.p?"":" zero")}, `+${x.p}P`)));
+  if (r.bonus) rows.push(h("li",{class:"bonus"}, h("span",{class:"pt-ch"},"꾸준함 보너스"), h("span",{class:"pt-try"}, `${r.bonus.days}일 연속`), h("b",{class:"pt-p"}, `+${r.bonus.p}P`)));
+  return h("div",{class:"pt-box"},
+    h("div",{class:"pt-sum"}, h("span",null,"받은 포인트"), h("b",null, `+${r.gained}P`)),
+    h("ul",{class:"pt-list"}, rows),
+    r.capped ? h("p",{class:"small muted"}, `오늘은 하루에 받을 수 있는 ${PT.POLICY.dailyMax}P를 모두 받았어요. 내일 또 만나요!`) : null,
+    !r.gained && !r.capped ? h("p",{class:"small muted"}, r.lines.some(x=>x.tries>=3) ? "세 번째 도전부터는 포인트가 없어요. 다른 챕터나 새 책에 도전해 봐요!" : "챕터 정답률이 70%를 넘으면 포인트를 받아요.") : null);
+}
 function resultView(){
   const p = S.play, total = p.list.length, score = p.right;
   const ratio = score/total;
   const stars = starsOf(score, total);
   // 기록 저장: 로그인한 사용자만 (틀린 문제 다시 풀기는 푼 횟수에 넣지 않고, 맞힌 문제·오답노트만 고친다)
-  if (!p.saved && profile()){ p.saved = true; p.gained = saveResult(p); }
+  if (!p.saved && profile()){ p.saved = true; p.pt = saveResult(p); }
   const msg = ratio===1 ? "모두 맞혔어요! 생각이 쑥쑥 자랐어요!" : ratio>=.7 ? "아주 잘했어요! 조금만 더 하면 모두 맞힐 수 있어요." : ratio>=.4 ? "좋아요! 틀린 부분을 다시 읽고 도전해 봐요." : "책을 한 번 더 읽고 다시 도전해 볼까요?";
   const bookHref = `#book/${encodeURIComponent(p.book.id)}`;
   show(h("div",{class:"result"},
@@ -686,12 +699,12 @@ function resultView(){
     h("div",{class:"stars","aria-label":`별 ${stars}개`}, [0,1,2].map(i=>h("span",{class:i<stars?"":"off"},"★"))),
     h("div",{class:"score"}, score, h("small",null,` / ${total}`)),
     h("p",{class:"msg"}, msg),
-    profile() ? h("p",{class:"small muted",style:"margin:-10px 0 18px"}, p.gained ? `처음 맞힌 문제 ${p.gained}개 · +${p.gained}P` : "새로 맞힌 문제가 없어서 포인트는 그대로예요")
-      : h("p",{class:"small muted",style:"margin:-10px 0 18px"}, "로그인하면 점수와 포인트, 틀린 문제가 독서기록에 모여요. ", h("a",{href:"#",onclick:e=>{ e.preventDefault(); openAuth("login"); }},"로그인")),
+    profile() ? ptBox(p) : h("p",{class:"small muted",style:"margin:-10px 0 18px"}, "로그인하면 점수와 틀린 문제가 독서기록에 모여요. ", h("a",{href:"#",onclick:e=>{ e.preventDefault(); openAuth("login"); }},"로그인")),
     h("div",{class:"row"},
+      profile() ? h("a",{class:"btn primary room-go",href:"#room"},"내 방 꾸미러 가기") : null,
       p.wrong.length ? h("button",{class:"btn sun",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n, p.wrong.map(q=>q.id))},`틀린 문제 다시 풀기 (${p.wrong.length})`) : null,
       h("button",{class:"btn",type:"button",onclick:()=>startPlay(p.book.id, p.part, p.n)},"새 문제로 다시"),
-      h("a",{class:"btn primary",href:bookHref},"설정 바꾸기")),
+      h("a",{class:"btn",href:bookHref},"설정 바꾸기")),
     p.wrong.length ? h("div",{class:"review"}, h("h2",null,"틀린 문제 살펴보기"),
       p.wrong.map(q=>h("div",{class:"rv"}, h("div",null,q.question), h("div",{class:"a"},`정답: ${q.choices[q.answer]}`)))) : null));
 }
@@ -1034,25 +1047,79 @@ function saveProfile(patch){
   if (!A.user || !A.cur) return;
   fs.updateDoc(profRef(A.cur.id), patch).catch(e=>toast(F.errText(e)));
 }
-// 한 판 끝: 푼 기록 1개 + 맞힌 문제(포인트) · 오답노트 · 통계. 돌려주는 값 = 새로 얻은 포인트
+// 한 판 끝: 푼 기록 1개 + 맞힌 문제 · 오답노트 · 통계 · 포인트. 돌려주는 값 = 포인트 결과 (틀린 문제 다시 풀기는 null)
 function saveResult(p){
   const cur = A.cur, bid = p.book.id;
-  const sv = {...solved()}, have = new Set(sv[bid]||[]), before = have.size;
+  const sv = {...solved()}, have = new Set(sv[bid]||[]);
   const wr = {...wrongNote()}, wrong = new Set(wr[bid]||[]);
   p.list.forEach((q,i)=>{ if (p.answers[i]===q.answer){ have.add(q.id); wrong.delete(q.id); } else wrong.add(q.id); });
   sv[bid] = [...have];
   if (wrong.size) wr[bid] = [...wrong]; else delete wr[bid];
   cur.solved = sv; cur.wrong = wr;
   const patch = {solved:sv, wrong:wr, lastAt:Date.now()};
+  let pt = null;
   if (!p.retry){
-    const rec = {bookId:bid, title:p.book.title, part:p.part, n:p.n, label:p.label, score:p.right, total:p.list.length, at:Date.now(), wrongIds:p.wrong.map(q=>q.id)};
+    // 챕터마다 [맞힌 수, 낸 문제 수]
+    const chs = {};
+    p.list.forEach((q,i)=>{ const c = chs[q.chapter] || (chs[q.chapter] = [0,0]); c[1]++; if (p.answers[i]===q.answer) c[0]++; });
+    const at = Date.now();
+    const st = ptsState();
+    pt = PT.applyPlay(st, bid, chs, at);
+    cur.pts = patch.pts = st;
+    const rec = {bookId:bid, title:p.book.title, part:p.part, n:p.n, label:p.label, score:p.right, total:p.list.length, at, wrongIds:p.wrong.map(q=>q.id),
+      qids:p.list.map(q=>q.id), chs, pt:pt.gained};
     A.plays.push(rec);
-    const st = cur.stats || {plays:0,right:0,total:0};
-    cur.stats = patch.stats = {plays:(st.plays||0)+1, right:(st.right||0)+rec.score, total:(st.total||0)+rec.total};
+    const stt = cur.stats || {plays:0,right:0,total:0};
+    cur.stats = patch.stats = {plays:(stt.plays||0)+1, right:(stt.right||0)+rec.score, total:(stt.total||0)+rec.total};
     fs.addDoc(playCol(cur.id), rec).catch(e=>toast(F.errText(e)));
+    const pf = A.profiles.find(x=>x.id===cur.id); if (pf) pf.pts = st;
   }
   saveProfile(patch);
-  return have.size - before;
+  renderHeader(S.nav||"");
+  return pt;
+}
+
+/* ---------- 내 방 (#room): room.js 가 그린다. 방은 사용자 문서의 room, 산 물건은 inv {아이템id: 개수}, 쓴 포인트는 pts.spent ---------- */
+const invOf = () => (A.cur && A.cur.inv && typeof A.cur.inv==="object") ? A.cur.inv : {};
+function syncProfileList(keys){ const pf = A.profiles.find(x=>x.id===A.cur.id); if (pf) keys.forEach(k=>pf[k] = A.cur[k]); }
+async function roomPage(){
+  if (!profile()) return show(h("section",{class:"booklist"}, ...needLogin("내 방")));
+  const cfg = await roomConfig();
+  if (!profile() || S.nav!=="room") return;
+  const nRead = roomReadCount();
+  const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
+  const lv = growth(totalStars(new Set(Object.keys(byId))), solvedCount(), [...readBookIds()].filter(id=>byId[id]).length);
+  const pid = A.cur.id;
+  const same = () => A.cur && A.cur.id===pid;
+  roomView(app, {
+    name: profile().name, nRead, stage: lv.stage, config: cfg,
+    size: PT.roomSize(nRead, cfg.sizes), next: PT.nextRoom(nRead, cfg.sizes),
+    saved: A.cur.room || null,
+    balance: () => points(),
+    inv: () => invOf(),
+    save: room => { if (!same()) return; A.cur.room = room; syncProfileList(["room"]); saveProfile({room}); },
+    buy: async it => {
+      if (!same()) return {ok:false, msg:"사용자가 바뀌었어요"};
+      if (!it.price) return {ok:false, msg:"기본으로 있는 물건이에요"};
+      if ((it.level||0) > lv.stage) return {ok:false, msg:`${RC.stageText(it.level)}부터 살 수 있어요`};
+      if (points() < it.price) return {ok:false, msg:`포인트가 ${it.price - points()}P 모자라요`};
+      const st = ptsState(); st.spent = (st.spent||0) + it.price;
+      const inv = {...invOf(), [it.id]: (invOf()[it.id]||0) + 1};
+      try{ await fs.updateDoc(profRef(pid), {pts:st, inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
+      A.cur.pts = st; A.cur.inv = inv; syncProfileList(["pts","inv"]); renderHeader(S.nav);
+      return {ok:true};
+    },
+    sell: async it => {
+      if (!same()) return {ok:false, msg:"사용자가 바뀌었어요"};
+      const have = invOf()[it.id]||0; if (!have) return {ok:false, msg:"처음부터 있던 물건은 팔 수 없어요"};
+      const back = RC.sellPrice(it, cfg.sellRate);
+      const st = ptsState(); st.spent = Math.max(0, (st.spent||0) - back);
+      const inv = {...invOf()}; if (have > 1) inv[it.id] = have - 1; else delete inv[it.id];
+      try{ await fs.updateDoc(profRef(pid), {pts:st, inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
+      A.cur.pts = st; A.cur.inv = inv; syncProfileList(["pts","inv"]); renderHeader(S.nav);
+      return {ok:true};
+    },
+  });
 }
 
 /* ---------- 계정 설정 · 사용자 관리 (#account) ---------- */
@@ -1069,7 +1136,7 @@ function accountView(){
         const st = p.stats || {};
         return h("li",null, avatarEl(p,"sm"),
           h("div",{class:"pf-t"}, h("b",null,p.name, A.cur&&A.cur.id===p.id ? h("span",{class:"tag acc"},"지금") : null),
-            h("small",null, `푼 횟수 ${st.plays||0}번 · ${Object.values(p.solved||{}).reduce((s,x)=>s+(x||[]).length,0)}P`)),
+            h("small",null, `푼 횟수 ${st.plays||0}번 · ${PT.balanceOf(p.pts).toLocaleString("ko-KR")}P`)),
           h("div",{class:"pf-b"},
             A.cur&&A.cur.id===p.id ? null : h("button",{type:"button",class:"btn sm",onclick:()=>selectProfile(p.id)},"이 사용자로"),
             h("button",{type:"button",class:"btn sm",onclick:()=>openProfileForm(p)},"고치기"),
@@ -1163,7 +1230,7 @@ function logView(){
   const nRead = [...readBookIds()].filter(id=>byId[id]).length;
   const right = plays.reduce((s,x)=>s+(x.score||0),0), total = plays.reduce((s,x)=>s+(x.total||0),0);
   const wr = wrongNote(); const nWrong = Object.entries(wr).filter(([id])=>byId[id]).reduce((s,[,ids])=>s+ids.length,0);
-  const lv = growth(totalStars(new Set(Object.keys(byId))), points(), nRead);
+  const lv = growth(totalStars(new Set(Object.keys(byId))), solvedCount(), nRead);
   // 최근 7일: 날마다 푼 문제 수
   const days = [...Array(7)].map((_,i)=>{ const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()-6+i); return d; });
   const perDay = days.map(d=>plays.filter(x=>dayKey(x.at)===dayKey(d)).reduce((s,x)=>s+(x.total||0),0));
@@ -1177,7 +1244,7 @@ function logView(){
     h("div",{class:"lg-head"}, avatarEl(p,"lg"), h("div",null, h("h1",null, `${p.name}의 독서기록`), h("span",{class:"lv"},growthText(lv)))),
     h("div",{class:"ls-row"},
       stat(ICONS.book, "읽은 책", nRead, "권", "문제를 끝까지 푼 책"),
-      stat(ICONS.target, "누적 포인트", points(), "P", "처음 맞힌 문제마다 1P"),
+      stat(ICONS.target, "남은 포인트", points().toLocaleString("ko-KR"), "P", `지금까지 모은 ${(ptsState().total).toLocaleString("ko-KR")}P`),
       stat(ICONS.star, "모은 별", totalStars(new Set(Object.keys(byId))), "개", "책마다 마지막에 받은 별"),
       stat(ICONS.pen, "문제 풀기 횟수", plays.length, "회", plays.length ? `푼 문제 ${total}개` : ""),
       stat(ICONS.check, "평균 정답률", total ? pct(right,total) : "–", total ? "%" : "", total ? `${total}문제 중 ${right}개 맞힘` : "")),

@@ -2,7 +2,9 @@
 import * as F from "../fb.js?v=20261204c";
 import { LEGAL_KEYS, LEGAL_LABEL, LEGAL_DEFAULTS } from "./legal-defaults.js";
 import { initBooks, booksView } from "./books.js?v=20261206c";
-import { POINT_RULES, QUIZ_GUIDE_LEAD, QUIZ_GUIDE, QUIZ_RULES, PICK_RULES } from "./guide.js?v=20261206h";
+import { initRoom, roomAdminView } from "./room.js?v=20261213a";
+import * as PT from "../points.js?v=20261213b";
+import { POINT_RULES, QUIZ_GUIDE_LEAD, QUIZ_GUIDE, QUIZ_RULES, PICK_RULES } from "./guide.js?v=20261213a";
 const { fs } = F;
 const app = document.getElementById("app");
 const S = { tab: "members", accounts: null, sel: null, q: "", filter: "all", legal: {} };
@@ -54,10 +56,11 @@ document.getElementById("tabs").addEventListener("click", (e) => {
   document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
   render();
 });
-function render() { return S.tab === "legal" ? legalView() : S.tab === "books" ? booksView() : S.tab === "guide" ? guideView() : membersView(); }
+function render() { return S.tab === "legal" ? legalView() : S.tab === "books" ? booksView() : S.tab === "guide" ? guideView() : S.tab === "room" ? roomAdminView() : membersView(); }
 initBooks({ h, toast, fmt, app });
+initRoom({ h, toast, app });
 // 주소 끝 #books · #guide 로 바로 그 탭 열기 (Claude가 동기화할 때 #books 로 연다)
-{ const t = location.hash.replace("#", ""); if (["members", "legal", "books", "guide"].includes(t)) { S.tab = t; document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === t))); } }
+{ const t = location.hash.replace("#", ""); if (["members", "legal", "books", "guide", "room"].includes(t)) { S.tab = t; document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === t))); } }
 
 /* ---------- 기준: 포인트 · 문제 만들기 ---------- */
 function ruleList(secs) {
@@ -131,10 +134,10 @@ async function memberDetail(a, box) {
       h("dt", null, "상태"), h("dd", null, blocked ? h("span", { class: "pill bad" }, "이용 정지") : h("span", { class: "pill" }, "정상"), a.statusNote ? h("span", { class: "small muted" }, ` ${a.statusNote}`) : null)),
     h("h2", null, `사용자 ${profiles.length}명`),
     h("div", null, profiles.length ? profiles.map((p) => {
-      const st = p.stats || {}; const pts = Object.values(p.solved || {}).reduce((s, x) => s + (x || []).length, 0);
+      const st = p.stats || {}; const pt = PT.normPts(p.pts); const pts = `${PT.balanceOf(pt).toLocaleString("ko-KR")}P (모은 ${pt.total.toLocaleString("ko-KR")}P · 쓴 ${pt.spent.toLocaleString("ko-KR")}P) · 산 물건 ${Object.values(p.inv || {}).reduce((s, n) => s + n, 0)}개`;
       const img = h("img", { alt: "" }); img.src = `../img/avatar/avatar_${String(p.avatar || 1).padStart(2, "0")}.webp`;
       return h("div", { class: "pf" }, img, h("div", null, h("b", null, p.name),
-        h("span", { class: "small muted" }, `푼 횟수 ${st.plays || 0}번 · 정답률 ${st.total ? Math.round(st.right / st.total * 100) : 0}% · ${pts}P · 즐겨찾기 ${(p.favs || []).length}권 · 마지막 ${fmt(p.lastAt)}`)));
+        h("span", { class: "small muted" }, `푼 횟수 ${st.plays || 0}번 · 정답률 ${st.total ? Math.round(st.right / st.total * 100) : 0}% · ${pts} · 즐겨찾기 ${(p.favs || []).length}권 · 마지막 ${fmt(p.lastAt)}`)));
     }) : h("p", { class: "muted small" }, "아직 사용자를 만들지 않았어요 (가입 도중).")),
     h("div", { class: "bar", style: "margin-top:14px" },
       h("button", { class: "btn" + (blocked ? "" : " danger"), type: "button", onclick: async (e) => {
