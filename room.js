@@ -377,9 +377,9 @@ export async function roomView(app, opts) {
     let last = performance.now();
     const step = (now) => {
       if (!stage.isConnected) return;
-      const dt = (now - last) / 1000; last = now;
+      const dt = Math.max(0, (now - last) / 1000); last = now;
       const di = ti - S.av[0], dj = tj - S.av[1], dist = Math.hypot(di, dj), v = 6 * dt;
-      if (!(dist > Math.max(v, 1e-3))) { S.av = [ti, tj]; placeAvatar(); save(); return; }
+      if (!Number.isFinite(dist) || !(dist > Math.max(v, 1e-3))) { S.av = [ti, tj]; placeAvatar(); save(); return; }
       S.av = [S.av[0] + di / dist * v, S.av[1] + dj / dist * v]; placeAvatar(); walk = requestAnimationFrame(step);
     };
     walk = requestAnimationFrame(step);
