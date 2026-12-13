@@ -618,7 +618,7 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .rm-body{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr);gap:16px;align-items:start}
 .rm-left{display:grid;gap:8px;position:sticky;top:8px}
 .rm-frame{padding:10px;border-radius:22px;background:#EAF3F8;border:2px solid #B9D3E2;box-shadow:inset 0 0 0 4px #fff,0 2px 0 #D5E5EE}
-.rm-stage{position:relative;overflow:hidden;width:100%;max-height:72vh;touch-action:none;border-radius:14px;border:2px dashed #C6DCE9;background:linear-gradient(#cfe7f3,#f7fbfd 72%)}
+.rm-stage{position:relative;overflow:hidden;width:100%;aspect-ratio:1.15;max-height:72vh;touch-action:none;border-radius:14px;border:2px dashed #C6DCE9;background:linear-gradient(#cfe7f3,#f7fbfd 72%)}
 .rm-world{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-select:none}
 .rm-world img{position:absolute;pointer-events:none;-webkit-user-drag:none}
 .rm-world .it{pointer-events:auto;cursor:default}
