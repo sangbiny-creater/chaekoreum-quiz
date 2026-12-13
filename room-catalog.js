@@ -71,6 +71,8 @@ export const DEFAULT_ITEMS = [
   { id: "wall_basic", name: "기본 벽지", cat: "wallpaper", price: 0, level: 0, img: "wall.webp", starter: 1 },
   { id: "floor_basic", name: "기본 나무 바닥", cat: "flooring", price: 0, level: 0, img: "floor.webp", starter: 1 },
   { id: "outfit_basic", name: "기본 옷", cat: "outfit", price: 0, level: 0, img: "avatar.webp", starter: 1 },
+  { id: "avatar_girl", name: "갈색 단발머리", cat: "outfit", price: 0, level: 0, img: "avatar_girl.webp", starter: 1 },
+  { id: "avatar_boy", name: "까만 짧은 머리", cat: "outfit", price: 0, level: 0, img: "avatar_boy.webp", starter: 1 },
 ];
 // 방 크기: [읽은 책 수, 한 변 칸 수]. 읽은 책 = 10문제 이상·정답률 60% 이상 (points.js readBooks, POLICY.roomSizes 와 처음 값이 같음)
 export const DEFAULT_SIZES = [[0, 4], [10, 5], [30, 6], [50, 7], [75, 8], [100, 9], [140, 10]];
