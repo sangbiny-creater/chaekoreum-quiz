@@ -813,7 +813,7 @@ body.is-room .wrap{padding-bottom:0}
 .rb-offer-b p{margin:4px 0 0}
 .rb-offer .acc-actions{display:flex;gap:8px;justify-content:flex-end}
 /* 폰: 읽은 책 기록 창이 좌우로 밀리지 않게 (아이폰 사파리는 날짜 칸이 칸 너비를 무시하고 넓어짐) */
-dialog:has(.dy-form){overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y}
+dialog:has(.dy-form){overflow-x:hidden;overscroll-behavior:none;touch-action:pan-y}
 .dy-form{min-width:0;max-width:100%;overflow-x:hidden}
 .dy-form *{min-width:0;max-width:100%;box-sizing:border-box}
 .dy-form input[type=date]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-height:48px;text-align:left}
