@@ -5,7 +5,7 @@
 //  화면 머리·탭은 app.js 의 logView 가 그리고, 여기서는 '읽은 책' 탭 본문만 만든다.
 
 let C = null;          // app.js 가 넘겨 주는 도구들 (initDiary)
-const D = { key: "", books: null, loading: null, year: 0, unit: "n", kind: "all", q: "", month: "", more: 0 };  // kind: all | quiz | read
+const D = { key: "", books: null, loading: null, err: "", year: 0, unit: "n", kind: "all", lang: "all", q: "", month: "", more: 0 };  // kind: all|quiz|read, lang: all|ko|en
 
 export const KINDS = { ko: "한글책", en: "영어책" };
 export const LEVELS = { ko: ["0","1","2","3","4","5","6","7","8","9","10"], en: ["1","2","3","4","5","6","7","8","9","10"] };
@@ -27,17 +27,19 @@ const num = (n) => Number(n || 0).toLocaleString("ko-KR");
 const col = (name) => C.fs.collection(C.F.db, "accounts", C.A.user.uid, "profiles", C.A.cur.id, name);
 const keyNow = () => (C.A.user && C.A.cur ? C.A.user.uid + "/" + C.A.cur.id : "");
 export const loaded = () => D.key === keyNow() && !!D.books;
+export const loadErr = () => D.err;
 export async function ensureLoaded() {
   const k = keyNow();
+  D.err = "";
   if (D.key === k && D.books) return;
   if (D.key !== k) { D.key = k; D.books = null; D.loading = null; D.month = ""; D.q = ""; }
   if (!D.loading) D.loading = (async () => {
-    const bs = await C.fs.getDocs(C.fs.query(col("books"), C.fs.limit(20000)));
+    const bs = await C.fs.getDocs(col("books"));   // 실제 Firestore 는 limit 최대 10000 — 한 사람 기록이라 전부 읽는다
     if (D.key !== k) return;
     D.books = bs.docs.map((d) => ({ id: d.id, ...d.data() }));
     await migrateOldLogs();
     await autoLink();
-  })().finally(() => { D.loading = null; });
+  })().catch((e) => { D.err = C.F.errText(e); throw e; }).finally(() => { D.loading = null; });
   await D.loading;
 }
 // 지난번 '직접 남긴 기록'(사용자 문서의 logs 칸)을 책벌레로 옮긴다
@@ -75,6 +77,21 @@ async function saveBook(id, rec) {
   rec = linkBook(clean(rec));
   if (id) { await C.fs.setDoc(C.fs.doc(col("books"), id), rec); const i = D.books.findIndex((x) => x.id === id); if (i >= 0) D.books[i] = { id, ...rec }; }
   else { const ref = C.fs.doc(col("books")); await C.fs.setDoc(ref, rec); D.books.push({ id: ref.id, ...rec }); }
+  return rec;
+}
+// 기록한 책이 책자람에 있고 아직 퀴즈를 안 풀었으면 바로 풀러 가게 알려 준다
+function quizOffer(rec, isNew) {
+  const b = rec && rec.bid ? C.books().find((x) => x.id === rec.bid) : null;
+  if (!b || C.quizBooks().some((q) => q.book.id === b.id)) return false;
+  const d = C.openModal();
+  d.append(h("div", { class: "login-in rb-offer" },
+    h("div", { class: "acc-h" }, h("h2", null, isNew ? "기록했어요!" : "고쳤어요!"), C.xBtn()),
+    h("div", { class: "rb-offer-b" }, C.coverEl(b),
+      h("div", null, h("b", null, b.title), h("p", null, "이 책은 책자람에 퀴즈가 있어요."), h("p", { class: "small muted" }, "퀴즈를 끝까지 풀면 '퀴즈까지 푼 책'이 돼요."))),
+    h("div", { class: "acc-actions" },
+      h("button", { type: "button", class: "btn", onclick: C.closeModal }, "나중에"),
+      h("a", { class: "btn primary", href: "#book/" + encodeURIComponent(b.id), onclick: () => C.closeModal() }, "퀴즈 풀러 가기"))));
+  return true;
 }
 async function delBook(id) { await C.fs.deleteDoc(C.fs.doc(col("books"), id)); D.books = D.books.filter((x) => x.id !== id); }
 // 읽을 땐 책자람에 없던 책이 새로 들어왔으면 이어 주고 '새로 들어옴'으로 표시한다 (불러올 때마다 확인)
@@ -143,8 +160,7 @@ export function readTab() {
     h("b", null, num(n)), h("span", null, l));
   const top = h("div", { class: "rb-top" },
     h("div", { class: "rb-fs", role: "group", "aria-label": "읽은 책 나눠 보기" },
-      filt("all", "전체 읽은 책", all.length), filt("quiz", "퀴즈까지 푼 책", nQ), filt("read", "읽기만 한 책", nR)),
-    h("button", { type: "button", class: "btn primary", onclick: () => openBookForm(null, null, rerender) }, "+ 읽은 책 기록하기"));
+      filt("all", "전체 읽은 책", all.length), filt("quiz", "퀴즈까지 푼 책", nQ), filt("read", "읽기만 한 책", nR)));
   const fresh = newBooks();
   const notice = fresh.length ? h("div", { class: "rb-new", role: "status" },
     h("div", null, h("b", null, `읽었던 책 ${fresh.length}권이 책자람에 새로 들어왔어요!`), h("p", { class: "small" }, "이제 퀴즈를 풀 수 있어요."),
@@ -154,8 +170,16 @@ export function readTab() {
     h("p", { class: "small muted" }, "책자람에서 퀴즈를 끝까지 풀면 여기에 모이고, 문제가 없는 책은 '+ 읽은 책 기록하기'로 남길 수 있어요."),
     h("a", { class: "btn", href: "#books" }, "책 고르러 가기")));
 
-  // 달마다 막대 (학년도) — 퀴즈까지 / 읽기만
+  // 이 학년도 요약 (잠수네 책벌레처럼: 권수·쪽수·한글:영어·이번 달)
   const inYear = all.filter((x) => schoolYear(x.d) === D.year);
+  const yKo = inYear.filter((x) => x.kind !== "en"), yEn = inYear.filter((x) => x.kind === "en");
+  const pages = (l) => l.reduce((s2, x) => s2 + (x.pg || 0), 0);
+  const ym = today().slice(0, 7), mon = all.filter((x) => x.d.startsWith(ym));
+  const cards = h("div", { class: "dy-cards" },
+    card("이 학년도 읽은 책", `${num(inYear.length)}권`, `한글 ${num(yKo.length)} · 영어 ${num(yEn.length)}`),
+    card("이 학년도 쪽수", `${num(pages(inYear))}쪽`, inYear.some((x) => !x.pg) ? `쪽수 안 적은 책 ${inYear.filter((x) => !x.pg).length}권` : "모두 쪽수가 있어요"),
+    card(`한글 : 영어 (${unitL})`, yKo.length && yEn.length ? `1 : ${(val(yEn) / Math.max(1, val(yKo))).toFixed(1)}` : "—", "이 학년도 기준"),
+    card("이번 달", `${num(mon.length)}권`, `${num(pages(mon))}쪽`));
   const per = yearMonths(D.year).map((m) => { const l = inYear.filter((x) => x.d.startsWith(m)); return { m, q: val(l.filter((x) => x.quiz)), r: val(l.filter((x) => !x.quiz)) }; });
   const max = Math.max(1, ...per.map((x) => x.q + x.r));
   const ys = new Set([schoolYear(today())]); all.forEach((x) => ys.add(schoolYear(x.d)));
@@ -174,8 +198,20 @@ export function readTab() {
       h("small", null, `${+x.m.slice(5)}월`)))),
     h("p", { class: "small muted" }, "막대를 누르면 그 달에 읽은 책만 아래에 보여요."));
 
+  // 단계별 (한글책 0~10단계, 영어책 1~10단계)
+  const lvRow = (kind) => { const l = inYear.filter((x) => (kind === "en") === (x.kind === "en")); const tot = Math.max(1, val(l));
+    return h("tr", null, h("th", null, KINDS[kind]), [...LEVELS[kind], ""].map((lv) => { const v = val(l.filter((x) => String(x.lv ?? "") === lv));
+      return h("td", { class: v ? "" : "zero" }, v ? [h("b", null, num(v)), h("small", null, `${Math.round((v / tot) * 100)}%`)] : "·"); }),
+      h("td", { class: "sum" }, h("b", null, num(val(l))))); };
+  const lvBox = h("section", { class: "dy-box" },
+    h("div", { class: "dy-bh" }, h("h2", null, `단계별로 읽은 ${D.unit === "p" ? "쪽수" : "책"}`), h("span", { class: "small muted" }, "단계는 책을 기록할 때 골라요")),
+    ["ko", "en"].map((k) => h("div", { class: "dy-tw" }, h("table", { class: "dy-lv" },
+      h("thead", null, h("tr", null, h("th", null, ""), [...LEVELS[k], ""].map((l) => h("th", null, l === "" ? "미지정" : `${l}단계`)), h("th", null, "합계"))),
+      h("tbody", null, lvRow(k))))));
+
   // 목록
   let list = all;
+  if (D.lang !== "all") list = list.filter((x) => (D.lang === "en") === (x.kind === "en"));
   if (D.kind === "quiz") list = list.filter((x) => x.quiz); else if (D.kind === "read") list = list.filter((x) => !x.quiz);
   if (D.month) list = list.filter((x) => x.d.startsWith(D.month));
   const q = D.q.trim().toLowerCase();
@@ -206,13 +242,20 @@ export function readTab() {
     h("div", { class: "dy-list-h rb-list-h" },
       h("h2", null, D.month ? `${+D.month.slice(0, 4)}년 ${+D.month.slice(5)}월` : { all: "모든 읽은 책", quiz: "퀴즈까지 푼 책", read: "읽기만 한 책" }[D.kind], h("span", { class: "sh-n" }, `${num(list.length)}권`)),
       D.month ? h("button", { type: "button", class: "btn sm", onclick: () => { D.month = ""; rerender(); } }, "모든 달 보기") : null,
+      h("div", { class: "dy-unit" }, pill("전체", D.lang === "all", () => { D.lang = "all"; rerender(); }), pill("한글책", D.lang === "ko", () => { D.lang = "ko"; rerender(); }), pill("영어책", D.lang === "en", () => { D.lang = "en"; rerender(); })),
       search),
     list.length ? groups.map((g) => h("div", null, h("h3", { class: "lp-d" }, `${+g.k.slice(0, 4)}년 ${+g.k.slice(5)}월`), h("ol", { class: "dy-list" }, g.items.map(row))))
       : h("p", { class: "empty" }, "조건에 맞는 책이 없어요."),
     list.length > shown.length ? h("button", { type: "button", class: "btn", style: "margin-top:12px", onclick: () => { D.more += 100; rerender(); } }, `더 보기 (${num(list.length - shown.length)}권 남음)`) : null);
 
-  return h("div", { class: "dy rb" }, notice, top, chart, listBox);
+  if (!all.length) return h("div", { class: "dy rb" }, h("div", { class: "empty rb-empty" },
+    h("h2", null, "아직 읽은 책이 없어요"),
+    h("p", null, "책자람에 없는 책도 기록할 수 있어요. 위의 '+ 읽은 책 기록하기'를 눌러 제목을 찾거나 직접 적어 보세요."),
+    h("p", { class: "small muted" }, "한글책·영어책, 단계, 쪽수, 별점, 메모를 남기면 학년도별·달별·단계별로 모아서 보여 줘요. 책자람 퀴즈를 끝까지 푼 책은 저절로 여기에 들어와요."),
+    h("button", { type: "button", class: "btn primary big", onclick: () => openBookForm(null, null, rerender) }, "+ 첫 책 기록하기")));
+  return h("div", { class: "dy rb" }, notice, top, cards, chart, lvBox, listBox);
 }
+const card = (k, v, sub) => h("div", { class: "dy-card" }, h("small", null, k), h("b", null, v), sub ? h("span", null, sub) : null);
 const pill = (label, on, onclick) => h("button", { type: "button", class: "sort-pill", "aria-pressed": String(!!on), onclick }, label);
 const legend = (items) => h("div", { class: "dy-legend" }, items.map(([l, c]) => h("span", null, h("i", { style: `background:${c}` }), l)));
 
@@ -244,10 +287,17 @@ export async function openBookForm(rec, book, done, extra) {
   const date = h("input", { type: "date", class: "field", value: W.d || today(), max: today(), required: true, onchange: (e) => { W.d = e.target.value; } });
   const memo = h("textarea", { class: "field", rows: "2", maxlength: "500", placeholder: "한 줄 느낌, 아이가 한 말 (선택)", oninput: (e) => { W.memo = e.target.value; } }, W.memo || "");
   drawK(); drawLv(); drawH(); drawS();
+  // 제목이 책자람 책과 같으면 '퀴즈가 있어요'를 바로 보여 준다
+  const qHint = h("p", { class: "rb-qhint", hidden: true });
+  const drawQ = () => { const k = normT(title.value); const b = k ? C.books().find((x) => normT(x.title) === k) : null;
+    qHint.hidden = !b; if (!b) return;
+    const done = C.quizBooks().some((q) => q.book.id === b.id);
+    qHint.replaceChildren(done ? "✔ 이미 퀴즈까지 푼 책이에요." : "🧩 책자람에 이 책 퀴즈가 있어요! 기록하고 나서 바로 풀 수 있어요."); };
+  title.addEventListener("input", drawQ); drawQ();
 
   // 책 찾기: 책자람 책 → 내 책벌레에 있던 책 → 인터넷(구글 북스)
   const fill = (r) => {
-    W.t = r.t || W.t; title.value = W.t;
+    W.t = r.t || W.t; title.value = W.t; drawQ();
     if (r.a) { W.a = r.a; author.value = r.a; }
     if (r.p) { W.p = r.p; pub.value = r.p; }
     if (r.pg) { W.pg = r.pg; pages.value = r.pg; }
@@ -283,12 +333,13 @@ export async function openBookForm(rec, book, done, extra) {
       W.t = title.value.trim(); if (!W.t) { title.focus(); return C.setErr(err, "책 제목을 넣어 주세요."); }
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date.value)) return C.setErr(err, "읽은 날을 골라 주세요.");
       W.d = date.value; W.at = W.at || Date.now();
-      try { await C.busy(f.querySelector("[type=submit]"), () => saveBook(isNew ? null : rec.id, W)); C.closeModal(); C.toast(isNew ? `'${W.t}'을(를) 기록했어요` : "고쳤어요"); done && done(); }
+      try { const saved = await C.busy(f.querySelector("[type=submit]"), () => saveBook(isNew ? null : rec.id, W)); C.closeModal(); done && done();
+        if (!quizOffer(saved, isNew)) C.toast(isNew ? `'${W.t}'을(를) 기록했어요` : "고쳤어요"); }
       catch (x) { C.setErr(err, x); } } },
     h("div", { class: "acc-h" }, h("h2", null, isNew ? "읽은 책 기록하기" : "책 기록 고치기"), C.xBtn()),
     isNew && !book ? h("div", { class: "dy-find" }, h("div", { class: "row" }, q, h("button", { type: "button", class: "btn", onclick: find }, "찾기")), results) : null,
     h("div", { class: "small" }, "구분", kinds),
-    h("label", { class: "small" }, "책 제목", title),
+    h("label", { class: "small" }, "책 제목", title), qHint,
     h("div", { class: "dy-grid" }, h("label", { class: "small" }, "지은이", author), h("label", { class: "small" }, "출판사", pub),
       h("label", { class: "small" }, "쪽수", pages), h("label", { class: "small" }, "단계", lvBox)),
     h("div", { class: "small" }, "어떻게 읽었나요", hows),

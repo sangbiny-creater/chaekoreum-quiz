@@ -512,6 +512,8 @@ dialog .btn.danger[type=submit]{background:var(--bad);border-color:var(--bad);co
 .lg-head{display:flex;align-items:center;gap:16px;margin:8px 0 18px}
 .lg-head h1{margin:0;font-family:var(--f-display);font-weight:800;font-size:30px;line-height:1.2}
 .lg-head .lv{margin-top:4px}
+.lg-head .lg-add{margin-left:auto;white-space:nowrap}
+@media (max-width:640px){.lg-head{flex-wrap:wrap}.lg-head .lg-add{width:100%;margin-left:0}}
 /* 맨 윗줄 4칸: 같은 높이·같은 줄 위치 (아이콘 · 이름 · 숫자 · 설명) */
 .ls-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch}
 .ls-card{display:grid;grid-template-rows:auto auto 1fr auto;justify-items:start;gap:2px;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:16px 18px;min-width:0}
@@ -802,3 +804,11 @@ body.is-room .wrap{padding-bottom:0}
   .rb .dy-list li{grid-template-columns:44px 1fr}
   .rb-acts{grid-column:1 / -1;justify-content:flex-end}
 }
+
+/* 읽은 책 기록 → 책자람 퀴즈 안내 */
+.rb-qhint{margin:-4px 0 4px;padding:8px 12px;border-radius:10px;background:var(--sun-soft);border:2px solid var(--sun);font-weight:800;font-size:14px;color:#3a2a00}
+.rb-offer-b{display:flex;gap:14px;align-items:center;margin:6px 0 16px}
+.rb-offer-b .cover{width:72px;flex:none}
+.rb-offer-b b{font-size:18px}
+.rb-offer-b p{margin:4px 0 0}
+.rb-offer .acc-actions{display:flex;gap:8px;justify-content:flex-end}

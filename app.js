@@ -2,7 +2,7 @@ import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261213d";
 import { roomView } from "./room.js?v=20261214b";
 import * as RC from "./room-catalog.js?v=20261214b";
-import * as DY from "./diary.js?v=20261218e";
+import * as DY from "./diary.js?v=20261218h";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
 // 읽기 단계: 백오피스에서 정한 값(level 1~4)이 있으면 그걸, 없으면 책 쪽수로 정한다
@@ -603,7 +603,7 @@ function renderBook(b){
             h("button",{type:"button",class:"set-row","aria-label":`출제범위 ${sm.range}, 눌러서 바꾸기`,onclick:()=>openSettings(b,"range")},
               h("span",{class:"k"},"출제범위:"), h("span",{class:"v"}, sm.range)),
             best ? h("p",{class:"set-best"}, `최근 ${best.score}/${best.total}`) : null),
-          profile() ? h("button",{type:"button",class:"btn sm bd-log",onclick:()=>DY.openBookForm(null, b)}, "📖 책벌레에 기록하기") : null))));
+          profile() ? h("button",{type:"button",class:"btn sm bd-log",onclick:()=>DY.openBookForm(null, b)}, "📖 읽은 책으로 기록하기") : null))));
 }
 /* ---------- 02 문제 설정 ---------- */
 // mode: "range" = 출제범위만, "count" = 문제수만
@@ -1274,7 +1274,7 @@ async function legalView(key){
 /* =====================================================================
    독서기록 (#log): 요약 4칸 · 최근 7일 · 문제 풀기 기록 / 오답노트 / 읽은 책
    ===================================================================== */
-S.logTab = "plays";
+S.logTab = "books";   // 독서기록은 읽은 책 기록이 먼저
 const pct = (a,b) => b ? Math.round(a/b*100) : 0;
 const dayKey = t => { const d = new Date(t); return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`; };
 function logView(){
@@ -1294,19 +1294,23 @@ function logView(){
   const stat = (icon, label, val, unit, sub) => h("div",{class:"ls-card"},
     h("span",{class:"ls-i"}, icon), h("small",null,label), h("b",null, val, h("span",{class:"u"},unit)), h("em",null, sub||" "));
   if (S.logTab==="mine") S.logTab = "plays";
-  const head = h("div",{class:"lg-head"}, avatarEl(p,"lg"), h("div",null, h("h1",null, `${p.name}의 독서기록`), h("span",{class:"lv"},growthText(lv))));
+  const head = h("div",{class:"lg-head"}, avatarEl(p,"lg"), h("div",null, h("h1",null, `${p.name}의 독서기록`), h("span",{class:"lv"},growthText(lv))),
+    h("button",{type:"button",class:"btn primary lg-add",onclick:()=>DY.openBookForm(null,null,()=>{ S.logTab="books"; logView(); })},"+ 읽은 책 기록하기"));
   // 읽은 책 탭: 퀴즈까지 푼 책 + 직접 기록한 책 (diary.js) — 기록을 처음 한 번 불러온다
   if (S.logTab==="books" && !DY.loaded()){
     DY.ensureLoaded().then(()=>{ if (S.nav==="log" && S.logTab==="books") logView(); })
-      .catch(e=>{ if (S.nav==="log") toast(F.errText(e)); });
+      .catch(()=>{ if (S.nav==="log" && S.logTab==="books") logView(); });
   }
   const nBooks = DY.count() ?? nRead;
-  const tabs = [["plays","문제 풀기 기록", plays.length],["wrong","오답노트", nWrong],["books","읽은 책", nBooks]];
-  const body = S.logTab==="wrong" ? wrongTab(byId) : S.logTab==="books" ? (DY.loaded() ? DY.readTab() : h("p",{class:"loading"},"읽은 책을 불러오는 중…")) : playsTab(byId);
+  const tabs = [["books","읽은 책", nBooks],["plays","문제 풀기 기록", plays.length],["wrong","오답노트", nWrong]];
+  const booksBody = () => DY.loaded() ? DY.readTab()
+    : DY.loadErr() ? h("div",{class:"empty"}, h("p",null,"읽은 책 기록을 불러오지 못했어요. "+DY.loadErr()), h("button",{type:"button",class:"btn",onclick:()=>logView()},"다시 불러오기"))
+    : h("p",{class:"loading"},"읽은 책을 불러오는 중…");
+  const body = S.logTab==="wrong" ? wrongTab(byId) : S.logTab==="books" ? booksBody() : playsTab(byId);
   show(h("section",{class:"log2"},
     head,
     h("div",{class:"ls-row"},
-      stat(ICONS.book, "읽은 책", nRead, "권", "문제를 끝까지 푼 책"),
+      stat(ICONS.book, "읽은 책", nBooks, "권", DY.loaded() ? `퀴즈까지 ${nRead}권 · 읽기만 ${Math.max(0,nBooks-nRead)}권` : "문제를 끝까지 푼 책"),
       stat(ICONS.target, "남은 포인트", points().toLocaleString("ko-KR"), "P", `지금까지 모은 ${(ptsState().total).toLocaleString("ko-KR")}P`),
       stat(ICONS.star, "모은 별", totalStars(new Set(Object.keys(byId))), "개", "책마다 마지막에 받은 별"),
       stat(ICONS.pen, "문제 풀기 횟수", plays.length, "회", plays.length ? `푼 문제 ${total}개` : ""),
