@@ -3,6 +3,7 @@ import * as F from "../fb.js?v=20261204c";
 import { LEGAL_KEYS, LEGAL_LABEL, LEGAL_DEFAULTS } from "./legal-defaults.js";
 import { initBooks, booksView } from "./books.js?v=20261218a";
 import { initRoom, roomAdminView } from "./room.js?v=20261214b";
+import { initNoBook, noBookView } from "./nobook.js?v=20261218a";
 import * as PT from "../points.js?v=20261213d";
 import { POINT_RULES, QUIZ_GUIDE_LEAD, QUIZ_GUIDE, QUIZ_RULES, PICK_RULES } from "./guide.js?v=20261213a";
 const { fs } = F;
@@ -56,11 +57,12 @@ document.getElementById("tabs").addEventListener("click", (e) => {
   document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
   render();
 });
-function render() { return S.tab === "legal" ? legalView() : S.tab === "books" ? booksView() : S.tab === "guide" ? guideView() : S.tab === "room" ? roomAdminView() : membersView(); }
+function render() { return S.tab === "legal" ? legalView() : S.tab === "books" ? booksView() : S.tab === "guide" ? guideView() : S.tab === "room" ? roomAdminView() : S.tab === "nobook" ? noBookView() : membersView(); }
 initBooks({ h, toast, fmt, app });
 initRoom({ h, toast, app });
+initNoBook({ h, toast, app });
 // 주소 끝 #books · #guide 로 바로 그 탭 열기 (Claude가 동기화할 때 #books 로 연다)
-{ const t = location.hash.replace("#", ""); if (["members", "legal", "books", "guide", "room"].includes(t)) { S.tab = t; document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === t))); } }
+{ const t = location.hash.replace("#", ""); if (["members", "legal", "books", "guide", "room", "nobook"].includes(t)) { S.tab = t; document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === t))); } }
 
 /* ---------- 기준: 포인트 · 문제 만들기 ---------- */
 function ruleList(secs) {

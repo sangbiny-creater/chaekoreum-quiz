@@ -32,6 +32,11 @@ service cloud.firestore {
       match /parts/{k} { allow read, write: if isAdmin(); }
     }
 
+    // 백오피스 '퀴즈 없는 책': 모든 사용자의 읽은 책 기록을 한꺼번에 읽기 (관리자만)
+    match /{path=**}/books/{id} {
+      allow read: if isAdmin();
+    }
+
     match /accounts/{uid} {
       allow read: if owner(uid) || isAdmin();
       allow create: if owner(uid) && st(request.resource.data) == 'active';
@@ -48,6 +53,14 @@ service cloud.firestore {
         // 관리자: 포인트 소급 지급(pts 필드)만 고칠 수 있음 — 백오피스 '내 방' 탭
         allow update: if isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pts', 'room']);
         allow delete: if owner(uid);
+        // 독서기록 › 읽은 책에 직접 기록한 책 — 본인만 쓰고, 관리자는 읽기만
+        match /books/{id} {
+          allow read: if owner(uid) || isAdmin();
+          allow create, update: if owner(uid) && notBlocked(uid)
+                                && request.resource.data.t is string && request.resource.data.t.size() > 0 && request.resource.data.t.size() <= 200
+                                && request.resource.data.get('memo', '').size() <= 500;
+          allow delete: if owner(uid);
+        }
         match /plays/{id} {
           allow read: if owner(uid) || isAdmin();
           allow create: if owner(uid) && notBlocked(uid);

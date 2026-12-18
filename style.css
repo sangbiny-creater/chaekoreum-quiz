@@ -703,3 +703,102 @@ body.is-room .wrap{padding-bottom:0}
 .gd-card:hover{border-color:var(--accent)}
 .gd-card b{font-family:var(--f-menu);font-size:16px}
 .gd-card span{font-size:14px;color:var(--ink-2)}
+/* ---------- 독서기록 › 읽은 책: 공통 ---------- */
+.dy-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.dy-year{width:auto;padding:8px 12px;font-size:15px}
+.dy-unit{display:flex;gap:6px}
+.dy-unit .sort-pill{padding:7px 14px;font-size:14px}
+.dy-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.dy-card{border:2px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:2px}
+.dy-card small{color:var(--ink-2);font-weight:700;font-size:13px}
+.dy-card b{font-size:24px;font-weight:900}
+.dy-card span{font-size:12px;color:var(--ink-3)}
+.dy-box{border:2px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.dy-box h2{font-size:18px}
+.dy-bh{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.dy-legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--ink-2)}
+.dy-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:middle}
+.dy-bars{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:190px;margin-top:8px}
+.dy-bar{display:grid;grid-template-rows:auto 1fr auto;height:100%;border:0;background:none;padding:0;cursor:pointer;font:inherit;color:inherit;border-radius:8px}
+.dy-bar .n{font-size:11px;color:var(--ink-2);min-height:16px;font-weight:700}
+.dy-bar .stack{display:flex;flex-direction:column;justify-content:flex-end;background:var(--surface-2);border-radius:6px;overflow:hidden}
+.dy-bar .stack i{display:block;width:100%}
+.dy-bar small{font-size:12px;color:var(--ink-3);margin-top:4px}
+.dy-bar.on .stack{outline:3px solid var(--accent);outline-offset:1px}
+.dy-bar.on small{color:var(--accent);font-weight:800}
+.dy-tw{overflow-x:auto;margin-top:6px}
+.dy-lv,.dy-prev{border-collapse:collapse;font-size:13px;min-width:100%}
+.dy-lv th,.dy-lv td,.dy-prev th,.dy-prev td{border:1px solid var(--line);padding:5px 6px;text-align:center;white-space:nowrap}
+.dy-lv th{background:var(--surface-2);font-weight:800}
+.dy-lv td b{display:block;font-size:14px}
+.dy-lv td small{color:var(--ink-3);font-size:11px}
+.dy-lv td.zero{color:var(--ink-3)}
+.dy-lv td.sum{background:var(--accent-soft)}
+.dy-prev td{text-align:left;max-width:240px;overflow:hidden;text-overflow:ellipsis}
+.dy-list-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.dy-list-h h2{display:flex;align-items:center;gap:8px;margin-right:auto}
+.dy-list-h input[type=search]{flex:1 1 220px;padding:8px 12px;font-size:15px}
+.dy-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.dy-list li{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:8px 12px}
+.dy-list .cover{width:44px;border-radius:5px;box-shadow:none}
+.dy-list .fav{display:none}
+.dy-nocover{display:grid;place-items:center;width:44px;aspect-ratio:3/4;border-radius:5px;font-weight:900;font-size:14px;background:var(--accent-soft);color:var(--accent)}
+.dy-nocover.en{background:#fde9d6;color:#b45f1d}
+.dy-t{min-width:0}
+.dy-t b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dy-stars{color:var(--sun)}
+.dy-memo{font-size:13px;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* 책 기록 창 */
+.dy-form{max-width:520px}
+.dy-form .field{width:100%}
+.dy-find .row{gap:6px;flex-wrap:nowrap}
+.dy-find .row .field{flex:1}
+.dy-found{margin-top:6px}
+.dy-found-l{list-style:none;margin:0;padding:0;max-height:220px;overflow:auto;border:2px solid var(--line);border-radius:10px}
+.dy-found-l li+li{border-top:1px solid var(--line)}
+.dy-found-l button{display:grid;width:100%;text-align:left;border:0;background:none;padding:8px 12px;cursor:pointer;font:inherit}
+.dy-found-l button:hover{background:var(--surface-2)}
+.dy-found-l b{font-size:15px}
+.dy-found-l span{font-size:12px;color:var(--ink-3)}
+.dy-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.dy-starpick{display:flex;gap:2px;margin-top:4px}
+.dy-starpick button{border:0;background:none;font-size:28px;line-height:1;color:var(--line);cursor:pointer;padding:2px}
+.dy-starpick button.on{color:var(--sun)}
+@media (max-width:720px){
+  .dy-cards{grid-template-columns:repeat(2,1fr)}
+  .dy-bars{gap:3px;height:160px}
+  .dy-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){ .dy-bar small{font-size:10px;white-space:nowrap;letter-spacing:-.5px} .dy-bar .n{font-size:10px} }
+/* 독서기록 › 읽은 책 (퀴즈까지 푼 책 + 읽기만 한 책) */
+.rb-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.rb-fs{display:flex;gap:8px;flex-wrap:wrap}
+.rb-f{display:grid;justify-items:start;gap:0;min-width:118px;padding:10px 16px;border:2px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer;font:inherit;color:inherit;text-align:left}
+.rb-f b{font-size:22px;font-weight:900;line-height:1.2}
+.rb-f span{font-size:13px;color:var(--ink-2);font-weight:700;white-space:nowrap}
+.rb-f.on{border-color:var(--accent);background:var(--accent-soft)}
+.rb-f.on b{color:var(--accent)}
+.rb-ctl{gap:8px;align-items:center}
+.rb .dy-list li{grid-template-columns:44px 1fr auto}
+.rb-tl{display:flex;align-items:center;gap:8px;min-width:0}
+.rb-tl b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rb-badge{flex:none;font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.rb-badge.quiz{background:var(--accent);color:var(--accent-ink)}
+.rb-badge.new{background:var(--sun);color:#3a2a00}
+.rb-qs i{font-style:normal;color:var(--sun)}
+.rb-qs i.off{opacity:.35}
+.rb-acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.rb-new{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;background:var(--sun-soft);border:2px solid var(--sun);border-radius:16px;padding:14px 16px;margin-bottom:14px}
+.rb-new p{margin:2px 0 8px}
+.rb-new-l{display:flex;gap:10px;flex-wrap:wrap}
+.rb-new-l a{display:grid;justify-items:center;gap:4px;width:76px;text-decoration:none;color:var(--ink);font-size:12px;font-weight:700;text-align:center}
+.rb-new-l .cover{width:64px;box-shadow:none}
+.rb-new-l .fav{display:none}
+.me-new{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:12px 18px;border-radius:16px;background:var(--sun-soft);border:2px solid var(--sun);color:#3a2a00;font-weight:800;font-size:15px;text-decoration:none}
+.me-new b{white-space:nowrap}
+@media (max-width:720px){
+  .rb-f{min-width:0;flex:1;padding:8px 10px}
+  .rb-f b{font-size:18px}
+  .rb .dy-list li{grid-template-columns:44px 1fr}
+  .rb-acts{grid-column:1 / -1;justify-content:flex-end}
+}
