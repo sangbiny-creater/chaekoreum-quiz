@@ -108,6 +108,8 @@ def main(dump: Path):
             "publisher": b.get("publisher", ""),
             "lang": b.get("lang", "ko"),
             "grade": b.get("grade", "g12"),
+            **({"level": int(b["level"])} if str(b.get("level") or "").isdigit() else {}),
+            **({"curr": b["curr"]} if b.get("curr") else {}),
             "cover": cover,
             "count": len(questions),
             "chapters": [chapters[k] for k in sorted(chapters)],

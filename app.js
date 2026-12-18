@@ -4,10 +4,17 @@ import { roomView } from "./room.js?v=20261214b";
 import * as RC from "./room-catalog.js?v=20261214b";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
+// 읽기 단계: 백오피스에서 정한 값(level 1~4)이 있으면 그걸, 없으면 책 쪽수로 정한다
+const LEVELS = {1:"1단계", 2:"2단계", 3:"3단계", 4:"4단계"};
+const LEVEL_PAGES = {1:"60쪽까지", 2:"61~100쪽", 3:"101~140쪽", 4:"141쪽부터"};
+const bookPages = b => (b.chapters||[]).reduce((s,c)=>s+(+c.pages||0),0);
+function levelOf(b){ const v = +b.level; if (v>=1 && v<=4) return v; const p = bookPages(b); if (!p) return 0; return p<=60 ? 1 : p<=100 ? 2 : p<=140 ? 3 : 4; }
+// 교과 연계: "2-1 국어 수록, 3-1 사회 연계"처럼 쉼표로 (백오피스 도서 탭에서 넣음)
+const currOf = b => (Array.isArray(b.curr) ? b.curr : String(b.curr||"").split(",")).map(s=>String(s).trim()).filter(Boolean);
 const NUMS = ["①","②","③","④"];
 const app = document.getElementById("app");
 
-const S = { books:null, loadErr:"", filter:{grade:"all", lang:"all", q:"", sort:"popular"}, bookCache:{}, play:null, sel:null };
+const S = { books:null, loadErr:"", filter:{grade:"all", lang:"all", level:"all", curr:false, q:"", sort:"popular"}, bookCache:{}, play:null, sel:null };
 
 /* ---------- 도우미 ---------- */
 function h(tag, attrs, ...kids){
@@ -90,6 +97,43 @@ function coverEl(b, opt){
   return c;
 }
 /* ---------- 즐겨찾기 (사용자마다: [{id, at}], 나중에 넣은 책이 앞) ---------- */
+// 직접 남긴 독서 기록(문제가 없는 책, 읽어 준 책 등): 사용자 문서의 logs 칸 [{t 제목, id 책자람 책이면 그 id, k "self"|"aloud", d "YYYY-MM-DD", at}]
+//  방 크기·포인트·단계에는 세지 않는다 (그건 문제를 푼 기록으로만)
+const LOG_MAX = 3000;
+const LOG_KIND = {self:"혼자 읽었어요", aloud:"읽어 줬어요"};
+function readLogs(){ const v = A.cur && A.cur.logs; return Array.isArray(v) ? v.filter(x=>x && x.t && x.d) : []; }
+const todayStr = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; };
+function setLogs(list){ A.cur.logs = list.slice(-LOG_MAX); saveProfile({logs:A.cur.logs}); }
+function openReadLog(book){
+  if (!profile()) return openLogin();
+  const d = openModal();
+  const err = errBox();
+  let picked = book || null;
+  const title = h("input",{type:"text",class:"field",maxlength:"80",list:"rl-books",placeholder:"책 제목",value:book ? book.title : "",required:true,
+    oninput:e=>{ const v = e.target.value.trim(); picked = S.books.find(b=>b.title===v) || null; }});
+  const list = h("datalist",{id:"rl-books"}, S.books.map(b=>h("option",{value:b.title})));
+  let kind = "self";
+  const kinds = h("div",{class:"rl-kinds",role:"radiogroup","aria-label":"어떻게 읽었나요"});
+  const drawK = () => kinds.replaceChildren(...Object.entries(LOG_KIND).map(([k,l])=>h("button",{type:"button",role:"radio",class:"sort-pill","aria-checked":String(kind===k),"aria-pressed":String(kind===k),onclick:()=>{ kind=k; drawK(); }}, l)));
+  drawK();
+  const date = h("input",{type:"date",class:"field",value:todayStr(),max:todayStr(),required:true});
+  const f = h("form",{class:"login-in",onsubmit:e=>{ e.preventDefault(); setErr(err);
+      const t = title.value.trim(); if (!t){ title.focus(); return setErr(err,"책 제목을 넣어 주세요."); }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date.value)) return setErr(err,"날짜를 골라 주세요.");
+      const b = picked && picked.title===t ? picked : S.books.find(x=>x.title===t);
+      setLogs([...readLogs(), {t, ...(b ? {id:b.id} : {}), k:kind, d:date.value, at:Date.now()}]);
+      closeModal(); toast(`'${t}'을(를) 기록했어요`);
+      if (S.nav==="log"){ S.logTab = "mine"; logView(); } }},
+    h("div",{class:"acc-h"}, h("h2",null,"읽은 책 기록하기"), xBtn()),
+    h("p",{class:"small muted"},"문제가 없는 책이나 읽어 준 책도 남길 수 있어요. 문제를 푼 책은 따로 적지 않아도 기록돼요."),
+    h("label",{class:"small"},"책 제목", title, list),
+    h("div",{class:"small"},"어떻게 읽었나요", kinds),
+    h("label",{class:"small"},"읽은 날", date),
+    err,
+    h("div",{class:"row acc-foot"}, h("button",{type:"button",class:"btn",onclick:closeModal},"취소"), h("button",{type:"submit",class:"btn primary"},"기록하기")));
+  d.replaceChildren(f);
+  if (!book) setTimeout(()=>title.focus());
+}
 function favList(){ const v = A.cur && A.cur.favs; return Array.isArray(v) ? v.filter(x=>x && x.id) : []; }
 const isFav = id => favList().some(x=>x.id===id);
 function toggleFav(id){
@@ -151,7 +195,7 @@ async function liveIndex(){
   catch{ if (!S.live) return null; }
   return S.live;
 }
-const LIVE_META = ["title","author","publisher","lang","grade","count","chapters","updatedAt"];
+const LIVE_META = ["title","author","publisher","lang","grade","level","curr","count","chapters","updatedAt"];
 function overlay(list, live){
   if (!live) return list;
   return list.map(b=>{
@@ -295,8 +339,19 @@ function landingView(){
     h("div",{class:"rows"},
       shelfRow(null, "인기 도서", "popular", sortBooks(books,"popular"), "아직 책이 없어요."),
       shelfRow(null, "신규 도서", "new", sortBooks(books,"new"), "아직 책이 없어요."),
-      readBookIds().size >= PICK_MIN ? shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.", 5, false) : null));
+      readBookIds().size >= PICK_MIN ? shelfRow(null, "추천 도서", "pick", sortBooks(books,"pick"), "추천할 책이 없어요.", 5, false) : null,
+      h("section",{class:"shelf-row guide-row"},
+        h("div",{class:"sr-h"}, h("h2",null,"부모 가이드")),
+        h("div",{class:"gd-list"}, PARENT_GUIDES.map(([slug,t,sub])=>h("a",{class:"gd-card",href:`/guide/${slug}/`}, h("b",null,t), h("span",null,sub)))))));
 }
+// 홈 '부모 가이드' (글은 tools/guides.py → guide/<slug>/ 정적 페이지)
+const PARENT_GUIDES = [
+  ["grade1-reading","초1 책읽기 가이드","읽어 주기에서 혼자 읽기로"],
+  ["grade2-reading","초2 책읽기 가이드","혼자 읽는 힘 키우기"],
+  ["read-aloud","책 읽어 주기","저학년도 계속 읽어 줘요"],
+  ["reluctant-reader","책을 싫어하는 아이","좋아하는 것에서 시작해요"],
+  ["reading-habit","독서 습관 기르기","매일 같은 시간, 짧게"],
+  ["reading-log","독서 기록 남기기","독후감보다 가볍게"]];
 // 인기: 많이 푼 순, 같으면 나중에 올린 책 먼저 (푼 횟수는 지금은 이 기기 기록 — 전체 이용 통계는 서버가 생기면 바꾼다)
 // 최신: 나중에 올린 순 · 제목: 가나다 → ABC · 추천: 아이 학년에 맞고 아직 안 푼 책을 날마다 섞어서
 const newer = (a,b) => (b.createdAt||b.updatedAt||0)-(a.createdAt||a.updatedAt||0);
@@ -350,11 +405,13 @@ document.addEventListener("click", e=>{
 const SORTS = {popular:"인기순", new:"최신순", title:"제목순"};
 const GRADE_OPTS = {all:"전학년", ...GRADES};
 const LANG_OPTS = {all:"전체 언어", ...LANGS};
+const LEVEL_OPTS = {all:"전체 단계", ...Object.fromEntries(Object.entries(LEVELS).map(([k,v])=>[k, `${v} · ${LEVEL_PAGES[k]}`]))};
 function listView(){ return homeView(); }
 const flatText = s => String(s||"").toLowerCase().replace(/[\s·.,:'’!?~-]+/g,"");
 function filteredBooks(){
   const f = S.filter;
-  let list = S.books.filter(b=>(f.grade==="all"||b.grade===f.grade)&&(f.lang==="all"||b.lang===f.lang));
+  let list = S.books.filter(b=>(f.grade==="all"||b.grade===f.grade)&&(f.lang==="all"||b.lang===f.lang)
+    &&(f.level==="all"||String(levelOf(b))===f.level)&&(!f.curr||currOf(b).length));
   list = sortBooks(list, f.sort in SORTS || f.sort==="pick" ? f.sort : "popular");
   const q = flatText(f.q);
   if (q) list = list.filter(b=>[b.title,b.author,b.publisher].some(x=>flatText(x).includes(q)));
@@ -373,7 +430,7 @@ const pageSize = grid => { const c = gridCols(grid); return Math.max(c, Math.flo
 function bookGrid(){
   const list = filteredBooks();
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
-  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 검색어나 언어를 바꿔 보세요." : "아직 준비된 책이 없어요.");
+  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 검색어나 학년·단계를 바꿔 보세요." : "아직 준비된 책이 없어요.");
   const grid = h("div",{class:"bl-grid"});
   const sentinel = h("div",{class:"bl-more","aria-hidden":"true"});
   let shown = 0, io = null;
@@ -426,7 +483,9 @@ function homeView(){
   const sorts = h("div",{class:"bl-sorts"},
     h("div",{class:"bl-pills",role:"group","aria-label":"정렬"}, Object.entries(SORTS).map(([v,l])=>
       h("button",{type:"button",class:"sort-pill","aria-pressed":String(f.sort===v), onclick:()=>{ f.sort=v; homeView(); }}, l))),
-    dropdown("lang", LANG_OPTS));
+    h("div",{class:"bl-dds"},
+      dropdown("grade", GRADE_OPTS), dropdown("level", LEVEL_OPTS), dropdown("lang", LANG_OPTS),
+      S.books.some(b=>currOf(b).length) ? h("button",{type:"button",class:"sort-pill","aria-pressed":String(!!f.curr),onclick:()=>{ f.curr=!f.curr; homeView(); }},"교과서 수록·연계") : null));
   let grid = bookGrid();
   show(h("section",{class:"booklist"}, search, h("div",{class:"bl-bar"}, sorts), grid));
 }
@@ -447,7 +506,24 @@ function readBooksByRecent(){
   const read = readBookIds();
   return S.books.filter(b=>read.has(b.id)).sort((a,b)=>(last[b.id]||0)-(last[a.id]||0));
 }
-S.shelfOpen = {fav:false, read:false};
+S.shelfOpen = {next:false, fav:false, read:false};
+// 다음에 읽을 책: 아직 안 읽은 책 중에서, 최근에 읽은 책들의 학년·단계에 가깝거나 한 단계 위인 책부터
+//  (교과 연계 책을 조금 앞에, 같은 점수는 날마다 섞어서). 아직 읽은 책이 없으면 1단계부터.
+function nextBooks(){
+  const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
+  const own = new Set([...readBookIds(), ...readLogs().map(x=>x.id).filter(Boolean)]);
+  const recent = [...readBooksByRecent(), ...readLogs().slice().reverse().map(x=>byId[x.id])].filter(Boolean).slice(0, 6);
+  const lvs = recent.map(levelOf).filter(Boolean);
+  const target = lvs.length ? Math.round(lvs.reduce((s,v)=>s+v,0)/lvs.length) : 1;
+  const grades = {}; recent.forEach(b=>grades[b.grade]=(grades[b.grade]||0)+1);
+  const topGrade = Object.entries(grades).sort((a,b)=>b[1]-a[1])[0]?.[0];
+  const langs = new Set(recent.map(b=>b.lang)); if (!langs.size) langs.add("ko");
+  const day = Math.floor(Date.now()/864e5);
+  const seed = id => { let x=day; for (const c of id) x=(x*31+c.charCodeAt(0))%100003; return x; };
+  const score = b => { const l = levelOf(b) || target, d = l - target;
+    return (d===0 ? 0 : d===1 ? 0.5 : Math.abs(d)+0.5) + (topGrade && b.grade!==topGrade ? 1 : 0) - (currOf(b).length ? 0.3 : 0); };
+  return S.books.filter(b=>!own.has(b.id) && langs.has(b.lang)).sort((a,b)=>score(a)-score(b) || seed(a.id)-seed(b.id)).slice(0, 12);
+}
 // 접혀 있을 땐 화면 너비에 맞춰 '한 줄'에 들어가는 만큼만 보여 준다 (칸 수는 CSS 격자가 정함, 창 크기가 바뀌면 다시 셈)
 function shelfSection(key, icon, title, list, empty){
   const open = S.shelfOpen[key];
@@ -478,6 +554,7 @@ function shelfView(){
   const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
   const favs = favList().map(x=>byId[x.id]).filter(Boolean);
   show(h("section",{class:"booklist shelf"},
+    shelfSection("next","pick","다음에 읽을 책", nextBooks(), [h("p",null,"새로 읽을 책을 모두 읽었어요! 도서목록에서 더 찾아보세요."), h("a",{class:"btn primary",href:"#books"},"책 둘러보기")]),
     shelfSection("fav","fav","즐겨찾기", favs, [h("p",null,"책 표지 오른쪽 위의 ⊕ 버튼을 누르면 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 둘러보기")]),
     shelfSection("read","read","읽은 책", readBooksByRecent(), [h("p",null,"문제를 끝까지 푼 책이 여기에 모여요."), h("a",{class:"btn primary",href:"#books"},"책 고르러 가기")])));
 }
@@ -545,7 +622,10 @@ function renderBook(b){
         h("div",{class:"bd-title"}, h("h1",null,b.title)),
         h("dl",{class:"bd-meta"},
           h("dt",null, iconImg("author"), "지은이"), h("dd",null, b.author||"—"),
-          h("dt",null, iconImg("publisher"), "출판사"), h("dd",null, b.publisher||"—")),
+          h("dt",null, iconImg("publisher"), "출판사"), h("dd",null, b.publisher||"—"),
+          h("dt",null, iconImg("grade"), "학년"), h("dd",null, GRADES[b.grade]||"—"),
+          levelOf(b) ? [h("dt",null, iconImg("level"), "읽기 단계"), h("dd",null, `${LEVELS[levelOf(b)]}${bookPages(b) ? ` · ${bookPages(b)}쪽` : ""}`)] : null,
+          currOf(b).length ? [h("dt",null, iconImg("intro"), "교과 연계"), h("dd",null, currOf(b).join(", "))] : null),
         h("div",{class:"bd-play"},
           h("a",{class:"btn primary big",href:`#play/${encodeURIComponent(b.id)}/${encodeURIComponent(part)}/${sm.n}`}, "▶ 문제 풀기"),
           h("div",{class:"bd-set"},
@@ -553,7 +633,8 @@ function renderBook(b){
               h("span",{class:"k"},"문제수:"), h("span",{class:"v"}, `${sm.n}문제`)),
             h("button",{type:"button",class:"set-row","aria-label":`출제범위 ${sm.range}, 눌러서 바꾸기`,onclick:()=>openSettings(b,"range")},
               h("span",{class:"k"},"출제범위:"), h("span",{class:"v"}, sm.range)),
-            best ? h("p",{class:"set-best"}, `최근 ${best.score}/${best.total}`) : null)))));
+            best ? h("p",{class:"set-best"}, `최근 ${best.score}/${best.total}`) : null),
+          profile() ? h("button",{type:"button",class:"btn sm bd-log",onclick:()=>openReadLog(b)}, "📖 읽은 책으로 기록하기") : null))));
 }
 /* ---------- 02 문제 설정 ---------- */
 // mode: "range" = 출제범위만, "count" = 문제수만
@@ -1243,8 +1324,8 @@ function logView(){
   let streak = 0; { const set = new Set(plays.map(x=>dayKey(x.at))); const d = new Date(); if (!set.has(dayKey(d))) d.setDate(d.getDate()-1); while (set.has(dayKey(d))){ streak++; d.setDate(d.getDate()-1); } }
   const stat = (icon, label, val, unit, sub) => h("div",{class:"ls-card"},
     h("span",{class:"ls-i"}, icon), h("small",null,label), h("b",null, val, h("span",{class:"u"},unit)), h("em",null, sub||" "));
-  const tabs = [["plays","문제 풀기 기록", plays.length],["wrong","오답노트", nWrong],["books","읽은 책", nRead]];
-  const body = S.logTab==="wrong" ? wrongTab(byId) : S.logTab==="books" ? booksTab(byId) : playsTab(byId);
+  const tabs = [["plays","문제 풀기 기록", plays.length],["wrong","오답노트", nWrong],["books","읽은 책", nRead],["mine","직접 남긴 기록", readLogs().length]];
+  const body = S.logTab==="wrong" ? wrongTab(byId) : S.logTab==="books" ? booksTab(byId) : S.logTab==="mine" ? mineTab(byId) : playsTab(byId);
   show(h("section",{class:"log2"},
     h("div",{class:"lg-head"}, avatarEl(p,"lg"), h("div",null, h("h1",null, `${p.name}의 독서기록`), h("span",{class:"lv"},growthText(lv)))),
     h("div",{class:"ls-row"},
@@ -1294,6 +1375,26 @@ function wrongTab(byId){
           h("button",{type:"button",class:"btn sm","aria-expanded":String(open),onclick:()=>{ S.wrongOpen[id] = !open; logView(); }}, open ? "접기" : "문제 보기"))),
       open ? qbox : null);
   }));
+}
+// 직접 남긴 기록: 이번 달·올해·전체 권수, 달마다 묶어서 (새것 먼저)
+function mineTab(byId){
+  const logs = readLogs().slice().sort((a,b)=>b.d.localeCompare(a.d) || (b.at||0)-(a.at||0));
+  const now = todayStr(), ym = now.slice(0,7), y = now.slice(0,4);
+  const add = h("button",{type:"button",class:"btn primary sm",onclick:()=>openReadLog()},"+ 읽은 책 기록하기");
+  const sum = h("div",{class:"rl-sum"},
+    h("span",null,"이번 달 ", h("b",null, String(logs.filter(x=>x.d.startsWith(ym)).length)), "권"),
+    h("span",null,"올해 ", h("b",null, String(logs.filter(x=>x.d.startsWith(y)).length)), "권"),
+    h("span",null,"전체 ", h("b",null, String(logs.length)), "권"), add);
+  const note = h("p",{class:"small muted"},"문제가 없는 책, 읽어 준 책을 직접 남기는 곳이에요. 여기 기록은 방 크기·포인트에는 세지 않아요.");
+  if (!logs.length) return h("div",null, sum, note, h("div",{class:"empty"}, h("p",null,"아직 직접 남긴 기록이 없어요.")));
+  const groups = []; logs.forEach(x=>{ const k = x.d.slice(0,7); if (!groups.length || groups[groups.length-1].k!==k) groups.push({k, items:[]}); groups[groups.length-1].items.push(x); });
+  const del = x => { if (!confirm(`'${x.t}' 기록을 지울까요?`)) return; setLogs(readLogs().filter(y=>!(y.at===x.at && y.t===x.t))); logView(); };
+  return h("div",{class:"lp rl"}, sum, note, groups.map(g=>h("section",null,
+    h("h3",{class:"lp-d"}, `${+g.k.slice(0,4)}년 ${+g.k.slice(5,7)}월`, h("span",{class:"sh-n"}, `${g.items.length}권`)),
+    h("ol",{class:"log-list"}, g.items.map(x=>{ const b = x.id && byId[x.id];
+      return h("li",null, b ? h("a",{href:"#book/"+encodeURIComponent(b.id)}, coverEl(b)) : h("span",{class:"cover rl-nocover","aria-hidden":"true"}, "📖"),
+        h("div",{class:"lp-t"}, h("b",null, x.t), h("div",{class:"small muted"}, `${LOG_KIND[x.k]||""} · ${+x.d.slice(5,7)}월 ${+x.d.slice(8,10)}일`)),
+        h("div",{class:"lp-r"}, h("button",{type:"button",class:"btn sm","aria-label":`${x.t} 기록 지우기`,onclick:()=>del(x)},"지우기"))); })))));
 }
 function booksTab(byId){
   const plays = playLog(); const info = {};

@@ -6,6 +6,10 @@
 - [초등 독서 습관 기르는 법](https://book.brown-crab.com/guide/reading-habit/): 초등학생 독서 습관을 기르는 방법. 매일 같은 시간 읽기, 아이가 고른 책, 읽고 나서 짧은 퀴즈로 확인하기까지 집에서 바로 해 볼 수 있는 방법을 정리했어요.
 - [초등 독서 기록 쉽게 남기는 법](https://book.brown-crab.com/guide/reading-log/): 초등학생 독서 기록장을 쉽게 쓰는 방법. 독후감이 부담스러운 아이도 읽은 책·날짜·퀴즈 점수만으로 독서 기록을 꾸준히 남길 수 있어요.
 - [초등 독해력 키우는 독서 퀴즈](https://book.brown-crab.com/guide/reading-comprehension/): 초등학생 독해력을 키우는 방법. 문제집 지문 대신 아이가 실제로 읽은 책으로 챕터별 독해 문제를 풀며 이해력과 집중력을 기를 수 있어요.
+- [초1 책읽기 가이드](https://book.brown-crab.com/guide/grade1-reading/): 초등 1학년 아이의 책읽기 가이드. 읽어 주기에서 혼자 읽기로 넘어가는 시기에 짧은 책 고르기, 소리 내어 읽기, 읽은 뒤 짧게 이야기 나누기를 정리했어요.
+- [초2 책읽기 가이드](https://book.brown-crab.com/guide/grade2-reading/): 초등 2학년 아이의 책읽기 가이드. 혼자 읽는 시간을 늘리고, 조금씩 긴 동화로 넘어가며, 챕터마다 내용을 확인하는 방법을 정리했어요.
+- [책을 싫어하는 아이와 책읽기](https://book.brown-crab.com/guide/reluctant-reader/): 책을 싫어하는 초등 아이와 책읽기를 다시 시작하는 방법. 아이가 좋아하는 주제, 짧은 책, 함께 읽기, 작은 성공을 쌓는 기록까지 정리했어요.
+- [초등 저학년 책 읽어 주기](https://book.brown-crab.com/guide/read-aloud/): 초등 저학년 아이에게 책을 읽어 주는 방법. 혼자 읽기 시작한 뒤에도 읽어 주기를 이어 가는 이유와, 읽어 줄 책 고르기, 읽어 준 책 기록하기를 정리했어요.
 
 ## 독서 퀴즈가 있는 책
 - [2학년 3반 오지랖 오지영](https://book.brown-crab.com/books/bmxjz3yr4i5jyz/) — 윤정 글, 서영 그림, 15문제

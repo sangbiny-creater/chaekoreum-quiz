@@ -684,3 +684,22 @@ body.is-room .wrap{padding-bottom:0}
 .rm-world .it.pet{animation:rmHop 2.4s ease-in-out infinite}
 @keyframes rmHop{0%,100%{translate:0 0}50%{translate:0 -4px}}
 @media(prefers-reduced-motion:reduce){.rm-world .it.pet{animation:none}}
+/* 도서목록: 학년·단계·언어 펼침 + 교과서 수록 */
+.bl-sorts{flex-wrap:wrap}
+.bl-dds{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+@media (max-width:760px){ .bl-dds{width:100%;gap:6px} }
+/* 책 상세: 읽은 책으로 기록하기 */
+.bd-log{margin-top:12px}
+/* 독서기록 › 직접 남긴 기록 */
+.rl-sum{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;margin:4px 0 6px;font-family:var(--f-menu);font-weight:700}
+.rl-sum b{font-size:20px;color:var(--accent);margin:0 2px}
+.rl-sum .btn{margin-left:auto}
+.rl .lp-d{display:flex;align-items:center;gap:8px}
+.rl-nocover{display:grid;place-items:center;width:52px;aspect-ratio:3/4;border-radius:6px;background:var(--surface-2);font-size:22px}
+.rl-kinds{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+/* 홈: 부모 가이드 */
+.gd-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.gd-card{display:grid;gap:4px;padding:14px 16px;border:2px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:inherit}
+.gd-card:hover{border-color:var(--accent)}
+.gd-card b{font-family:var(--f-menu);font-size:16px}
+.gd-card span{font-size:14px;color:var(--ink-2)}
