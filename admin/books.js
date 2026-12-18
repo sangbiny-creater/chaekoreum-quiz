@@ -21,11 +21,15 @@ const clone = (o) => JSON.parse(JSON.stringify(o));
 const rid = () => "a" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 const ms = (t) => (typeof t === "number" ? t : t && t.toMillis ? t.toMillis() : 0);
 
+// data/covers.json: Claude가 YES24 미리보기 표지로 바꾼 책 기록. 없는 책은 '책표지 확인 필요'
+const coverOk = (id) => !!(B.covers || {})[id];
+
 /* ---------- 불러오기: 정적 데이터(사이트) + 백오피스에서 고친 것(Firestore) 가운데 새것 ---------- */
 async function getJSON(url) { const r = await fetch(url, { cache: "no-cache" }); if (!r.ok) throw new Error(url); return r.json(); }
 async function liveIndex() { const s = await fs.getDoc(fs.doc(F.db, "site", "index")); return s.exists() ? s.data().books || {} : {}; }
 async function loadList() {
-  const [stat, live] = await Promise.all([getJSON("../data/books.json").then((d) => d.books || []), liveIndex()]);
+  const [stat, live, covers] = await Promise.all([getJSON("../data/books.json").then((d) => d.books || []), liveIndex(), getJSON("../data/covers.json").catch(() => ({}))]);
+  B.covers = covers.books || {};
   const map = new Map(stat.map((b) => [b.id, { ...b, hidden: false }]));
   for (const [id, o] of Object.entries(live)) {
     const s = map.get(id);
@@ -72,11 +76,11 @@ export async function booksView(reload) {
       h("div", { class: "bar" },
         h("input", { type: "search", placeholder: "책 제목·지은이·출판사 검색", value: B.q, oninput: (e) => { B.q = e.target.value; clearTimeout(B.qt); B.qt = setTimeout(() => { booksView(); const i = app.querySelector(".card .bar input[type=search]"); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); } }),
         h("button", { class: "btn", type: "button", onclick: () => booksView(true) }, "새로고침")),
-      h("p", { class: "small muted" }, `사이트에 올라간 책 ${list.length}권 · 새 책 등록, 사진 올리기, Claude로 문제 만들기는 도서DB에서 해요.`),
+      h("p", { class: "small muted" }, `사이트에 올라간 책 ${list.length}권 · 책표지 확인 필요 ${list.filter((b) => !coverOk(b.id)).length}권 · 새 책 등록, 사진 올리기, Claude로 문제 만들기는 도서DB에서 해요.`),
       h("div", { class: "tbl-wrap" }, h("table", null,
         h("thead", null, h("tr", null, ["도서명", "지은이", "학년", "문제", "본문", "상태", "마지막 수정"].map((t) => h("th", null, t)))),
         h("tbody", null, list.map((b) => h("tr", { onclick: () => openBook(b.id) },
-          h("td", null, b.title, byBook[b.id] ? h("span", { class: "pill bad", style: "margin-left:6px" }, `도서DB 반영 대기 ${byBook[b.id]}`) : null),
+          h("td", null, b.title, coverOk(b.id) ? null : h("span", { class: "pill warn", style: "margin-left:6px" }, "책표지 확인 필요"), byBook[b.id] ? h("span", { class: "pill bad", style: "margin-left:6px" }, `도서DB 반영 대기 ${byBook[b.id]}`) : null),
           h("td", { class: "small" }, b.author || "—"),
           h("td", null, GRADES[b.grade] || "—"),
           h("td", null, b.count != null ? b.count : "—"),
@@ -219,7 +223,10 @@ function bookEditor() {
   const mkSave = () => { const b = h("button", { class: "btn primary", type: "button" }, "저장"); b.addEventListener("click", () => save(b)); return b; };
   const state = h("span", { class: "small muted" });
   function mark() { state.textContent = dirty() ? "저장하지 않은 수정이 있어요" : ""; }
-  const cover = W.cover ? h("img", { src: "../" + W.cover, alt: "", class: "bk-cover" }) : null;
+  const cv = (B.covers || {})[B.sel];
+  const cover = h("div", { class: "bk-cover-box" },
+    W.cover ? h("img", { src: "../" + W.cover, alt: "", class: "bk-cover" }) : null,
+    cv ? h("p", { class: "small muted" }, `표지: YES24 ${cv.kind === "goods" ? "상품 이미지" : "미리보기"} (${cv.at || ""})`) : h("p", null, h("span", { class: "pill warn" }, "책표지 확인 필요")));
   const seg = h("div", { class: "seg" }, [["quiz", "문제"], ["text", "본문"]].map(([v, l]) => h("button", { type: "button", "aria-pressed": String(B.view === v), onclick: async () => {
     if (B.view === v) return;
     B.view = v; bookEditor();

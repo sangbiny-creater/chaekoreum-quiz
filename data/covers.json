@@ -1,0 +1,683 @@
+{
+ "note": "Claude가 YES24 표지로 바꾼 책. 여기 없는 책은 백오피스에 '책표지 확인 필요'로 보임. kind: preview=미리보기 첫 장, goods=상품 이미지(미리보기 없음)",
+ "books": {
+  "bmomgone2019": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "74035443",
+   "at": "2026-12-18"
+  },
+  "bmx1wlo26rg9ff": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "119588148",
+   "at": "2026-12-18"
+  },
+  "bmx36ehtg1ptfx": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "126792494",
+   "at": "2026-12-18"
+  },
+  "bmx39xat7sgr1q": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "369708",
+   "at": "2026-12-18"
+  },
+  "bmx3arn3360yho": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "119984977",
+   "at": "2026-12-18"
+  },
+  "bmx4muf9jgv5v3": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "87531403",
+   "at": "2026-12-18"
+  },
+  "bmx4qpa0rl2573": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "121532614",
+   "at": "2026-12-18"
+  },
+  "bmx4rs063pdala": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "119588135",
+   "at": "2026-12-18"
+  },
+  "bmx52dxhpyc0k4": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "120841241",
+   "at": "2026-12-18"
+  },
+  "bmx55hzpri3dn5": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "173937869",
+   "at": "2026-12-18"
+  },
+  "bmx5616egao63k": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "120841269",
+   "at": "2026-12-18"
+  },
+  "bmx56lse5p47eg": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "122279811",
+   "at": "2026-12-18"
+  },
+  "bmx63p2ko5plto": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "123775079",
+   "at": "2026-12-18"
+  },
+  "bmx65wpanj57in": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "123775086",
+   "at": "2026-12-18"
+  },
+  "bmx672gudp5t4x": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "151679695",
+   "at": "2026-12-18"
+  },
+  "bmx86p4fgszvzh": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "109363215",
+   "at": "2026-12-18"
+  },
+  "bmx8hpvl3atset": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "179728125",
+   "at": "2026-12-18"
+  },
+  "bmx8ldlpjw5lad": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "188167072",
+   "at": "2026-12-18"
+  },
+  "bmx8mlsiju4xug": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "115802759",
+   "at": "2026-12-18"
+  },
+  "bmx8n84gha602d": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "177496626",
+   "at": "2026-12-18"
+  },
+  "bmx8wca5j0rety": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "192178905",
+   "at": "2026-12-18"
+  },
+  "bmx8ztf6z26n8p": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "122668111",
+   "at": "2026-12-18"
+  },
+  "bmx9r62fztvhn9": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "119588236",
+   "at": "2026-12-18"
+  },
+  "bmx9rx2n71x90j": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "124825264",
+   "at": "2026-12-18"
+  },
+  "bmx9rzqq1oouty": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "129369483",
+   "at": "2026-12-18"
+  },
+  "bmx9tvcefmwqkt": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "135357457",
+   "at": "2026-12-18"
+  },
+  "bmx9tz1ar6zxjb": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "145007152",
+   "at": "2026-12-18"
+  },
+  "bmx9x544ekun16": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "124128561",
+   "at": "2026-12-18"
+  },
+  "bmx9x5pjapnfkx": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "120841257",
+   "at": "2026-12-18"
+  },
+  "bmx9xhoy2cgjtc": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "123775098",
+   "at": "2026-12-18"
+  },
+  "bmxa8ulu7rl2oq": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "120810200",
+   "at": "2026-12-18"
+  },
+  "bmxab36jbrc9n7": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "119985864",
+   "at": "2026-12-18"
+  },
+  "bmxach6zsuz7tg": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "145417166",
+   "at": "2026-12-18"
+  },
+  "bmxaehxwcr55rb": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "110726564",
+   "at": "2026-12-18"
+  },
+  "bmxaesn95dxymt": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "95784400",
+   "at": "2026-12-18"
+  },
+  "bmxaf1nkmo7hef": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "121561662",
+   "at": "2026-12-18"
+  },
+  "bmxag0ct8prsch": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "105361780",
+   "at": "2026-12-18"
+  },
+  "bmxag6fq7b06b4": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "123746916",
+   "at": "2026-12-18"
+  },
+  "bmxb1o4vdibxnl": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "139734274",
+   "at": "2026-12-18"
+  },
+  "bmxb26pedpcqch": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "192921157",
+   "at": "2026-12-18"
+  },
+  "bmxb7kuluxeys7": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "122279824",
+   "at": "2026-12-18"
+  },
+  "bmxb7n291e0i54": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "119985895",
+   "at": "2026-12-18"
+  },
+  "bmxb8m27apmnxd": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "124578811",
+   "at": "2026-12-18"
+  },
+  "bmxb9nw4nelye6": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "119985817",
+   "at": "2026-12-18"
+  },
+  "bmxbayejwp5uii": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "122662653",
+   "at": "2026-12-18"
+  },
+  "bmxbb4j5v3g8pg": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "175473738",
+   "at": "2026-12-18"
+  },
+  "bmxbdtlkzt7lhl": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "124578930",
+   "at": "2026-12-18"
+  },
+  "bmxbegymaqn3co": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "20143280",
+   "at": "2026-12-18"
+  },
+  "bmxbey1z3lj4em": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "108253964",
+   "at": "2026-12-18"
+  },
+  "bmxbilnb2akzh5": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "99102078",
+   "at": "2026-12-18"
+  },
+  "bmxbitw7xmayir": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "115781982",
+   "at": "2026-12-18"
+  },
+  "bmxbldg1z1gij1": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "196020451",
+   "at": "2026-12-18"
+  },
+  "bmxbm18km0dagx": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "117932075",
+   "at": "2026-12-18"
+  },
+  "bmxbmbbybca649": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "123122994",
+   "at": "2026-12-18"
+  },
+  "bmxbmyxefktvrl": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "125384420",
+   "at": "2026-12-18"
+  },
+  "bmxbnavwi039vi": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "128134582",
+   "at": "2026-12-18"
+  },
+  "bmxbry9iufwbii": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "146870569",
+   "at": "2026-12-18"
+  },
+  "bmxbtgcdihk9wy": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "148031777",
+   "at": "2026-12-18"
+  },
+  "bmxbuq47okuo5n": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "155252925",
+   "at": "2026-12-18"
+  },
+  "bmxbuvgfh01pqb": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "182439272",
+   "at": "2026-12-18"
+  },
+  "bmxbv0pj639lbx": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "199184673",
+   "at": "2026-12-18"
+  },
+  "bmxbv675abf944": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "75227415",
+   "at": "2026-12-18"
+  },
+  "bmxbvl65uhhd4y": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "112190001",
+   "at": "2026-12-18"
+  },
+  "bmxbvow5njw635": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "195031572",
+   "at": "2026-12-18"
+  },
+  "bmxbvutzu96qyb": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "144691181",
+   "at": "2026-12-18"
+  },
+  "bmxbw906udrata": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "179729291",
+   "at": "2026-12-18"
+  },
+  "bmxbwebjyala0g": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "128134582",
+   "at": "2026-12-18"
+  },
+  "bmxbwh0nz4wog1": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "155323367",
+   "at": "2026-12-18"
+  },
+  "bmxdavkxx0aq6f": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "108239874",
+   "at": "2026-12-18"
+  },
+  "bmxdaxzlwxjrjs": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "141227512",
+   "at": "2026-12-18"
+  },
+  "bmxdaz61d5ycap": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "59195051",
+   "at": "2026-12-18"
+  },
+  "bmxdazilnrq5w2": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "126821472",
+   "at": "2026-12-18"
+  },
+  "bmxdazvf7nhwu4": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "118101944",
+   "at": "2026-12-18"
+  },
+  "bmxdb3qe1j01bo": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "135274290",
+   "at": "2026-12-18"
+  },
+  "bmxdb44ga8xdkz": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "189431256",
+   "at": "2026-12-18"
+  },
+  "bmxdmhuqylzr6s": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "4011925",
+   "at": "2026-12-18"
+  },
+  "bmxdmib5m48ei3": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "116195753",
+   "at": "2026-12-18"
+  },
+  "bmxdmipoz7vu6o": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "192469716",
+   "at": "2026-12-18"
+  },
+  "bmxdmjs6cyg3g9": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "115077247",
+   "at": "2026-12-18"
+  },
+  "bmxdmkqjjptsh9": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "115077338",
+   "at": "2026-12-18"
+  },
+  "bmxdmlr5vsqnqn": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "110862893",
+   "at": "2026-12-18"
+  },
+  "bmxdmmt1u3q5ln": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "112190403",
+   "at": "2026-12-18"
+  },
+  "bmxdmnn2nqd9de": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "110862813",
+   "at": "2026-12-18"
+  },
+  "bmxdmommmtnogu": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "110253929",
+   "at": "2026-12-18"
+  },
+  "bmxdmpfn09v1dz": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "108915377",
+   "at": "2026-12-18"
+  },
+  "bmxdmqa9zhqqj9": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "108915386",
+   "at": "2026-12-18"
+  },
+  "bmxdmqt325ji36": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "15260032",
+   "at": "2026-12-18"
+  },
+  "bmxjthorv7m4g9": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "109346002",
+   "at": "2026-12-18"
+  },
+  "bmxjtk809qdk6n": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "107680246",
+   "at": "2026-12-18"
+  },
+  "bmxjtvkubnxl6s": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "111114326",
+   "at": "2026-12-18"
+  },
+  "bmxju8m6ijfejc": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "110521593",
+   "at": "2026-12-18"
+  },
+  "bmxjui6ix8aar4": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "110208184",
+   "at": "2026-12-18"
+  },
+  "bmxjuljnj7q72z": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "110033276",
+   "at": "2026-12-18"
+  },
+  "bmxjurhjm11od7": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "109743298",
+   "at": "2026-12-18"
+  },
+  "bmxjuspa3wiwlj": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "108824672",
+   "at": "2026-12-18"
+  },
+  "bmxjuudlk5gqwf": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "107514348",
+   "at": "2026-12-18"
+  },
+  "bmxjuvofx882tk": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "108618304",
+   "at": "2026-12-18"
+  },
+  "bmxjvtawi8fvey": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "18440110",
+   "at": "2026-12-18"
+  },
+  "bmxjvunuqz8uwu": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "136304464",
+   "at": "2026-12-18"
+  },
+  "bmxjvykov8d8s3": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "142805180",
+   "at": "2026-12-18"
+  },
+  "bmxjxe56fzcqro": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "147748166",
+   "at": "2026-12-18"
+  },
+  "bmxjxi1vyohzi3": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "167452383",
+   "at": "2026-12-18"
+  },
+  "bmxjxj1oeipzwv": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "182977042",
+   "at": "2026-12-18"
+  },
+  "bmxjxt6uysrt3s": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "105264381",
+   "at": "2026-12-18"
+  },
+  "bmxjxzb5kfwotu": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "169670",
+   "at": "2026-12-18"
+  },
+  "bmxjy1lelptjee": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "144964110",
+   "at": "2026-12-18"
+  },
+  "bmxjz3yr4i5jyz": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "147561888",
+   "at": "2026-12-18"
+  },
+  "bmxjz58tcsi8cm": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "90523185",
+   "at": "2026-12-18"
+  },
+  "bmxjz6pdvgzxag": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "95291300",
+   "at": "2026-12-18"
+  },
+  "bmxk1n19kzwoma": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "101891496",
+   "at": "2026-12-18"
+  },
+  "bmxkaegfjvus98": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "127012688",
+   "at": "2026-12-18"
+  },
+  "bmxkaewav6cwd6": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "118920546",
+   "at": "2026-12-18"
+  },
+  "bmxkafdusi6szx": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "125313059",
+   "at": "2026-12-18"
+  }
+ }
+}
