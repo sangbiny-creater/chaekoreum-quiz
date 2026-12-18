@@ -1,6 +1,6 @@
 import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261213d";
-import { roomView } from "./room.js?v=20261214b";
+import { roomView } from "./room.js?v=20261218a";
 import * as RC from "./room-catalog.js?v=20261214b";
 import * as DY from "./diary.js?v=20261218h";
 const LANGS = {ko:"한글", en:"영어"};
@@ -783,6 +783,8 @@ function openModal(lock){
   dlg.addEventListener("cancel", e=>{ if (dlg.__lock) e.preventDefault(); });
   dlg.addEventListener("click", e=>{ if (e.target===dlg && !dlg.__lock) closeModal(); });
   dlg.__lock = !!lock;
+  // 폰에서 길게 눌러 끌어도 팝업 안이 옆으로 밀리지 않게: 가로 위치는 늘 0으로 되돌린다 (위아래 스크롤만)
+  dlg.addEventListener("scroll", e=>{ const t = e.target; if (t && t.scrollLeft) t.scrollLeft = 0; }, true);
   document.body.append(dlg); dlg.showModal();
   return (modal = dlg);
 }

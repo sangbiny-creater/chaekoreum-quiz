@@ -819,3 +819,40 @@ dialog:has(.dy-form){overflow-x:hidden;overscroll-behavior:contain;touch-action:
 .dy-form input[type=date]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-height:48px;text-align:left}
 .dy-form input[type=date]::-webkit-date-and-time-value{text-align:left}
 html:has(dialog[open]){overflow:hidden}
+/* 내 방 — 스마트폰: 게임처럼 한 화면에 고정. 좌우로 흔들리지 않고, 방은 화면 좌우에 꽉, 물건 목록은 아래 팝업 */
+.rm-bar{display:none}
+.rm-sheet[hidden]{display:none}
+.rm-sheet{position:fixed;inset:0;z-index:45;display:flex;flex-direction:column;justify-content:flex-end}
+.rm-sheet-bg{position:absolute;inset:0;background:rgba(40,25,10,.38)}
+.rm-sheet-in{position:relative;display:flex;flex-direction:column;max-height:78dvh;background:#fff;border-radius:20px 20px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);padding-bottom:env(safe-area-inset-bottom,0px);animation:rmUp .18s ease-out}
+@keyframes rmUp{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+.rm-sheet-h{display:flex;align-items:center;gap:8px;padding:12px 12px 8px 16px;border-bottom:1.5px solid #f0e6d8}
+.rm-sheet-h > b{font-size:17px;font-weight:900}
+.rm-sheet-x{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:#f3ede4;font:inherit;font-size:18px;font-weight:800;color:#4a2e1c;cursor:pointer}
+.rm-sheet-b{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:10px 12px 12px;display:grid;gap:10px;min-height:0}
+.rm-sheet-b .rm-panel{padding:0;border:0;border-radius:0}
+@media(max-width:720px){
+  html:has(body.is-room),body.is-room{overflow:hidden;overscroll-behavior:none;height:100%}
+  body.is-room .foot{display:none}
+  body.is-room .wrap{max-width:none;padding:6px 0 0}
+  body.is-room .room-page{height:calc(100vh - var(--rmTop,88px));height:calc(100dvh - var(--rmTop,88px));gap:0;overflow:hidden;width:100%}
+  .rm-body{display:block;height:100%}
+  .rm-left{position:static;display:flex;flex-direction:column;height:100%;gap:6px;min-width:0}
+  .rm-left .rm-head{flex-wrap:nowrap;gap:6px;padding:0 12px}
+  .rm-left .rm-head h1{flex:0 1 auto;min-width:0;margin:0;font-size:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .rm-left .rm-head > span{flex:none;font-size:13px;padding:2px 9px;white-space:nowrap}
+  .rm-left .rm-head .rm-size-b{min-height:28px}
+  .rm-left .rm-test{display:none}
+  .rm-frame{flex:1;min-height:0;display:flex;padding:0;border:0;border-radius:0;box-shadow:none;background:none}
+  .rm-stage{flex:1;height:auto;max-height:none;min-height:0;aspect-ratio:auto;border-radius:0;border-left:0;border-right:0}
+  .rm-bar{display:block;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}
+  .rm-pick{display:block;width:100%;min-height:50px;font:inherit;font-size:17px;font-weight:900;border-radius:16px;border:0;background:#1F5D3A;color:#fff;cursor:pointer;box-shadow:0 3px 0 #133d26}
+  .rm-pick:active{transform:translateY(2px);box-shadow:0 1px 0 #133d26}
+  .rm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .rm-toast{bottom:84px}
+}
+
+/* 팝업: 좌우는 팝업 너비에 고정, 위아래로만 스크롤 (길게 누른 채 옆으로 끌어도 안 밀리게) */
+dialog.acc{overflow-x:hidden;overflow-y:auto;overscroll-behavior:none;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+dialog.acc *{overscroll-behavior-x:none}
+dialog.acc > *{overflow-x:hidden;max-width:100%}

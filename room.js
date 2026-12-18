@@ -55,7 +55,7 @@ export async function roomView(app, opts) {
   const zoomOut = el("button", { type: "button", "aria-label": "작게 보기", onclick: () => zoomBy(1 / 1.25) }, "−");
   const zoomBar = el("div", { class: "rm-zoom" }, zoomIn, zoomOut);
   stage.append(world, decoBtn, floatBar, zoomBar);
-  const ptsEl = el("b", null, fmtP(opts.balance()));
+  const ptsEl = el("b", null, fmtP(opts.balance())), ptsEl2 = el("b", null, fmtP(opts.balance()));
   const panel = el("div", { class: "rm-panel" });
   const toastEl = el("div", { class: "rm-toast", role: "status" });
   const grow = opts.test ? el("div", { class: "rm-grow" }, el("span", null, "시험 모드: 방 크기를 직접 고르고, 포인트·단계와 상관없이 살 수 있어요. 포인트는 줄지 않아요."))
@@ -73,11 +73,31 @@ export async function roomView(app, opts) {
   const topH = () => { const t = document.querySelector("header.top"); const pt = parseFloat(getComputedStyle(app).paddingTop) || 0;
     document.documentElement.style.setProperty("--rmTop", (t ? t.offsetHeight : 0) + pt + "px"); };
   topH();
+  // 스마트폰: 게임처럼 한 화면에 고정 — 위에 이름·단계·포인트, 가운데 방(화면 좌우 꽉), 아래 '물건 고르기' 버튼 하나.
+  //  물건 목록은 버튼을 누르면 아래에서 올라오는 팝업에 뜨고, '배치'처럼 방에 바로 적용되는 버튼을 누르면 닫힌다.
+  const sheetBody = el("div", { class: "rm-sheet-b" });
+  const sheet = el("div", { class: "rm-sheet", hidden: true, role: "dialog", "aria-modal": "true", "aria-label": "물건 고르기" },
+    el("div", { class: "rm-sheet-bg", onclick: () => openSheet(false) }),
+    el("div", { class: "rm-sheet-in" },
+      el("div", { class: "rm-sheet-h" }, el("b", null, "물건 고르기"), el("span", { class: "rm-pts" }, "포인트 ", ptsEl2, "P"),
+        el("button", { type: "button", class: "rm-sheet-x", "aria-label": "닫기", onclick: () => openSheet(false) }, "✕")),
+      sheetBody));
+  const pickBtn = el("button", { type: "button", class: "rm-pick", onclick: () => openSheet(true) }, "🛋️ 물건 고르기");
+  const frame = el("div", { class: "rm-frame" }, stage);
+  const leftCol = el("div", { class: "rm-left" }, frame, el("div", { class: "rm-bar" }, pickBtn));
+  const rightCol = el("div", { class: "rm-right" });
+  function openSheet(on) { sheet.hidden = !on; if (on) sheetBody.scrollTop = 0; }
+  const phone = matchMedia("(max-width: 720px)");
+  function arrange() {
+    if (phone.matches) { leftCol.prepend(head); sheetBody.append(panel, grow); }
+    else { openSheet(false); rightCol.append(head, panel, grow); }
+    topH();
+  }
+  phone.addEventListener("change", function onPhone() { if (!stage.isConnected) return phone.removeEventListener("change", onPhone); arrange(); });
   app.replaceChildren(el("section", { class: "room-page" },
-    el("div", { class: "rm-body" },
-      el("div", { class: "rm-left" }, el("div", { class: "rm-frame" }, stage)),
-      el("div", { class: "rm-right" }, head, panel, grow)),
-    toastEl));
+    el("div", { class: "rm-body" }, leftCol, rightCol),
+    sheet, toastEl));
+  arrange();
 
   /* ---------- 상태 ---------- */
   let uid = 1, sel = null, deco = false, scale = 1, tx = 0, ty = 0, zoom = null, panX = 0, panY = 0, ox = 0, oy = 0, WW = 0, WH = 0, walk = null;
@@ -280,7 +300,7 @@ export async function roomView(app, opts) {
     floatBar.style.left = x + "px"; floatBar.style.top = y + "px";
   }
   function drawBars() {
-    ptsEl.textContent = fmtP(opts.balance());
+    ptsEl.textContent = ptsEl2.textContent = fmtP(opts.balance());
     placeFloat();
   }
   function rotate() {
@@ -309,8 +329,9 @@ export async function roomView(app, opts) {
       if (!findSpot(o)) { toast(noSpot(it)); return; }
       S.items.push(o); sel = o;
       if (!deco) { deco = true; stage.classList.add("deco"); decoBtn.setAttribute("aria-pressed", "true"); decoBtn.textContent = "완료"; }
-      stage.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      if (!phone.matches) stage.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
+    openSheet(false);   // 방에 바로 적용됐으니 팝업은 닫는다
     save(); draw(); drawPanel();
   }
 
@@ -445,7 +466,7 @@ export async function roomView(app, opts) {
   }
   stage.addEventListener("pointerup", end);
   stage.addEventListener("pointercancel", () => { drag = null; draw(); });
-  const onKey = (e) => { if (!stage.isConnected) return document.removeEventListener("keydown", onKey); if (e.key === "Escape") { if (sel) { sel = null; draw(); } else if (deco) setDeco(false); } };
+  const onKey = (e) => { if (!stage.isConnected) return document.removeEventListener("keydown", onKey); if (e.key === "Escape") { if (!sheet.hidden) openSheet(false); else if (sel) { sel = null; draw(); } else if (deco) setDeco(false); } };
   document.addEventListener("keydown", onKey);
   const ro = new ResizeObserver(() => { if (!stage.isConnected) return ro.disconnect(); draw(); });
   ro.observe(stage);
