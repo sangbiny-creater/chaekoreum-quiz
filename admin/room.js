@@ -1,15 +1,15 @@
 // 백오피스 '내 방' 탭: 방 꾸미기 아이템(분류·가격·살 수 있는 단계·크기·그림) · 방 크기 기준 · 되팔기 비율 · 포인트 소급 지급
-//  저장: Firestore site/room { items, sizes:[{need,size}], sellRate, updatedAt } — 누구나 읽기, 관리자만 쓰기 (firestore.rules site/{key})
+//  저장: Firestore site/room { items, sizes:[{need,size}], sellRate, charPrice, updatedAt } — 누구나 읽기, 관리자만 쓰기 (firestore.rules site/{key})
 //  분류는 room-catalog.js 의 CATS 를 사이트와 똑같이 쓴다. 그림 파일은 img/room/ 에 Claude가 올린다(여기서는 파일 이름만 고름).
 import * as F from "../fb.js?v=20261204c";
-import * as RC from "../room-catalog.js?v=20261214b";
+import * as RC from "../room-catalog.js?v=20261219a";
 import * as PT from "../points.js?v=20261213d";
 const { fs } = F;
 let H, toast, app;
 const R = { view: "set", cfg: null, top: "all", pick: null, dirty: false, retro: null, files: [] };
 export function initRoom(ctx) { H = ctx.h; toast = ctx.toast; app = ctx.app; }
 const fmtP = (n) => (n || 0).toLocaleString("ko-KR");
-const IMG = (f) => `../img/room/${f}?v=1`;
+const IMG = (f) => `../img/room/${f}?v=2`;
 
 async function loadCfg() {
   const s = await fs.getDoc(fs.doc(F.db, "site", "room"));
@@ -28,7 +28,7 @@ async function saveCfg() {
   const sizes = c.sizes.slice().sort((a, b) => a[0] - b[0]);
   if (!sizes.length || sizes[0][0] !== 0) return toast("방 크기 기준의 첫 줄은 '읽은 책 0권'이어야 해요");
   const clean = c.items.map((it) => { const x = {}; Object.entries(it).forEach(([k, v]) => { if (v !== "" && v != null && !(typeof v === "number" && isNaN(v))) x[k] = v; }); return x; });
-  await fs.setDoc(fs.doc(F.db, "site", "room"), { items: clean, sizes: RC.sizesForDb(sizes), sellRate: c.sellRate, updatedAt: Date.now() });
+  await fs.setDoc(fs.doc(F.db, "site", "room"), { items: clean, sizes: RC.sizesForDb(sizes), sellRate: c.sellRate, charPrice: c.charPrice, updatedAt: Date.now() });
   R.dirty = false; R.saved = true; toast("저장했어요. 사이트에는 5분 안에 보여요");
   roomAdminView();
 }
@@ -58,7 +58,10 @@ export async function roomAdminView() {
     h("p", { class: "small muted" }, `읽은 책(한 책에서 문제 ${PT.POLICY.readRule.minQ}개 이상, 정답률 ${PT.POLICY.readRule.minPct}% 이상) 수로 방이 넓어져요. 가장 큰 방은 10×10이에요. 10×10 다음에는 새 공간(방)을 추가하는 방식으로 넓힐 계획이에요.`),
     h("table", { class: "rm-tbl" }, h("thead", null, h("tr", null, h("th", null, "읽은 책"), h("th", null, "방 크기"), h("th", null, ""))), h("tbody", null, sizeRows)),
     h("div", { class: "bar", style: "margin-top:8px" },
-      h("button", { class: "btn", type: "button", onclick: () => { const last = c.sizes[c.sizes.length - 1]; c.sizes.push([last[0] + 5, Math.min(10, last[1] + 1)]); mark(); roomAdminView(); } }, "+ 기준 줄 추가")));
+      h("button", { class: "btn", type: "button", onclick: () => { const last = c.sizes[c.sizes.length - 1]; c.sizes.push([last[0] + 5, Math.min(10, last[1] + 1)]); mark(); roomAdminView(); } }, "+ 기준 줄 추가")),
+    h("h3", { style: "margin-top:16px" }, "캐릭터 추가"),
+    h("p", { class: "small muted" }, "4×4 방은 캐릭터 1명이고, 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있어요 (5×5 → 3명, 6×6 → 5명 … 10×10 → 13명). 한 명 더 데려올 때마다 아래 포인트를 써요."),
+    h("label", { class: "small" }, "캐릭터 한 명 값 ", h("input", { type: "number", min: "0", step: "10", value: c.charPrice, style: "width:90px", oninput: (e) => { c.charPrice = Math.max(0, parseInt(e.target.value, 10) || 0); mark(); } }), " P"));
 
   // ---- 아이템 ----
   const items = c.items;
@@ -96,7 +99,7 @@ export async function roomAdminView() {
     h("div", { class: "note" }, "아이들이 포인트로 사는 방 꾸미기 아이템과 방 크기 기준이에요. 아래에서 고친 뒤 '저장하기'를 누르면 사이트 가게에 바로(5분 안) 반영돼요. 새 그림 파일은 Claude가 img/room/ 에 올리고, 여기서는 파일 이름을 골라요."),
     saveBar, itemCard, sizeCard, catCard, retroCard());
 }
-const PLACE_TEXT = { floor: "바닥에 놓는 가구", flat: "바닥에 까는 것 (가구와 겹쳐도 됨)", wall: "벽에 거는 것", cover: "창문 위에 다는 것", floortex: "바닥 전체를 바꿈", walltex: "벽 전체를 바꿈", avatar: "아바타 그림을 바꿈 (머리·옷)", pet: "바닥 한 칸, 살짝 움직임" };
+const PLACE_TEXT = { floor: "바닥에 놓는 가구", flat: "바닥에 까는 것 (가구와 겹쳐도 됨)", wall: "벽에 거는 것", cover: "창문 위에 다는 것", floortex: "바닥 전체를 바꿈", walltex: "벽 전체를 바꿈", avatar: "캐릭터 그림을 바꿈 (머리·옷)", pet: "바닥 한 칸, 살짝 움직임" };
 
 function itemForm(it, mark) {
   const h = H, pl = RC.placeOf(it);

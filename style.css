@@ -856,3 +856,16 @@ html:has(dialog[open]){overflow:hidden}
 dialog.acc{overflow-x:hidden;overflow-y:auto;overscroll-behavior:none;touch-action:pan-y;-webkit-overflow-scrolling:touch}
 dialog.acc *{overscroll-behavior-x:none}
 dialog.acc > *{overflow-x:hidden;max-width:100%}
+
+/* 내 방: 캐릭터 고르기 · 데려오기 (전체/보유중 옆) */
+.rm-side{display:flex;align-items:center;gap:6px;margin-left:auto;margin-bottom:6px;flex-wrap:wrap;justify-content:flex-end}
+.rm-side .rm-own-tg{margin:0}
+.rm-chars{display:flex;gap:4px;flex-wrap:wrap}
+.rm-ch{width:38px;height:38px;padding:0;border-radius:50%;border:2px solid #e3d8c8;background:#fff7ea;overflow:hidden;cursor:pointer;flex:none}
+.rm-ch img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 22%;transform:scale(1.55);transform-origin:50% 28%}
+.rm-ch[aria-pressed=true]{border-color:#1F5D3A;box-shadow:0 0 0 2px #cfe6d7}
+.rm-ch-add{font:inherit;font-size:12px;font-weight:800;border:1.5px dashed #b9a68d;background:#fff;color:#6b5843;border-radius:999px;padding:3px 10px;min-height:38px;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.15}
+.rm-ch-add small{font-size:11px;font-weight:700;color:#9a8b78}
+.rm-ch-add:disabled{opacity:.5;cursor:default}
+.rm-av{cursor:pointer}
+.rm-av.on{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 4px #4cb782)}

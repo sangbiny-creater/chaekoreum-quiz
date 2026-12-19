@@ -3,12 +3,13 @@
 //  아이템 목록·분류·가격·살 수 있는 단계는 room-catalog.js (백오피스 '내 방' 탭에서 고치면 Firestore site/room).
 //  그림 비율은 그림 파일에서 바로 읽는다 → 새 그림으로 바꿔도 코드를 고칠 필요 없음.
 //  방 크기(한 변 칸 수)는 app.js 가 읽은 책 수로 정해서 넘긴다. 아이가 직접 바꾸지 않는다.
-//  저장: opts.save({v:2, items:[{k,i,j,f,b,wall,s}], av, face, floor, wallp, outfit}) → 사용자 문서 room 필드
+//  저장: opts.save({v:2, items:[{k,i,j,f,b,wall,s}], chars:[{av,face,look}], av, face, outfit(첫 캐릭터), floor, wallp}) → 사용자 문서 room 필드
+//  캐릭터: 4×4 방은 1명, 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있다(charLimit). 데려온 수 = 1 + inv.char_slot
 //  사기: opts.buy(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장. 팔기는 없다.
 //  평소에는 방을 구경만 하고(빈 바닥을 누르면 아이가 걸어감), '꾸미기'를 눌러야 물건을 옮긴다.
-import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf } from "./room-catalog.js?v=20261214b";
+import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf, charLimit } from "./room-catalog.js?v=20261219a";
 
-const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=1";
+const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=2";
 const VM = 78.5, WALLH = 2.3 * VM, WT = 0.12, SLAB = 12;
 const FIELDS = ["k", "i", "j", "f", "b", "wall", "s"];
 const AR = {};   // 그림 파일 → 세로/가로
@@ -100,8 +101,9 @@ export async function roomView(app, opts) {
   arrange();
 
   /* ---------- 상태 ---------- */
-  let uid = 1, sel = null, deco = false, scale = 1, tx = 0, ty = 0, zoom = null, panX = 0, panY = 0, ox = 0, oy = 0, WW = 0, WH = 0, walk = null;
-  const S = { n, items: [], av: [3.5, 4.5], face: 0, floor: defaultOf(ITEMS, "flooring"), wallp: defaultOf(ITEMS, "wallpaper"), outfit: defaultOf(ITEMS, "outfit") };
+  let uid = 1, sel = null, deco = false, scale = 1, tx = 0, ty = 0, zoom = null, panX = 0, panY = 0, ox = 0, oy = 0, WW = 0, WH = 0;
+  const S = { n, items: [], chars: [], floor: defaultOf(ITEMS, "flooring"), wallp: defaultOf(ITEMS, "wallpaper") };
+  const LOOK0 = defaultOf(ITEMS, "outfit");
   const saved = opts.saved && Array.isArray(opts.saved.items) ? opts.saved : null;
   {
     const START = { av: [3.5, 4.5], items: [
@@ -110,9 +112,9 @@ export async function roomView(app, opts) {
       { k: "frame", wall: "R", s: 2 }, { k: "window", wall: "R", s: 1 }, { k: "curtain", wall: "R", s: 1 }] };
     const d = saved || START;
     S.items = d.items.filter((o) => o && K(o.k) && isPlaced(K(o.k))).map((o) => ({ ...o, id: uid++ }));
-    if (Array.isArray(d.av) && d.av.length === 2) S.av = d.av.slice();
-    S.face = d.face ? 1 : 0;
-    ["floor", "wallp", "outfit"].forEach((k) => { if (d[k] && K(d[k])) S[k] = d[k]; });
+    const one = (c) => ({ av: Array.isArray(c.av) && c.av.length === 2 ? c.av.slice() : [3.5, 4.5], face: c.face ? 1 : 0, look: c.look && K(c.look) ? c.look : LOOK0 });
+    S.chars = Array.isArray(d.chars) && d.chars.length ? d.chars.filter(Boolean).map(one) : [one({ av: d.av, face: d.face, look: d.outfit })];
+    ["floor", "wallp"].forEach((k) => { if (d[k] && K(d[k])) S[k] = d[k]; });
   }
   const N = () => S.n * 2;
   // 아바타 발 위치(칸 단위)는 바닥 안쪽에만: 뒤쪽 벽에서 0.5칸, 앞쪽 바닥 끝에서 1.2칸(몸이 바닥 밖으로 삐져나오지 않게)
@@ -120,12 +122,18 @@ export async function roomView(app, opts) {
   const owned = (id) => { const it = K(id); return it ? (it.starter || 0) + ((opts.inv()[id]) || 0) : 0; };
   const usedN = (id) => S.items.filter((o) => o.k === id).length;
   const left = (id) => owned(id) - usedN(id);
+  const LIMIT = charLimit(n);
+  const slots = () => Math.min(LIMIT, 1 + ((opts.inv().char_slot) || 0));
+  let cur = 0;   // 고른 캐릭터 (걷기·입히기는 이 캐릭터)
+  const CH = () => S.chars[cur] || S.chars[0];
     let saveT = null;
   function save() {
     clearTimeout(saveT);
     saveT = setTimeout(() => {
       const items = S.items.map((o) => { const x = {}; FIELDS.forEach((k) => { if (o[k] != null) x[k] = o[k]; }); return x; });
-      opts.save({ v: 2, items, av: [Math.round(S.av[0] * 100) / 100, Math.round(S.av[1] * 100) / 100], face: S.face ? 1 : 0, floor: S.floor, wallp: S.wallp, outfit: S.outfit });
+      const r2 = (v) => Math.round(v * 100) / 100;
+      const chars = S.chars.map((c) => ({ av: [r2(c.av[0]), r2(c.av[1])], face: c.face ? 1 : 0, look: c.look }));
+      opts.save({ v: 2, items, chars, av: chars[0].av, face: chars[0].face, outfit: chars[0].look, floor: S.floor, wallp: S.wallp });
     }, 700);
   }
   const tex = (k) => K(S[k]).img;
@@ -166,7 +174,7 @@ export async function roomView(app, opts) {
     for (let f = 0; f < 2; f++) for (let i = 0; i < N(); i++) for (let j = 0; j < N(); j++) {
       if (!fits(o, i, j, f)) continue;
       const [w0, h0] = dims(it); const [w, h] = f ? [h0, w0] : [w0, h0];
-      if (!isFlat(it) && S.av[0] >= i && S.av[0] < i + w && S.av[1] >= j && S.av[1] < j + h) continue;
+      if (!isFlat(it) && S.chars.some((c) => c.av[0] >= i && c.av[0] < i + w && c.av[1] >= j && c.av[1] < j + h)) continue;
       o.i = i; o.j = j; o.f = f; return true;
     }
     return false;
@@ -179,8 +187,9 @@ export async function roomView(app, opts) {
     S.items = S.items.filter((o) => o.wall ? o.s < n : (() => { const [w, h] = fp(o); return o.i >= 0 && o.j >= 0 && o.i + w <= 2 * n && o.j + h <= 2 * n; })());
     const cnt = {}; S.items = S.items.filter((o) => (cnt[o.k] = (cnt[o.k] || 0) + 1) <= owned(o.k));
     S.items = S.items.filter((o) => placeOf(K(o.k)) !== "cover" || S.items.some((w) => isWindow(K(w.k)) && w.wall === o.wall && w.s === o.s));
-    ["floor", "wallp", "outfit"].forEach((k) => { if (!owned(S[k])) S[k] = defaultOf(ITEMS, k === "floor" ? "flooring" : k === "wallp" ? "wallpaper" : "outfit"); });
-    S.av = S.av.map(avClamp);
+    ["floor", "wallp"].forEach((k) => { if (!owned(S[k])) S[k] = defaultOf(ITEMS, k === "floor" ? "flooring" : "wallpaper"); });
+    S.chars = S.chars.slice(0, slots());
+    S.chars.forEach((c) => { if (!owned(c.look)) c.look = LOOK0; c.av = c.av.map(avClamp); });
     if (saved && S.items.length < before) setTimeout(() => toast("방에 못 놓는 물건은 목록으로 돌아갔어요"), 300);
   }
   /* ---------- 그리기 ---------- */
@@ -272,11 +281,38 @@ export async function roomView(app, opts) {
     const b = itemBox(o), it = K(o.k);
     o.el = img(itemImg(o), b.x, b.y, b.w, b.h, b.z, (e) => { e.className = "it" + (sel === o ? " sel" : "") + (placeOf(it) === "pet" ? " pet" : ""); e.style.transform = b.t; e.dataset.id = o.id; e.alt = it.name; });
   }
-  let avEl;
-  function avBox() { const f = tex("outfit"); const [x, y] = P(S.av[0], S.av[1]); const h = 1.25 * VM, w = h / (AR[f] || 602 / 300);
-    return { left: ox + x - w / 2 + "px", top: oy + y - h + 4 + "px", width: w + "px", height: h + "px", zIndex: 5000,  /* 가구 뒤에 숨지 않게 늘 맨 앞 */ transform: S.face ? "scaleX(-1)" : "" }; }
-  function drawAvatar() { avEl = img(tex("outfit"), 0, 0, 0, 0, 0); Object.assign(avEl.style, avBox()); }
-  const placeAvatar = () => { S.av = S.av.map(avClamp); Object.assign(avEl.style, avBox()); };
+  // 캐릭터 그림은 모두 높이 680px 틀(발이 아래 끝). 예전 602px 키가 1.25m 로 보이게 틀 전체를 1.25m × 680/602 로 그린다.
+  function avBox(c) { const f = K(c.look).img; const [x, y] = P(c.av[0], c.av[1]); const h = 1.25 * VM * 680 / 602, w = h / (AR[f] || 680 / 300);
+    return { left: ox + x - w / 2 + "px", top: oy + y - h + 4 + "px", width: w + "px", height: h + "px",
+      zIndex: 5000 + Math.round((c.av[0] + c.av[1]) * 10),  /* 가구 뒤에 숨지 않게 늘 맨 앞, 캐릭터끼리는 앞뒤 순서대로 */ transform: c.face ? "scaleX(-1)" : "" }; }
+  function drawAvatar() {
+    S.chars.forEach((c, k) => { c.el = img(K(c.look).img, 0, 0, 0, 0, 0, (e) => { e.className = "rm-av" + (k === cur && S.chars.length > 1 ? " on" : ""); e.dataset.ch = k; e.alt = `캐릭터 ${k + 1}`; }); Object.assign(c.el.style, avBox(c)); });
+  }
+  const placeAvatar = (c) => { c.av = c.av.map(avClamp); if (c.el) Object.assign(c.el.style, avBox(c)); };
+  function pickChar(k) { if (k === cur || !S.chars[k]) return; cur = k; S.chars.forEach((c, i) => c.el && c.el.classList.toggle("on", i === cur && S.chars.length > 1)); drawPanel(); }
+  // 새 캐릭터 자리: 가구가 없고 다른 캐릭터와 겹치지 않는 칸, 방 가운데에 가까운 곳부터
+  function charSpot() {
+    const mid = N() / 2, cells = [];
+    for (let i = 0; i < N(); i++) for (let j = 0; j < N(); j++) cells.push([i, j]);
+    cells.sort((a, b) => Math.hypot(a[0] - mid, a[1] - mid) - Math.hypot(b[0] - mid, b[1] - mid));
+    const free = ([i, j], d) => !blocked(i, j) && i < N() - 1 && j < N() - 1 && !S.chars.some((x) => Math.hypot(x.av[0] - (i + 0.5), x.av[1] - (j + 0.5)) < d);
+    const c = cells.find((x) => free(x, 2)) || cells.find((x) => free(x, 1));
+    return c ? [avClamp(c[0] + 0.5), avClamp(c[1] + 0.5)] : [avClamp(mid), avClamp(mid)];
+  }
+  async function addChar() {
+    if (S.chars.length >= LIMIT) { toast(`지금 방에는 ${LIMIT}명까지 살 수 있어요. 방이 넓어지면 2명씩 더 데려올 수 있어요`); return; }
+    if (S.chars.length >= slots()) {
+      const price = cfg.charPrice || 0;
+      if (!opts.test && !confirm(`캐릭터를 한 명 더 데려올까요? ${fmtP(price)}P를 써요`)) return;
+      const r = await opts.buy({ id: "char_slot", name: "캐릭터", price, level: 0, slot: true });
+      if (!r.ok) { toast(r.msg); return; }
+      toast(r.free ? "캐릭터가 한 명 더 왔어요 (시험 모드, 포인트 그대로)" : price ? `캐릭터가 한 명 더 왔어요! -${fmtP(price)}P` : "캐릭터가 한 명 더 왔어요!");
+    }
+    const used = new Set(S.chars.map((c) => c.look));
+    const look = (ITEMS.find((it) => placeOf(it) === "avatar" && owned(it.id) && !used.has(it.id)) || K(LOOK0)).id;
+    S.chars.push({ av: charSpot(), face: 0, look }); cur = S.chars.length - 1;
+    save(); draw(); drawPanel();
+  }
   let tt; function toast(m) { toastEl.textContent = m; toastEl.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("on"), 2000); }
 
   /* ---------- 꾸미기 · 고른 가구 옆 버튼 2개 ---------- */
@@ -322,7 +358,7 @@ export async function roomView(app, opts) {
   }
   function useItem(it) {
     const place = placeOf(it);
-    if (place === "floortex") S.floor = it.id; else if (place === "walltex") S.wallp = it.id; else if (place === "avatar") S.outfit = it.id;
+    if (place === "floortex") S.floor = it.id; else if (place === "walltex") S.wallp = it.id; else if (place === "avatar") CH().look = it.id;
     else {
       if (left(it.id) <= 0) { toast("남은 것이 없어요. 방에 있는 것을 '넣기' 하거나 더 사요"); return; }
       const o = { k: it.id, id: uid++ };
@@ -337,7 +373,7 @@ export async function roomView(app, opts) {
 
   /* ---------- 오른쪽 목록: 분류 줄 + 전체/보유중, 칸마다 '배치'·'구매' ---------- */
   const UI = { mine: false, top: "furniture", sub: "all" };
-  const inUse = (it) => S.floor === it.id || S.wallp === it.id || S.outfit === it.id;
+  const inUse = (it) => S.floor === it.id || S.wallp === it.id || CH().look === it.id;
   function drawPanel() {
     const mine = UI.mine;
     const visible = ITEMS.filter((it) => mine ? owned(it.id) > 0 : !it.hidden);
@@ -350,7 +386,7 @@ export async function roomView(app, opts) {
       const lock = !opts.test && (it.level || 0) > opts.stage, have = owned(it.id), placed = isPlaced(it);
       const price = lock ? `🔒 ${it.level}단계` : it.price ? `${fmtP(it.price)}P` : "기본";
       const put = have ? el("button", { type: "button", class: "rm-b put", disabled: placed ? left(it.id) <= 0 : inUse(it), onclick: () => useItem(it),
-        title: placed && left(it.id) <= 0 ? "가진 것을 모두 놓았어요" : null }, "배치") : null;
+        title: placed && left(it.id) <= 0 ? "가진 것을 모두 놓았어요" : null }, placeOf(it) === "avatar" ? "입히기" : "배치") : null;
       const buy = it.price ? el("button", { type: "button", class: "rm-b buy", disabled: lock || (!opts.test && opts.balance() < it.price), onclick: () => buyItem(it),
         title: lock ? `${stageText(it.level)}부터 살 수 있어요` : !opts.test && opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, "구매하기") : null;
       return el("div", { class: "rm-card" + (lock && !have ? " lock" : "") + (have ? " have" : "") },
@@ -364,8 +400,15 @@ export async function roomView(app, opts) {
       el("div", { class: "rm-topsrow" },
         el("div", { class: "rm-tops", role: "tablist" }, CATS.map((c) => el("button", { type: "button", role: "tab", "aria-selected": String(c.id === UI.top), class: topsWith.has(c.id) ? null : "dim",
           onclick: () => { UI.top = c.id; UI.sub = "all"; drawPanel(); } }, c.name.replace(/\s+/g, "")))),
-        el("button", { type: "button", class: "rm-own-tg", "aria-pressed": String(mine), onclick: () => { UI.mine = !UI.mine; drawPanel(); },
-          title: "누를 때마다 전체 ↔ 보유중" }, el("span", { class: mine ? null : "on" }, "전체"), el("span", { class: mine ? "on" : null }, "보유중"))),
+        el("div", { class: "rm-side" },
+          el("button", { type: "button", class: "rm-own-tg", "aria-pressed": String(mine), onclick: () => { UI.mine = !UI.mine; drawPanel(); },
+            title: "누를 때마다 전체 ↔ 보유중" }, el("span", { class: mine ? null : "on" }, "전체"), el("span", { class: mine ? "on" : null }, "보유중")),
+          el("div", { class: "rm-chars", role: "group", "aria-label": "내 캐릭터" }, S.chars.map((c, k) =>
+            el("button", { type: "button", class: "rm-ch", "aria-pressed": String(k === cur), title: `캐릭터 ${k + 1} · ${K(c.look).name}`, "aria-label": `캐릭터 ${k + 1} 고르기`,
+              onclick: () => { pickChar(k); } }, el("img", { src: U(K(c.look).img), alt: "" })))),
+          el("button", { type: "button", class: "rm-ch-add", onclick: () => addChar(), disabled: S.chars.length >= LIMIT,
+            title: S.chars.length >= LIMIT ? `지금 방에는 ${LIMIT}명까지 · 방이 넓어지면 2명씩 더` : S.chars.length < slots() ? "캐릭터 데려오기" : `캐릭터 한 명 더 · ${fmtP(cfg.charPrice || 0)}P` },
+            "+ 캐릭터", el("small", null, S.chars.length >= LIMIT ? `${S.chars.length}/${LIMIT}명` : S.chars.length < slots() ? "무료" : `${fmtP(cfg.charPrice || 0)}P`)))),
       cat.subs.length > 1 ? el("div", { class: "rm-subs" }, [{ id: "all", name: "전체" }, ...cat.subs].map((s) => el("button", { type: "button", class: "pill", "aria-pressed": String(UI.sub === s.id),
         onclick: () => { UI.sub = s.id; drawPanel(); } }, s.name))) : null,
       list.length ? el("div", { class: "rm-grid" }, list.map(card))
@@ -391,26 +434,28 @@ export async function roomView(app, opts) {
   function walkTarget(x, y) {
     const [gi, gj] = toGrid(x, y); const i = Math.floor(gi), j = Math.floor(gj);
     if (i < 0 || j < 0 || i >= N() || j >= N()) return;
-    walkTo(avClamp(i + 0.5), avClamp(j + 0.5));
+    walkTo(CH(), avClamp(i + 0.5), avClamp(j + 0.5));
   }
-  function walkTo(ti, tj) {
-    cancelAnimationFrame(walk);
-    const [sx] = P(S.av[0], S.av[1]), [tx] = P(ti, tj); S.face = tx > sx ? 1 : 0;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { S.av = [ti, tj]; placeAvatar(); save(); return; }
+  function walkTo(c, ti, tj) {
+    cancelAnimationFrame(c.walk);
+    const [sx] = P(c.av[0], c.av[1]), [tx] = P(ti, tj); c.face = tx > sx ? 1 : 0;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { c.av = [ti, tj]; placeAvatar(c); save(); return; }
     let last = performance.now();
     const step = (now) => {
       if (!stage.isConnected) return;
       const dt = Math.max(0, (now - last) / 1000); last = now;
-      const di = ti - S.av[0], dj = tj - S.av[1], dist = Math.hypot(di, dj), v = 6 * dt;
-      if (!Number.isFinite(dist) || !(dist > Math.max(v, 1e-3))) { S.av = [ti, tj]; placeAvatar(); save(); return; }
-      S.av = [S.av[0] + di / dist * v, S.av[1] + dj / dist * v]; placeAvatar(); walk = requestAnimationFrame(step);
+      const di = ti - c.av[0], dj = tj - c.av[1], dist = Math.hypot(di, dj), v = 6 * dt;
+      if (!Number.isFinite(dist) || !(dist > Math.max(v, 1e-3))) { c.av = [ti, tj]; placeAvatar(c); save(); return; }
+      c.av = [c.av[0] + di / dist * v, c.av[1] + dj / dist * v]; placeAvatar(c); c.walk = requestAnimationFrame(step);
     };
-    walk = requestAnimationFrame(step);
+    c.walk = requestAnimationFrame(step);
   }
   let drag = null;
   stage.addEventListener("pointerdown", (e) => {
     const t = e.target.closest(".it"); const [x, y] = toWorld(e);
     if (e.target.closest(".rm-float,.rm-deco,.rm-zoom")) return;
+    const avT = e.target.closest(".rm-av");
+    if (avT && !deco) { pickChar(+avT.dataset.ch); drag = null; return; }   // 캐릭터를 누르면 그 캐릭터를 고름
     const floor = () => { stage.setPointerCapture(e.pointerId); return { floor: true, sx: e.clientX, sy: e.clientY, x, y, px: panX, py: panY }; };
     if (t && !deco) {
       const orig = S.items.find((o) => o.id == t.dataset.id);

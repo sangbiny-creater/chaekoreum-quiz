@@ -4,7 +4,7 @@
 
 // 분류: 큰 분류(탭) → 작은 분류(칩). 작은 분류마다 놓는 방식(place)이 정해져 있다
 //  place: floor = 바닥에 놓는 가구 · flat = 바닥에 까는 것(러그, 다른 가구와 겹쳐도 됨) · wall = 벽에 거는 것 · cover = 창문 위에 다는 것(커튼)
-//         floortex = 바닥재(바닥 전체) · walltex = 벽지(벽 전체) · avatar = 아바타 머리·옷(아바타 그림 전체를 바꿈) · pet = 펫(바닥 한 칸, 살짝 움직임)
+//         floortex = 바닥재(바닥 전체) · walltex = 벽지(벽 전체) · avatar = 캐릭터 머리·옷(캐릭터 그림 전체를 바꿈) · pet = 펫(바닥 한 칸, 살짝 움직임)
 export const CATS = [
   { id: "furniture", name: "가구", subs: [
     { id: "bed", name: "침대", place: "floor" },
@@ -28,7 +28,7 @@ export const CATS = [
   { id: "pet", name: "펫", subs: [
     { id: "pet", name: "펫", place: "pet" },
     { id: "pethouse", name: "펫 집", place: "floor" }] },
-  { id: "avatar", name: "아바타", subs: [
+  { id: "avatar", name: "캐릭터", subs: [
     { id: "hair", name: "머리", place: "avatar" },
     { id: "outfit", name: "옷", place: "avatar" }] },
 ];
@@ -71,21 +71,52 @@ export const DEFAULT_ITEMS = [
   { id: "bed_12", name: "우주 로켓 침대", cat: "bed", price: 500, level: 2, img: "bed_12.webp", w: 2, h: 4, dw: 1.5, lift: 4 },
   { id: "wall_basic", name: "기본 벽지", cat: "wallpaper", price: 0, level: 0, img: "wall.webp", starter: 1 },
   { id: "floor_basic", name: "기본 나무 바닥", cat: "flooring", price: 0, level: 0, img: "floor.webp", starter: 1 },
-  { id: "outfit_basic", name: "기본 옷", cat: "outfit", price: 0, level: 0, img: "avatar.webp", starter: 1 },
+  { id: "outfit_basic", name: "기본 캐릭터", cat: "outfit", price: 0, level: 0, img: "avatar.webp", starter: 1 },
   { id: "avatar_girl", name: "갈색 단발머리", cat: "hair", price: 0, level: 0, img: "avatar_girl.webp", starter: 1 },
   { id: "avatar_boy", name: "까만 짧은 머리", cat: "hair", price: 0, level: 0, img: "avatar_boy.webp", starter: 1 },
+  // 캐릭터 그림은 모두 높이 680px 틀, 발이 아래 끝 (room.js 가 이 틀로 크기를 맞춤). g = 단발 여자, b = 짧은 머리 남자
+  { id: "hair_g01", name: "머리띠 긴 생머리", cat: "hair", price: 150, level: 0, img: "hair_g01.webp" },
+  { id: "hair_g02", name: "양갈래 머리", cat: "hair", price: 150, level: 0, img: "hair_g02.webp" },
+  { id: "hair_g03", name: "리본 포니테일", cat: "hair", price: 150, level: 0, img: "hair_g03.webp" },
+  { id: "hair_g04", name: "똥머리", cat: "hair", price: 150, level: 0, img: "hair_g04.webp" },
+  { id: "hair_g05", name: "핀 꽂은 단발", cat: "hair", price: 150, level: 0, img: "hair_g05.webp" },
+  { id: "hair_g06", name: "긴 웨이브 머리", cat: "hair", price: 150, level: 0, img: "hair_g06.webp" },
+  { id: "hair_b01", name: "바가지 머리", cat: "hair", price: 150, level: 0, img: "hair_b01.webp" },
+  { id: "hair_b02", name: "곱슬머리", cat: "hair", price: 150, level: 0, img: "hair_b02.webp" },
+  { id: "hair_b03", name: "짧은 스포츠머리", cat: "hair", price: 150, level: 0, img: "hair_b03.webp" },
+  { id: "hair_b04", name: "삐죽 머리", cat: "hair", price: 150, level: 0, img: "hair_b04.webp" },
+  { id: "hair_b05", name: "옆가르마 머리", cat: "hair", price: 150, level: 0, img: "hair_b05.webp" },
+  { id: "hair_b06", name: "부스스한 머리", cat: "hair", price: 150, level: 0, img: "hair_b06.webp" },
+  { id: "outfit_g01", name: "별무늬 잠옷", cat: "outfit", price: 250, level: 0, img: "outfit_g01.webp" },
+  { id: "outfit_g02", name: "노란 비옷", cat: "outfit", price: 250, level: 0, img: "outfit_g02.webp" },
+  { id: "outfit_g03", name: "공주 드레스", cat: "outfit", price: 400, level: 1, img: "outfit_g03.webp" },
+  { id: "outfit_g04", name: "치마 교복", cat: "outfit", price: 250, level: 0, img: "outfit_g04.webp" },
+  { id: "outfit_g05", name: "여름 원피스", cat: "outfit", price: 250, level: 0, img: "outfit_g05.webp" },
+  { id: "outfit_g06", name: "분홍 겨울 외투", cat: "outfit", price: 300, level: 0, img: "outfit_g06.webp" },
+  { id: "outfit_g07", name: "우주복 (단발)", cat: "outfit", price: 400, level: 1, img: "outfit_g07.webp" },
+  { id: "outfit_b01", name: "달무늬 잠옷", cat: "outfit", price: 250, level: 0, img: "outfit_b01.webp" },
+  { id: "outfit_b02", name: "파란 비옷", cat: "outfit", price: 250, level: 0, img: "outfit_b02.webp" },
+  { id: "outfit_b03", name: "기사 옷", cat: "outfit", price: 400, level: 1, img: "outfit_b03.webp" },
+  { id: "outfit_b04", name: "바지 교복", cat: "outfit", price: 250, level: 0, img: "outfit_b04.webp" },
+  { id: "outfit_b05", name: "축구복", cat: "outfit", price: 250, level: 0, img: "outfit_b05.webp" },
+  { id: "outfit_b06", name: "우주복 (짧은 머리)", cat: "outfit", price: 400, level: 1, img: "outfit_b06.webp" },
+  { id: "outfit_b07", name: "분홍 겨울 외투 (짧은 머리)", cat: "outfit", price: 300, level: 0, img: "outfit_b07.webp" },
 ];
 // 방 크기: [읽은 책 수, 한 변 칸 수]. 읽은 책 = 10문제 이상·정답률 60% 이상 (points.js readBooks, POLICY.roomSizes 와 처음 값이 같음)
 export const DEFAULT_SIZES = [[0, 4], [10, 5], [30, 6], [50, 7], [75, 8], [100, 9], [140, 10]];
 // 되팔 때 돌려주는 비율 (산 값 × 비율, 내림)
 export const DEFAULT_SELL_RATE = 0.5;
+// 캐릭터 한 명 더 데려오는 값(P). 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있다 (4×4 방은 1명)
+export const DEFAULT_CHAR_PRICE = 300;
+export const charLimit = (n) => 1 + 2 * Math.max(0, n - 4);
 export const MAX_ROOM = 10;
 
 export function normConfig(d) {
   const items = Array.isArray(d && d.items) && d.items.length ? d.items : DEFAULT_ITEMS;
   const sizes = Array.isArray(d && d.sizes) && d.sizes.length ? d.sizes.map((x) => Array.isArray(x) ? x : [x.need, x.size]) : DEFAULT_SIZES;
   const sellRate = d && typeof d.sellRate === "number" ? d.sellRate : DEFAULT_SELL_RATE;
-  return { items: items.map((x) => ({ ...x })), sizes: sizes.map((x) => [Number(x[0]) || 0, Math.min(MAX_ROOM, Number(x[1]) || 4)]).sort((a, b) => a[0] - b[0]), sellRate, updatedAt: (d && d.updatedAt) || 0 };
+  const charPrice = d && typeof d.charPrice === "number" ? d.charPrice : DEFAULT_CHAR_PRICE;
+  return { items: items.map((x) => ({ ...x })), sizes: sizes.map((x) => [Number(x[0]) || 0, Math.min(MAX_ROOM, Number(x[1]) || 4)]).sort((a, b) => a[0] - b[0]), sellRate, charPrice, updatedAt: (d && d.updatedAt) || 0 };
 }
 export const sellPrice = (it, rate) => Math.floor((it.price || 0) * rate);
 // Firestore 에는 sizes 를 [[0,4],...] 로 못 넣어서(배열 안 배열) {need,size} 로 바꿔 저장

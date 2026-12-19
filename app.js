@@ -1,7 +1,7 @@
 import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261213d";
-import { roomView } from "./room.js?v=20261218a";
-import * as RC from "./room-catalog.js?v=20261214b";
+import { roomView } from "./room.js?v=20261219b";
+import * as RC from "./room-catalog.js?v=20261219a";
 import * as DY from "./diary.js?v=20261218h";
 const LANGS = {ko:"한글", en:"영어"};
 const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
@@ -1164,7 +1164,7 @@ async function roomPage(){
     save: room => { if (!same()) return; A.cur.room = room; syncProfileList(["room"]); saveProfile({room}); },
     buy: async it => {
       if (!same()) return {ok:false, msg:"사용자가 바뀌었어요"};
-      if (!it.price) return {ok:false, msg:"기본으로 있는 물건이에요"};
+      if (!it.price && !it.slot) return {ok:false, msg:"기본으로 있는 물건이에요"};
       if (test){ const inv = {...invOf(), [it.id]: (invOf()[it.id]||0) + 1};
         try{ await fs.updateDoc(profRef(pid), {inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
         A.cur.inv = inv; syncProfileList(["inv"]); return {ok:true, free:true}; }
