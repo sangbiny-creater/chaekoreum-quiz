@@ -62,7 +62,7 @@
 - [엽기과학자 프래니4 - 타임머신타고 시간여행](https://book.brown-crab.com/books/bmxdmkqjjptsh9/) — 짐 벤튼 글·그림, 36문제
 - [엽기과학자 프래니5 - 지구 최후의 날 시한폭탄](https://book.brown-crab.com/books/bmxdmlr5vsqnqn/) — 짐 벤트 글·그림, 38문제
 - [엽기과학자 프래니6 - 복제로봇과 프래니의 대결](https://book.brown-crab.com/books/bmxdmmt1u3q5ln/) — 짐 벤튼 글·그림, 41문제
-- [엽기과학자 프래니7 - 반장선거에 나간 프래니](https://book.brown-crab.com/books/bmxdmnn2nqd9de/) — 짐 벤튼 글, 짐 벤튼 그림, 43문제
+- [엽기과학자 프래니7 - 반장선거에 나간 프래니](https://book.brown-crab.com/books/bmxdmnn2nqd9de/) — 짐 벤튼 글, 짐 벤튼 그림, 42문제
 - [엽기과학자 프래니8 - 머리카락 괴물의 습격](https://book.brown-crab.com/books/bmxdmommmtnogu/) — 짐 벤트 글·그림, 37문제
 - [엽기과학자 프래니9 - 재앙을 부르는 악마의 머핀](https://book.brown-crab.com/books/bmxdmpfn09v1dz/) — 짐 벤튼 글·그림, 37문제
 - [오즈의 마법사](https://book.brown-crab.com/books/bmx9r62fztvhn9/) — 원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥, 31문제
@@ -122,6 +122,7 @@
 - [하하 자매 떡 집](https://book.brown-crab.com/books/bmxkaewav6cwd6/) — 김리리 글, 김이랑 그림, 17문제
 - [학교가 사라진 날](https://book.brown-crab.com/books/bmxbey1z3lj4em/) — 고정욱 글, 허구 그림, 21문제
 - [할머니는 1학년](https://book.brown-crab.com/books/bmxdmqt325ji36/) — 김인자 글, 조미애 그림, 4문제
+- [해님 달님 떡집](https://book.brown-crab.com/books/bmxtyxfs7g67p3/) — 김리리 글, 김이랑 그림, 12문제
 - [행복한 왕자](https://book.brown-crab.com/books/bmxjxt6uysrt3s/) — 오스카 와일드 글, 조르주 르루안 그림, 5문제
 - [행복한 청소부](https://book.brown-crab.com/books/bmxjxzb5kfwotu/) — 모니카 페트 글, 안토니 보라틴스키 그림, 4문제
 - [홍당무](https://book.brown-crab.com/books/bmx4qpa0rl2573/) — 원작 쥘 르나르, 글 양태석, 그림 라임스튜디오, 33문제

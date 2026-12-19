@@ -5856,11 +5856,12 @@
    "lang": "ko",
    "grade": "g34",
    "cover": "covers/bmxdmnn2nqd9de.jpg",
-   "count": 43,
+   "count": 42,
    "chapters": [
     {
      "no": 1,
      "title": "엽기 과학자 프래니의 집",
+     "label": "1",
      "count": 2,
      "pages": 11,
      "start": 2
@@ -5868,6 +5869,7 @@
     {
      "no": 2,
      "title": "구멍 뚫린 의자",
+     "label": "2",
      "count": 2,
      "pages": 11,
      "start": 13
@@ -5875,6 +5877,7 @@
     {
      "no": 3,
      "title": "슬슬 시작해 볼까",
+     "label": "3",
      "count": 3,
      "pages": 9,
      "start": 24
@@ -5882,6 +5885,7 @@
     {
      "no": 4,
      "title": "이렇게 좋은 생각을 아무도 몰라 주다니",
+     "label": "4",
      "count": 3,
      "pages": 6,
      "start": 33
@@ -5889,6 +5893,7 @@
     {
      "no": 5,
      "title": "너희들이 바라는 걸 다 들어주지",
+     "label": "5",
      "count": 2,
      "pages": 6,
      "start": 39
@@ -5896,6 +5901,7 @@
     {
      "no": 6,
      "title": "걸음아, 나 살려라",
+     "label": "6",
      "count": 3,
      "pages": 7,
      "start": 45
@@ -5903,6 +5909,7 @@
     {
      "no": 7,
      "title": "꿰매 보자, 꿰매 보자",
+     "label": "7",
      "count": 2,
      "pages": 6,
      "start": 52
@@ -5910,6 +5917,7 @@
     {
      "no": 8,
      "title": "알쏭달쏭한 녀석을 만들어 보자",
+     "label": "8",
      "count": 4,
      "pages": 15,
      "start": 58
@@ -5917,6 +5925,7 @@
     {
      "no": 9,
      "title": "위풍당당 프래니",
+     "label": "9",
      "count": 4,
      "pages": 9,
      "start": 73
@@ -5924,13 +5933,15 @@
     {
      "no": 10,
      "title": "내친김에 더 나아가 볼까",
-     "count": 3,
+     "label": "10",
+     "count": 2,
      "pages": 8,
      "start": 82
     },
     {
      "no": 11,
      "title": "본다, 본다, 너를 본다",
+     "label": "11",
      "count": 4,
      "pages": 9,
      "start": 90
@@ -5938,6 +5949,7 @@
     {
      "no": 12,
      "title": "가만히 누워서 천리를 본다네",
+     "label": "12",
      "count": 2,
      "pages": 9,
      "start": 99
@@ -5945,6 +5957,7 @@
     {
      "no": 13,
      "title": "세상의 왕이 될 거야",
+     "label": "13",
      "count": 3,
      "pages": 7,
      "start": 108
@@ -5952,6 +5965,7 @@
     {
      "no": 14,
      "title": "어서 나를 구해 줘!",
+     "label": "14",
      "count": 3,
      "pages": 15,
      "start": 115
@@ -5959,12 +5973,13 @@
     {
      "no": 15,
      "title": "정치가 적성에 안 맞았을 뿐이야",
+     "label": "15",
      "count": 3,
      "pages": 9,
      "start": 130
     }
    ],
-   "updatedAt": 1797043684868,
+   "updatedAt": 1797505857136,
    "createdAt": 1796669542031,
    "intro": ""
   },
@@ -9594,6 +9609,29 @@
    ],
    "updatedAt": 1796524733816,
    "createdAt": 1796523285234,
+   "intro": ""
+  },
+  {
+   "id": "bmxtyxfs7g67p3",
+   "title": "해님 달님 떡집",
+   "author": "김리리 글, 김이랑 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "grade": "g34",
+   "cover": "covers/bmxtyxfs7g67p3.jpg",
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 12,
+     "pages": 76,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797657865451,
+   "createdAt": 1797657613351,
    "intro": ""
   },
   {
