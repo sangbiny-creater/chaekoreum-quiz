@@ -132,7 +132,7 @@ function toast(msg){
   t.textContent = msg; t.classList.remove("show"); void t.offsetWidth; t.classList.add("show");
   clearTimeout(toastTimer); toastTimer = setTimeout(()=>t.classList.remove("show"), 1800);
 }
-function show(...nodes){ app.replaceChildren(...nodes); }
+function show(...nodes){ app.replaceChildren(...nodes.flat(Infinity).filter(n => n != null && n !== false)); }
 // 아이콘 (단순한 선 그림)
 const svg = (d, extra) => { const t = document.createElement("template");
   t.innerHTML = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" ${extra||""}>${d}</svg>`; return t.content.firstChild; };
