@@ -140,20 +140,21 @@ export const DEFAULT_ITEMS = [
   { id: "outfit_b07", name: "분홍 겨울 외투 (짧은 머리)", cat: "outfit", price: 300, level: 0, img: "outfit_b07.webp" },
 ];
 // 방 크기: [읽은 책 수, 한 변 칸 수]. 읽은 책 = 10문제 이상·정답률 60% 이상 (points.js readBooks, POLICY.roomSizes 와 처음 값이 같음)
-export const DEFAULT_SIZES = [[0, 4], [10, 5], [30, 6], [50, 7], [75, 8], [100, 9], [140, 10]];
+export const DEFAULT_SIZES = [[0, 6], [10, 7], [30, 8], [50, 9], [75, 10], [100, 11], [140, 12]];
 // 되팔 때 돌려주는 비율 (산 값 × 비율, 내림)
 export const DEFAULT_SELL_RATE = 0.5;
-// 캐릭터 한 명 더 데려오는 값(P). 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있다 (4×4 방은 1명)
+// 캐릭터 한 명 더 데려오는 값(P). 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있다 (처음 6×6 방은 1명)
 export const DEFAULT_CHAR_PRICE = 300;
-export const charLimit = (n) => 1 + 2 * Math.max(0, n - 4);
-export const MAX_ROOM = 10;
+// 처음 방(6×6)은 1명 — 방 크기를 4×4→6×6으로 키운 뒤에도 단계마다 데려올 수 있는 수는 예전과 같게
+export const charLimit = (n) => 1 + 2 * Math.max(0, n - 6);
+export const MAX_ROOM = 12;
 
 export function normConfig(d) {
   const items = Array.isArray(d && d.items) && d.items.length ? d.items : DEFAULT_ITEMS;
   const sizes = Array.isArray(d && d.sizes) && d.sizes.length ? d.sizes.map((x) => Array.isArray(x) ? x : [x.need, x.size]) : DEFAULT_SIZES;
   const sellRate = d && typeof d.sellRate === "number" ? d.sellRate : DEFAULT_SELL_RATE;
   const charPrice = d && typeof d.charPrice === "number" ? d.charPrice : DEFAULT_CHAR_PRICE;
-  return { items: items.map((x) => ({ ...x })), sizes: sizes.map((x) => [Number(x[0]) || 0, Math.min(MAX_ROOM, Number(x[1]) || 4)]).sort((a, b) => a[0] - b[0]), sellRate, charPrice, updatedAt: (d && d.updatedAt) || 0 };
+  return { items: items.map((x) => ({ ...x })), sizes: sizes.map((x) => [Number(x[0]) || 0, Math.min(MAX_ROOM, Number(x[1]) || 6)]).sort((a, b) => a[0] - b[0]), sellRate, charPrice, updatedAt: (d && d.updatedAt) || 0 };
 }
 export const sellPrice = (it, rate) => Math.floor((it.price || 0) * rate);
 // Firestore 에는 sizes 를 [[0,4],...] 로 못 넣어서(배열 안 배열) {need,size} 로 바꿔 저장

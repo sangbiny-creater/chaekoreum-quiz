@@ -2,7 +2,7 @@
 //  포인트 내역은 푼 기록(plays)에 함께 남는다: pt(받은 P), ptd(챕터별 계산·보너스·하루 한도), ptTotal(받은 뒤 누적).
 //  ptd·ptTotal 이 없는 예전 판은 points.js applyPlay 를 같은 순서로 다시 돌려 사유를 짐작하고, 점수는 저장된 pt 를 그대로 쓴다.
 //  pt 도 없는 판(포인트 제도 전)은 0P, 소급 지급(pts.retro)은 따로 한 줄. 마지막에 저장된 누적과 다르면 '기록 없는 차이' 한 줄.
-import * as PT from "../points.js?v=20261220a";
+import * as PT from "../points.js?v=20261220b";
 
 const fmtP = (n) => (n > 0 ? "+" : "") + (n || 0).toLocaleString("ko-KR") + "P";
 const when = (t) => new Date(t).toLocaleString("ko-KR", { year: "2-digit", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });

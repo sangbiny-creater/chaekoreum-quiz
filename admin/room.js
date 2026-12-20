@@ -2,8 +2,8 @@
 //  저장: Firestore site/room { items, sizes:[{need,size}], sellRate, charPrice, updatedAt } — 누구나 읽기, 관리자만 쓰기 (firestore.rules site/{key})
 //  분류는 room-catalog.js 의 CATS 를 사이트와 똑같이 쓴다. 그림 파일은 img/room/ 에 Claude가 올린다(여기서는 파일 이름만 고름).
 import * as F from "../fb.js?v=20261204c";
-import * as RC from "../room-catalog.js?v=20261219c";
-import * as PT from "../points.js?v=20261220a";
+import * as RC from "../room-catalog.js?v=20261220a";
+import * as PT from "../points.js?v=20261220b";
 const { fs } = F;
 let H, toast, app;
 const R = { view: "set", cfg: null, top: "all", pick: null, dirty: false, retro: null, files: [] };
@@ -52,7 +52,7 @@ export async function roomAdminView() {
   // ---- 방 크기 기준 ----
   const sizeRows = c.sizes.map((row, i) => h("tr", null,
     h("td", null, h("input", { type: "number", min: "0", value: row[0], disabled: i === 0, style: "width:80px", oninput: (e) => { row[0] = Math.max(0, parseInt(e.target.value, 10) || 0); mark(); } }), " 권 이상"),
-    h("td", null, h("select", { onchange: (e) => { row[1] = +e.target.value; mark(); } }, [4, 5, 6, 7, 8, 9, 10].map((n) => h("option", { value: n, selected: row[1] === n }, `${n} × ${n}`)))),
+    h("td", null, h("select", { onchange: (e) => { row[1] = +e.target.value; mark(); } }, [6, 7, 8, 9, 10, 11, 12].map((n) => h("option", { value: n, selected: row[1] === n }, `${n} × ${n}`)))),
     h("td", null, i === 0 ? h("span", { class: "small muted" }, "처음 방") : h("button", { class: "btn", type: "button", onclick: () => { c.sizes.splice(i, 1); mark(); roomAdminView(); } }, "빼기"))));
   const sizeCard = h("section", { class: "card" }, h("h2", null, "방 크기 기준"),
     h("p", { class: "small muted" }, `읽은 책(한 책에서 문제 ${PT.POLICY.readRule.minQ}개 이상, 정답률 ${PT.POLICY.readRule.minPct}% 이상) 수로 방이 넓어져요. 가장 큰 방은 10×10이에요. 10×10 다음에는 새 공간(방)을 추가하는 방식으로 넓힐 계획이에요.`),
@@ -60,7 +60,7 @@ export async function roomAdminView() {
     h("div", { class: "bar", style: "margin-top:8px" },
       h("button", { class: "btn", type: "button", onclick: () => { const last = c.sizes[c.sizes.length - 1]; c.sizes.push([last[0] + 5, Math.min(10, last[1] + 1)]); mark(); roomAdminView(); } }, "+ 기준 줄 추가")),
     h("h3", { style: "margin-top:16px" }, "캐릭터 추가"),
-    h("p", { class: "small muted" }, "4×4 방은 캐릭터 1명이고, 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있어요 (5×5 → 3명, 6×6 → 5명 … 10×10 → 13명). 한 명 더 데려올 때마다 아래 포인트를 써요."),
+    h("p", { class: "small muted" }, "처음 6×6 방은 캐릭터 1명이고, 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있어요 (7×7 → 3명, 8×8 → 5명 … 12×12 → 13명). 한 명 더 데려올 때마다 아래 포인트를 써요."),
     h("label", { class: "small" }, "캐릭터 한 명 값 ", h("input", { type: "number", min: "0", step: "10", value: c.charPrice, style: "width:90px", oninput: (e) => { c.charPrice = Math.max(0, parseInt(e.target.value, 10) || 0); mark(); } }), " P"));
 
   // ---- 아이템 ----
@@ -175,7 +175,7 @@ export function rulesView(c) {
     sec("시험 모드",
       ul("관리자 계정(admins 문서가 있는 계정)의 '최상빈' 사용자만 시험 모드예요.",
         "단계·포인트와 상관없이 살 수 있고 포인트는 줄지 않아요. 확인 창도 뜨지 않아요.",
-        "방 크기 칩(예: 4×4 ▾)을 누르면 4×4~10×10을 직접 고를 수 있어요. 고른 크기는 그 브라우저에만 기억돼요.")),
+        "방 크기 칩(예: 4×4 ▾)을 누르면 6×6~12×12를 직접 고를 수 있어요. 고른 크기는 그 브라우저에만 기억돼요.")),
     sec("다음에 할 것",
       ul("펫: 방 크기가 어느 정도 정해진 뒤, 비싼 아이템으로 추가해요.",
         "친구 방 구경하기, 책 스티커 도감(액자에 걸기)은 아직 없어요.")),
