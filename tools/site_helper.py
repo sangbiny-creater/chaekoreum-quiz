@@ -19,8 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-GRADE_ORDER = ["pre", "g12", "g34", "g56"]
-META_KEYS = ["id", "title", "author", "publisher", "lang", "grade", "cover", "count", "chapters",
+META_KEYS = ["id", "title", "author", "publisher", "lang", "tl", "level", "curr", "cover", "count", "chapters",
              "updatedAt", "createdAt", "intro"]
 Q_KEYS = ["id", "chapter", "no", "question", "choices", "answer", "d", "p"]
 CH_KEYS = ["no", "title", "label", "count", "pages", "start"]
@@ -55,7 +54,9 @@ def clean_book(b):
         qs.append({k: q[k] for k in Q_KEYS if k in q})
     if not qs:
         raise ValueError(f"{b.get('title', bid)}: 게시된 문제가 없어요")
-    meta = {k: b.get(k, "") for k in META_KEYS}
+    meta = {k: b[k] for k in META_KEYS if b.get(k) not in (None, "")}
+    for k in ("title", "author", "publisher", "lang", "cover", "intro"):
+        meta.setdefault(k, "")
     meta["id"] = bid
     meta["chapters"] = [{k: c[k] for k in CH_KEYS if k in c} for c in (b.get("chapters") or [])]
     meta["count"] = len(qs)
@@ -88,6 +89,16 @@ def publish_books(args):
             meta["cover"] = f"covers/{old[0].name}" if old else ""
         (out_books / f"{bid}.json").write_text(
             json.dumps({**meta, "questions": qs}, ensure_ascii=False, indent=1), encoding="utf-8")
+    # 글자 수준(tl): 도서DB가 본문 글자 수로 매긴 내부 값. 바뀐 책이 아니어도 값만 맞춰 둔다 (화면에는 안 보임)
+    levels = {k: int(v) for k, v in (args.get("levels") or {}).items() if ID_RE.match(str(k)) and str(v).isdigit()}
+    for bid, lv in levels.items():
+        f = out_books / f"{bid}.json"
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d.get("tl") != lv:
+            d["tl"] = lv
+            f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     if not args.get("finish", True):
         return {"ok": True, "staged": len(books)}
 
@@ -101,8 +112,9 @@ def publish_books(args):
     for f in out_books.glob("*.json"):
         d = json.loads(f.read_text(encoding="utf-8"))
         d.pop("questions", None)
+        d.pop("grade", None)  # 학년 분류는 없앴다 (2026-12-20)
         lst.append(d)
-    lst.sort(key=lambda m: (GRADE_ORDER.index(m["grade"]) if m.get("grade") in GRADE_ORDER else 9, m.get("title", "")))
+    lst.sort(key=lambda m: m.get("title", ""))
     (ROOT / "data" / "books.json").write_text(json.dumps({"books": lst}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     import build_seo

@@ -20,7 +20,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = {"ko": "한글", "en": "영어"}
 GRADES = {"pre": "예비초", "g12": "초1~2", "g34": "초3~4", "g56": "초5~6"}
-GRADE_ORDER = ["pre", "g12", "g34", "g56"]
 LEVEL_NUM = {"하": 1, "중": 2, "상": 3}
 
 
@@ -107,7 +106,7 @@ def main(dump: Path):
             "author": b.get("author", ""),
             "publisher": b.get("publisher", ""),
             "lang": b.get("lang", "ko"),
-            "grade": b.get("grade", "g12"),
+            **({"tl": int(b["textLevel"])} if b.get("textLevel") else {}),  # 글자 수준(내부용, 화면에 안 보임)
             **({"level": int(b["level"])} if str(b.get("level") or "").isdigit() else {}),
             **({"curr": b["curr"]} if b.get("curr") else {}),
             "cover": cover,
@@ -132,7 +131,7 @@ def main(dump: Path):
         if f.name not in keep_files and f.stem not in live:
             f.unlink()
 
-    index.sort(key=lambda m: (GRADE_ORDER.index(m["grade"]) if m["grade"] in GRADE_ORDER else 9, m["title"]))
+    index.sort(key=lambda m: m["title"])
     (ROOT / "data" / "books.json").write_text(
         json.dumps({"books": index}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"완료: 책 {len(index)}권")

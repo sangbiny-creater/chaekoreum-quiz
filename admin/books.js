@@ -6,10 +6,9 @@ import * as F from "../fb.js?v=20261204c";
 const { fs } = F;
 
 const LANGS = { ko: "한글", en: "영어" };
-const GRADES = { pre: "예비초", g12: "초1~2", g34: "초3~4", g56: "초5~6" };
 const LV = { 1: "하", 2: "중", 3: "상" };
 const NUM = ["①", "②", "③", "④"];
-const META_KEYS = ["title", "author", "publisher", "lang", "grade", "level", "curr", "hidden"];
+const META_KEYS = ["title", "author", "publisher", "lang", "level", "curr", "hidden"];
 // 읽기 단계: 비워 두면 사이트가 쪽수로 정해요(60쪽까지 1단계, 100쪽까지 2단계, 140쪽까지 3단계, 그 위 4단계)
 const LEVELS = { "": "쪽수로 자동", 1: "1단계", 2: "2단계", 3: "3단계", 4: "4단계" };
 const B = { list: null, sel: null, base: null, work: null, q: "", pending: null, openQ: null, texts: null, view: "quiz", text: null };
@@ -78,11 +77,10 @@ export async function booksView(reload) {
         h("button", { class: "btn", type: "button", onclick: () => booksView(true) }, "새로고침")),
       h("p", { class: "small muted" }, `사이트에 올라간 책 ${list.length}권 · 책표지 확인 필요 ${list.filter((b) => !coverOk(b.id)).length}권 · 새 책 등록, 사진 올리기, Claude로 문제 만들기는 도서DB에서 해요.`),
       h("div", { class: "tbl-wrap" }, h("table", null,
-        h("thead", null, h("tr", null, ["도서명", "지은이", "학년", "문제", "본문", "상태", "마지막 수정"].map((t) => h("th", null, t)))),
+        h("thead", null, h("tr", null, ["도서명", "지은이", "문제", "본문", "상태", "마지막 수정"].map((t) => h("th", null, t)))),
         h("tbody", null, list.map((b) => h("tr", { onclick: () => openBook(b.id) },
           h("td", null, b.title, coverOk(b.id) ? null : h("span", { class: "pill warn", style: "margin-left:6px" }, "책표지 확인 필요"), byBook[b.id] ? h("span", { class: "pill bad", style: "margin-left:6px" }, `도서DB 반영 대기 ${byBook[b.id]}`) : null),
           h("td", { class: "small" }, b.author || "—"),
-          h("td", null, GRADES[b.grade] || "—"),
           h("td", null, b.count != null ? b.count : "—"),
           h("td", { class: "small" }, B.texts && B.texts[b.id] ? `${B.texts[b.id].pageCount}쪽` : "—"),
           h("td", null, b.hidden ? h("span", { class: "pill bad" }, "숨김") : h("span", { class: "pill" }, "공개")),
@@ -195,7 +193,7 @@ function textView() {
 function describe(e) {
   const qn = (q) => (q ? `${q.chapter}-${q.no}` : "");
   switch (e.kind) {
-    case "book": return `책 정보 수정 (${Object.keys(e.after || {}).map((k) => ({ title: "도서명", author: "지은이", publisher: "출판사", lang: "언어", grade: "학년", level: "읽기 단계", curr: "교과 연계", hidden: "공개 여부" }[k] || k)).join(", ")})`;
+    case "book": return `책 정보 수정 (${Object.keys(e.after || {}).map((k) => ({ title: "도서명", author: "지은이", publisher: "출판사", lang: "언어", level: "읽기 단계", curr: "교과 연계", hidden: "공개 여부" }[k] || k)).join(", ")})`;
     case "chapter": return `${e.after.no}장 이름: ${e.before.title} → ${e.after.title}`;
     case "q-edit": return `문제 ${qn(e.after)} 수정`;
     case "q-add": return `문제 ${qn(e.after)} 추가`;
@@ -247,7 +245,6 @@ function bookEditor() {
             h("label", { class: "f" }, "지은이", inp("author", "예: 고정욱 글, 이예숙 그림")),
             h("label", { class: "f" }, "출판사", inp("publisher")),
             h("label", { class: "f" }, "언어", sel(W.lang, LANGS, (v) => { W.lang = v; mark(); })),
-            h("label", { class: "f" }, "학년", sel(W.grade, GRADES, (v) => { W.grade = v; mark(); })),
             h("label", { class: "f" }, "읽기 단계", sel(W.level, LEVELS, (v) => { W.level = v; mark(); })),
             h("label", { class: "f" }, "교과 연계", inp("curr", "예: 2-1 국어 수록, 3-1 사회 연계"))),
           h("p", { class: "small muted" }, "교과 연계는 교과서에 실렸거나 연계 도서로 올라 있는 것만 쉼표로 적어요. 적힌 책은 도서목록 '교과서 수록·연계'에 모여요."),
@@ -359,7 +356,7 @@ async function save(btn) {
   btn.disabled = true;
   try {
     const doc = { ...clone(W), questions: W.questions.map(qPub), updatedAt: at, editedBy: by };
-    const meta = { title: W.title, author: W.author, publisher: W.publisher, lang: W.lang, grade: W.grade, level: W.level ? +W.level : null, curr: W.curr || "", hidden: !!W.hidden, count: W.count, chapters: W.chapters, updatedAt: at };
+    const meta = { title: W.title, author: W.author, publisher: W.publisher, lang: W.lang, level: W.level ? +W.level : null, curr: W.curr || "", hidden: !!W.hidden, count: W.count, chapters: W.chapters, updatedAt: at };
     const b = fs.writeBatch(F.db);
     b.set(fs.doc(F.db, "site_books", W.id), doc);
     b.set(fs.doc(F.db, "site", "index"), { books: { [W.id]: meta }, updatedAt: at }, { merge: true });

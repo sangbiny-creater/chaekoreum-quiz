@@ -4,7 +4,10 @@ import { roomView } from "./room.js?v=20261220a";
 import * as RC from "./room-catalog.js?v=20261220a";
 import * as DY from "./diary.js?v=20261218h";
 const LANGS = {ko:"한글", en:"영어"};
-const GRADES = {pre:"예비초", g12:"초1~2", g34:"초3~4", g56:"초5~6"};
+// 글자 수준 tl(1~5): 도서DB가 본문 전체 글자 수로 매긴 내부 값. 화면에는 보이지 않고 추천·다음에 읽을 책에만 쓴다.
+const avgTl = list => { const v = list.map(b=>b&&b.tl).filter(Boolean); return v.length ? v.reduce((s,x)=>s+x,0)/v.length : 0; };
+// 읽던 책과 같은 수준이거나 한 단계 위면 1, 한 단계 아래나 두 단계 위면 0.5, 그 밖은 0 (모르면 0.5)
+const tlFit = (b, target) => { if (!b.tl || !target) return 0.5; const d = b.tl - Math.round(target); return d===0||d===1 ? 1 : d===-1||d===2 ? 0.5 : 0; };
 // 읽기 단계: 백오피스에서 정한 값(level 1~4)이 있으면 그걸, 없으면 책 쪽수로 정한다
 const LEVELS = {1:"1단계", 2:"2단계", 3:"3단계", 4:"4단계"};
 const LEVEL_PAGES = {1:"60쪽까지", 2:"61~100쪽", 3:"101~140쪽", 4:"141쪽부터"};
@@ -15,7 +18,7 @@ const currOf = b => (Array.isArray(b.curr) ? b.curr : String(b.curr||"").split("
 const NUMS = ["①","②","③","④"];
 const app = document.getElementById("app");
 
-const S = { books:null, loadErr:"", filter:{grade:"all", lang:"all", level:"all", curr:false, q:"", sort:"popular"}, bookCache:{}, play:null, sel:null };
+const S = { books:null, loadErr:"", filter:{lang:"all", level:"all", curr:false, q:"", sort:"popular"}, bookCache:{}, play:null, sel:null };
 
 /* ---------- 도우미 ---------- */
 function h(tag, attrs, ...kids){
@@ -159,7 +162,7 @@ async function liveIndex(){
   catch{ if (!S.live) return null; }
   return S.live;
 }
-const LIVE_META = ["title","author","publisher","lang","grade","level","curr","count","chapters","updatedAt"];
+const LIVE_META = ["title","author","publisher","lang","level","curr","count","chapters","updatedAt"];
 function overlay(list, live){
   if (!live) return list;
   return list.map(b=>{
@@ -322,7 +325,7 @@ const PARENT_GUIDES = [
   ["reading-habit","독서 습관 기르기","매일 같은 시간, 짧게"],
   ["reading-log","독서 기록 남기기","독후감보다 가볍게"]];
 // 인기: 많이 푼 순, 같으면 나중에 올린 책 먼저 (푼 횟수는 지금은 이 기기 기록 — 전체 이용 통계는 서버가 생기면 바꾼다)
-// 최신: 나중에 올린 순 · 제목: 가나다 → ABC · 추천: 아이 학년에 맞고 아직 안 푼 책을 날마다 섞어서
+// 최신: 나중에 올린 순 · 제목: 가나다 → ABC · 추천: 읽던 책과 글 양이 비슷하고 아직 안 푼 책을 날마다 섞어서
 const newer = (a,b) => (b.createdAt||b.updatedAt||0)-(a.createdAt||a.updatedAt||0);
 const isHangul = t => /^[\s\p{P}]*[\u3131-\u318E\uAC00-\uD7A3]/u.test(t||"");
 const byTitle = (a,b) => (isHangul(b.title)-isHangul(a.title)) || String(a.title).localeCompare(String(b.title), isHangul(a.title)?"ko":"en", {sensitivity:"base", numeric:true});
@@ -343,13 +346,13 @@ function sortBooks(books, sort){
   if (sort==="pick"){
     const read = readBookIds();
     if (read.size < PICK_MIN) return [];
-    // 푼 책들의 언어·학년·출판사·작가를 세어, 많이 겹치는 안 푼 책부터 (같은 점수는 날마다 섞어서)
+    // 푼 책들의 언어·출판사·작가를 세고 글자 수준(tl)이 가까운지 보아, 많이 겹치는 안 푼 책부터 (같은 점수는 날마다 섞어서)
     const done = books.filter(b=>read.has(b.id));
     const tally = key => { const m={}; done.forEach(b=>key(b).forEach(k=>m[k]=(m[k]||0)+1)); return m; };
-    const gr = tally(b=>b.grade?[b.grade]:[]), pub = tally(b=>b.publisher?[norm(b.publisher)]:[]), au = tally(authorNames);
+    const tlT = avgTl(done), pub = tally(b=>b.publisher?[norm(b.publisher)]:[]), au = tally(authorNames);
     const lg = tally(b=>b.lang?[b.lang]:[]);
     const n = done.length;
-    const score = b => 2*(lg[b.lang]||0)/n + 3*(gr[b.grade]||0)/n + 2*Math.min(1,(pub[norm(b.publisher)]||0)/2) + 3*Math.min(1,Math.max(0,...authorNames(b).map(a=>au[a]||0))/2);
+    const score = b => 2*(lg[b.lang]||0)/n + 3*tlFit(b, tlT) + 2*Math.min(1,(pub[norm(b.publisher)]||0)/2) + 3*Math.min(1,Math.max(0,...authorNames(b).map(a=>au[a]||0))/2);
     const day = Math.floor(Date.now()/864e5);
     const seed = id => { let x=day; for (const c of id) x=(x*31+c.charCodeAt(0))%100003; return x; };
     const sc = {}; list.forEach(b=>sc[b.id]=score(b));
@@ -372,14 +375,13 @@ document.addEventListener("click", e=>{
 
 /* ---------- 도서목록 ---------- */
 const SORTS = {popular:"인기순", new:"최신순", title:"제목순"};
-const GRADE_OPTS = {all:"전학년", ...GRADES};
 const LANG_OPTS = {all:"전체 언어", ...LANGS};
 const LEVEL_OPTS = {all:"전체 단계", ...Object.fromEntries(Object.entries(LEVELS).map(([k,v])=>[k, `${v} · ${LEVEL_PAGES[k]}`]))};
 function listView(){ return homeView(); }
 const flatText = s => String(s||"").toLowerCase().replace(/[\s·.,:'’!?~-]+/g,"");
 function filteredBooks(){
   const f = S.filter;
-  let list = S.books.filter(b=>(f.grade==="all"||b.grade===f.grade)&&(f.lang==="all"||b.lang===f.lang)
+  let list = S.books.filter(b=>(f.lang==="all"||b.lang===f.lang)
     &&(f.level==="all"||String(levelOf(b))===f.level)&&(!f.curr||currOf(b).length));
   list = sortBooks(list, f.sort in SORTS || f.sort==="pick" ? f.sort : "popular");
   const q = flatText(f.q);
@@ -399,7 +401,7 @@ const pageSize = grid => { const c = gridCols(grid); return Math.max(c, Math.flo
 function bookGrid(){
   const list = filteredBooks();
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
-  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 검색어나 학년·단계를 바꿔 보세요." : "아직 준비된 책이 없어요.");
+  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 검색어나 단계를 바꿔 보세요." : "아직 준비된 책이 없어요.");
   const grid = h("div",{class:"bl-grid"});
   const sentinel = h("div",{class:"bl-more","aria-hidden":"true"});
   let shown = 0, io = null;
@@ -453,7 +455,7 @@ function homeView(){
     h("div",{class:"bl-pills",role:"group","aria-label":"정렬"}, Object.entries(SORTS).map(([v,l])=>
       h("button",{type:"button",class:"sort-pill","aria-pressed":String(f.sort===v), onclick:()=>{ f.sort=v; homeView(); }}, l))),
     h("div",{class:"bl-dds"},
-      dropdown("grade", GRADE_OPTS), dropdown("level", LEVEL_OPTS), dropdown("lang", LANG_OPTS),
+      dropdown("level", LEVEL_OPTS), dropdown("lang", LANG_OPTS),
       S.books.some(b=>currOf(b).length) ? h("button",{type:"button",class:"sort-pill","aria-pressed":String(!!f.curr),onclick:()=>{ f.curr=!f.curr; homeView(); }},"교과서 수록·연계") : null));
   let grid = bookGrid();
   show(h("section",{class:"booklist"}, search, h("div",{class:"bl-bar"}, sorts), grid));
@@ -476,7 +478,7 @@ function readBooksByRecent(){
   return S.books.filter(b=>read.has(b.id)).sort((a,b)=>(last[b.id]||0)-(last[a.id]||0));
 }
 S.shelfOpen = {next:false, fav:false, read:false};
-// 다음에 읽을 책: 아직 안 읽은 책 중에서, 최근에 읽은 책들의 학년·단계에 가깝거나 한 단계 위인 책부터
+// 다음에 읽을 책: 아직 안 읽은 책 중에서, 최근에 읽은 책들의 단계·글자 수준에 가깝거나 한 단계 위인 책부터
 //  (교과 연계 책을 조금 앞에, 같은 점수는 날마다 섞어서). 아직 읽은 책이 없으면 1단계부터.
 function nextBooks(){
   const byId = Object.fromEntries(S.books.map(b=>[b.id,b]));
@@ -484,13 +486,12 @@ function nextBooks(){
   const recent = [...readBooksByRecent(), ...DY.diaryBookIds().slice().reverse().map(id=>byId[id])].filter(Boolean).slice(0, 6);
   const lvs = recent.map(levelOf).filter(Boolean);
   const target = lvs.length ? Math.round(lvs.reduce((s,v)=>s+v,0)/lvs.length) : 1;
-  const grades = {}; recent.forEach(b=>grades[b.grade]=(grades[b.grade]||0)+1);
-  const topGrade = Object.entries(grades).sort((a,b)=>b[1]-a[1])[0]?.[0];
+  const tlT = avgTl(recent);
   const langs = new Set(recent.map(b=>b.lang)); if (!langs.size) langs.add("ko");
   const day = Math.floor(Date.now()/864e5);
   const seed = id => { let x=day; for (const c of id) x=(x*31+c.charCodeAt(0))%100003; return x; };
   const score = b => { const l = levelOf(b) || target, d = l - target;
-    return (d===0 ? 0 : d===1 ? 0.5 : Math.abs(d)+0.5) + (topGrade && b.grade!==topGrade ? 1 : 0) - (currOf(b).length ? 0.3 : 0); };
+    return (d===0 ? 0 : d===1 ? 0.5 : Math.abs(d)+0.5) + (1 - tlFit(b, tlT)) - (currOf(b).length ? 0.3 : 0); };
   return S.books.filter(b=>!own.has(b.id) && langs.has(b.lang)).sort((a,b)=>score(a)-score(b) || seed(a.id)-seed(b.id)).slice(0, 12);
 }
 // 접혀 있을 땐 화면 너비에 맞춰 '한 줄'에 들어가는 만큼만 보여 준다 (칸 수는 CSS 격자가 정함, 창 크기가 바뀌면 다시 셈)
@@ -537,7 +538,6 @@ function bestOf(bookId, part){
   const r = playLog().filter(x=>x.bookId===bookId && x.part===part).pop();
   return r && r.total ? r : null;
 }
-const LEVEL_NAMES = {pre:"예비 초등", g12:"초등 저학년 (1~2학년)", g34:"초등 중학년 (3~4학년)", g56:"초등 고학년 (5~6학년)"};
 const COUNT_OPTS = [5, 10, 20];
 // 아이콘 그림 (GPT로 만든 그림이 img/ 에 있으면 쓰고, 없으면 글자만)
 function safeImg(src, attrs){ const im = h("img", {alt:"", ...attrs}); im.addEventListener("error", ()=>im.remove()); im.src = src; return im; }
@@ -592,7 +592,6 @@ function renderBook(b){
         h("dl",{class:"bd-meta"},
           h("dt",null, iconImg("author"), "지은이"), h("dd",null, b.author||"—"),
           h("dt",null, iconImg("publisher"), "출판사"), h("dd",null, b.publisher||"—"),
-          h("dt",null, iconImg("grade"), "학년"), h("dd",null, GRADES[b.grade]||"—"),
           levelOf(b) ? [h("dt",null, iconImg("level"), "읽기 단계"), h("dd",null, `${LEVELS[levelOf(b)]}${bookPages(b) ? ` · ${bookPages(b)}쪽` : ""}`)] : null,
           currOf(b).length ? [h("dt",null, iconImg("intro"), "교과 연계"), h("dd",null, currOf(b).join(", "))] : null),
         h("div",{class:"bd-play"},

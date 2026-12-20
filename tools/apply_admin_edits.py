@@ -17,7 +17,7 @@ import time
 from pathlib import Path
 
 LV = {1: "하", 2: "중", 3: "상"}
-BOOK_KEYS = ["title", "author", "publisher", "lang", "grade", "level", "curr"]
+BOOK_KEYS = ["title", "author", "publisher", "lang", "level", "curr"]
 
 
 def load(p: Path):

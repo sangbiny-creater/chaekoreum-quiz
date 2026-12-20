@@ -7,7 +7,7 @@ data/books.json(공개 책만 들어 있음)만 읽는다. 책 본문·문제·�
 만드는 것
   - books/<id>/index.html     책 소개 페이지 (표지·지은이·출판사·챕터·독후활동 질문·관련 책·같은 시리즈)
   - books/index.html          전체 도서 목록 (많아지면 books/page/<n>/ 로 나눔)
-  - grade/<학년>/index.html    학년별 독서 퀴즈
+  - grade/<예전 학년>/index.html  예전 학년별 주소 → 도서목록으로 옮김 (학년 분류는 없앰)
   - series/<slug>/, theme/<slug>/   시리즈·주제 모음 (tools/series.py, 3권 이상일 때만)
   - guide/<slug>/, guide/index.html 독서 안내 글 (tools/guides.py)
   - 404.html · sitemap.xml · feed.xml(RSS) · llms.txt
@@ -34,8 +34,7 @@ SITE = "https://book.brown-crab.com"
 CSS_V = "20261219s"
 PER_PAGE = 200          # 도서 목록 한 쪽에 보일 책 수
 SITEMAP_MAX = 40000     # 사이트맵 한 파일 최대 주소 수(구글 한도 50,000)
-GRADES = {"g12": ("1-2", "초등 1~2학년", "초등 저학년"), "g34": ("3-4", "초등 3~4학년", "초등 중학년"),
-          "g56": ("5-6", "초등 5~6학년", "초등 고학년")}
+OLD_GRADE_SLUGS = ["1-2", "3-4", "5-6"]   # 예전 학년별 페이지 주소 (검색엔진에 남아 있을 수 있어 도서목록으로 옮겨 준다)
 
 esc = lambda s: html.escape(str(s or ""), quote=True)
 ldj = lambda o: json.dumps(o, ensure_ascii=False).replace("<", "\\u003c")
@@ -247,9 +246,11 @@ def related(b, books, gs):
         seen |= {x["id"] for x in g["books"]}
     w = set(people(b.get("author"))[0])
     same_author = [x for x in books if x["id"] not in seen and w & set(people(x.get("author"))[0])]
-    same_grade = sorted((x for x in books if x["id"] not in seen and x.get("grade") == b.get("grade")),
-                        key=lambda x: h(b["id"] + x["id"]))
-    for x in same_author + same_grade:
+    # 글자 수준(tl, 내부 값)이 가까운 책부터 — 수준을 모르면 섞어서
+    tl = b.get("tl") or 0
+    near = sorted((x for x in books if x["id"] not in seen),
+                  key=lambda x: (abs((x.get("tl") or tl) - tl) if tl else 0, h(b["id"] + x["id"])))
+    for x in same_author + near:
         if x["id"] not in seen and x not in out:
             out.append(x)
         if len(out) >= 6:
@@ -262,7 +263,6 @@ def book_page(b, books, groups):
     path = f"/books/{bid}/"
     nch = len(b.get("chapters", []))
     gs = [g for g in groups if b in g["books"]]
-    grade = GRADES.get(b.get("grade"))
     intro = (b.get("intro") or "").strip()
     bits = [x for x in [b.get("author"), b.get("publisher")] if x]
     if intro:
@@ -270,7 +270,6 @@ def book_page(b, books, groups):
     else:
         desc = (f"《{t}》{josa(t, '을를')} 읽고 내용을 얼마나 잘 이해했는지 독서 퀴즈 {b['count']}문제(챕터 {nch}개)로 확인해 보세요. "
                 + (f"{' · '.join(bits)}. " if bits else "")
-                + (f"{grade[1]} 추천. " if grade else "")
                 + "독후활동 질문과 독서 기록도 함께 남길 수 있어요.")
     title = f"{t} 독서 퀴즈·독후활동 | 책자람"
     cover = f"/{b['cover']}" if b.get("cover") else ""
@@ -291,8 +290,6 @@ def book_page(b, books, groups):
     if gs and gs[0]["kind"] == "series":
         ld["isPartOf"] = {"@type": "BookSeries", "name": gs[0]["name"], "url": f"{SITE}/series/{gs[0]['slug']}/"}
     cr_items = [("홈", "/"), ("도서목록", "/books/")]
-    if grade:
-        cr_items.append((grade[1], f"/grade/{grade[0]}/"))
     cr_items.append((t, None))
     cr, cr_ld = crumbs(*cr_items)
 
@@ -300,7 +297,6 @@ def book_page(b, books, groups):
     if b.get("author"): dl += f"<dt>지은이</dt><dd>{esc(b['author'])}</dd>"
     if b.get("publisher"): dl += f"<dt>출판사</dt><dd>{esc(b['publisher'])}</dd>"
     if b.get("isbn"): dl += f"<dt>ISBN</dt><dd>{esc(b['isbn'])}</dd>"
-    if grade: dl += f'<dt>추천 학년</dt><dd><a href="/grade/{grade[0]}/">{grade[1]}</a> <small>(책자람 분류)</small></dd>'
     for g in gs:
         dl += f'<dt>{"시리즈" if g["kind"] == "series" else "분류"}</dt><dd><a href="/{g["kind"]}/{g["slug"]}/">{esc(g["name"])}</a></dd>'
     dl += f"<dt>독서 퀴즈</dt><dd>챕터 {nch}개 · {b['count']}문제 · 무료</dd>"
@@ -318,10 +314,7 @@ def book_page(b, books, groups):
                 same += f'<p><a href="/{g["kind"]}/{g["slug"]}/">{esc(g["name"])} 전체 보기 ›</a></p>'
     rel = related(b, books, gs)
     guide_links = [("reading-activities", "초등 독후활동 아이디어")]
-    if b.get("grade") == "g12":
-        guide_links += [("grade1-reading", "초1 책읽기 가이드"), ("grade2-reading", "초2 책읽기 가이드")]
-    else:
-        guide_links += [("literacy", "초등 문해력 높이는 방법"), ("reading-comprehension", "초등 독해력 키우는 독서 퀴즈")]
+    guide_links += [("literacy", "초등 문해력 높이는 방법"), ("reading-comprehension", "초등 독해력 키우는 독서 퀴즈")]
     guide_links.append(("reading-log", "초등 독서 기록 쉽게 남기는 법"))
 
     body = f"""{cr}
@@ -361,7 +354,7 @@ def book_page(b, books, groups):
 
 
 # ---------------------------------------------------------------- 목록 페이지들
-def books_hub(books, groups, grades):
+def books_hub(books, groups):
     srt = sorted(books, key=lambda x: x["title"])
     pages = [srt[i:i + PER_PAGE] for i in range(0, len(srt), PER_PAGE)] or [[]]
     out = []
@@ -374,47 +367,24 @@ def books_hub(books, groups, grades):
         if n == 1:
             head = f"""<h1>초등 독서 퀴즈 · 책 목록</h1>
 <p class="lead">책자람에서 독서 퀴즈를 풀 수 있는 책 {len(books)}권이에요. 아이가 읽은 책을 찾아 챕터별 독해 문제를 무료로 풀어 보세요. 책마다 독후활동 질문도 함께 있어요.</p>
-<h2>학년별로 찾기</h2><ul class="chips">{''.join(f'<li><a href="/grade/{v[0]}/">{v[1]} 독서 퀴즈 ({c}권)</a></li>' for v, c in grades)}</ul>
 <h2>시리즈·주제별로 찾기</h2><ul class="chips">{''.join(f'<li><a href="/{g["kind"]}/{g["slug"]}/">{esc(g["name"])} ({len(g["books"])}권)</a></li>' for g in groups)}</ul>
 <h2>전체 책 (가나다순)</h2>"""
         else:
             head = f"<h1>초등 독서 퀴즈 · 책 목록 {n}쪽</h1>"
         body = f"{cr}\n{head}{pager}{grid(chunk)}{pager}"
         t = "초등 독서 퀴즈 도서 목록 | 책자람" if n == 1 else f"초등 독서 퀴즈 도서 목록 {n}쪽 | 책자람"
-        d = f"책자람에서 독서 퀴즈를 풀 수 있는 초등 도서 {len(books)}권 목록. 학년별·시리즈별로 책을 찾아 챕터별 독해 문제와 독후활동을 무료로 이용해 보세요."
+        d = f"책자람에서 독서 퀴즈를 풀 수 있는 초등 도서 {len(books)}권 목록. 시리즈별로 책을 찾아 챕터별 독해 문제와 독후활동을 무료로 이용해 보세요."
         out.append((path, page(path=path, title=t, desc=d, body=body, ld=[cr_ld, item_list("책자람 독서 퀴즈 도서", path, chunk)], cur="/books/")))
     return out
 
 
-GRADE_TEXT = {
- "1-2": ("초등 1~2학년은 그림책에서 글이 많은 동화로 넘어가는 시기예요. 짧은 챕터로 나뉜 책을 골라 한 챕터씩 읽고, 챕터마다 독서 퀴즈로 내용을 확인하면 끝까지 읽는 힘이 생겨요.",
-         [("grade1-reading", "초1 책읽기 가이드"), ("grade2-reading", "초2 책읽기 가이드"), ("read-aloud", "초등 저학년 책 읽어 주기")]),
- "3-4": ("초등 3~4학년은 더 긴 창작동화와 명작, 지식책을 혼자 읽기 시작하는 시기예요. 인물의 마음과 사건의 원인을 묻는 독서 퀴즈로 이해를 확인하고, 독후활동으로 생각을 정리해 보세요.",
-         [("literacy", "초등 문해력 높이는 방법"), ("reading-comprehension", "초등 독해력 키우는 독서 퀴즈"), ("reading-activities", "초등 독후활동 아이디어")]),
- "5-6": ("초등 5~6학년은 긴 글을 읽고 자기 생각을 정리하는 힘을 키우는 시기예요.",
-         [("literacy", "초등 문해력 높이는 방법"), ("reading-activities", "초등 독후활동 아이디어")]),
-}
-
-
-def grade_page(code, gb, groups):
-    slug, name, alias = GRADES[code]
-    path = f"/grade/{slug}/"
-    text, gl = GRADE_TEXT[slug]
-    srt = sorted(gb, key=lambda x: x["title"])
-    gg = [g for g in groups if any(x in gb for x in g["books"])]
-    cr, cr_ld = crumbs(("홈", "/"), ("도서목록", "/books/"), (name, None))
-    body = f"""{cr}
-<h1>{name} 독서 퀴즈 · 추천 도서</h1>
-<p class="lead">{text}</p>
-<p>책자람에서 {name}({alias})에게 알맞다고 분류한 책 {len(gb)}권이에요. 책을 눌러 챕터별 독서 퀴즈와 독후활동 질문을 확인해 보세요.</p>
-{f'<h2>{name}이 읽기 좋은 시리즈</h2><ul class="chips">' + ''.join(f'<li><a href="/{g["kind"]}/{g["slug"]}/">{esc(g["name"])}</a></li>' for g in gg) + '</ul>' if gg else ''}
-<h2>{name} 독서 퀴즈 도서 ({len(gb)}권)</h2>
-{grid(srt)}
-<h2>함께 읽으면 좋은 안내</h2>
-<ul class="chips">{''.join(f'<li><a href="/guide/{s}/">{esc(n)}</a></li>' for s, n in gl)}</ul>"""
-    return path, page(path=path, title=f"{name} 독서 퀴즈·추천 도서 | 책자람",
-                      desc=f"{name}({alias}) 아이가 읽기 좋은 책 {len(gb)}권의 무료 독서 퀴즈. 챕터별 독해 문제로 내용을 확인하고 독후활동과 독서 기록까지 이어 가 보세요.",
-                      body=body, ld=[cr_ld, item_list(f"{name} 독서 퀴즈 도서", path, srt)], cur="/books/")
+def old_grade_page(slug):
+    """예전 학년별 페이지: 학년 분류를 없앴으므로 도서목록으로 옮겨 준다(검색엔진에는 색인하지 않게)."""
+    return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,follow"><link rel="canonical" href="{SITE}/books/">
+<meta http-equiv="refresh" content="0; url=/books/"><title>도서목록 | 책자람</title></head>
+<body><p><a href="/books/">책자람 도서목록으로 가기</a></p></body></html>
+"""
 
 
 def group_page(g):
@@ -439,8 +409,9 @@ def group_page(g):
 
 def pick_books(g, books, groups):
     sel = g.get("books", "mix")
-    if sel in ("g12", "g34"):
-        pool = [b for b in books if b.get("grade") == sel]
+    if sel in ("g12", "g34"):  # 짧은 책 / 조금 긴 책 (글자 수준 tl 기준, 아직 모르면 전체에서)
+        want = (1, 2) if sel == "g12" else (3, 4)
+        pool = [b for b in books if b.get("tl") in want] or list(books)
     elif sel == "series":  # 시리즈 첫 권
         pool = [min(x["books"], key=lambda b: (series_no(b["title"]), b["title"])) for x in groups if x["kind"] == "series"]
     else:
@@ -505,7 +476,7 @@ def not_found():
 
 
 # ---------------------------------------------------------------- 첫 화면·사이트맵·피드
-def home_block(books, groups, grades):
+def home_block(books, groups):
     newest = sorted(books, key=lambda b: -b.get("createdAt", 0))[:24]
     guides = "\n".join(f'<li><a href="/guide/{g["slug"]}/">{esc(g["title"])}</a></li>' for g in GUIDES)
     items = "\n".join(f'<li><a href="/books/{esc(b["id"])}/">{esc(b["title"])} 독서 퀴즈</a> — {b["count"]}문제</li>' for b in newest)
@@ -516,7 +487,6 @@ def home_block(books, groups, grades):
 <h2>독서 퀴즈 책 찾기 ({len(books)}권)</h2>
 <ul>
 <li><a href="/books/">전체 도서목록</a></li>
-{''.join(f'<li><a href="/grade/{v[0]}/">{v[1]} 독서 퀴즈</a></li>' for v, c in grades)}
 {''.join(f'<li><a href="/{g["kind"]}/{g["slug"]}/">{esc(g["name"])}</a></li>' for g in groups)}
 </ul>
 <h2>독서 안내</h2>
@@ -535,7 +505,6 @@ def llms_txt(books, groups):
     lines = ["# 책자람 (book.brown-crab.com)", "",
              "> 책자람은 초등학생을 위한 무료 독서 퀴즈·독서 기록 사이트입니다. 아이가 읽은 책의 챕터별 4지선다 독해 문제를 풀어 내용 이해를 확인하고, 책마다 독후활동 질문을 제공하며, 로그인하면 푼 책과 점수가 '내 책장'과 '독서기록'에 남습니다. 운영: BROWN CRAB.", "",
              "## 주요 페이지", f"- [전체 도서목록]({SITE}/books/)", f"- [독서 안내]({SITE}/guide/)"]
-    lines += [f"- [{v[1]} 독서 퀴즈]({SITE}/grade/{v[0]}/)" for k, v in GRADES.items() if any(b.get("grade") == k for b in books)]
     lines += ["", "## 시리즈·주제"] + [f"- [{g['name']}]({SITE}/{g['kind']}/{g['slug']}/): {len(g['books'])}권" for g in groups]
     lines += ["", "## 안내 글"] + [f"- [{g['title']}]({SITE}/guide/{g['slug']}/): {g['desc']}" for g in GUIDES]
     lines += ["", "## 독서 퀴즈가 있는 책"]
@@ -608,8 +577,6 @@ def main():
         bs = sorted((b for b in books if g["match"](b)), key=lambda b: (series_no(b["title"]), b["title"]))
         if len(bs) >= MIN_BOOKS:
             groups.append({**g, "books": bs})
-    grades = [(GRADES[k], sum(1 for b in books if b.get("grade") == k)) for k in GRADES]
-    grades = [(v, c) for v, c in grades if c >= MIN_BOOKS]
 
     newest = max([b.get("updatedAt", 0) for b in books] or [0])
     urls = [(f"{SITE}/", day(newest))]
@@ -623,19 +590,15 @@ def main():
     for d in out.iterdir():
         if d.is_dir() and d.name not in live:
             shutil.rmtree(d)
-    for p, text in books_hub(books, groups, grades):
+    for p, text in books_hub(books, groups):
         write(p, text)
         urls.append((f"{SITE}{p}", day(newest)))
 
-    # 학년·시리즈·주제 (조건이 안 되면 예전 폴더를 지운다)
+    # 시리즈·주제 (조건이 안 되면 예전 폴더를 지운다), 예전 학년 주소는 도서목록으로
     for top in ("grade", "series", "theme"):
         shutil.rmtree(ROOT / top, ignore_errors=True)
-    for k, v in GRADES.items():
-        gb = [b for b in books if b.get("grade") == k]
-        if len(gb) >= MIN_BOOKS:
-            p, text = grade_page(k, gb, groups)
-            write(p, text)
-            urls.append((f"{SITE}{p}", day(max(b.get("updatedAt", 0) for b in gb))))
+    for slug in OLD_GRADE_SLUGS:
+        write(f"/grade/{slug}/", old_grade_page(slug))
     for g in groups:
         p, text = group_page(g)
         write(p, text)
@@ -657,9 +620,9 @@ def main():
 
     ip = ROOT / "index.html"
     s = ip.read_text(encoding="utf-8")
-    ip.write_text(re.sub(r"<!--SEO-HOME-START-->.*?<!--SEO-HOME-END-->", lambda m: home_block(books, groups, grades), s, flags=re.S),
+    ip.write_text(re.sub(r"<!--SEO-HOME-START-->.*?<!--SEO-HOME-END-->", lambda m: home_block(books, groups), s, flags=re.S),
                   encoding="utf-8")
-    print(f"검색용 파일: 책 페이지 {len(books)}개, 시리즈·주제 {len(groups)}개, 학년 {len(grades)}개, 안내 {len(GUIDES)}개, sitemap 주소 {len(urls)}개")
+    print(f"검색용 파일: 책 페이지 {len(books)}개, 시리즈·주제 {len(groups)}개, 안내 {len(GUIDES)}개, sitemap 주소 {len(urls)}개")
     check(books)
 
 
