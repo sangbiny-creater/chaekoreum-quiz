@@ -49,7 +49,7 @@ export function buildHistory(plays, ptsRaw) {
       if (d.cap || pl.pt < want) why.push(`하루 한도 ${PT.POLICY.dailyMax}P에 걸려 ${(want - pl.pt).toLocaleString("ko-KR")}P 못 받음`);
       // 한도에 걸린 첫 시도는 못 받은 채로 '첫 시도'가 써 버린다 (points.js applyPlay)
       const lost = (d.l || []).filter((x) => x[2] === 1 && x[3] > 0).length;
-      if ((d.cap || pl.pt < want) && lost) why.push(`※ 이 판의 첫 시도 ${lost}장은 못 받았는데도 시도 1번으로 셈`);
+      if ((d.cap || pl.pt < want) && lost) why.push(`※ 한도로 깎인 만큼도 첫 시도 ${lost}장을 다 받은 것으로 셈 — 다시 풀어도 그 몫은 못 받음`);
     }
     if (guess && r.gained !== pl.pt) why.push("(자세한 내역은 다시 계산한 짐작)");
     sum += pl.pt;
