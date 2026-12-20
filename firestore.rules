@@ -51,7 +51,7 @@ service cloud.firestore {
         allow create, update: if owner(uid) && notBlocked(uid) && pid in ['p1', 'p2', 'p3', 'p4', 'p5']
                               && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 12;
         // 관리자: 포인트 소급 지급(pts 필드)만 고칠 수 있음 — 백오피스 '내 방' 탭
-        allow update: if isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pts', 'room']);
+        allow update: if isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pts', 'room', 'inv']);
         allow delete: if owner(uid);
         // 독서기록 › 읽은 책에 직접 기록한 책 — 본인만 쓰고, 관리자는 읽기만
         match /books/{id} {
