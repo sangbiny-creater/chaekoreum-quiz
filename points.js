@@ -16,8 +16,8 @@ export const POLICY = {
   // 꾸준함 보너스: 하루에 1챕터 이상 풀면 그날을 연속 기록으로 셈. [연속 일수, P]
   //  repeat 일마다 다시 셈 (7이면 3일째 +10, 7일째 +30, 10일째 +10, 14일째 +30 …). 0이면 한 번씩만
   streak: { bonus: [[3, 10], [7, 30]], repeat: 7 },
-  // 하루에 받을 수 있는 포인트 (보너스 포함)
-  dailyMax: 300,
+  // 하루에 받을 수 있는 포인트 (보너스 포함). 0 = 한도 없음 (2026-12-20 사용자 결정으로 없앰, 예전엔 300)
+  dailyMax: 0,
   // 읽은 책: 그 책에서 문제를 minQ개 이상 풀고 정답률 minPct% 이상 (아래 readBooks 참고)
   readRule: { minQ: 10, minPct: 60 },
   // 방 크기: [읽은 책 수, 한 변 칸 수]
@@ -74,7 +74,7 @@ export function applyPlay(st, bookId, chs, at) {
   }
   const want = raw + (bonus ? bonus.p : 0);
   const today = st.day[d] || 0;
-  const gained = Math.max(0, Math.min(want, POLICY.dailyMax - today));
+  const gained = POLICY.dailyMax > 0 ? Math.max(0, Math.min(want, POLICY.dailyMax - today)) : want;
   if (gained || st.day[d] != null) st.day[d] = today + gained;
   st.total += gained;
   // 하루 기록은 최근 14일만 남김

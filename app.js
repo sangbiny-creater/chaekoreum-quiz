@@ -1,5 +1,5 @@
 import * as F from "./fb.js?v=20261204e";
-import * as PT from "./points.js?v=20261213d";
+import * as PT from "./points.js?v=20261220a";
 import { roomView } from "./room.js?v=20261219c";
 import * as RC from "./room-catalog.js?v=20261219c";
 import * as DY from "./diary.js?v=20261218h";
@@ -734,7 +734,7 @@ function ptBox(p){
   return h("div",{class:"pt-box"},
     h("div",{class:"pt-sum"}, h("span",null,"받은 포인트"), h("b",null, `+${r.gained}P`)),
     h("ul",{class:"pt-list"}, rows),
-    r.capped ? h("p",{class:"small muted"}, `오늘은 하루에 받을 수 있는 ${PT.POLICY.dailyMax}P를 모두 받았어요. 내일 또 만나요!`) : null,
+    r.capped ? h("p",{class:"small muted"}, `오늘은 하루에 받을 수 있는 포인트를 모두 받았어요. 내일 또 만나요!`) : null,
     !r.gained && !r.capped ? h("p",{class:"small muted"}, r.lines.some(x=>x.tries>=3) ? "세 번째 도전부터는 포인트가 없어요. 다른 챕터나 새 책에 도전해 봐요!" : "챕터 정답률이 70%를 넘으면 포인트를 받아요.") : null);
 }
 function resultView(){

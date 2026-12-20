@@ -3,7 +3,7 @@
 //  분류는 room-catalog.js 의 CATS 를 사이트와 똑같이 쓴다. 그림 파일은 img/room/ 에 Claude가 올린다(여기서는 파일 이름만 고름).
 import * as F from "../fb.js?v=20261204c";
 import * as RC from "../room-catalog.js?v=20261219c";
-import * as PT from "../points.js?v=20261213d";
+import * as PT from "../points.js?v=20261220a";
 const { fs } = F;
 let H, toast, app;
 const R = { view: "set", cfg: null, top: "all", pick: null, dirty: false, retro: null, files: [] };
@@ -150,7 +150,7 @@ export function rulesView(c) {
         "세 번째 시도부터: 0P (문제는 계속 풀 수 있어요).",
         "'틀린 문제만 다시 풀기'는 시도로 세지 않고 포인트도 없어요.",
         `꾸준함 보너스: 하루에 1챕터 이상 풀면 그날을 연속 기록으로 세요. ${st.bonus.map(([d, p]) => `${d}일 연속 +${p}P`).join(", ")}.${st.repeat ? ` ${st.repeat}일마다 다시 세요(예: ${st.repeat + st.bonus[0][0]}일째 +${st.bonus[0][1]}P).` : ""} 하루를 빠지면 연속 기록만 처음부터 다시 세요.`,
-        `하루에 받을 수 있는 포인트는 보너스를 합쳐 최대 ${P.dailyMax}P예요.`,
+        P.dailyMax > 0 ? `하루에 받을 수 있는 포인트는 보너스를 합쳐 최대 ${P.dailyMax}P예요.` : "하루에 받을 수 있는 포인트 한도는 없어요.",
         "책을 다 읽은 보너스는 없어요. 문제 푸는 시간 제한도 없고, 틀려도 포인트를 깎지 않아요.",
         "지난 기록은 같은 정책으로 다시 계산해 소급 지급해요(아이템·설정 맨 아래).")),
     sec("읽은 책",
