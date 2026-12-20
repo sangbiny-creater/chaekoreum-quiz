@@ -124,3 +124,4 @@ label.f select{border:1px solid var(--line);border-radius:10px;padding:9px 11px;
 .ptl-tbl td{vertical-align:top;font-size:13px} .ptl-tbl td.why{white-space:normal;min-width:240px}
 .ptl-tbl td.why b{display:block;font-weight:700} .ptl-tbl td.num{text-align:right}
 .ptl-tbl tr.k-zero td.num:nth-child(3){color:var(--bad)} .ptl-tbl tr.k-old{opacity:.6} .ptl-tbl tr.k-diff td,.ptl-tbl tr.k-retro td{background:var(--sun-soft)}
+.pt-give{margin:0 0 8px 56px;gap:6px;flex-wrap:wrap;align-items:center} .pt-give input{padding:6px 8px}

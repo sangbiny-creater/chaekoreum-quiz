@@ -142,7 +142,7 @@ async function memberDetail(a, box) {
       const plays = async () => (await fs.getDocs(fs.collection(F.db, "accounts", a.uid, "profiles", p.id, "plays"))).docs.map((d) => d.data());
       return h("div", { class: "pf-wrap" }, h("div", { class: "pf" }, img, h("div", null, h("b", null, p.name),
         h("span", { class: "small muted" }, `푼 횟수 ${st.plays || 0}번 · 정답률 ${st.total ? Math.round(st.right / st.total * 100) : 0}% · ${pts} · 즐겨찾기 ${(p.favs || []).length}권 · 마지막 ${fmt(p.lastAt)}`))),
-        historyBox(h, p, plays));
+        givePoints(a, p), historyBox(h, p, plays));
     }) : h("p", { class: "muted small" }, "아직 사용자를 만들지 않았어요 (가입 도중).")),
     h("div", { class: "bar", style: "margin-top:14px" },
       h("button", { class: "btn" + (blocked ? "" : " danger"), type: "button", onclick: async (e) => {
@@ -157,6 +157,29 @@ async function memberDetail(a, box) {
         } catch (x) { toast(F.errText(x)); e.currentTarget.disabled = false; }
       } }, blocked ? "정지 풀기" : "이용 정지")),
     h("p", { class: "small muted" }, "회원 탈퇴(계정·기록 삭제)는 회원이 책자람 '계정 설정'에서 직접 해요. 직접 지워 달라는 요청은 Firebase 콘솔(Authentication · Firestore)에서 처리하세요."));
+}
+
+// 사용자에게 포인트 주기 (빼려면 음수). 저장 직전 서버 값을 다시 읽어 더하고, pts.adj 에 남겨 '포인트 받은 이력'에 '관리자 지급'으로 보인다
+function givePoints(a, p) {
+  const amt = h("input", { type: "number", step: "10", placeholder: "예: 500", style: "flex:0 0 110px;min-width:0" });
+  const why = h("input", { type: "text", placeholder: "사유 (아이 이력에 남아요)", maxlength: "80", style: "flex:1;min-width:140px" });
+  const go = async (e) => {
+    const n = parseInt(amt.value, 10), note = why.value.trim();
+    if (!n) return toast("줄 포인트를 숫자로 적어 주세요 (빼려면 -100 처럼)");
+    if (!note) return toast("사유를 적어 주세요");
+    if (!confirm(`${p.name}에게 ${n > 0 ? n.toLocaleString("ko-KR") + "P를 줄까요" : (-n).toLocaleString("ko-KR") + "P를 뺄까요"}?\n사유: ${note}`)) return;
+    e.currentTarget.disabled = true;
+    try {
+      const ref = fs.doc(F.db, "accounts", a.uid, "profiles", p.id);
+      const snap = await fs.getDoc(ref), pts = PT.normPts(snap.exists() ? snap.data().pts : null);
+      if (pts.total + n < pts.spent) throw new Error(`이미 쓴 포인트(${pts.spent.toLocaleString("ko-KR")}P)보다 적게 만들 수는 없어요`);
+      pts.total += n; pts.adj = [...(Array.isArray(pts.adj) ? pts.adj : []), { at: Date.now(), p: n, why: note }];
+      await fs.updateDoc(ref, { pts });
+      toast(`${p.name}: 남은 포인트 ${PT.balanceOf(pts).toLocaleString("ko-KR")}P`); membersView();
+    } catch (x) { toast(F.errText(x)); e.currentTarget.disabled = false; }
+  };
+  return h("div", { class: "bar pt-give" }, h("span", { class: "small muted" }, "포인트 주기"), amt, h("span", { class: "small" }, "P"), why,
+    h("button", { class: "btn primary", type: "button", onclick: go }, "주기"));
 }
 
 /* ---------- 약관 ---------- */
