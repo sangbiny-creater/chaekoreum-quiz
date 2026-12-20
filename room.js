@@ -7,7 +7,7 @@
 //  캐릭터: 처음 6×6 방은 1명, 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있다(charLimit). 데려온 수 = 1 + inv.char_slot
 //  사기: opts.buy(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장. 팔기는 없다.
 //  평소에는 방을 구경만 하고(빈 바닥을 누르면 아이가 걸어감), '꾸미기'를 눌러야 물건을 옮긴다.
-import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf, charLimit } from "./room-catalog.js?v=20261220p";
+import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf, charLimit } from "./room-catalog.js?v=20261220t";
 
 const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=3";
 const VM = 78.5, WALLH = 2.3 * VM, WT = 0.12, SLAB = 12;

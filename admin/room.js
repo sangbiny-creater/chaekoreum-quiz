@@ -2,7 +2,7 @@
 //  저장: Firestore site/room { items, sizes:[{need,size}], sellRate, charPrice, updatedAt } — 누구나 읽기, 관리자만 쓰기 (firestore.rules site/{key})
 //  분류는 room-catalog.js 의 CATS 를 사이트와 똑같이 쓴다. 그림 파일은 img/room/ 에 Claude가 올린다(여기서는 파일 이름만 고름).
 import * as F from "../fb.js?v=20261204c";
-import * as RC from "../room-catalog.js?v=20261220p";
+import * as RC from "../room-catalog.js?v=20261220t";
 import * as PT from "../points.js?v=20261220b";
 const { fs } = F;
 let H, toast, app;
