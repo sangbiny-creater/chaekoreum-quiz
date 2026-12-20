@@ -1116,7 +1116,7 @@ function saveResult(p){
     const chs = {};
     p.list.forEach((q,i)=>{ const c = chs[q.chapter] || (chs[q.chapter] = [0,0]); c[1]++; if (p.answers[i]===q.answer) c[0]++; });
     const at = Date.now();
-    const st = ptsState();
+    const prevPts = cur.pts, st = ptsState();
     pt = PT.applyPlay(st, bid, chs, at);
     cur.pts = patch.pts = st;
     const rec = {bookId:bid, title:p.book.title, part:p.part, n:p.n, label:p.label, score:p.right, total:p.list.length, at, wrongIds:p.wrong.map(q=>q.id),
@@ -1126,8 +1126,23 @@ function saveResult(p){
     A.plays.push(rec);
     const stt = cur.stats || {plays:0,right:0,total:0};
     cur.stats = patch.stats = {plays:(stt.plays||0)+1, right:(stt.right||0)+rec.score, total:(stt.total||0)+rec.total};
-    fs.addDoc(playCol(cur.id), rec).catch(e=>toast(F.errText(e)));
     const pf = A.profiles.find(x=>x.id===cur.id); if (pf) pf.pts = st;
+    // 저장 직전에 서버의 포인트를 다시 읽는다: 관리자가 넣은 포인트·다른 기기에서 받은 포인트를 이 기기의 예전 값으로 덮어쓰지 않도록
+    const before = JSON.stringify(PT.normPts(prevPts)), pid = cur.id;
+    (async()=>{
+      try{
+        const snap = await fs.getDoc(profRef(pid)), fp = snap.exists() && snap.data().pts;
+        if (fp && JSON.stringify(PT.normPts(fp)) !== before){
+          const st2 = PT.normPts(fp), pt2 = PT.applyPlay(st2, bid, chs, at);
+          Object.assign(rec, {pt:pt2.gained, ptTotal:st2.total, ptd:{...rec.ptd, l:pt2.lines.map(x=>[x.no,x.pct,x.tries,x.p]), b:pt2.bonus?pt2.bonus.p:0, bd:pt2.bonus?pt2.bonus.days:0, raw:pt2.raw||0, cap:!!pt2.capped}});
+          patch.pts = st2; if (A.cur && A.cur.id===pid){ A.cur.pts = st2; renderHeader(S.nav||""); } if (pf) pf.pts = st2;
+        }
+      }catch(e){}
+      fs.addDoc(playCol(pid), rec).catch(e=>toast(F.errText(e)));
+      fs.updateDoc(profRef(pid), patch).catch(e=>toast(F.errText(e)));
+    })();
+    renderHeader(S.nav||"");
+    return pt;
   }
   saveProfile(patch);
   renderHeader(S.nav||"");
@@ -1172,7 +1187,10 @@ async function roomPage(){
         A.cur.inv = inv; syncProfileList(["inv"]); return {ok:true, free:true}; }
       if ((it.level||0) > lv.stage) return {ok:false, msg:`${RC.stageText(it.level)}부터 살 수 있어요`};
       if (points() < it.price) return {ok:false, msg:`포인트가 ${it.price - points()}P 모자라요`};
-      const st = ptsState(); st.spent = (st.spent||0) + it.price;
+      let st = ptsState();
+      try{ const snap = await fs.getDoc(profRef(pid)); if (snap.exists() && snap.data().pts) st = PT.normPts(snap.data().pts); }catch(e){}
+      if (PT.balanceOf(st) < it.price) return {ok:false, msg:`포인트가 ${it.price - PT.balanceOf(st)}P 모자라요`};
+      st.spent = (st.spent||0) + it.price;
       const inv = {...invOf(), [it.id]: (invOf()[it.id]||0) + 1};
       try{ await fs.updateDoc(profRef(pid), {pts:st, inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
       A.cur.pts = st; A.cur.inv = inv; syncProfileList(["pts","inv"]); renderHeader(S.nav);

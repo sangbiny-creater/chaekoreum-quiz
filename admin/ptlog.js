@@ -29,8 +29,11 @@ export function buildHistory(plays, ptsRaw) {
     const d = (retro.after || 0) - (retro.before || 0); sum += d;
     rows.push({ at: retro.at, why: `예전 기록 소급 지급 (${(retro.before || 0).toLocaleString("ko-KR")}P → ${(retro.after || 0).toLocaleString("ko-KR")}P)`, p: d, sum, kind: "retro" });
   };
-  for (const pl of plays.slice().sort((a, b) => (a.at || 0) - (b.at || 0))) {
+  // 관리자가 직접 넣은 포인트: pts.adj = [{at, p, why}]
+  const adj = (ptsRaw && Array.isArray(ptsRaw.adj) ? ptsRaw.adj : []).map((x) => ({ ...x, adj: true }));
+  for (const pl of [...plays, ...adj].sort((a, b) => (a.at || 0) - (b.at || 0))) {
     if (!retroDone && pl.at > retro.at) addRetro();
+    if (pl.adj) { sum += pl.p || 0; rows.push({ at: pl.at, why: "관리자 지급", note: pl.why || "", p: pl.p || 0, sum, kind: "retro" }); continue; }
     const title = pl.title || pl.bookId, q = `${pl.total || 0}문제 ${pl.score || 0}개 맞힘`;
     if (pl.pt == null) {
       rows.push({ at: pl.at, why: `${title} · ${q}`, note: retro && retro.at && pl.at < retro.at ? "포인트 제도 전 풀이 — 소급 지급에 포함" : "포인트 제도 전 풀이 (소급 지급 안 받음)", p: 0, sum, kind: "old" });
