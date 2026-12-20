@@ -1,7 +1,7 @@
 import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261220b";
-import { roomView } from "./room.js?v=20261220a";
-import * as RC from "./room-catalog.js?v=20261220a";
+import { roomView } from "./room.js?v=20261220k";
+import * as RC from "./room-catalog.js?v=20261220k";
 import * as DY from "./diary.js?v=20261218h";
 const LANGS = {ko:"한글", en:"영어"};
 // 글자 수준 tl(1~5): 도서DB가 본문 전체 글자 수로 매긴 내부 값. 화면에는 보이지 않고 추천·다음에 읽을 책에만 쓴다.
