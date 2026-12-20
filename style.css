@@ -669,11 +669,9 @@ body.is-room .wrap{padding-bottom:0}
 .rm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
 .rm-card{position:relative;display:grid;justify-items:center;align-content:start;gap:2px;padding:8px 6px;background:#faf6f0;border:1.5px solid #eadfce;border-radius:14px;text-align:center}
 .rm-card.have{background:#F2F8F3;border-color:#C9E2CF}
-.rm-card.lock .rm-ci{opacity:.45}
 .rm-ci{height:64px;display:grid;place-items:center}.rm-ci img{max-height:64px;max-width:90px;object-fit:contain}
 .rm-cn{font-size:13px;font-weight:700;line-height:1.25}
 .rm-cp{font-size:13px;color:#C27C00;font-weight:800}
-.rm-card.lock .rm-cp{color:#999}
 .rm-own{position:absolute;top:5px;right:5px;font-size:11px;font-weight:700;background:#1F5D3A;color:#fff;border-radius:99px;padding:1px 7px}
 .rm-cb{display:flex;gap:4px;width:100%;margin-top:4px}
 .rm-b{flex:1;font:inherit;font-size:13px;font-weight:800;min-height:36px;padding:4px 6px;border-radius:10px;cursor:pointer;white-space:nowrap}

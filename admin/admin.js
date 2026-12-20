@@ -2,7 +2,7 @@
 import * as F from "../fb.js?v=20261204c";
 import { LEGAL_KEYS, LEGAL_LABEL, LEGAL_DEFAULTS } from "./legal-defaults.js";
 import { initBooks, booksView } from "./books.js?v=20261220v";
-import { initRoom, roomAdminView } from "./room.js?v=20261220t";
+import { initRoom, roomAdminView } from "./room.js?v=20261220w";
 import { initNoBook, noBookView } from "./nobook.js?v=20261218a";
 import * as PT from "../points.js?v=20261220b";
 import { historyBox } from "./ptlog.js?v=20261220e";

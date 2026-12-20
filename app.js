@@ -1,7 +1,7 @@
 import * as F from "./fb.js?v=20261204e";
 import * as PT from "./points.js?v=20261220b";
-import { roomView } from "./room.js?v=20261220t";
-import * as RC from "./room-catalog.js?v=20261220t";
+import { roomView } from "./room.js?v=20261220w";
+import * as RC from "./room-catalog.js?v=20261220w";
 import * as DY from "./diary.js?v=20261218h";
 const LANGS = {ko:"한글", en:"영어"};
 // 글자 수준 tl(1~5): 도서DB가 본문 전체 글자 수로 매긴 내부 값. 화면에는 보이지 않고 추천·다음에 읽을 책에만 쓴다.
@@ -1184,7 +1184,6 @@ async function roomPage(){
       if (test){ const inv = {...invOf(), [it.id]: (invOf()[it.id]||0) + 1};
         try{ await fs.updateDoc(profRef(pid), {inv}); }catch(e){ return {ok:false, msg:F.errText(e)}; }
         A.cur.inv = inv; syncProfileList(["inv"]); return {ok:true, free:true}; }
-      if ((it.level||0) > lv.stage) return {ok:false, msg:`${RC.stageText(it.level)}부터 살 수 있어요`};
       if (points() < it.price) return {ok:false, msg:`포인트가 ${it.price - points()}P 모자라요`};
       let st = ptsState();
       try{ const snap = await fs.getDoc(profRef(pid)); if (snap.exists() && snap.data().pts) st = PT.normPts(snap.data().pts); }catch(e){}

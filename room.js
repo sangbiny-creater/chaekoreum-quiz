@@ -7,7 +7,7 @@
 //  캐릭터: 처음 6×6 방은 1명, 방이 한 칸 넓어질 때마다 2명씩 더 데려올 수 있다(charLimit). 데려온 수 = 1 + inv.char_slot
 //  사기: opts.buy(item) → app.js 가 포인트(pts.spent)·가진 물건(inv)을 고쳐 저장. 팔기는 없다.
 //  평소에는 방을 구경만 하고(빈 바닥을 누르면 아이가 걸어감), '꾸미기'를 눌러야 물건을 옮긴다.
-import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf, charLimit } from "./room-catalog.js?v=20261220t";
+import { CATS, SUBS, placeOf, isPlaced, stageText, defaultOf, charLimit } from "./room-catalog.js?v=20261220w";
 
 const TW = 128, TH = 64, A = "img/room/", U = (f) => A + f + "?v=3";
 const VM = 78.5, WALLH = 2.3 * VM, WT = 0.12, SLAB = 12;
@@ -304,7 +304,7 @@ export async function roomView(app, opts) {
     if (S.chars.length >= slots()) {
       const price = cfg.charPrice || 0;
       if (!opts.test && !confirm(`캐릭터를 한 명 더 데려올까요? ${fmtP(price)}P를 써요`)) return;
-      const r = await opts.buy({ id: "char_slot", name: "캐릭터", price, level: 0, slot: true });
+      const r = await opts.buy({ id: "char_slot", name: "캐릭터", price, slot: true });
       if (!r.ok) { toast(r.msg); return; }
       toast(r.free ? "캐릭터가 한 명 더 왔어요 (시험 모드, 포인트 그대로)" : price ? `캐릭터가 한 명 더 왔어요! -${fmtP(price)}P` : "캐릭터가 한 명 더 왔어요!");
     }
@@ -381,15 +381,15 @@ export async function roomView(app, opts) {
     if (!CATS.some((c) => c.id === UI.top)) UI.top = CATS[0].id;
     const cat = CATS.find((c) => c.id === UI.top);
     const list = visible.filter((it) => SUBS[it.cat] && SUBS[it.cat].top === UI.top && (UI.sub === "all" || it.cat === UI.sub))
-      .sort((a, b) => (a.level || 0) - (b.level || 0) || (a.price || 0) - (b.price || 0));
+      .sort((a, b) => (a.price || 0) - (b.price || 0));
     const card = (it) => {
-      const lock = !opts.test && (it.level || 0) > opts.stage, have = owned(it.id), placed = isPlaced(it);
-      const price = lock ? `🔒 ${it.level}단계` : it.price ? `${fmtP(it.price)}P` : "기본";
+      const have = owned(it.id), placed = isPlaced(it);
+      const price = it.price ? `${fmtP(it.price)}P` : "기본";
       const put = have ? el("button", { type: "button", class: "rm-b put", disabled: placed ? left(it.id) <= 0 : inUse(it), onclick: () => useItem(it),
         title: placed && left(it.id) <= 0 ? "가진 것을 모두 놓았어요" : null }, placeOf(it) === "avatar" ? "입히기" : "배치") : null;
-      const buy = it.price ? el("button", { type: "button", class: "rm-b buy", disabled: lock || (!opts.test && opts.balance() < it.price), onclick: () => buyItem(it),
-        title: lock ? `${stageText(it.level)}부터 살 수 있어요` : !opts.test && opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, "구매하기") : null;
-      return el("div", { class: "rm-card" + (lock && !have ? " lock" : "") + (have ? " have" : "") },
+      const buy = it.price ? el("button", { type: "button", class: "rm-b buy", disabled: !opts.test && opts.balance() < it.price, onclick: () => buyItem(it),
+        title: !opts.test && opts.balance() < it.price ? `포인트가 ${fmtP(it.price - opts.balance())}P 모자라요` : null }, "구매하기") : null;
+      return el("div", { class: "rm-card" + (have ? " have" : "") },
         el("span", { class: "rm-ci" }, el("img", { src: U(it.img), alt: "", loading: "lazy" })),
         el("span", { class: "rm-cn" }, it.name),
         el("span", { class: "rm-cp" }, price),
@@ -412,7 +412,7 @@ export async function roomView(app, opts) {
       cat.subs.length > 1 ? el("div", { class: "rm-subs" }, [{ id: "all", name: "전체" }, ...cat.subs].map((s) => el("button", { type: "button", class: "pill", "aria-pressed": String(UI.sub === s.id),
         onclick: () => { UI.sub = s.id; drawPanel(); } }, s.name))) : null,
       list.length ? el("div", { class: "rm-grid" }, list.map(card))
-        : el("p", { class: "rm-empty small muted" }, mine ? "이 분류에는 가진 물건이 없어요. '전체'를 눌러 골라 보세요." : UI.top === "pet" ? "펫은 곧 들어와요. 높은 단계가 되면 살 수 있어요!" : "곧 새 물건이 들어와요.")].filter(Boolean));
+        : el("p", { class: "rm-empty small muted" }, mine ? "이 분류에는 가진 물건이 없어요. '전체'를 눌러 골라 보세요." : "곧 새 물건이 들어와요.")].filter(Boolean));
   }
 
   /* ---------- 끌기 · 걷기 ---------- */

@@ -1,8 +1,8 @@
-// 백오피스 '내 방' 탭: 방 꾸미기 아이템(분류·가격·살 수 있는 단계·크기·그림) · 방 크기 기준 · 되팔기 비율 · 포인트 소급 지급
+// 백오피스 '내 방' 탭: 방 꾸미기 아이템(분류·가격·크기·그림) · 방 크기 기준 · 되팔기 비율 · 포인트 소급 지급
 //  저장: Firestore site/room { items, sizes:[{need,size}], sellRate, charPrice, updatedAt } — 누구나 읽기, 관리자만 쓰기 (firestore.rules site/{key})
 //  분류는 room-catalog.js 의 CATS 를 사이트와 똑같이 쓴다. 그림 파일은 img/room/ 에 Claude가 올린다(여기서는 파일 이름만 고름).
 import * as F from "../fb.js?v=20261204c";
-import * as RC from "../room-catalog.js?v=20261220t";
+import * as RC from "../room-catalog.js?v=20261220w";
 import * as PT from "../points.js?v=20261220b";
 const { fs } = F;
 let H, toast, app;
@@ -68,14 +68,13 @@ export async function roomAdminView() {
   const list = items.filter((it) => R.top === "all" || (RC.SUBS[it.cat] && RC.SUBS[it.cat].top === R.top));
   const pick = items.find((x) => x.id === R.pick);
   const tbl = h("table", { class: "rm-tbl items" },
-    h("thead", null, h("tr", null, ["그림", "이름 (id)", "분류", "가격", "살 수 있는 단계", "크기", "처음 줌", "가게"].map((t) => h("th", null, t)))),
+    h("thead", null, h("tr", null, ["그림", "이름 (id)", "분류", "가격", "크기", "처음 줌", "가게"].map((t) => h("th", null, t)))),
     h("tbody", null, list.map((it) => { const sub = RC.SUBS[it.cat] || {}; const pl = RC.placeOf(it);
       return h("tr", { class: R.pick === it.id ? "sel" : null, onclick: () => { R.pick = it.id; roomAdminView(); } },
         h("td", null, h("img", { src: IMG(it.img), alt: "", class: "rm-thumb" })),
         h("td", null, h("b", null, it.name), h("br"), h("span", { class: "small muted" }, it.id)),
         h("td", null, `${sub.topName || "?"} › ${sub.name || it.cat}`),
         h("td", null, it.price ? `${fmtP(it.price)}P` : "무료"),
-        h("td", null, RC.stageText(it.level || 0)),
         h("td", null, ["floor", "flat", "pet"].includes(pl) ? `${it.w || 1}×${it.h || 1}칸` : pl === "wall" || pl === "cover" ? "벽" : "—"),
         h("td", null, it.starter ? `${it.starter}개` : ""),
         h("td", null, it.hidden ? h("span", { class: "pill bad" }, "숨김") : h("span", { class: "pill" }, "보임"))); })));
@@ -84,7 +83,7 @@ export async function roomAdminView() {
       h("button", { class: "btn primary", type: "button", onclick: () => {
         const sub = R.top !== "all" ? RC.CATS.find((x) => x.id === R.top).subs[0].id : "bed";
         let id = "item_" + (items.length + 1); while (items.some((x) => x.id === id)) id += "_";
-        items.push({ id, name: "새 아이템", cat: sub, price: 100, level: 0, img: "", w: 2, h: 2, dw: 1, lift: 3, hidden: true, _new: true });
+        items.push({ id, name: "새 아이템", cat: sub, price: 100, img: "", w: 2, h: 2, dw: 1, lift: 3, hidden: true, _new: true });
         R.pick = id; mark(); roomAdminView(); } }, "+ 아이템 추가")),
     h("div", { class: "rm-tops" }, [{ id: "all", name: "전체" }, ...RC.CATS].map((x) => h("button", { type: "button", class: "btn" + (R.top === x.id ? " primary" : ""), onclick: () => { R.top = x.id; roomAdminView(); } },
       x.name, " ", h("span", { class: "small" }, String(x.id === "all" ? items.length : items.filter((it) => RC.SUBS[it.cat] && RC.SUBS[it.cat].top === x.id).length))))),
@@ -117,8 +116,7 @@ function itemForm(it, mark) {
     h("label", { class: "f" }, "분류", h("select", { onchange: (e) => { set("cat", e.target.value); roomAdminView(); } },
       RC.CATS.map((x) => h("optgroup", { label: x.name }, x.subs.map((s) => h("option", { value: s.id, selected: it.cat === s.id }, `${x.name} › ${s.name}`)))))),
     h("div", { class: "rm-2" },
-      num("price", "가격 (P)", "10"),
-      h("label", { class: "f" }, "살 수 있는 단계", h("select", { onchange: (e) => set("level", +e.target.value) }, RC.STAGE_NAMES.map((nm, i) => h("option", { value: i, selected: (it.level || 0) === i }, RC.stageText(i)))))),
+      num("price", "가격 (P)", "10")),
     h("label", { class: "f" }, "그림 파일 (img/room/)", h("input", { list: "rmFiles", value: it.img || "", oninput: (e) => { set("img", e.target.value.trim()); prev.src = IMG(e.target.value.trim()); } }), files),
     pl === "floor" ? h("label", { class: "f" }, "뒷모습 그림 (의자처럼 4방향일 때만)", h("input", { list: "rmFiles", value: it.back || "", oninput: (e) => set("back", e.target.value.trim() || undefined) })) : null,
     floorish ? h("div", { class: "rm-2" }, num("w", "폭 칸 수 (0.5m)", "1", "오른쪽 아래 방향"), num("h", "깊이 칸 수 (0.5m)", "1", "왼쪽 아래 방향")) : null,
@@ -164,17 +162,15 @@ export function rulesView(c) {
         "방이 커져도 화면의 방 틀 크기는 그대로예요. 처음엔 방 전체가 보이고, +/−로 4×4 방이 틀을 꽉 채우는 배율까지 확대할 수 있어요. 확대하면 끌어서 보는 곳을 옮겨요.",
         "10×10 다음에는 새 공간(방)을 추가하는 방식으로 넓힐 계획이에요.")),
     sec("사기와 꾸미기",
-      ul("아이템 칸 밑의 '구매하기'로 사요. 포인트가 모자라거나 아직 살 수 없는 단계면 누를 수 없어요. 살 때 확인 창이 떠요.",
+      ul("아이템 칸 밑의 '구매하기'로 사요. 단계와 상관없이 포인트만 있으면 무엇이든 살 수 있어요. 포인트가 모자라면 누를 수 없어요. 살 때 확인 창이 떠요.",
         "가진 아이템에만 '배치' 버튼이 있어요. 가진 개수는 칸 오른쪽 위에 보여요.",
         "팔기(되팔기)는 없어요.",
         "평소에는 방을 구경만 하고, 빈 바닥을 누르면 아이가 걸어가요. 방 왼쪽 아래 '꾸미기'를 눌러야 가구를 옮길 수 있어요. 가구를 누르면 옆에 '돌리기'와 '넣기'가 나와요. 다 꾸미면 '완료'.",
         "방이 줄어들어 놓을 자리가 없는 가구는 목록으로 돌아가요.",
         "목록 오른쪽 위 '전체 / 보유중'으로 가진 것만 볼 수 있어요.")),
-    sec("단계",
-      ul("아이템마다 살 수 있는 단계가 있어요. 단계(씨앗·새싹·떡잎…)는 포인트가 아니라 모은 별과 '처음 맞힌 문제 수'로 정해요. 자세한 숫자는 '기준' 탭에 있어요.")),
     sec("시험 모드",
       ul("관리자 계정(admins 문서가 있는 계정)의 '최상빈' 사용자만 시험 모드예요.",
-        "단계·포인트와 상관없이 살 수 있고 포인트는 줄지 않아요. 확인 창도 뜨지 않아요.",
+        "포인트와 상관없이 살 수 있고 포인트는 줄지 않아요. 확인 창도 뜨지 않아요.",
         "방 크기 칩(예: 4×4 ▾)을 누르면 6×6~12×12를 직접 고를 수 있어요. 고른 크기는 그 브라우저에만 기억돼요.")),
     sec("다음에 할 것",
       ul("펫: 방 크기가 어느 정도 정해진 뒤, 비싼 아이템으로 추가해요.",
