@@ -5,6 +5,7 @@ import { initBooks, booksView } from "./books.js?v=20261218c";
 import { initRoom, roomAdminView } from "./room.js?v=20261219c";
 import { initNoBook, noBookView } from "./nobook.js?v=20261218a";
 import * as PT from "../points.js?v=20261213d";
+import { historyBox } from "./ptlog.js?v=20261220a";
 import { POINT_RULES, QUIZ_GUIDE_LEAD, QUIZ_GUIDE, QUIZ_RULES, PICK_RULES } from "./guide.js?v=20261213a";
 const { fs } = F;
 const app = document.getElementById("app");
@@ -138,8 +139,10 @@ async function memberDetail(a, box) {
     h("div", null, profiles.length ? profiles.map((p) => {
       const st = p.stats || {}; const pt = PT.normPts(p.pts); const pts = `${PT.balanceOf(pt).toLocaleString("ko-KR")}P (모은 ${pt.total.toLocaleString("ko-KR")}P · 쓴 ${pt.spent.toLocaleString("ko-KR")}P) · 산 물건 ${Object.values(p.inv || {}).reduce((s, n) => s + n, 0)}개`;
       const img = h("img", { alt: "" }); img.src = `../img/avatar/avatar_${String(p.avatar || 1).padStart(2, "0")}.webp`;
-      return h("div", { class: "pf" }, img, h("div", null, h("b", null, p.name),
-        h("span", { class: "small muted" }, `푼 횟수 ${st.plays || 0}번 · 정답률 ${st.total ? Math.round(st.right / st.total * 100) : 0}% · ${pts} · 즐겨찾기 ${(p.favs || []).length}권 · 마지막 ${fmt(p.lastAt)}`)));
+      const plays = async () => (await fs.getDocs(fs.collection(F.db, "accounts", a.uid, "profiles", p.id, "plays"))).docs.map((d) => d.data());
+      return h("div", { class: "pf-wrap" }, h("div", { class: "pf" }, img, h("div", null, h("b", null, p.name),
+        h("span", { class: "small muted" }, `푼 횟수 ${st.plays || 0}번 · 정답률 ${st.total ? Math.round(st.right / st.total * 100) : 0}% · ${pts} · 즐겨찾기 ${(p.favs || []).length}권 · 마지막 ${fmt(p.lastAt)}`))),
+        historyBox(h, p, plays));
     }) : h("p", { class: "muted small" }, "아직 사용자를 만들지 않았어요 (가입 도중).")),
     h("div", { class: "bar", style: "margin-top:14px" },
       h("button", { class: "btn" + (blocked ? "" : " danger"), type: "button", onclick: async (e) => {

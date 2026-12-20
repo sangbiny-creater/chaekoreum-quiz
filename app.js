@@ -1120,7 +1120,9 @@ function saveResult(p){
     pt = PT.applyPlay(st, bid, chs, at);
     cur.pts = patch.pts = st;
     const rec = {bookId:bid, title:p.book.title, part:p.part, n:p.n, label:p.label, score:p.right, total:p.list.length, at, wrongIds:p.wrong.map(q=>q.id),
-      qids:p.list.map(q=>q.id), chs, pt:pt.gained};
+      qids:p.list.map(q=>q.id), chs, pt:pt.gained, ptTotal:st.total,
+      // 포인트 사유 (백오피스 '포인트 받은 이력'): 챕터별 [장, 정답률, 시도 차례, 계산 P], 꾸준함 보너스, 하루 한도
+      ptd:{l:pt.lines.map(x=>[x.no,x.pct,x.tries,x.p]), b:pt.bonus?pt.bonus.p:0, bd:pt.bonus?pt.bonus.days:0, raw:pt.raw||0, cap:!!pt.capped, short:!!pt.short, asked:p.list.length}};
     A.plays.push(rec);
     const stt = cur.stats || {plays:0,right:0,total:0};
     cur.stats = patch.stats = {plays:(stt.plays||0)+1, right:(stt.right||0)+rec.score, total:(stt.total||0)+rec.total};
