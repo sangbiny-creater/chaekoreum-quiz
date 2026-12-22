@@ -111,6 +111,17 @@
 - [반고흐](https://book.brown-crab.com/books/bmx9tz1ar6zxjb/) — 글 야마모토 마사미, 그림 오즈노 유미, 29문제
 - [반반 솜사탕](https://book.brown-crab.com/books/bmxdb3qe1j01bo/) — 김진형 글, 홍그림 그림, 18문제
 - [베토벤](https://book.brown-crab.com/books/bmx9tvcefmwqkt/) — 고시미즈 리에코 글, 욘 그림, 31문제
+- [변호사 어벤저스1](https://book.brown-crab.com/books/bmxx98aph0030b/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스10](https://book.brown-crab.com/books/bmxx98aph00c9k/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스11](https://book.brown-crab.com/books/bmxx98aph00dal/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스2](https://book.brown-crab.com/books/bmxx98aph0041c/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스3](https://book.brown-crab.com/books/bmxx98aph0052d/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스4](https://book.brown-crab.com/books/bmxx98aph0063e/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스5](https://book.brown-crab.com/books/bmxx98aph0074f/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스6](https://book.brown-crab.com/books/bmxx98aph0085g/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스7](https://book.brown-crab.com/books/bmxx98aph0096h/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스8](https://book.brown-crab.com/books/bmxx98aph00a7i/) — 고희정 글, 최미란 그림, 20문제
+- [변호사 어벤저스9](https://book.brown-crab.com/books/bmxx98aph00b8j/) — 고희정 글, 최미란 그림, 20문제
 - [봉쭌TV, 가짜 뉴스를 조심해!](https://book.brown-crab.com/books/bmxvtd82nthln/) — 윤선아 글, 국민지 그림, 7문제
 - [블랙홀이 땅콩만 하다고?](https://book.brown-crab.com/books/bmxu65j0mp7xkb/) — 신나군 글, 윤봉선 그림, 23문제
 - [비밀의 화원](https://book.brown-crab.com/books/bmx8ztf6z26n8p/) — 프랜시스 호지슨 버넷 원작, 37문제
@@ -120,6 +131,7 @@
 - [세상에서 가장 큰 아이 피오](https://book.brown-crab.com/books/bmxvtd83054q4/) — 에밀리 샤즈랑 글, 마리 미뇨 그림, 이주희 옮김, 4문제
 - [소공녀 세라](https://book.brown-crab.com/books/bmx52dxhpyc0k4/) — 원작 프랜시스 호지슨 버넷, 만화 오가타 요시에, 번역 박은미, 31문제
 - [소공자](https://book.brown-crab.com/books/bmxab36jbrc9n7/) — 원작 프랜시스 호지슨 버넷, 양태석 글, 조성경 그림, 26문제
+- [수의사 어벤저스1](https://book.brown-crab.com/books/bmxx98aph00ebm/) — 고희정 글, 이창우 그림, 20문제
 - [슈퍼 토끼의 결심](https://book.brown-crab.com/books/bmx8mlsiju4xug/) — 프란치스카 비어만 글, 그림, 43문제
 - [아라비안 나이트](https://book.brown-crab.com/books/bmxb7n291e0i54/) — 편역 미오 치즈루, 번역 양수현, 32문제
 - [아미동 아이들](https://book.brown-crab.com/books/bmxvtd82pf22j/) — 박현숙 글, 마수민 그림, 47문제
@@ -148,6 +160,33 @@
 - [우리 반 나쁜 말 하는 애](https://book.brown-crab.com/books/bmxdb44ga8xdkz/) — 임수경 글, 이주희 그림, 19문제
 - [우리 선생님도 똥 쌌대](https://book.brown-crab.com/books/bmxdmhuqylzr6s/) — 이지현 글, 조원형 그림, 31문제
 - [유튜브 스타 금은동](https://book.brown-crab.com/books/bmxvtd82razhi/) — 임지형 글, 정용환 그림, 39문제
+- [의사 어벤저스1](https://book.brown-crab.com/books/bmxx9dhqw01516/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스10](https://book.brown-crab.com/books/bmxx9dhqw01eaf/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스11](https://book.brown-crab.com/books/bmxx9dhqw01fbg/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스12](https://book.brown-crab.com/books/bmxx9dhqw01gch/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스13](https://book.brown-crab.com/books/bmxx9dhqw01hdi/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스14](https://book.brown-crab.com/books/bmxx9dhqw01iej/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스15](https://book.brown-crab.com/books/bmxx9esuh01jfk/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스16](https://book.brown-crab.com/books/bmxxa8mkq01kgl/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스17](https://book.brown-crab.com/books/bmxxa8mkq01lhm/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스18](https://book.brown-crab.com/books/bmxxa8mkq01min/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스19](https://book.brown-crab.com/books/bmxxa8mkq01njo/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스2](https://book.brown-crab.com/books/bmxx9dhqw01627/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스20](https://book.brown-crab.com/books/bmxxa8mkq01okp/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스21](https://book.brown-crab.com/books/bmxxa8mkq01plq/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스22](https://book.brown-crab.com/books/bmxxa8mkq01qmr/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스23](https://book.brown-crab.com/books/bmxxa8mkq01rns/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스24](https://book.brown-crab.com/books/bmxxas8xi01sot/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스25](https://book.brown-crab.com/books/bmxxas8xi01tpu/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스26](https://book.brown-crab.com/books/bmxxas8xi01uqv/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스27](https://book.brown-crab.com/books/bmxxas8xi01vrw/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스3](https://book.brown-crab.com/books/bmxx9dhqw01738/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스4](https://book.brown-crab.com/books/bmxx9dhqw01849/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스5](https://book.brown-crab.com/books/bmxx9dhqw0195a/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스6](https://book.brown-crab.com/books/bmxx9dhqw01a6b/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스7](https://book.brown-crab.com/books/bmxx9dhqw01b7c/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스8](https://book.brown-crab.com/books/bmxx9dhqw01c8d/) — 고희정 글, 조승연 그림, 20문제
+- [의사 어벤저스9](https://book.brown-crab.com/books/bmxx9dhqw01d9e/) — 고희정 글, 조승연 그림, 20문제
 - [이놈 선생님](https://book.brown-crab.com/books/bmxvtd82snj0p/) — 건묵 글, 김소영 그림, 4문제
 - [이상한 무인 라면 가게](https://book.brown-crab.com/books/bmxbvutzu96qyb/) — 서아람 글, 안병현 그림, 24문제
 - [이상한 무인 문구점](https://book.brown-crab.com/books/bmxbmbbybca649/) — 서아람 글, 안병현 그림, 31문제
