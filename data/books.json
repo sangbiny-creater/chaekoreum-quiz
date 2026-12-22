@@ -1651,6 +1651,29 @@
    "tl": 1
   },
   {
+   "id": "bmxud7isfgr322",
+   "title": "나만 몰랐던 잠 이야기",
+   "author": "허은실 글, 이희은 그림",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 38,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797681746695,
+   "createdAt": 1797681598431,
+   "cover": "covers/bmxud7isfgr322.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmx672gudp5t4x",
    "title": "나이팅게일",
    "author": "글 다카하시 우라라, 번역 태오",
@@ -3106,6 +3129,101 @@
    "createdAt": 1797051465885,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmxv8153l6n0vp",
+   "title": "또 또 또! 수요일",
+   "author": "이승민 글, 윤태규 그림",
+   "publisher": "키다랜드",
+   "lang": "ko",
+   "tl": 3,
+   "count": 23,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이건 9월 16일에 관한 이야기야",
+     "label": "1",
+     "count": 2,
+     "pages": 1,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "최악의 하루",
+     "label": "2",
+     "count": 3,
+     "pages": 12,
+     "start": 4
+    },
+    {
+     "no": 3,
+     "title": "두 번째 9월 16일",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 16
+    },
+    {
+     "no": 4,
+     "title": "또? 세 번째 9월 16일",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 23
+    },
+    {
+     "no": 5,
+     "title": "벌써 네 번째 9월 16일",
+     "label": "5",
+     "count": 2,
+     "pages": 2,
+     "start": 30
+    },
+    {
+     "no": 6,
+     "title": "역시나! 다섯 번째 9월 16일",
+     "label": "6",
+     "count": 2,
+     "pages": 1,
+     "start": 32
+    },
+    {
+     "no": 7,
+     "title": "맙소사, 여섯 번째 9월 16일",
+     "label": "7",
+     "count": 2,
+     "pages": 2,
+     "start": 33
+    },
+    {
+     "no": 8,
+     "title": "9월 16일을 완벽하게 보내는 방법",
+     "label": "8",
+     "count": 4,
+     "pages": 20,
+     "start": 35
+    },
+    {
+     "no": 9,
+     "title": "완벽한 하루",
+     "label": "9",
+     "count": 2,
+     "pages": 11,
+     "start": 55
+    },
+    {
+     "no": 10,
+     "title": "9월 17일, 평범한 하루",
+     "label": "10",
+     "count": 2,
+     "pages": 4,
+     "start": 66
+    }
+   ],
+   "updatedAt": 1797737199549,
+   "createdAt": 1797733368849,
+   "cover": "covers/bmxv8153l6n0vp.jpg",
+   "intro": ""
   },
   {
    "id": "bmxvtd82jtxp3",
@@ -5504,6 +5622,77 @@
    "intro": ""
   },
   {
+   "id": "bmxubvpzkfcdbd",
+   "title": "별이 된 라이카",
+   "author": "박병철 글, 신슬기 그림",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 4,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "작고 약한 강아지, 쿠드랴프카",
+     "label": "1",
+     "count": 3,
+     "pages": 9,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "조련사 야코프",
+     "label": "2",
+     "count": 4,
+     "pages": 13,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "혹독한 훈련",
+     "label": "3",
+     "count": 4,
+     "pages": 19,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "세계 최초의 인공위성, 스푸트니크 1호",
+     "label": "4",
+     "count": 4,
+     "pages": 13,
+     "start": 43
+    },
+    {
+     "no": 5,
+     "title": "피할 수 없는 운명",
+     "label": "5",
+     "count": 4,
+     "pages": 20,
+     "start": 56
+    },
+    {
+     "no": 6,
+     "title": "세상에서 가장 크고 장엄한 이별",
+     "label": "6",
+     "count": 4,
+     "pages": 15,
+     "start": 76
+    },
+    {
+     "no": 7,
+     "title": "라이카의 별",
+     "label": "7",
+     "count": 2,
+     "pages": 4,
+     "start": 91
+    }
+   ],
+   "updatedAt": 1797679570098,
+   "createdAt": 1797679368272,
+   "cover": "covers/bmxubvpzkfcdbd.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxvtd82nthln",
    "title": "봉쭌TV, 가짜 뉴스를 조심해!",
    "author": "윤선아 글, 국민지 그림",
@@ -5588,6 +5777,29 @@
    "createdAt": 1797669748102,
    "intro": "",
    "tl": 4
+  },
+  {
+   "id": "bmxubxtb98x4wk",
+   "title": "비밀 물고기",
+   "author": "김성은 글, 조윤주 그림",
+   "publisher": "천개의바람",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 23,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797679654547,
+   "createdAt": 1797679465893,
+   "cover": "covers/bmxubxtb98x4wk.jpg",
+   "intro": ""
   },
   {
    "id": "bmx8ztf6z26n8p",
@@ -6477,6 +6689,93 @@
    "tl": 4
   },
   {
+   "id": "bmxv4swuegr2oh",
+   "title": "시간을 배송하는 하늘 택배",
+   "author": "김경미 글, 김무연 그림",
+   "publisher": "슈크림북",
+   "lang": "ko",
+   "tl": 3,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 3,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "무얼 주문할까",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 5
+    },
+    {
+     "no": 3,
+     "title": "이범천 씨 아들 이강인",
+     "label": "2",
+     "count": 2,
+     "pages": 11,
+     "start": 14
+    },
+    {
+     "no": 4,
+     "title": "바꾸고 싶은 기억",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 25
+    },
+    {
+     "no": 5,
+     "title": "기억 바꾸기 프로젝트",
+     "label": "4",
+     "count": 2,
+     "pages": 6,
+     "start": 33
+    },
+    {
+     "no": 6,
+     "title": "기억 바꾸기 1",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 39
+    },
+    {
+     "no": 7,
+     "title": "기억 바꾸기 2",
+     "label": "6",
+     "count": 2,
+     "pages": 12,
+     "start": 47
+    },
+    {
+     "no": 8,
+     "title": "다시 하늘 마을로",
+     "label": "7",
+     "count": 2,
+     "pages": 10,
+     "start": 59
+    },
+    {
+     "no": 9,
+     "title": "꿈을 찍다",
+     "label": "8",
+     "count": 3,
+     "pages": 20,
+     "start": 69
+    }
+   ],
+   "updatedAt": 1797737663599,
+   "createdAt": 1797727946055,
+   "cover": "covers/bmxv4swuegr2oh.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxb7n291e0i54",
    "title": "아라비안 나이트",
    "author": "편역 미오 치즈루, 번역 양수현",
@@ -6604,6 +6903,77 @@
    "tl": 3
   },
   {
+   "id": "bmxubz40zk8vvg",
+   "title": "아무네 가게",
+   "author": "정유소영 글, 모예진 그림",
+   "publisher": "고래가 숨 쉬는 도서관",
+   "lang": "ko",
+   "tl": 4,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "초롱이 별사탕",
+     "label": "1",
+     "count": 4,
+     "pages": 21,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "세우깡",
+     "label": "2",
+     "count": 4,
+     "pages": 19,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "공포의 숨바꼭질",
+     "label": "3",
+     "count": 4,
+     "pages": 19,
+     "start": 46
+    },
+    {
+     "no": 4,
+     "title": "도둑 가족이 훔쳐드립니다",
+     "label": "4",
+     "count": 4,
+     "pages": 31,
+     "start": 65
+    },
+    {
+     "no": 5,
+     "title": "들키고 싶은 거짓말",
+     "label": "5",
+     "count": 4,
+     "pages": 19,
+     "start": 96
+    },
+    {
+     "no": 6,
+     "title": "몽이 프리지어 꽃다발",
+     "label": "6",
+     "count": 4,
+     "pages": 17,
+     "start": 115
+    },
+    {
+     "no": 7,
+     "title": "아무어르신이 눈을 뜨면",
+     "label": "7",
+     "count": 4,
+     "pages": 23,
+     "start": 132
+    }
+   ],
+   "updatedAt": 1797679825308,
+   "createdAt": 1797679526435,
+   "cover": "covers/bmxubz40zk8vvg.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxvtd82pf22j",
    "title": "아미동 아이들",
    "author": "박현숙 글, 마수민 그림",
@@ -6723,6 +7093,69 @@
    "intro": ""
   },
   {
+   "id": "bmxuc1ihxznuxj",
+   "title": "악어 급식",
+   "author": "주봄 글, 김정진 그림",
+   "publisher": "지학사아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 5,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "부글부글 콜라 라면",
+     "label": "1",
+     "count": 4,
+     "pages": 19,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "시큼시큼 레몬 오므라이스",
+     "label": "2",
+     "count": 4,
+     "pages": 19,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "쩌릿쩌릿 땡고추 주먹밥",
+     "label": "3",
+     "count": 4,
+     "pages": 18,
+     "start": 45
+    },
+    {
+     "no": 5,
+     "title": "알쏭달쏭 김악어 특별 반상",
+     "label": "4",
+     "count": 4,
+     "pages": 16,
+     "start": 63
+    },
+    {
+     "no": 6,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 3,
+     "start": 79
+    }
+   ],
+   "updatedAt": 1797679946161,
+   "createdAt": 1797679638501,
+   "cover": "covers/bmxuc1ihxznuxj.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmx9xhoy2cgjtc",
    "title": "안네의 일기",
    "author": "원작 안네 프랑크",
@@ -6792,6 +7225,875 @@
    "createdAt": 1796445875594,
    "intro": "",
    "tl": 4
+  },
+  {
+   "id": "bmxuc7muq74hb7",
+   "title": "안녕 자두야 인성동화1 - 배려",
+   "author": "이유정 글, 김정진 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "비밀 수호 천사 게임",
+     "label": "1",
+     "count": 4,
+     "pages": 26,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "무조건 내가 먼저야",
+     "label": "2",
+     "count": 4,
+     "pages": 23,
+     "start": 28
+    },
+    {
+     "no": 3,
+     "title": "아기고양이 돕기 대작전",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "내 생각은 누가해줘",
+     "label": "4",
+     "count": 3,
+     "pages": 21,
+     "start": 79
+    }
+   ],
+   "updatedAt": 1797680274983,
+   "createdAt": 1797679924082,
+   "cover": "covers/bmxuc7muq74hb7.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudj0ceami72",
+   "title": "안녕 자두야 인성동화10 - 경청",
+   "author": "함윤미 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "투명 인간 작전",
+     "label": "1",
+     "count": 4,
+     "pages": 25,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "엄마 아빠 놀이",
+     "label": "2",
+     "count": 4,
+     "pages": 27,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "만화가가 될 테야!",
+     "label": "3",
+     "count": 4,
+     "pages": 29,
+     "start": 54
+    },
+    {
+     "no": 4,
+     "title": "인기 짱의 비결",
+     "label": "4",
+     "count": 4,
+     "pages": 27,
+     "start": 83
+    }
+   ],
+   "updatedAt": 1797727706570,
+   "createdAt": 1797682134398,
+   "cover": "covers/bmxudj0ceami72.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9jb822z",
+   "title": "안녕 자두야 인성동화11 - 도전",
+   "author": "신현신 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "나랑 한 약속이니까 내 마음대로 할 거야!",
+     "label": "1",
+     "count": 4,
+     "pages": 25,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "자두의 꿈은 태권도 선수?",
+     "label": "2",
+     "count": 4,
+     "pages": 21,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "친구들아, 물고기 잡는 법을 아니?",
+     "label": "3",
+     "count": 4,
+     "pages": 23,
+     "start": 48
+    },
+    {
+     "no": 4,
+     "title": "자두도 세상을 바꿔 볼 테야!",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 71
+    }
+   ],
+   "updatedAt": 1797727701151,
+   "createdAt": 1797682437559,
+   "cover": "covers/bmxudpi9jb822z.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9k4r5x0",
+   "title": "안녕 자두야 인성동화12 - 책임감",
+   "author": "왕수정 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "집안일은 힘들어!",
+     "label": "1",
+     "count": 4,
+     "pages": 21,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "책임 서약서",
+     "label": "2",
+     "count": 3,
+     "pages": 19,
+     "start": 24
+    },
+    {
+     "no": 3,
+     "title": "강아지 자몽이의 운명",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "너 때문이야!",
+     "label": "4",
+     "count": 3,
+     "pages": 19,
+     "start": 65
+    }
+   ],
+   "updatedAt": 1797727697517,
+   "createdAt": 1797682437560,
+   "cover": "covers/bmxudpi9k4r5x0.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9lywnor",
+   "title": "안녕 자두야 인성동화13 - 긍정",
+   "author": "오상상 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "난 할 수 있어!",
+     "label": "1",
+     "count": 4,
+     "pages": 25,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "투덜투덜 투덜 엄마",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "내 꿈은 대통령",
+     "label": "3",
+     "count": 4,
+     "pages": 25,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "긍정 소녀 되기",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 76
+    }
+   ],
+   "updatedAt": 1797727693803,
+   "createdAt": 1797682437561,
+   "cover": "covers/bmxudpi9lywnor.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9mh5owi",
+   "title": "안녕 자두야 인성동화14 - 집중",
+   "author": "신현신 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "최자두는 한다면 한다!",
+     "label": "1",
+     "count": 4,
+     "pages": 23,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "아침밥과 집중력은 짝꿍!",
+     "label": "2",
+     "count": 3,
+     "pages": 20,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "최자두, 박사가 되다!",
+     "label": "3",
+     "count": 3,
+     "pages": 20,
+     "start": 46
+    },
+    {
+     "no": 4,
+     "title": "마법의 벽지가 있다고?",
+     "label": "4",
+     "count": 3,
+     "pages": 20,
+     "start": 66
+    }
+   ],
+   "updatedAt": 1797727689802,
+   "createdAt": 1797682437562,
+   "cover": "covers/bmxudpi9mh5owi.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9ndd2bh",
+   "title": "안녕 자두야 인성동화15 - 협동",
+   "author": "홍민정 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엉망진창 오케스트라",
+     "label": "1",
+     "count": 3,
+     "pages": 17,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "흰둥이를 찾아라!",
+     "label": "2",
+     "count": 3,
+     "pages": 19,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "김밥 옆구리 터진 날",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 38
+    },
+    {
+     "no": 4,
+     "title": "눈 없는 화이트 크리스마스",
+     "label": "4",
+     "count": 4,
+     "pages": 21,
+     "start": 58
+    }
+   ],
+   "updatedAt": 1797727686670,
+   "createdAt": 1797682437563,
+   "cover": "covers/bmxudpi9ndd2bh.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9o17mhq",
+   "title": "안녕 자두야 인성동화16 - 정직",
+   "author": "홍민정 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "정직한 카레",
+     "label": "1",
+     "count": 4,
+     "pages": 24,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "양심 달란트",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "마음 속 속삭임",
+     "label": "3",
+     "count": 4,
+     "pages": 23,
+     "start": 48
+    },
+    {
+     "no": 4,
+     "title": "돈 가방을 든 아이들",
+     "label": "4",
+     "count": 4,
+     "pages": 23,
+     "start": 71
+    }
+   ],
+   "updatedAt": 1797727683036,
+   "createdAt": 1797682437564,
+   "cover": "covers/bmxudpi9o17mhq.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9q7rocn",
+   "title": "안녕 자두야 인성동화17 - 감사",
+   "author": "최형미 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "감사는 작은 것부터!",
+     "label": "1",
+     "count": 3,
+     "pages": 19,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "감사 습관이 불러온 기적!",
+     "label": "2",
+     "count": 3,
+     "pages": 18,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "당연한 것들도 사실은 감사한 것",
+     "label": "3",
+     "count": 3,
+     "pages": 22,
+     "start": 39
+    },
+    {
+     "no": 4,
+     "title": "감사는 행복으로 가는 첫걸음이다",
+     "label": "4",
+     "count": 3,
+     "pages": 20,
+     "start": 61
+    }
+   ],
+   "updatedAt": 1797727679052,
+   "createdAt": 1797682437566,
+   "cover": "covers/bmxudpi9q7rocn.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudpi9rkxp17",
+   "title": "안녕 자두야 인성동화18 - 감정표현",
+   "author": "왕수정 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "돌돌이는 왜 화가 났을까?",
+     "label": "1",
+     "count": 4,
+     "pages": 24,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "민지는 우울해",
+     "label": "2",
+     "count": 3,
+     "pages": 20,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "딸기가 부끄러워하는 이유",
+     "label": "3",
+     "count": 4,
+     "pages": 25,
+     "start": 46
+    },
+    {
+     "no": 4,
+     "title": "질투의 화신, 은희",
+     "label": "4",
+     "count": 4,
+     "pages": 23,
+     "start": 71
+    }
+   ],
+   "updatedAt": 1797727675469,
+   "createdAt": 1797682437567,
+   "cover": "covers/bmxudpi9rkxp17.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxucc7lcmetfi",
+   "title": "안녕 자두야 인성동화2 - 자신감",
+   "author": "이빈, 글 윤희정, 그림 김정진",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "안녕, 미노야!",
+     "label": "1",
+     "count": 4,
+     "pages": 23,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "딱지 왕, 공부 왕이 되다",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "'용감한 나'야 나와라, 뚝딱!",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 52
+    },
+    {
+     "no": 4,
+     "title": "세상에 하나뿐인 '자두'꽃, '요정'꽃",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 78
+    }
+   ],
+   "updatedAt": 1797680440415,
+   "createdAt": 1797680137585,
+   "cover": "covers/bmxucc7lcmetfi.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxucg791avm9o",
+   "title": "안녕 자두야 인성동화3-좋은 습관",
+   "author": "정민지 글, 김정진 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "공부야,나랑 좀 친해지자!",
+     "label": "1",
+     "count": 4,
+     "pages": 31,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "강철 체력의 소녀, 자두양을 소개합니다.",
+     "label": "2",
+     "count": 4,
+     "pages": 21,
+     "start": 34
+    },
+    {
+     "no": 3,
+     "title": "방에서 보물 찾기",
+     "label": "3",
+     "count": 3,
+     "pages": 19,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "자전가야, 100일만 기다려",
+     "label": "4",
+     "count": 3,
+     "pages": 19,
+     "start": 74
+    }
+   ],
+   "updatedAt": 1797680621324,
+   "createdAt": 1797680323765,
+   "cover": "covers/bmxucg791avm9o.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxuda9uhscy4f",
+   "title": "안녕 자두야 인성동화4 - 끈기",
+   "author": "글 윤희정, 그림 김정진",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "싫증 나도 괜찮아!",
+     "label": "1",
+     "count": 4,
+     "pages": 26,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "15쪽에 사는 내 친구 루키",
+     "label": "2",
+     "count": 4,
+     "pages": 25,
+     "start": 28
+    },
+    {
+     "no": 3,
+     "title": "비실비실 성훈이가 축구 황제가 됐다고?",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "나 나한테 반했어",
+     "label": "4",
+     "count": 4,
+     "pages": 21,
+     "start": 77
+    }
+   ],
+   "updatedAt": 1797727653118,
+   "createdAt": 1797681726809,
+   "cover": "covers/bmxuda9uhscy4f.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudg6vln6rv7",
+   "title": "안녕 자두야 인성동화5 - 리더십",
+   "author": "이금희 글, 김정진 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "시간의 주인",
+     "label": "1",
+     "count": 4,
+     "pages": 30,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "돌돌이의 비밀 무기",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 32
+    },
+    {
+     "no": 3,
+     "title": "운동회맞이 대작전",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 56
+    },
+    {
+     "no": 4,
+     "title": "뺀질이 회장 실종 사건",
+     "label": "4",
+     "count": 4,
+     "pages": 19,
+     "start": 78
+    }
+   ],
+   "updatedAt": 1797727661303,
+   "createdAt": 1797682002897,
+   "cover": "covers/bmxudg6vln6rv7.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudgz0smacnh",
+   "title": "안녕 자두야 인성동화6 - 나눔",
+   "author": "박현숙 글, 김정진 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "새 모이 주기",
+     "label": "1",
+     "count": 3,
+     "pages": 19,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "우리 반에는 돼지를 키운다",
+     "label": "2",
+     "count": 4,
+     "pages": 21,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "전화 한 통화도 힘이 세다",
+     "label": "3",
+     "count": 4,
+     "pages": 23,
+     "start": 42
+    },
+    {
+     "no": 4,
+     "title": "나는 춤 선생이다",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 65
+    }
+   ],
+   "updatedAt": 1797727666335,
+   "createdAt": 1797682039372,
+   "cover": "covers/bmxudgz0smacnh.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudher9zb166",
+   "title": "안녕 자두야 인성동화7 - 약속",
+   "author": "이금희 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "약속 기록장",
+     "label": "1",
+     "count": 4,
+     "pages": 24,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "더는 멋있지 않아",
+     "label": "2",
+     "count": 4,
+     "pages": 25,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "반장 윤석이의 거짓말 공약",
+     "label": "3",
+     "count": 4,
+     "pages": 27,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "나 제멋대로면 곤란해요!",
+     "label": "4",
+     "count": 4,
+     "pages": 23,
+     "start": 78
+    }
+   ],
+   "updatedAt": 1797727671602,
+   "createdAt": 1797682059765,
+   "cover": "covers/bmxudher9zb166.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudhwz4zrutp",
+   "title": "안녕 자두야 인성동화8 - 용기",
+   "author": "이금희 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "나는 왜 안 돼?",
+     "label": "1",
+     "count": 4,
+     "pages": 27,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "달려라, 자전거",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 30
+    },
+    {
+     "no": 3,
+     "title": "백화점 대소동",
+     "label": "3",
+     "count": 4,
+     "pages": 29,
+     "start": 56
+    },
+    {
+     "no": 4,
+     "title": "운동장 민주주의",
+     "label": "4",
+     "count": 4,
+     "pages": 23,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1797727718420,
+   "createdAt": 1797682083376,
+   "cover": "covers/bmxudhwz4zrutp.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxudijlfmhcus",
+   "title": "안녕 자두야 인성동화9 - 화해",
+   "author": "이빈 원작, 박현숙 글, 지영이 그림",
+   "publisher": "채우리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "나는 화장실에서 본 거 절대 기억 안 나!",
+     "label": "1",
+     "count": 4,
+     "pages": 22,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "나는 엄마와 엉덩이가 닮았다",
+     "label": "2",
+     "count": 4,
+     "pages": 27,
+     "start": 24
+    },
+    {
+     "no": 3,
+     "title": "선생님은 나만 미워해!",
+     "label": "3",
+     "count": 4,
+     "pages": 25,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "왕소심 아저씨는 공공질서를 잘 지킵니다",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 76
+    }
+   ],
+   "updatedAt": 1797727710987,
+   "createdAt": 1797682112691,
+   "cover": "covers/bmxudijlfmhcus.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxv86dtaov3sz",
+   "title": "안녕, 작은 별 손님",
+   "author": "한유진 글, 젤리이모 그림",
+   "publisher": "그린북",
+   "lang": "ko",
+   "tl": 3,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 10,
+     "pages": 88,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797738063077,
+   "createdAt": 1797733613423,
+   "cover": "covers/bmxv86dtaov3sz.jpg",
+   "intro": ""
   },
   {
    "id": "bmx9x5pjapnfkx",
@@ -6998,6 +8300,29 @@
    "tl": 3
   },
   {
+   "id": "bmxucsmggn03nx",
+   "title": "엄마가 병원에 간 날",
+   "author": "다니엘라 로하스, 이사벨 바예스 글, 소피 알렉산드라 트레거 그림",
+   "publisher": "다봄",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 32,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797680979905,
+   "createdAt": 1797680903345,
+   "cover": "covers/bmxucsmggn03nx.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmomgone2019",
    "title": "엄마가 사라진 날",
    "author": "고정욱 글, 이예숙 그림",
@@ -7067,6 +8392,101 @@
    "createdAt": 1795958900000,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmxuctwx3hauuh",
+   "title": "엄마를 돌려줘",
+   "author": "김애란 글, 배현정 그림",
+   "publisher": "아이앤북",
+   "lang": "ko",
+   "tl": 3,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "아토피 괴물",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "나도 피자 먹을래",
+     "label": "2",
+     "count": 2,
+     "pages": 6,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "손가락이 많은 오징어",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 15
+    },
+    {
+     "no": 4,
+     "title": "망가진 그림",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 22
+    },
+    {
+     "no": 5,
+     "title": "텐 핑거 오징어 보이",
+     "label": "5",
+     "count": 2,
+     "pages": 6,
+     "start": 30
+    },
+    {
+     "no": 6,
+     "title": "나 건들지 마",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 36
+    },
+    {
+     "no": 7,
+     "title": "나도 엄마가 필요해",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 42
+    },
+    {
+     "no": 8,
+     "title": "얘가 안 그랬어요",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 47
+    },
+    {
+     "no": 9,
+     "title": "자랑스러운 내 동생",
+     "label": "9",
+     "count": 2,
+     "pages": 5,
+     "start": 52
+    },
+    {
+     "no": 10,
+     "title": "승태 어렸을 적에",
+     "label": "10",
+     "count": 2,
+     "pages": 5,
+     "start": 57
+    }
+   ],
+   "updatedAt": 1797681172564,
+   "createdAt": 1797680963559,
+   "cover": "covers/bmxuctwx3hauuh.jpg",
+   "intro": ""
   },
   {
    "id": "bmxbv675abf944",
@@ -9092,6 +10512,140 @@
    "createdAt": 1796669272042,
    "intro": "",
    "tl": 2
+  },
+  {
+   "id": "bmxucxx2qclx1t",
+   "title": "우리 학교 걱정왕",
+   "author": "최형미 글, 황K 그림",
+   "publisher": "킨더랜드",
+   "lang": "ko",
+   "tl": 3,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "학교 가기 싫어",
+     "label": "1",
+     "count": 3,
+     "pages": 11,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "쉬는 시간이 두려워",
+     "label": "2",
+     "count": 3,
+     "pages": 11,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "도저히 안 되겠어",
+     "label": "3",
+     "count": 4,
+     "pages": 15,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "내가 혹시 외톨이?",
+     "label": "4",
+     "count": 3,
+     "pages": 11,
+     "start": 39
+    },
+    {
+     "no": 5,
+     "title": "우리 모두 학교의 왕",
+     "label": "5",
+     "count": 2,
+     "pages": 11,
+     "start": 50
+    }
+   ],
+   "updatedAt": 1797681306338,
+   "createdAt": 1797681150386,
+   "cover": "covers/bmxucxx2qclx1t.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxud074qdth2f",
+   "title": "욱 좀 하는 이유나3 - 유나가 랩을 한다",
+   "author": "류재향 글, 이덕화 그림",
+   "publisher": "위즈덤하우스",
+   "lang": "ko",
+   "tl": 3,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "그 애가 돌아왔다",
+     "label": "1",
+     "count": 3,
+     "pages": 18,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "들키고 싶지 않은 일",
+     "label": "2",
+     "count": 2,
+     "pages": 14,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "뜻밖의 사실",
+     "label": "3",
+     "count": 2,
+     "pages": 9,
+     "start": 34
+    },
+    {
+     "no": 4,
+     "title": "호준이가 랩을 한다",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 43
+    },
+    {
+     "no": 5,
+     "title": "호기심일까 호감일까",
+     "label": "5",
+     "count": 2,
+     "pages": 13,
+     "start": 52
+    },
+    {
+     "no": 6,
+     "title": "다시 고백할까?",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 65
+    },
+    {
+     "no": 7,
+     "title": "우리들의 꿈과 끼",
+     "label": "7",
+     "count": 2,
+     "pages": 13,
+     "start": 75
+    },
+    {
+     "no": 8,
+     "title": "욕 좀 하는 친구들",
+     "label": "8",
+     "count": 3,
+     "pages": 14,
+     "start": 88
+    }
+   ],
+   "updatedAt": 1797681447405,
+   "createdAt": 1797681256730,
+   "cover": "covers/bmxud074qdth2f.jpg",
+   "intro": ""
   },
   {
    "id": "bmxvtd82razhi",
@@ -11461,6 +13015,77 @@
    "tl": 4
   },
   {
+   "id": "bmxud2i97d0dbp",
+   "title": "잔소리카락을 뽑아라",
+   "author": "김경미 글, 이주희 그림",
+   "publisher": "잇츠북어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "지긋지긋한 잔소리",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "잔소리카락이라고?",
+     "label": "2",
+     "count": 3,
+     "pages": 12,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "잔소리카락을뽑아라",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "잔소리 없는 하루?",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "잔소리 막기 대작전",
+     "label": "5",
+     "count": 2,
+     "pages": 11,
+     "start": 41
+    },
+    {
+     "no": 6,
+     "title": "드디어 뽑다",
+     "label": "6",
+     "count": 2,
+     "pages": 11,
+     "start": 52
+    },
+    {
+     "no": 7,
+     "title": "할머니 산소에서",
+     "label": "7",
+     "count": 2,
+     "pages": 9,
+     "start": 63
+    }
+   ],
+   "updatedAt": 1797681616329,
+   "createdAt": 1797681364459,
+   "cover": "covers/bmxud2i97d0dbp.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxach6zsuz7tg",
    "title": "장돌이네 떡집",
    "author": "김리리 글, 김이랑 그림",
@@ -11537,6 +13162,29 @@
    "createdAt": 1796471046569,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmxv4qsowgmtjo",
+   "title": "젓가락 달인",
+   "author": "유타루 글, 김윤주 그림",
+   "publisher": "바람의아이들",
+   "lang": "ko",
+   "tl": 3,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 10,
+     "pages": 103,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1797737324850,
+   "createdAt": 1797727847360,
+   "cover": "covers/bmxv4qsowgmtjo.jpg",
+   "intro": ""
   },
   {
    "id": "bmx4muf9jgv5v3",
@@ -15103,6 +16751,53 @@
    "createdAt": 1795960652046,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmxv4vput4ir2h",
+   "title": "하이파이브를 할 때도 동의가 필요해",
+   "author": "김정 글, 은돌이 그림",
+   "publisher": "한빛에듀",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1장 동의가 뭐예요?",
+     "label": "1",
+     "count": 4,
+     "pages": 24,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2장 모두 같은 마음은 아니에요",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "3장 내 몸과 마음은 내가 지켜요",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "4장 우리는 우리를 지켜요",
+     "label": "4",
+     "count": 4,
+     "pages": 28,
+     "start": 73
+    }
+   ],
+   "updatedAt": 1797737957125,
+   "createdAt": 1797728076965,
+   "cover": "covers/bmxv4vput4ir2h.jpg",
+   "intro": ""
   },
   {
    "id": "bmxkaewav6cwd6",
