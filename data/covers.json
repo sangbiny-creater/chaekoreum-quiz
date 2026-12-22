@@ -1695,6 +1695,282 @@
    "goods": "190859183",
    "kind": "preview",
    "src": "yes24"
+  },
+  "bmxyvwblr02i05": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "190803591",
+   "at": "2026-12-23"
+  },
+  "bmxyw1sj002j16": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "38243645",
+   "at": "2026-12-23"
+  },
+  "bmxyw1z0f02k27": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "20011515",
+   "at": "2026-12-23"
+  },
+  "bmxyw38z002l38": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "105108187",
+   "at": "2026-12-23"
+  },
+  "bmxyw38z002m49": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "107977880",
+   "at": "2026-12-23"
+  },
+  "bmxyw38z002n5a": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "111115035",
+   "at": "2026-12-23"
+  },
+  "bmxyw38z002o6b": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "117726516",
+   "at": "2026-12-23"
+  },
+  "bmxyw38z002p7c": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "127045302",
+   "at": "2026-12-23"
+  },
+  "bmxyw6m1602q8d": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "71829716",
+   "at": "2026-12-23"
+  },
+  "bmxyw6m1602r9e": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "123126103",
+   "at": "2026-12-23"
+  },
+  "bmxyw8hb602tbg": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "118507185",
+   "at": "2026-12-23"
+  },
+  "bmxyw8hb602uch": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "112217964",
+   "at": "2026-12-23"
+  },
+  "bmxywbj8w02wej": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "89828384",
+   "at": "2026-12-23"
+  },
+  "bmxywejjm02xfk": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "113460939",
+   "at": "2026-12-23"
+  },
+  "bmxywfmov02ygl": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "112906241",
+   "at": "2026-12-23"
+  },
+  "bmxywh6pa030in": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "106043171",
+   "at": "2026-12-23"
+  },
+  "bmxywhldu031jo": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "105278844",
+   "at": "2026-12-23"
+  },
+  "bmxywhldu032kp": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "104712740",
+   "at": "2026-12-23"
+  },
+  "bmxywhldu033lq": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "145232506",
+   "at": "2026-12-23"
+  },
+  "bmxywhldu034mr": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "119273854",
+   "at": "2026-12-23"
+  },
+  "bmxywl9h9035ns": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "102382618",
+   "at": "2026-12-23"
+  },
+  "bmxywl9h9036ot": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "9114666",
+   "at": "2026-12-23"
+  },
+  "bmxywoh41037pu": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "197096",
+   "at": "2026-12-23"
+  },
+  "bmxywoh41038qv": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "197097",
+   "at": "2026-12-23"
+  },
+  "bmxywoh41039rw": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "201793",
+   "at": "2026-12-23"
+  },
+  "bmxywoh4103asx": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "322424",
+   "at": "2026-12-23"
+  },
+  "bmxywoh4103bty": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "1442446",
+   "at": "2026-12-23"
+  },
+  "bmxywoh4103cuz": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "22699665",
+   "at": "2026-12-23"
+  },
+  "bmxywoh4103dw0": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "22699660",
+   "at": "2026-12-23"
+  },
+  "bmxywoh4103ex1": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "22936346",
+   "at": "2026-12-23"
+  },
+  "bmxywtewg040im": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "102263401",
+   "at": "2026-12-23"
+  },
+  "bmxywtewg041jn": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "102700606",
+   "at": "2026-12-23"
+  },
+  "bmxywtewg042ko": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "105104174",
+   "at": "2026-12-23"
+  },
+  "bmxywtewg043lp": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "107491600",
+   "at": "2026-12-23"
+  },
+  "bmxywtewg044mq": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "124899513",
+   "at": "2026-12-23"
+  },
+  "bmxywtewg045nr": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "118090558",
+   "at": "2026-12-23"
+  },
+  "bmxywwx4m046os": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "153832292",
+   "at": "2026-12-23"
+  },
+  "bmxywwx4m047pt": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "149607141",
+   "at": "2026-12-23"
+  },
+  "bmxywwx4m048qu": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "151983907",
+   "at": "2026-12-23"
+  },
+  "bmxywwx4m04asw": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "201549459",
+   "at": "2026-12-23"
+  },
+  "bmxywwx4m04btx": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "105517558",
+   "at": "2026-12-23"
+  },
+  "bmxywzuol04cuy": {
+   "src": "yes24",
+   "kind": "goods",
+   "goods": "145582267",
+   "at": "2026-12-23"
+  },
+  "bmxywzuol04dvz": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "105485716",
+   "at": "2026-12-23"
+  },
+  "bmxyxqtzj04ex0": {
+   "src": "yes24",
+   "kind": "preview",
+   "goods": "94508368",
+   "at": "2026-12-23"
+  },
+  "bmxyxyfds04fy1": {
+   "src": "user",
+   "kind": "own",
+   "note": "사용자가 직접 내려받은 표지",
+   "at": "2026-12-23"
+  },
+  "bmxyxyfds04gz2": {
+   "src": "user",
+   "kind": "own",
+   "note": "사용자가 직접 내려받은 표지",
+   "at": "2026-12-23"
   }
  }
 }

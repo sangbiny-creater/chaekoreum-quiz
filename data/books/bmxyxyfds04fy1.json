@@ -1,0 +1,229 @@
+{
+ "id": "bmxyxyfds04fy1",
+ "title": "Inspector Flytrap",
+ "author": "Tom Angleberger, Cece Bell",
+ "publisher": "Amulet Books",
+ "lang": "en",
+ "tl": 3,
+ "count": 12,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Part 1: Inspector Flytrap in The Da Vinci Cold",
+   "label": "1",
+   "count": 4,
+   "pages": 27,
+   "start": 1
+  },
+  {
+   "no": 2,
+   "title": "Part 2: Inspector Flytrap in The BIG DEAL Mystery of the Stinky Cookies",
+   "label": "2",
+   "count": 2,
+   "pages": 21,
+   "start": 28
+  },
+  {
+   "no": 3,
+   "title": "Part 3: Inspector Flytrap Has Lunch",
+   "label": "3",
+   "count": 2,
+   "pages": 3,
+   "start": 49
+  },
+  {
+   "no": 4,
+   "title": "Part 4: Inspector Flytrap in The BIG DEAL Mystery of the Missing Rose",
+   "label": "4",
+   "count": 4,
+   "pages": 35,
+   "start": 52
+  }
+ ],
+ "updatedAt": 1797958310752,
+ "createdAt": 1797958310752,
+ "cover": "covers/bmxyxyfds04fy1.jpg",
+ "intro": "",
+ "questions": [
+  {
+   "id": "x9eaafaf2y3nln",
+   "chapter": 1,
+   "no": 1,
+   "question": "Why does Inspector Flytrap hang up on the slow caller?",
+   "choices": [
+    "A lost pickle is a small deal",
+    "He has to eat his lunch",
+    "The caller is afraid of plants",
+    "He wants to visit the museum"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 3
+  },
+  {
+   "id": "x9eaafaf2grfwd",
+   "chapter": 1,
+   "no": 2,
+   "question": "Why does Nina push Flytrap around on a skateboard?",
+   "choices": [
+    "A plant can't walk by himself",
+    "He wants to win a big race",
+    "He has hurt his leg badly",
+    "He is too sleepy to walk far"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 6
+  },
+  {
+   "id": "x9eaafaf2niy29",
+   "chapter": 1,
+   "no": 3,
+   "question": "What does Lulu Emu hope the yellow blob is?",
+   "choices": [
+    "A stain left by a big spider",
+    "A new kind of paint",
+    "A message from da Vinci",
+    "A map of the museum"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 15
+  },
+  {
+   "id": "x9eaafaf2nu8py",
+   "chapter": 1,
+   "no": 4,
+   "question": "What clue helps Flytrap solve the mystery of the yellow blob?",
+   "choices": [
+    "A scientist says it glows",
+    "The painting starts to beep",
+    "Lulu says it smells sweet",
+    "Nina says it tastes salty"
+   ],
+   "answer": 3,
+   "d": 3,
+   "p": 19
+  },
+  {
+   "id": "x9eaafaf4ta5t3",
+   "chapter": 2,
+   "no": 1,
+   "question": "Why is the bad smell a BIG DEAL to Koko Dodo?",
+   "choices": [
+    "It makes his neighbors move",
+    "It keeps him awake at night",
+    "It makes his cookies go bad",
+    "It keeps customers away"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 38
+  },
+  {
+   "id": "x9eaafaf41zuon",
+   "chapter": 2,
+   "no": 2,
+   "question": "Why does Koko Dodo end up even more upset after calling Flytrap?",
+   "choices": [
+    "Nina breaks his front window",
+    "Nina eats his secret cookbook",
+    "Flytrap asks for lots of money",
+    "Flytrap gives away his recipes"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 45
+  },
+  {
+   "id": "x9eaafaf4wetlu",
+   "chapter": 3,
+   "no": 1,
+   "question": "Why do Flytrap and Nina go out to eat?",
+   "choices": [
+    "To say sorry to Koko Dodo",
+    "To look for a missing cook",
+    "To meet the giant pegleg pirate",
+    "To celebrate solving a mystery"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 49
+  },
+  {
+   "id": "x9eaafaf4q4gyf",
+   "chapter": 3,
+   "no": 2,
+   "question": "Why is the alley behind the restaurant perfect for both of them?",
+   "choices": [
+    "It has sun and fresh water",
+    "It has a table with flowers",
+    "It has a quiet place to nap",
+    "It has old food and flies"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 51
+  },
+  {
+   "id": "x9eaafaf57yx8n",
+   "chapter": 4,
+   "no": 1,
+   "question": "Why has the phone stopped ringing at the detective agency?",
+   "choices": [
+    "Nina has been eating it",
+    "Flytrap forgot to pay for it",
+    "Mimi Kiwi cut the line",
+    "No one has any mysteries"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 54
+  },
+  {
+   "id": "x9eaafaf6f6rnn",
+   "chapter": 4,
+   "no": 2,
+   "question": "How does Flytrap find the missing rose?",
+   "choices": [
+    "He follows spilled soil",
+    "He follows the rose's smell",
+    "He asks a sloth in the park",
+    "He reads the newspaper"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 63
+  },
+  {
+   "id": "x9eaafaf63ublo",
+   "chapter": 4,
+   "no": 3,
+   "question": "What does Flytrap learn when he catches the rose?",
+   "choices": [
+    "She was stolen by a mean goat",
+    "She was lost and wanted to go home",
+    "She was running away to be free",
+    "She was being sold to a museum"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 71
+  },
+  {
+   "id": "x9eaafaf7jgi2y",
+   "chapter": 4,
+   "no": 4,
+   "question": "Why does Flytrap say \"Big deal\" when Mimi says the mystery isn't solved?",
+   "choices": [
+    "He wants Mimi to pay him more",
+    "He cares more about Wanda now",
+    "He is angry with Nina",
+    "He knows Mimi took the rose"
+   ],
+   "answer": 1,
+   "d": 3,
+   "p": 74
+  }
+ ]
+}

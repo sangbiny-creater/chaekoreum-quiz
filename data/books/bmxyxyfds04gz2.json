@@ -1,0 +1,175 @@
+{
+ "id": "bmxyxyfds04gz2",
+ "title": "The Ellie McDoodle Diaries: New Kid in School",
+ "author": "Ruth McNally Barshaw",
+ "publisher": "Bloomsbury",
+ "lang": "en",
+ "tl": 3,
+ "count": 10,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "전체 이야기",
+   "label": "1",
+   "count": 10,
+   "pages": 173,
+   "start": 1
+  }
+ ],
+ "updatedAt": 1797958310752,
+ "createdAt": 1797958310752,
+ "cover": "covers/bmxyxyfds04gz2.jpg",
+ "intro": "",
+ "questions": [
+  {
+   "id": "x9eaafb55n2r9h",
+   "chapter": 1,
+   "no": 1,
+   "question": "Why does Ellie call her new journal \"The End\"?",
+   "choices": [
+    "She feels all good things are over",
+    "She is on the last page of her diary",
+    "She is almost done with school",
+    "She wants to stop drawing for good"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 1
+  },
+  {
+   "id": "x9eaafb56ipi8k",
+   "chapter": 1,
+   "no": 2,
+   "question": "How does the library help Ellie in her first days in the new town?",
+   "choices": [
+    "It shows her the way to her old house",
+    "It gives her a job after school",
+    "It lets her stay away from homework",
+    "It gives her a place to feel at home"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 45
+  },
+  {
+   "id": "x9eaafb57d3lr4",
+   "chapter": 1,
+   "no": 3,
+   "question": "How does Ellie get to have the attic as her own room?",
+   "choices": [
+    "She pays Josh to help her with the move",
+    "She asks Dad to build her a new room",
+    "She makes Risa want to keep the old room",
+    "She moves in while Mom is at work"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 37
+  },
+  {
+   "id": "x9eaafb57w9emn",
+   "chapter": 1,
+   "no": 4,
+   "question": "Why does Ellie enjoy meeting Travis in the woods?",
+   "choices": [
+    "He promises to take her to London",
+    "He comes from the same town as she does",
+    "He listens and draws cartoons too",
+    "He knows how to find her old friends"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 54
+  },
+  {
+   "id": "x9eaafb588z8wo",
+   "chapter": 1,
+   "no": 5,
+   "question": "Why does Ellie feel like a \"powerless pawn\"?",
+   "choices": [
+    "Her drawings are never good enough",
+    "Others decide everything for her",
+    "No one lets her join the team",
+    "She keeps losing at board games"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 85
+  },
+  {
+   "id": "x9eaafb59uqw8w",
+   "chapter": 1,
+   "no": 6,
+   "question": "How does Ellie's opinion of Ms. Trebuchet change?",
+   "choices": [
+    "She turns out to dislike Miss Claire",
+    "She turns out to be Ellie's neighbor",
+    "She turns out to have copied Ellie's art",
+    "She turns out to believe in Ellie's art"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 128
+  },
+  {
+   "id": "x9eaafb59pol6f",
+   "chapter": 1,
+   "no": 7,
+   "question": "What goes wrong when the principal first fixes the lunch line?",
+   "choices": [
+    "The food runs out too early",
+    "Another class has to go last",
+    "Ellie's class has to clean up",
+    "Recess is taken away from all"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 138
+  },
+  {
+   "id": "x9eaafb5afyohu",
+   "chapter": 1,
+   "no": 8,
+   "question": "How do Ellie and her friends protest the long lunch lines?",
+   "choices": [
+    "By staying home from school",
+    "With signs and stickers",
+    "By eating their lunch in class",
+    "By throwing the food away"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 150
+  },
+  {
+   "id": "x9eaafb5bhg7k3",
+   "chapter": 1,
+   "no": 9,
+   "question": "What makes the lunch protest a success?",
+   "choices": [
+    "A TV crew shows the problem to the city",
+    "The class wins a contest with its flag",
+    "The principal reads Ellie's first letter",
+    "The lunch ladies decide to quit"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 165
+  },
+  {
+   "id": "x9eaafb5clfz8g",
+   "chapter": 1,
+   "no": 10,
+   "question": "What does Ellie decide to do from now on after all she has been through?",
+   "choices": [
+    "Move back to her old house someday",
+    "Be friendly to other new kids",
+    "Never try to change a school rule",
+    "Stop writing to her old friends"
+   ],
+   "answer": 1,
+   "d": 3,
+   "p": 173
+  }
+ ]
+}
