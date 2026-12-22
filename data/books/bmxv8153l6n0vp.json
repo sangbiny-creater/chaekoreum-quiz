@@ -2,9 +2,10 @@
  "id": "bmxv8153l6n0vp",
  "title": "또 또 또! 수요일",
  "author": "이승민 글, 윤태규 그림",
- "publisher": "키다랜드",
+ "publisher": "킨더랜드",
  "lang": "ko",
  "tl": 3,
+ "cover": "covers/bmxv8153l6n0vp.jpg",
  "count": 23,
  "chapters": [
   {
@@ -88,9 +89,8 @@
    "start": 66
   }
  ],
- "updatedAt": 1797737199549,
+ "updatedAt": 1797943457207,
  "createdAt": 1797733368849,
- "cover": "covers/bmxv8153l6n0vp.jpg",
  "intro": "",
  "questions": [
   {

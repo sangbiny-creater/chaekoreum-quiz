@@ -4116,9 +4116,10 @@
    "id": "bmxv8153l6n0vp",
    "title": "또 또 또! 수요일",
    "author": "이승민 글, 윤태규 그림",
-   "publisher": "키다랜드",
+   "publisher": "킨더랜드",
    "lang": "ko",
    "tl": 3,
+   "cover": "covers/bmxv8153l6n0vp.jpg",
    "count": 23,
    "chapters": [
     {
@@ -4202,9 +4203,8 @@
      "start": 66
     }
    ],
-   "updatedAt": 1797737199549,
+   "updatedAt": 1797943457207,
    "createdAt": 1797733368849,
-   "cover": "covers/bmxv8153l6n0vp.jpg",
    "intro": ""
   },
   {
@@ -12316,6 +12316,85 @@
    "tl": 4
   },
   {
+   "id": "bmxud074qdth2f",
+   "title": "욕 좀 하는 이유나3 - 유나가 랩을 한다",
+   "author": "류재향 글, 이덕화 그림",
+   "publisher": "위즈덤하우스",
+   "lang": "ko",
+   "tl": 3,
+   "cover": "covers/bmxud074qdth2f.jpg",
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "그 애가 돌아왔다",
+     "label": "1",
+     "count": 3,
+     "pages": 18,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "들키고 싶지 않은 일",
+     "label": "2",
+     "count": 2,
+     "pages": 14,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "뜻밖의 사실",
+     "label": "3",
+     "count": 2,
+     "pages": 9,
+     "start": 34
+    },
+    {
+     "no": 4,
+     "title": "호준이가 랩을 한다",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 43
+    },
+    {
+     "no": 5,
+     "title": "호기심일까 호감일까",
+     "label": "5",
+     "count": 2,
+     "pages": 13,
+     "start": 52
+    },
+    {
+     "no": 6,
+     "title": "다시 고백할까?",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 65
+    },
+    {
+     "no": 7,
+     "title": "우리들의 꿈과 끼",
+     "label": "7",
+     "count": 2,
+     "pages": 13,
+     "start": 75
+    },
+    {
+     "no": 8,
+     "title": "욕 좀 하는 친구들",
+     "label": "8",
+     "count": 3,
+     "pages": 14,
+     "start": 88
+    }
+   ],
+   "updatedAt": 1797943457207,
+   "createdAt": 1797681256730,
+   "intro": ""
+  },
+  {
    "id": "bmxvtd82q597v",
    "title": "용돈은 항상 부족해!",
    "author": "이현주 글, 선영란 그림",
@@ -12685,85 +12764,6 @@
    "updatedAt": 1797681306338,
    "createdAt": 1797681150386,
    "cover": "covers/bmxucxx2qclx1t.jpg",
-   "intro": ""
-  },
-  {
-   "id": "bmxud074qdth2f",
-   "title": "욱 좀 하는 이유나3 - 유나가 랩을 한다",
-   "author": "류재향 글, 이덕화 그림",
-   "publisher": "위즈덤하우스",
-   "lang": "ko",
-   "tl": 3,
-   "count": 18,
-   "chapters": [
-    {
-     "no": 1,
-     "title": "그 애가 돌아왔다",
-     "label": "1",
-     "count": 3,
-     "pages": 18,
-     "start": 2
-    },
-    {
-     "no": 2,
-     "title": "들키고 싶지 않은 일",
-     "label": "2",
-     "count": 2,
-     "pages": 14,
-     "start": 20
-    },
-    {
-     "no": 3,
-     "title": "뜻밖의 사실",
-     "label": "3",
-     "count": 2,
-     "pages": 9,
-     "start": 34
-    },
-    {
-     "no": 4,
-     "title": "호준이가 랩을 한다",
-     "label": "4",
-     "count": 2,
-     "pages": 9,
-     "start": 43
-    },
-    {
-     "no": 5,
-     "title": "호기심일까 호감일까",
-     "label": "5",
-     "count": 2,
-     "pages": 13,
-     "start": 52
-    },
-    {
-     "no": 6,
-     "title": "다시 고백할까?",
-     "label": "6",
-     "count": 2,
-     "pages": 10,
-     "start": 65
-    },
-    {
-     "no": 7,
-     "title": "우리들의 꿈과 끼",
-     "label": "7",
-     "count": 2,
-     "pages": 13,
-     "start": 75
-    },
-    {
-     "no": 8,
-     "title": "욕 좀 하는 친구들",
-     "label": "8",
-     "count": 3,
-     "pages": 14,
-     "start": 88
-    }
-   ],
-   "updatedAt": 1797681447405,
-   "createdAt": 1797681256730,
-   "cover": "covers/bmxud074qdth2f.jpg",
    "intro": ""
   },
   {
