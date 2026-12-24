@@ -4370,6 +4370,85 @@
    "cover": "covers/bmy13oqj2rrfji.jpg"
   },
   {
+   "id": "bmy16erhphdq18",
+   "title": "다판다 편의점 2",
+   "author": "강효미 글, 밤코 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "오늘도 이상한 사장님",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "되는 일이 하나도 없어!",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "사장님 마음대로",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "싹싹 물티슈",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 40
+    },
+    {
+     "no": 5,
+     "title": "기억이 사라졌다",
+     "label": "5",
+     "count": 3,
+     "pages": 14,
+     "start": 50
+    },
+    {
+     "no": 6,
+     "title": "다시 사장님 마음대로",
+     "label": "6",
+     "count": 3,
+     "pages": 12,
+     "start": 64
+    },
+    {
+     "no": 7,
+     "title": "1+1",
+     "label": "7",
+     "count": 3,
+     "pages": 12,
+     "start": 76
+    },
+    {
+     "no": 8,
+     "title": "두둥은 과연 어디로?",
+     "label": "8",
+     "count": 1,
+     "pages": 5,
+     "start": 88
+    }
+   ],
+   "updatedAt": 1798093442221,
+   "createdAt": 1798093442221,
+   "intro": "아침부터 머리에 새똥을 맞은 동지가 두둥의 편의점으로 뛰어 들어와요. 얼룩은 물론 기억까지 지워 준다는 싹싹 물티슈를 손에 넣은 동지는 신이 나지요. 지우고 싶은 일을 마음껏 지울 수 있다면 정말 좋기만 할까요?",
+   "cover": "covers/bmy16erhphdq18.jpg"
+  },
+  {
    "id": "bmxu8faga571qb",
    "title": "단추마녀의 징글징글 백화점",
    "author": "정란희 글, 한호진 그림",
