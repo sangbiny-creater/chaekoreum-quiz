@@ -1971,6 +1971,48 @@
    "kind": "own",
    "note": "사용자가 직접 내려받은 표지",
    "at": "2026-12-23"
+  },
+  "bmxywbj8w02vdi": {
+   "at": "2026-12-23",
+   "goods": "116072820",
+   "kind": "preview",
+   "src": "yes24"
+  },
+  "bmxywtewg03fy2": {
+   "at": "2026-12-23",
+   "goods": "9314215",
+   "kind": "goods",
+   "src": "yes24"
+  },
+  "bmxywtewg03gz3": {
+   "at": "2026-12-23",
+   "goods": "3006130",
+   "kind": "goods",
+   "src": "yes24"
+  },
+  "bmxywtewg03j15": {
+   "at": "2026-12-23",
+   "goods": "66884804",
+   "kind": "goods",
+   "src": "yes24"
+  },
+  "bmxywwx4m049rv": {
+   "at": "2026-12-23",
+   "goods": "159167979",
+   "kind": "goods",
+   "src": "yes24"
+  },
+  "bmxywtewg03ygk": {
+   "at": "2026-12-23",
+   "goods": "102524309",
+   "kind": "goods",
+   "src": "yes24"
+  },
+  "bmxywtewg03zhl": {
+   "at": "2026-12-23",
+   "goods": "57655002",
+   "kind": "preview",
+   "src": "yes24"
   }
  }
 }

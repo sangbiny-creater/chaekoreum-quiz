@@ -1899,6 +1899,29 @@
    "intro": ""
   },
   {
+   "id": "bmxywtewg03ygk",
+   "title": "괴물들이 사는 궁궐",
+   "author": "무돌 글·그림",
+   "publisher": "노란돼지",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 12,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798075570768,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03ygk.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxu6n2968b9je",
    "title": "구미호 탐정 사무소",
    "author": "하은경 글, 이감규 그림",
@@ -7303,6 +7326,69 @@
    "intro": ""
   },
   {
+   "id": "bmxywtewg03fy2",
+   "title": "백령도 점박이물범 두올이",
+   "author": "이퐁 글, 아이완 그림",
+   "publisher": "국민서관",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "내 이름은 두올이",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "머나먼 여행",
+     "label": "2",
+     "count": 2,
+     "pages": 12,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "까무를 만나다",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "친구가 된다는 건",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 30
+    },
+    {
+     "no": 5,
+     "title": "모두 나 때문이야",
+     "label": "5",
+     "count": 2,
+     "pages": 4,
+     "start": 37
+    },
+    {
+     "no": 6,
+     "title": "태풍이 불던 날",
+     "label": "6",
+     "count": 2,
+     "pages": 2,
+     "start": 41
+    }
+   ],
+   "updatedAt": 1798075570768,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03fy2.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmx9tvcefmwqkt",
    "title": "베토벤",
    "author": "고시미즈 리에코 글, 욘 그림",
@@ -12164,6 +12250,69 @@
    "intro": ""
   },
   {
+   "id": "bmxywtewg03j15",
+   "title": "엄마 미치지 마세요",
+   "author": "박현숙 글, 윤유리 그림",
+   "publisher": "크레용하우스",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "엄마 소원을 들어주려고",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "펑! 속 터지는 만두",
+     "label": "2",
+     "count": 2,
+     "pages": 4,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "서영이 따라잡기",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 11
+    },
+    {
+     "no": 4,
+     "title": "엄마 아빠가 잡아먹힐까 봐",
+     "label": "4",
+     "count": 2,
+     "pages": 6,
+     "start": 15
+    },
+    {
+     "no": 5,
+     "title": "나는 하는 일마다 왜 이럴까요?",
+     "label": "5",
+     "count": 2,
+     "pages": 6,
+     "start": 21
+    },
+    {
+     "no": 6,
+     "title": "가만히 있으면 돼",
+     "label": "6",
+     "count": 2,
+     "pages": 2,
+     "start": 27
+    }
+   ],
+   "updatedAt": 1798075570768,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03j15.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxucsmggn03nx",
    "title": "엄마가 병원에 간 날",
    "author": "다니엘라 로하스, 이사벨 바예스 글, 소피 알렉산드라 트레거 그림",
@@ -12256,6 +12405,45 @@
    "createdAt": 1795958900000,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmxywtewg03gz3",
+   "title": "엄마는 뭔가 달라!",
+   "author": "목온균 글, 최정인 그림",
+   "publisher": "국민서관",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "못 말리는 우리 엄마",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "맛있게 드세요",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 5
+    },
+    {
+     "no": 3,
+     "title": "돌반 아이",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 12
+    }
+   ],
+   "updatedAt": 1798075570768,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03gz3.jpg",
+   "intro": ""
   },
   {
    "id": "bmxuctwx3hauuh",
@@ -16593,6 +16781,29 @@
    "intro": ""
   },
   {
+   "id": "bmxywtewg03zhl",
+   "title": "이럴 땐 어떻게 말할까?",
+   "author": "김은의 글, 신민재 그림",
+   "publisher": "위즈덤하우스",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 16,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798075570768,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03zhl.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxbvutzu96qyb",
    "title": "이상한 무인 라면 가게",
    "author": "서아람 글, 안병현 그림",
@@ -20044,6 +20255,117 @@
    "intro": ""
   },
   {
+   "id": "bmxywbj8w02vdi",
+   "title": "초원의 명탐정 몽구리 2: 요리 대회의 비밀을 밝혀라",
+   "author": "양자현 글, 손지희 그림",
+   "publisher": "천개의바람",
+   "lang": "ko",
+   "tl": 3,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "한밤의 의뢰인",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "발굽절구를 찾아서",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "드디어 시작된 요리 대회",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 16
+    },
+    {
+     "no": 4,
+     "title": "절구 도둑의 정체",
+     "label": "4",
+     "count": 2,
+     "pages": 3,
+     "start": 20
+    },
+    {
+     "no": 5,
+     "title": "불길한 냄새",
+     "label": "5",
+     "count": 2,
+     "pages": 3,
+     "start": 23
+    },
+    {
+     "no": 6,
+     "title": "벼랑 끝의 송곳니",
+     "label": "6",
+     "count": 2,
+     "pages": 2,
+     "start": 26
+    },
+    {
+     "no": 7,
+     "title": "중요한 임무",
+     "label": "7",
+     "count": 2,
+     "pages": 3,
+     "start": 28
+    },
+    {
+     "no": 8,
+     "title": "결전의 시간",
+     "label": "8",
+     "count": 2,
+     "pages": 4,
+     "start": 31
+    },
+    {
+     "no": 9,
+     "title": "수상한 줄무늬",
+     "label": "9",
+     "count": 2,
+     "pages": 4,
+     "start": 35
+    },
+    {
+     "no": 10,
+     "title": "의문의 나뭇잎",
+     "label": "10",
+     "count": 2,
+     "pages": 4,
+     "start": 39
+    },
+    {
+     "no": 11,
+     "title": "범인의 정체",
+     "label": "11",
+     "count": 2,
+     "pages": 3,
+     "start": 43
+    },
+    {
+     "no": 12,
+     "title": "놀라운 비밀",
+     "label": "12",
+     "count": 2,
+     "pages": 3,
+     "start": 46
+    }
+   ],
+   "updatedAt": 1798075570768,
+   "createdAt": 1797955563056,
+   "cover": "covers/bmxywbj8w02vdi.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxvtd834v9nc",
    "title": "출동! 횰뚱 감정 요괴단 1: 짜증왕 자롱이",
    "author": "주미 글, 김민우 그림",
@@ -21058,6 +21380,77 @@
    "createdAt": 1796464953871,
    "intro": "",
    "tl": 4
+  },
+  {
+   "id": "bmxywwx4m049rv",
+   "title": "팔씨름 고수의 비밀",
+   "author": "신채연 글, 윤태규 그림",
+   "publisher": "한빛에듀",
+   "lang": "ko",
+   "tl": 2,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "헤비급 대 라이트급",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "밥장군의 도전",
+     "label": "2",
+     "count": 2,
+     "pages": 4,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "초코빨대말고 초코가루",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 13
+    },
+    {
+     "no": 4,
+     "title": "최후의 만찬",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 17
+    },
+    {
+     "no": 5,
+     "title": "고수에게도 시련은 있는 법",
+     "label": "5",
+     "count": 2,
+     "pages": 6,
+     "start": 21
+    },
+    {
+     "no": 6,
+     "title": "초코우유의 배신",
+     "label": "6",
+     "count": 2,
+     "pages": 4,
+     "start": 27
+    },
+    {
+     "no": 7,
+     "title": "삼촌은 우기기 대장",
+     "label": "7",
+     "count": 1,
+     "pages": 2,
+     "start": 31
+    }
+   ],
+   "updatedAt": 1798075570768,
+   "createdAt": 1797956560822,
+   "cover": "covers/bmxywwx4m049rv.jpg",
+   "intro": ""
   },
   {
    "id": "bmxjvunuqz8uwu",

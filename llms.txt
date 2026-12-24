@@ -58,6 +58,7 @@
 - [고래를 삼킨 바다 쓰레기](https://book.brown-crab.com/books/bmxu6adh5kv3oo/) — 유다정 글, 이광익 그림, 4문제
 - [고무신 어항](https://book.brown-crab.com/books/bmxynqj8b01627/) — 유순희 글, 이로우 그림, 24문제
 - [괴롭히려고 한 건 아니야!](https://book.brown-crab.com/books/bmxywtewg042ko/) — 김영숙 글, 정경아 그림, 8문제
+- [괴물들이 사는 궁궐](https://book.brown-crab.com/books/bmxywtewg03ygk/) — 무돌 글·그림, 4문제
 - [구미호 탐정 사무소](https://book.brown-crab.com/books/bmxu6n2968b9je/) — 하은경 글, 이감규 그림, 8문제
 - [그래, 파도!](https://book.brown-crab.com/books/bmxynqj8b01738/) — 임화선 글, 김진화 그림, 30문제
 - [기쁨 아파트에 긴 머리 귀신이 나타났다!](https://book.brown-crab.com/books/bmxu6wq86cznq8/) — 박하연 지음, 국민지 그림, 10문제
@@ -147,6 +148,7 @@
 - [밥스 패밀리 3](https://book.brown-crab.com/books/bmxyw38z002n5a/) — 이연지 글, 이정화 그림, 11문제
 - [밥스 패밀리 4](https://book.brown-crab.com/books/bmxyw38z002o6b/) — 이연지 글, 이정화 그림, 10문제
 - [밥스 패밀리 5](https://book.brown-crab.com/books/bmxyw38z002p7c/) — 이연지 글, 이정화 그림, 10문제
+- [백령도 점박이물범 두올이](https://book.brown-crab.com/books/bmxywtewg03fy2/) — 이퐁 글, 아이완 그림, 12문제
 - [베토벤](https://book.brown-crab.com/books/bmx9tvcefmwqkt/) — 고시미즈 리에코 글, 욘 그림, 31문제
 - [변신 장갑](https://book.brown-crab.com/books/bmxywzuol04cuy/) — 윤정 글, 안주영 그림, 12문제
 - [변호사 어벤저스1](https://book.brown-crab.com/books/bmxx98aph0030b/) — 고희정 글, 최미란 그림, 20문제
@@ -228,8 +230,10 @@
 - [어린 엄마](https://book.brown-crab.com/books/bmxynqj8b01plq/) — 김주경 글·그림, 4문제
 - [어린 왕자](https://book.brown-crab.com/books/bmx65wpanj57in/) — 양태석 글, 김혜연 그림, 37문제
 - [어제가 돌아왔다](https://book.brown-crab.com/books/bmxynqj8b01qmr/) — 김울림 글, 여서윤 그림, 20문제
+- [엄마 미치지 마세요](https://book.brown-crab.com/books/bmxywtewg03j15/) — 박현숙 글, 윤유리 그림, 12문제
 - [엄마가 병원에 간 날](https://book.brown-crab.com/books/bmxucsmggn03nx/) — 다니엘라 로하스, 이사벨 바예스 글, 소피 알렉산드라 트레거 그림, 4문제
 - [엄마가 사라진 날](https://book.brown-crab.com/books/bmomgone2019/) — 고정욱 글, 이예숙 그림, 25문제
+- [엄마는 뭔가 달라!](https://book.brown-crab.com/books/bmxywtewg03gz3/) — 목온균 글, 최정인 그림, 6문제
 - [엄마를 돌려줘](https://book.brown-crab.com/books/bmxuctwx3hauuh/) — 김애란 글, 배현정 그림, 20문제
 - [여름이 좋아](https://book.brown-crab.com/books/bmxywhldu033lq/) — 민느 글, 나탈리 포르티에 그림, 이정주 옮김, 4문제
 - [여우를 위한 불꽃놀이](https://book.brown-crab.com/books/bmxywoh41038qv/) — 스벤 누르드크비스트 글·그림, 김경연 옮김, 4문제
@@ -292,6 +296,7 @@
 - [의사 어벤저스9](https://book.brown-crab.com/books/bmxx9dhqw01d9e/) — 고희정 글, 조승연 그림, 20문제
 - [이건 진짜 비밀인데!](https://book.brown-crab.com/books/bmxynqj8b01zw0/) — 강경수·동지아·류재향·송미경·안미란 글, 밤코 그림, 20문제
 - [이놈 선생님](https://book.brown-crab.com/books/bmxvtd82snj0p/) — 건묵 글, 김소영 그림, 4문제
+- [이럴 땐 어떻게 말할까?](https://book.brown-crab.com/books/bmxywtewg03zhl/) — 김은의 글, 신민재 그림, 4문제
 - [이상한 무인 라면 가게](https://book.brown-crab.com/books/bmxbvutzu96qyb/) — 서아람 글, 안병현 그림, 24문제
 - [이상한 무인 문구점](https://book.brown-crab.com/books/bmxbmbbybca649/) — 서아람 글, 안병현 그림, 31문제
 - [이상한 무인 빵집](https://book.brown-crab.com/books/bmxbw906udrata/) — 서아람 글, 안병현 그림, 28문제
@@ -333,6 +338,7 @@
 - [처음 한국사9 - 일제강점기](https://book.brown-crab.com/books/bmxjtk809qdk6n/) — 김정호·이희근 글, 한용욱 그림, 33문제
 - [천재 의사 시건방 - 5.마지막 초능력자](https://book.brown-crab.com/books/bmx8ldlpjw5lad/) — 강효미 글, 유영근 그림, 21문제
 - [초원의 명탐정 몽구리](https://book.brown-crab.com/books/bmxywbj8w02wej/) — 양자현 글, 손지희 그림, 27문제
+- [초원의 명탐정 몽구리 2: 요리 대회의 비밀을 밝혀라](https://book.brown-crab.com/books/bmxywbj8w02vdi/) — 양자현 글, 손지희 그림, 24문제
 - [출동! 횰뚱 감정 요괴단 1: 짜증왕 자롱이](https://book.brown-crab.com/books/bmxvtd834v9nc/) — 주미 글, 김민우 그림, 19문제
 - [친구란 어떤 사람일까?](https://book.brown-crab.com/books/bmxjvtawi8fvey/) — 채인선 글, 한지선 그림, 4문제
 - [콩가면 선생님이 또 웃었다?](https://book.brown-crab.com/books/bmxvtd82wfe3s/) — 윤여림 글, 김유대 그림, 26문제
@@ -346,6 +352,7 @@
 - [트러블여행사2 전설의 마법 동물 돌보기](https://book.brown-crab.com/books/bmxaf1nkmo7hef/) — 히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김, 35문제
 - [파롱파롱족과 10개의 물약](https://book.brown-crab.com/books/bmxvtd82zzjs6/) — 김민주 글·그림, 4문제
 - [파리의 노트르담](https://book.brown-crab.com/books/bmxa8ulu7rl2oq/) — 빅토르 위고 원작, 이지현 글, 라임 스튜디오 그림, 27문제
+- [팔씨름 고수의 비밀](https://book.brown-crab.com/books/bmxywwx4m049rv/) — 신채연 글, 윤태규 그림, 13문제
 - [팥빙수 눈사람 펑펑1](https://book.brown-crab.com/books/bmxjvunuqz8uwu/) — 나은 글, 보람 그림, 14문제
 - [팥빙수 눈사람 펑펑2](https://book.brown-crab.com/books/bmxjvykov8d8s3/) — 나은 동화, 보람 그림, 13문제
 - [팥빙수 눈사람 펑펑3](https://book.brown-crab.com/books/bmxjxe56fzcqro/) — 나은 동화, 보람 그림, 15문제
