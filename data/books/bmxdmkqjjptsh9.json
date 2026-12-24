@@ -4,12 +4,13 @@
  "author": "짐 벤튼 글·그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxdmkqjjptsh9.jpg",
+ "tl": 2,
  "count": 36,
  "chapters": [
   {
    "no": 1,
    "title": "엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 6,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "프래니네 식구들은 정말 평범해",
+   "label": "2",
    "count": 2,
    "pages": 5,
    "start": 8
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "케이크는 먹으면 없어지지",
+   "label": "3",
    "count": 2,
    "pages": 6,
    "start": 13
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "다시 나타난 케이크 한 조각",
+   "label": "4",
    "count": 2,
    "pages": 5,
    "start": 19
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "제 이름은 읽지 마세요",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 24
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "이름 따위가 무슨 소용이야?",
+   "label": "6",
    "count": 2,
    "pages": 10,
    "start": 32
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "시간의 비밀을 풀어야지",
+   "label": "7",
    "count": 2,
    "pages": 3,
    "start": 42
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "과거로 돌아가야 해",
+   "label": "8",
    "count": 2,
    "pages": 4,
    "start": 45
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "기억 속의 길을 따라서",
+   "label": "9",
    "count": 2,
    "pages": 3,
    "start": 49
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "마음에 드는 이름을 지어 볼까?",
+   "label": "10",
    "count": 2,
    "pages": 3,
    "start": 52
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "미래로 가 보는 거야",
+   "label": "11",
    "count": 2,
    "pages": 2,
    "start": 55
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "미래의 프래니네 집은 뒤죽박죽",
+   "label": "12",
    "count": 2,
    "pages": 6,
    "start": 57
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "미치광이 과학자가 된 프래니",
+   "label": "13",
    "count": 2,
    "pages": 6,
    "start": 63
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "정신 똑바로 차려야 해",
+   "label": "14",
    "count": 2,
    "pages": 3,
    "start": 69
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "비웃음 소리가 들리지 않아?",
+   "label": "15",
    "count": 2,
    "pages": 7,
    "start": 72
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "방 청소를 안 해서 다행이야",
+   "label": "16",
    "count": 2,
    "pages": 11,
    "start": 79
@@ -122,6 +138,7 @@
   {
    "no": 17,
    "title": "마지막에 웃는 사람이 진짜",
+   "label": "17",
    "count": 2,
    "pages": 7,
    "start": 90
@@ -129,14 +146,16 @@
   {
    "no": 18,
    "title": "약속한 대로 연구실을 치우자",
+   "label": "18",
    "count": 2,
    "pages": 6,
    "start": 97
   }
  ],
- "updatedAt": 1796670881600,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669406559,
- "intro": "",
+ "intro": "과학 경진 대회 준비에 시간을 빼앗기기 싫은 프래니가 시간을 다루는 발명에 나서요. 타임머신 소동을 그린 프래니 네 번째 이야기예요.",
+ "cover": "covers/bmxdmkqjjptsh9.jpg",
  "questions": [
   {
    "id": "xmxdng81mv6jc3",
@@ -678,6 +697,5 @@
    "d": 2,
    "p": 101
   }
- ],
- "tl": 2
+ ]
 }

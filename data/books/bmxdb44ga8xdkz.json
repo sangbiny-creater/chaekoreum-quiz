@@ -4,12 +4,13 @@
  "author": "임수경 글, 이주희 그림",
  "publisher": "풀빛",
  "lang": "ko",
- "cover": "covers/bmxdb44ga8xdkz.jpg",
+ "tl": 3,
  "count": 19,
  "chapters": [
   {
    "no": 1,
    "title": "울면 안 돼",
+   "label": "1",
    "count": 2,
    "pages": 11,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "울고 싶어도 울 수 없는 이유",
+   "label": "2",
    "count": 2,
    "pages": 7,
    "start": 13
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "구구단이 뭐기에",
+   "label": "3",
    "count": 2,
    "pages": 8,
    "start": 20
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "사과하고 싶지만",
+   "label": "4",
    "count": 2,
    "pages": 7,
    "start": 28
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "누구도 내 마음을 몰라줘요",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 35
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "눈물이 많은 어른",
+   "label": "6",
    "count": 3,
    "pages": 10,
    "start": 43
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "마음을 솔직하게 표현해",
+   "label": "7",
    "count": 2,
    "pages": 7,
    "start": 53
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "괴물과 친구가 되는 법",
+   "label": "8",
    "count": 4,
    "pages": 19,
    "start": 60
   }
  ],
- "updatedAt": 1796669974430,
+ "updatedAt": 1797679116681,
  "createdAt": 1796650155659,
- "intro": "",
+ "intro": "울고 싶을 때마다 나쁜 말이 먼저 나오는 인찬이. 속마음을 솔직하게 표현하는 법을 배워 가는 저학년 학교생활 동화예요.",
+ "cover": "covers/bmxdb44ga8xdkz.jpg",
  "questions": [
   {
    "id": "xmxdmwrdmu9w47",
@@ -353,6 +362,5 @@
    "d": 3,
    "p": 75
   }
- ],
- "tl": 3
+ ]
 }

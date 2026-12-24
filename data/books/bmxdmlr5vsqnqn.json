@@ -4,12 +4,13 @@
  "author": "짐 벤트 글·그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxdmlr5vsqnqn.jpg",
+ "tl": 2,
  "count": 38,
  "chapters": [
   {
    "no": 1,
    "title": "엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 4,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "얼굴을 잃어버린 프래니",
+   "label": "2",
    "count": 2,
    "pages": 5,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "엄마는 알고 있다",
+   "label": "3",
    "count": 2,
    "pages": 5,
    "start": 11
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "텔레비전을 이용하라",
+   "label": "4",
    "count": 3,
    "pages": 6,
    "start": 16
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "텔레비전이 시키는 대로",
+   "label": "5",
    "count": 2,
    "pages": 4,
    "start": 22
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "지구 최후의 날",
+   "label": "6",
    "count": 2,
    "pages": 5,
    "start": 26
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "하필이면 그걸 삼키다니",
+   "label": "7",
    "count": 3,
    "pages": 13,
    "start": 31
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "이고르, 네가 폭탄을 삼켰어",
+   "label": "8",
    "count": 3,
    "pages": 4,
    "start": 44
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "내가 가는 길이 지저분하더라도",
+   "label": "9",
    "count": 3,
    "pages": 7,
    "start": 48
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "이고르 콧구멍 속으로",
+   "label": "10",
    "count": 2,
    "pages": 4,
    "start": 55
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "깊고 깜깜한 목구멍",
+   "label": "11",
    "count": 2,
    "pages": 4,
    "start": 59
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "무슨 배 속이 이래?",
+   "label": "12",
    "count": 2,
    "pages": 2,
    "start": 63
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "껌, 껌, 껌 온통 껌이야",
+   "label": "13",
    "count": 2,
    "pages": 6,
    "start": 65
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "나사돌리개가 앞길을 막는구나",
+   "label": "14",
    "count": 2,
    "pages": 6,
    "start": 71
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "텔레비전 채널을 돌려라",
+   "label": "15",
    "count": 2,
    "pages": 14,
    "start": 77
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "이고르, 참지 않아도 돼!",
+   "label": "16",
    "count": 2,
    "pages": 11,
    "start": 91
@@ -122,14 +138,16 @@
   {
    "no": 17,
    "title": "위험한 물건들을 없애자",
+   "label": "17",
    "count": 2,
    "pages": 8,
    "start": 102
   }
  ],
- "updatedAt": 1797041169733,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669454019,
- "intro": "",
+ "intro": "무서운 동물도 척척 다루는 프래니에게 가장 어려운 상대는 남동생 프레디예요. 지구 최후의 날 시한폭탄 소동이 벌어지는 프래니 다섯 번째 이야기예요.",
+ "cover": "covers/bmxdmlr5vsqnqn.jpg",
  "questions": [
   {
    "id": "xmxjru705pylh0",
@@ -701,6 +719,5 @@
    "d": 2,
    "p": 106
   }
- ],
- "tl": 2
+ ]
 }

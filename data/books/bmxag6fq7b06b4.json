@@ -4,12 +4,13 @@
  "author": "최은옥 글, 김무연 그림",
  "publisher": "주니어 김영사",
  "lang": "ko",
- "cover": "covers/bmxag6fq7b06b4.jpg",
+ "tl": 3,
  "count": 21,
  "chapters": [
   {
    "no": 1,
    "title": "정글에서 온 편지",
+   "label": "1",
    "count": 3,
    "pages": 8,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "원숭이의 가방",
+   "label": "2",
    "count": 3,
    "pages": 8,
    "start": 12
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "선물 배달 방법 찾기",
+   "label": "3",
    "count": 3,
    "pages": 11,
    "start": 20
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "원숭이의 장난",
+   "label": "4",
    "count": 3,
    "pages": 9,
    "start": 31
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "오해를 푸는 방법",
+   "label": "5",
    "count": 3,
    "pages": 10,
    "start": 40
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "가방의 비밀",
+   "label": "6",
    "count": 3,
    "pages": 11,
    "start": 50
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "최고의 크리스마스 선물",
+   "label": "7",
    "count": 3,
    "pages": 18,
    "start": 61
   }
  ],
- "updatedAt": 1796505252224,
+ "updatedAt": 1797679116681,
  "createdAt": 1796477263135,
- "intro": "",
+ "intro": "정글에서 온 편지와 원숭이의 가방, 그리고 선물을 노리는 너구리! 툴툴 산타가 선물을 무사히 배달하기 위해 벌이는 특급 작전 이야기예요.",
+ "cover": "covers/bmxag6fq7b06b4.jpg",
  "questions": [
   {
    "id": "xmxakx7827w634",
@@ -376,6 +384,5 @@
    "d": 2,
    "p": 73
   }
- ],
- "tl": 3
+ ]
 }

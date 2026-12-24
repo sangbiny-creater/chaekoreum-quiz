@@ -4,7 +4,7 @@
  "author": "원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9r62fztvhn9.jpg",
+ "tl": 3,
  "count": 31,
  "chapters": [
   {
@@ -144,9 +144,10 @@
    "start": 120
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796435255519,
- "intro": "",
+ "intro": "회오리바람에 휩쓸려 오즈의 나라에 떨어진 도로시가 허수아비, 양철 나무꾼, 겁쟁이 사자와 함께 노란 벽돌 길을 따라가요. 바움의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx9r62fztvhn9.jpg",
  "questions": [
   {
    "id": "xrx76sxcb498oh",
@@ -613,6 +614,5 @@
    "d": 3,
    "p": 124
   }
- ],
- "tl": 3
+ ]
 }

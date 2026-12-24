@@ -4,12 +4,13 @@
  "author": "최은옥 글, 김무연 그림",
  "publisher": "주니어김영사",
  "lang": "ko",
- "cover": "covers/bmxb1o4vdibxnl.jpg",
+ "tl": 3,
  "count": 15,
  "chapters": [
   {
    "no": 1,
    "title": "수상한 도우미",
+   "label": "1",
    "count": 2,
    "pages": 11,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "너구리의 계략",
+   "label": "2",
    "count": 2,
    "pages": 10,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "선물 창고의 위치",
+   "label": "3",
    "count": 2,
    "pages": 11,
    "start": 25
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "포도주 작전",
+   "label": "4",
    "count": 2,
    "pages": 8,
    "start": 36
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "혼쭐나는 너구리",
+   "label": "5",
    "count": 2,
    "pages": 11,
    "start": 44
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "불이야! 불이야!",
+   "label": "6",
    "count": 2,
    "pages": 9,
    "start": 55
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "최고의 크리스마스 선물",
+   "label": "7",
    "count": 3,
    "pages": 13,
    "start": 64
   }
  ],
- "updatedAt": 1796514563949,
+ "updatedAt": 1797679116681,
  "createdAt": 1796513360810,
- "intro": "",
+ "intro": "크리스마스 축제 대회를 앞두고 툴툴 산타 곁에 수상한 도우미와 꾀 많은 너구리가 나타나요. 산타의 선물을 지키는 소동이 벌어지는 시리즈 네 번째 이야기예요.",
+ "cover": "covers/bmxb1o4vdibxnl.jpg",
  "questions": [
   {
    "id": "xmxb2cyi0nnndr",
@@ -286,6 +294,5 @@
    "d": 1,
    "p": 68
   }
- ],
- "tl": 3
+ ]
 }

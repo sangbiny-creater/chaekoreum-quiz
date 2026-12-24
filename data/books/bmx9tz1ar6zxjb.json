@@ -4,12 +4,13 @@
  "author": "글 야마모토 마사미, 그림 오즈노 유미",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9tz1ar6zxjb.jpg",
+ "tl": 3,
  "count": 29,
  "chapters": [
   {
    "no": 1,
    "title": "프롤로그",
+   "label": "프롤로그",
    "count": 1,
    "pages": 4,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "사이좋은 형제",
+   "label": "1",
    "count": 4,
    "pages": 20,
    "start": 7
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "첫사랑 외제니",
+   "label": "2",
    "count": 4,
    "pages": 19,
    "start": 27
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "화가가 되기 위한 길",
+   "label": "3",
    "count": 4,
    "pages": 17,
    "start": 46
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "자신만의 그림을 찾아서",
+   "label": "4",
    "count": 5,
    "pages": 24,
    "start": 63
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "아를의 빛과 그림자",
+   "label": "5",
    "count": 4,
    "pages": 19,
    "start": 87
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "하늘의 별이 된 빈센트",
+   "label": "6",
    "count": 4,
    "pages": 19,
    "start": 106
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "에필로그",
+   "label": "에필로그",
    "count": 3,
    "pages": 6,
    "start": 125
   }
  ],
- "updatedAt": 1796446880129,
+ "updatedAt": 1797679116681,
  "createdAt": 1796439966291,
- "intro": "",
+ "intro": "살아 있을 때 인정받지 못했던 화가 빈센트 반 고흐. 동생 테오와의 우정과 자신만의 그림을 찾아가는 삶을 따라가는 인물 이야기예요.",
+ "cover": "covers/bmx9tz1ar6zxjb.jpg",
  "questions": [
   {
    "id": "xb6qs484oblw11",
@@ -503,6 +512,5 @@
    "d": 1,
    "p": 130
   }
- ],
- "tl": 3
+ ]
 }

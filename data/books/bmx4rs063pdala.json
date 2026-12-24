@@ -4,7 +4,7 @@
  "author": "원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx4rs063pdala.jpg",
+ "tl": 3,
  "count": 24,
  "chapters": [
   {
@@ -64,9 +64,10 @@
    "start": 101
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796133948123,
- "intro": "",
+ "intro": "악마의 거울 조각이 박혀 차갑게 변한 카이를 찾아 게르다가 먼 길을 떠나요. 안데르센의 명작을 어린이 눈높이로 옮긴 책이에요.",
+ "cover": "covers/bmx4rs063pdala.jpg",
  "questions": [
   {
    "id": "xhs3kjj1mvfc5f",
@@ -428,6 +429,5 @@
    "d": 3,
    "p": 110
   }
- ],
- "tl": 3
+ ]
 }

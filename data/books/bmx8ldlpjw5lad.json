@@ -4,7 +4,7 @@
  "author": "강효미 글, 유영근 그림",
  "publisher": "머스트비",
  "lang": "ko",
- "cover": "covers/bmx8ldlpjw5lad.jpg",
+ "tl": 3,
  "count": 21,
  "chapters": [
   {
@@ -72,9 +72,10 @@
    "start": 95
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796365063208,
- "intro": "",
+ "intro": "새우등 마을을 노리는 나대왕에 맞서 천재 의사 시건방이 노인들과 함께 작전을 펼쳐요. 시리즈 다섯 번째 이야기예요.",
+ "cover": "covers/bmx8ldlpjw5lad.jpg",
  "questions": [
   {
    "id": "x5rhxwyovi35kh",
@@ -391,6 +392,5 @@
    "d": 2,
    "p": 105
   }
- ],
- "tl": 3
+ ]
 }

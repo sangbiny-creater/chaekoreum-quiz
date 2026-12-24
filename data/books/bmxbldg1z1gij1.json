@@ -4,12 +4,13 @@
  "author": "서아람 글, 안병현 그림",
  "publisher": "리곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxbldg1z1gij1.jpg",
+ "tl": 4,
  "count": 38,
  "chapters": [
   {
    "no": 1,
    "title": "몰래몰래 투명 인간 비옷",
+   "label": "1",
    "count": 4,
    "pages": 24,
    "start": 18
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "세상이 거꾸로 청개구리 선글라스",
+   "label": "2",
    "count": 4,
    "pages": 24,
    "start": 42
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "다 나와 만물 책가방",
+   "label": "3",
    "count": 2,
    "pages": 3,
    "start": 66
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "무인 옷 가게 주머니에 마법이 숨어 있어요!",
+   "label": "4",
    "count": 2,
    "pages": 2,
    "start": 69
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "다 나와 만물 책가방",
+   "label": "5",
    "count": 4,
    "pages": 21,
    "start": 71
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "또또또 나와 최신폰 케이스",
+   "label": "6",
    "count": 2,
    "pages": 2,
    "start": 92
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "무인 옷 가게",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 94
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "또또또 나와 최신폰 케이스",
+   "label": "8",
    "count": 4,
    "pages": 25,
    "start": 96
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "매끈매끈 털 뽑아 잠옷",
+   "label": "9",
    "count": 4,
    "pages": 28,
    "start": 121
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "골마스터 손흥민 축구화",
+   "label": "10",
    "count": 4,
    "pages": 24,
    "start": 149
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "반짝반짝 청춘 어게인 교복",
+   "label": "11",
    "count": 2,
    "pages": 3,
    "start": 173
@@ -87,14 +98,16 @@
   {
    "no": 12,
    "title": "무인 옷 가게",
+   "label": "12",
    "count": 4,
    "pages": 20,
    "start": 176
   }
  ],
- "updatedAt": 1796547510849,
+ "updatedAt": 1797679116681,
  "createdAt": 1796546454407,
- "intro": "",
+ "intro": "주머니에 마법이 숨어 있는 무인 옷 가게. 투명 인간 비옷, 거꾸로 보이는 선글라스를 손에 넣은 아이들이 자신을 돌아보게 되는 이야기예요.",
+ "cover": "covers/bmxbldg1z1gij1.jpg",
  "questions": [
   {
    "id": "xmxbly107dmsx3",
@@ -666,6 +679,5 @@
    "d": 3,
    "p": 193
   }
- ],
- "tl": 4
+ ]
 }

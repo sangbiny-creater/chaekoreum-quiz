@@ -4,12 +4,13 @@
  "author": "프란치스카 비어만 글, 그림",
  "publisher": "주니어김영사",
  "lang": "ko",
- "cover": "covers/bmx8mlsiju4xug.jpg",
+ "tl": 4,
  "count": 43,
  "chapters": [
   {
    "no": 1,
    "title": "금요일 오전",
+   "label": "1",
    "count": 2,
    "pages": 10,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "금요일 정오, 목이 간질간질",
+   "label": "2",
    "count": 1,
    "pages": 10,
    "start": 14
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "금요일 오후, 평범한 시간",
+   "label": "3",
    "count": 2,
    "pages": 8,
    "start": 24
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "금요일 저녁, 변신",
+   "label": "4",
    "count": 2,
    "pages": 12,
    "start": 32
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "금요일 밤, 새로운 능력",
+   "label": "5",
    "count": 2,
    "pages": 7,
    "start": 44
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "토요일 아침, 진짜 거대 토끼",
+   "label": "6",
    "count": 2,
    "pages": 11,
    "start": 51
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "일요일 저녁, 녹색 똥",
+   "label": "7",
    "count": 3,
    "pages": 8,
    "start": 62
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "월요일, 흔적 발견",
+   "label": "8",
    "count": 1,
    "pages": 5,
    "start": 70
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "여전히 월요일, 혼자가 아니야",
+   "label": "9",
    "count": 2,
    "pages": 14,
    "start": 75
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "화요일 아침, 계획",
+   "label": "10",
    "count": 3,
    "pages": 8,
    "start": 89
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "수요일, 청소",
+   "label": "11",
    "count": 1,
    "pages": 7,
    "start": 97
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "목요일, 작전",
+   "label": "12",
    "count": 2,
    "pages": 13,
    "start": 104
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "금요일, 구원자",
+   "label": "13",
    "count": 2,
    "pages": 9,
    "start": 117
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "금요일 밤, 만남",
+   "label": "14",
    "count": 2,
    "pages": 14,
    "start": 126
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "토요일과 일요일, 옳은 일",
+   "label": "15",
    "count": 2,
    "pages": 5,
    "start": 140
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "월요일, 진짜 상금",
+   "label": "16",
    "count": 2,
    "pages": 4,
    "start": 145
@@ -122,6 +138,7 @@
   {
    "no": 17,
    "title": "월요일 오후, 마지막 희망",
+   "label": "17",
    "count": 3,
    "pages": 7,
    "start": 149
@@ -129,6 +146,7 @@
   {
    "no": 18,
    "title": "화요일, 대소동",
+   "label": "18",
    "count": 3,
    "pages": 11,
    "start": 156
@@ -136,6 +154,7 @@
   {
    "no": 19,
    "title": "여전히 화요일, 해결책",
+   "label": "19",
    "count": 4,
    "pages": 15,
    "start": 167
@@ -143,14 +162,16 @@
   {
    "no": 20,
    "title": "수요일",
+   "label": "20",
    "count": 2,
    "pages": 3,
    "start": 182
   }
  ],
- "updatedAt": 1796369586352,
+ "updatedAt": 1797679116681,
  "createdAt": 1796367124892,
- "intro": "",
+ "intro": "학교 생태 학습장이 사라질 위기에 처한 어느 금요일, 로베르트가 거대한 토끼로 변해요. 책 먹는 여우의 작가 프란치스카 비어만의 동화예요.",
+ "cover": "covers/bmx8mlsiju4xug.jpg",
  "questions": [
   {
    "id": "x7fvz58y0i4ej3",
@@ -797,6 +818,5 @@
    "d": 2,
    "p": 184
   }
- ],
- "tl": 4
+ ]
 }

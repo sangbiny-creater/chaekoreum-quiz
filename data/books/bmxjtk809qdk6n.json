@@ -4,12 +4,13 @@
  "author": "김정호·이희근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxjtk809qdk6n.jpg",
+ "tl": 4,
  "count": 33,
  "chapters": [
   {
    "no": 1,
    "title": "대한 제국의 멸망",
+   "label": "1",
    "count": 2,
    "pages": 2,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "러시아를 꺾은 일본",
+   "label": "2",
    "count": 2,
    "pages": 3,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "강제로 맺은 을사늑약",
+   "label": "3",
    "count": 2,
    "pages": 5,
    "start": 9
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "고종 황제를 강제로 하야시키다",
+   "label": "4",
    "count": 2,
    "pages": 3,
    "start": 14
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "불법으로 맺은 한일 병합 조약",
+   "label": "5",
    "count": 2,
    "pages": 7,
    "start": 17
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "나라 되찾기 운동",
+   "label": "6",
    "count": 2,
    "pages": 2,
    "start": 24
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "의병들이 일어나다",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 26
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "항일 의병이 된 군인들",
+   "label": "8",
    "count": 2,
    "pages": 3,
    "start": 28
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "실력으로 일제를 이기자",
+   "label": "9",
    "count": 2,
    "pages": 3,
    "start": 31
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "온 국민이 참여한 나랏빚 갚기",
+   "label": "10",
    "count": 2,
    "pages": 3,
    "start": 34
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "항일 비밀 단체, 신민회",
+   "label": "11",
    "count": 3,
    "pages": 7,
    "start": 37
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "야만적인 무단 통치가 시작되다",
+   "label": "12",
    "count": 2,
    "pages": 3,
    "start": 44
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "농민들을 울린 토지 조사 사업",
+   "label": "13",
    "count": 2,
    "pages": 3,
    "start": 47
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "일제의 쌀 수탈, 산미 증식 계획",
+   "label": "14",
    "count": 2,
    "pages": 3,
    "start": 50
@@ -108,14 +122,16 @@
   {
    "no": 15,
    "title": "경제 활동의 족쇄, 회사령",
+   "label": "15",
    "count": 4,
    "pages": 67,
    "start": 53
   }
  ],
- "updatedAt": 1797047286240,
+ "updatedAt": 1797679116681,
  "createdAt": 1797043936905,
- "intro": "",
+ "intro": "러일 전쟁과 을사늑약, 대한 제국의 멸망과 나라를 되찾으려는 의병 운동을 다룬 한국사 입문서예요. 처음 한국사 시리즈 아홉 번째 권이에요.",
+ "cover": "covers/bmxjtk809qdk6n.jpg",
  "questions": [
   {
    "id": "xmxjvjrrb2265f",
@@ -612,6 +628,5 @@
    "d": 3,
    "p": 56
   }
- ],
- "tl": 4
+ ]
 }

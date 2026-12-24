@@ -4,12 +4,13 @@
  "author": "이승민 글, 하민석 그림",
  "publisher": "위즈덤하우스",
  "lang": "ko",
- "cover": "covers/bmxjz6pdvgzxag.jpg",
+ "tl": 2,
  "count": 20,
  "chapters": [
   {
    "no": 1,
    "title": "하루의 시작은 평범했으나",
+   "label": "1",
    "count": 2,
    "pages": 8,
    "start": 7
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "두더지 가족의 수상한 외출",
+   "label": "2",
    "count": 2,
    "pages": 23,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "두더지 가족의 슬픈 비밀",
+   "label": "3",
    "count": 2,
    "pages": 8,
    "start": 38
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "결정적인 단서를 찾아라!",
+   "label": "4",
    "count": 2,
    "pages": 7,
    "start": 46
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "범인은 누구지?",
+   "label": "5",
    "count": 2,
    "pages": 9,
    "start": 53
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "백만장자 라비의 저택",
+   "label": "6",
    "count": 2,
    "pages": 11,
    "start": 62
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "셋째 두더지 두리를 찾아라!",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 73
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "반전의 반전의 결말",
+   "label": "8",
    "count": 2,
    "pages": 9,
    "start": 83
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "다시 만난 두더지 가족",
+   "label": "9",
    "count": 2,
    "pages": 4,
    "start": 92
@@ -73,14 +82,16 @@
   {
    "no": 10,
    "title": "에필로그",
+   "label": "에필로그",
    "count": 2,
    "pages": 2,
    "start": 96
   }
  ],
- "updatedAt": 1797059588851,
+ "updatedAt": 1797679116681,
  "createdAt": 1797053383939,
- "intro": "",
+ "intro": "일터와 다른 방향으로 다니는 두더지 가족이 수상해요. 개냥이 수사대가 땅굴을 조사하다 생각지 못한 사건과 마주하는 두 번째 이야기예요.",
+ "cover": "covers/bmxjz6pdvgzxag.jpg",
  "questions": [
   {
    "id": "xmxk2vi0lrn8cv",
@@ -382,6 +393,5 @@
    "d": 2,
    "p": 97
   }
- ],
- "tl": 2
+ ]
 }

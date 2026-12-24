@@ -2,9 +2,8 @@
  "id": "bmx37erx2iq0p0",
  "title": "Soupy Saturdays with the Pain and the Great One",
  "author": "Judy Blume",
- "publisher": "",
  "lang": "en",
- "cover": "covers/bmx37erx2iq0p0.jpg",
+ "tl": 3,
  "count": 35,
  "chapters": [
   {
@@ -104,9 +103,11 @@
    "start": 116
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796039272406,
- "intro": "",
+ "intro": "Jake calls his sister \"the Great One,\" and she calls him \"the Pain.\" Each is sure Mom and Dad love the other one more. Funny everyday stories told by a brother and sister in turn.",
+ "publisher": "",
+ "cover": "covers/bmx37erx2iq0p0.jpg",
  "questions": [
   {
    "id": "x6d9e2aebwc2bl",
@@ -633,6 +634,5 @@
    "d": 2,
    "p": 117
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "김정호·이희근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxju8m6ijfejc.jpg",
+ "tl": 4,
  "count": 32,
  "chapters": [
   {
    "no": 1,
    "title": "농업과 상업의 발전",
+   "label": "1",
    "count": 2,
    "pages": 2,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "새로운 농업 기술의 등장",
+   "label": "2",
    "count": 2,
    "pages": 3,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "넓은 토지를 경작하는 농민의 등장",
+   "label": "3",
    "count": 2,
    "pages": 3,
    "start": 9
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "돈으로 물건을 사고파는 시대",
+   "label": "4",
    "count": 2,
    "pages": 3,
    "start": 12
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "상업의 발달을 이끈 상인들",
+   "label": "5",
    "count": 2,
    "pages": 4,
    "start": 15
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "시장의 큰손으로 등장한 상인들",
+   "label": "6",
    "count": 2,
    "pages": 2,
    "start": 19
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "장돌뱅이의 무대, 장시",
+   "label": "7",
    "count": 2,
    "pages": 7,
    "start": 21
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "새로운 길을 찾은 지식인들",
+   "label": "8",
    "count": 2,
    "pages": 5,
    "start": 28
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "서양 과학에 대한 관심",
+   "label": "9",
    "count": 2,
    "pages": 2,
    "start": 33
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "우리 것에 대한 연구, 국학",
+   "label": "10",
    "count": 2,
    "pages": 7,
    "start": 35
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "양반 관리들의 하수인, 중인",
+   "label": "11",
    "count": 2,
    "pages": 2,
    "start": 42
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "중인들이 모여 살던 중촌",
+   "label": "12",
    "count": 2,
    "pages": 3,
    "start": 44
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "수령보다 더 미움받던 향리",
+   "label": "13",
    "count": 2,
    "pages": 2,
    "start": 47
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "인왕산은 중인 예술가들의 요람",
+   "label": "14",
    "count": 2,
    "pages": 3,
    "start": 49
@@ -108,14 +122,16 @@
   {
    "no": 15,
    "title": "중인도 벼슬하게 해 달라!",
+   "label": "15",
    "count": 4,
    "pages": 60,
    "start": 52
   }
  ],
- "updatedAt": 1797047644525,
+ "updatedAt": 1797679116681,
  "createdAt": 1797045075018,
- "intro": "",
+ "intro": "조선 후기에 새로운 농업 기술과 상업이 발달하고 새로운 생각을 하는 지식인이 등장하는 모습을 다룬 한국사 입문서예요. 처음 한국사 시리즈 일곱 번째 권이에요.",
+ "cover": "covers/bmxju8m6ijfejc.jpg",
  "questions": [
   {
    "id": "xmxjvrdbedrckp",
@@ -597,6 +613,5 @@
    "d": 3,
    "p": 109
   }
- ],
- "tl": 4
+ ]
 }

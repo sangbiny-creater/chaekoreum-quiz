@@ -4,7 +4,7 @@
  "author": "J. R. 키플링 원작, 유동한 역음, 김령현 그림",
  "publisher": "Mirae N 아이세움",
  "lang": "ko",
- "cover": "covers/bmx4muf9jgv5v3.jpg",
+ "tl": 4,
  "count": 29,
  "chapters": [
   {
@@ -88,9 +88,10 @@
    "start": 145
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796125662919,
- "intro": "",
+ "intro": "늑대 가족에게 길러진 사람의 아이 모글리가 곰 발루, 표범 바기라에게 정글의 법칙을 배우며 자라요. 키플링의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx4muf9jgv5v3.jpg",
  "questions": [
   {
    "id": "xyrwalsqu66byf",
@@ -527,6 +528,5 @@
    "d": 2,
    "p": 155
   }
- ],
- "tl": 4
+ ]
 }

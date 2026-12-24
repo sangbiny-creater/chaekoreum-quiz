@@ -4,7 +4,7 @@
  "author": "프랜시스 호지슨 버넷 원작",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx8ztf6z26n8p.jpg",
+ "tl": 4,
  "count": 37,
  "chapters": [
   {
@@ -152,9 +152,10 @@
    "start": 122
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796389315884,
- "intro": "",
+ "intro": "부모를 잃고 영국 요크셔의 저택에 오게 된 외톨이 메리가 10년 동안 잠긴 화원의 비밀을 알게 돼요. 버넷의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx8ztf6z26n8p.jpg",
  "questions": [
   {
    "id": "xd19boyb6dw0pd",
@@ -711,6 +712,5 @@
    "d": 1,
    "p": 128
   }
- ],
- "tl": 4
+ ]
 }

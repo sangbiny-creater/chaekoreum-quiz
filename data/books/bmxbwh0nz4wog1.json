@@ -4,12 +4,13 @@
  "author": "서아람 글, 안병현 그림",
  "publisher": "리곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxbwh0nz4wog1.jpg",
+ "tl": 4,
  "count": 28,
  "chapters": [
   {
    "no": 1,
    "title": "만능 뽑기 저절로 독후감 노트",
+   "label": "1",
    "count": 4,
    "pages": 23,
    "start": 7
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "리얼 대전 킹 오브 태권도",
+   "label": "2",
    "count": 4,
    "pages": 23,
    "start": 30
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "여드름 박멸 물총 슈팅 뾰루지",
+   "label": "3",
    "count": 4,
    "pages": 23,
    "start": 53
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "VR 방 탈출 명탐정 가족",
+   "label": "4",
    "count": 4,
    "pages": 25,
    "start": 76
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "소원 성취 오케이 댄스 마스터",
+   "label": "5",
    "count": 4,
    "pages": 24,
    "start": 101
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "인체 탐험 4D 꾸룩꾸룩 어드벤처",
+   "label": "6",
    "count": 4,
    "pages": 21,
    "start": 125
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "완벽주의 여왕 틀린 그림 찾기",
+   "label": "7",
    "count": 4,
    "pages": 30,
    "start": 146
   }
  ],
- "updatedAt": 1796565721872,
+ "updatedAt": 1797679116681,
  "createdAt": 1796565096863,
- "intro": "",
+ "intro": "게임을 하면 소원이 이루어지는 무인 오락실. 독후감을 대신 써 주는 노트, 태권도 실력을 키워 주는 게임을 만난 아이들의 이야기예요.",
+ "cover": "covers/bmxbwh0nz4wog1.jpg",
  "questions": [
   {
    "id": "xmxbwub4rnewem",
@@ -481,6 +489,5 @@
    "d": 3,
    "p": 169
   }
- ],
- "tl": 4
+ ]
 }

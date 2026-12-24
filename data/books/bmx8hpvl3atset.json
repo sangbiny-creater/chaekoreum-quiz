@@ -4,12 +4,13 @@
  "author": "이명희 글, 정은선 그림",
  "publisher": "보랏빛소 어린이",
  "lang": "ko",
- "cover": "covers/bmx8hpvl3atset.jpg",
+ "tl": 3,
  "count": 20,
  "chapters": [
   {
    "no": 1,
    "title": "빙글빙글 무인 문구점",
+   "label": "1",
    "count": 3,
    "pages": 14,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "보이지 않는 눈",
+   "label": "2",
    "count": 3,
    "pages": 20,
    "start": 17
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "자꾸만 가지고 싶어",
+   "label": "3",
    "count": 3,
    "pages": 11,
    "start": 37
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "딱 붙어 버린 거짓말",
+   "label": "4",
    "count": 2,
    "pages": 9,
    "start": 48
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "마음속 돌덩이",
+   "label": "5",
    "count": 3,
    "pages": 12,
    "start": 57
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "진짜 값진 선물",
+   "label": "6",
    "count": 3,
    "pages": 11,
    "start": 69
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "솜사탕 마음",
+   "label": "7",
    "count": 3,
    "pages": 9,
    "start": 80
   }
  ],
- "updatedAt": 1796360156604,
+ "updatedAt": 1797679116681,
  "createdAt": 1796358917415,
- "intro": "",
+ "intro": "친구 관계로 고민하던 다운이가 무인 문구점에서 물건을 그냥 가져오게 되면서 마음이 무거워져요. 정직과 우정을 생각해 보게 하는 동화예요.",
+ "cover": "covers/bmx8hpvl3atset.jpg",
  "questions": [
   {
    "id": "xsmu3sg7zo3aod",
@@ -361,6 +369,5 @@
    "d": 2,
    "p": 88
   }
- ],
- "tl": 3
+ ]
 }

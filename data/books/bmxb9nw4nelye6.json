@@ -4,12 +4,13 @@
  "author": "원작 진 웹스터, 편역 고마츠바라 히로코, 번역 양수현",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxb9nw4nelye6.jpg",
+ "tl": 3,
  "count": 37,
  "chapters": [
   {
    "no": 1,
    "title": "우울한 수요일",
+   "label": "1",
    "count": 4,
    "pages": 16,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "제루샤 애벗이 키다리 아저씨에게 보내는 편지",
+   "label": "2",
    "count": 2,
    "pages": 9,
    "start": 19
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "대학 생활의 시작",
+   "label": "3",
    "count": 2,
    "pages": 6,
    "start": 28
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "처음으로 받은 크리스마스 선물",
+   "label": "4",
    "count": 2,
    "pages": 4,
    "start": 34
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "시험 전날 밤",
+   "label": "5",
    "count": 2,
    "pages": 1,
    "start": 38
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "일요일",
+   "label": "6",
    "count": 2,
    "pages": 1,
    "start": 39
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "키다리 아저씨에게서 온 카드",
+   "label": "7",
    "count": 2,
    "pages": 7,
    "start": 40
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "록 윌로우 농장",
+   "label": "8",
    "count": 2,
    "pages": 12,
    "start": 47
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "2학년이 되다",
+   "label": "9",
    "count": 2,
    "pages": 7,
    "start": 59
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "행복으로 가득한 삶",
+   "label": "10",
    "count": 2,
    "pages": 10,
    "start": 66
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "이루지 못한 소망",
+   "label": "11",
    "count": 2,
    "pages": 7,
    "start": 76
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "농장에서 보낸 여름",
+   "label": "12",
    "count": 2,
    "pages": 6,
    "start": 83
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "3학년이 되다",
+   "label": "13",
    "count": 2,
    "pages": 9,
    "start": 89
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "홀로서기를 위한 첫걸음",
+   "label": "14",
    "count": 3,
    "pages": 12,
    "start": 98
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "졸업",
+   "label": "15",
    "count": 2,
    "pages": 7,
    "start": 110
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "텅 빈 마음",
+   "label": "16",
    "count": 2,
    "pages": 7,
    "start": 117
@@ -122,14 +138,16 @@
   {
    "no": 17,
    "title": "키다리 아저씨",
+   "label": "17",
    "count": 2,
    "pages": 5,
    "start": 124
   }
  ],
- "updatedAt": 1796528200000,
+ "updatedAt": 1797679116681,
  "createdAt": 1796526786407,
- "intro": "",
+ "intro": "고아원에서 자란 제루샤 애벗이 얼굴 모르는 후원자 '키다리 아저씨' 덕분에 대학에 가게 돼요. 편지로 이어지는 웹스터의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmxb9nw4nelye6.jpg",
  "questions": [
   {
    "id": "xmxba871qn4hgg",
@@ -686,6 +704,5 @@
    "d": 1,
    "p": 126
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "김정호·이희근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxjtvkubnxl6s.jpg",
+ "tl": 4,
  "count": 33,
  "chapters": [
   {
    "no": 1,
    "title": "흔들리는 조선",
+   "label": "1",
    "count": 2,
    "pages": 2,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "세도 정치와 지배층의 부패",
+   "label": "2",
    "count": 2,
    "pages": 3,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "분노한 평안도 농민들의 봉기",
+   "label": "3",
    "count": 2,
    "pages": 3,
    "start": 9
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "전국적으로 일어선 농민들",
+   "label": "4",
    "count": 2,
    "pages": 2,
    "start": 12
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "개혁에 나서는 흥선 대원군",
+   "label": "5",
    "count": 2,
    "pages": 3,
    "start": 14
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "병인양요와 신미양요",
+   "label": "6",
    "count": 3,
    "pages": 7,
    "start": 17
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "나라의 문을 열다",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 24
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "쇄국이냐, 개항이냐",
+   "label": "8",
    "count": 2,
    "pages": 3,
    "start": 26
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "운요호 사건과 강화도 조약",
+   "label": "9",
    "count": 2,
    "pages": 3,
    "start": 29
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "서양 여러 나라와 맺은 조약",
+   "label": "10",
    "count": 2,
    "pages": 6,
    "start": 32
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "조선 근대화의 길",
+   "label": "11",
    "count": 2,
    "pages": 2,
    "start": 38
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "개화 정책을 추진하다",
+   "label": "12",
    "count": 2,
    "pages": 4,
    "start": 40
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "양반들의 위정척사 운동",
+   "label": "13",
    "count": 2,
    "pages": 2,
    "start": 44
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "구식 군인들의 반란, 임오군란",
+   "label": "14",
    "count": 2,
    "pages": 5,
    "start": 46
@@ -108,14 +122,16 @@
   {
    "no": 15,
    "title": "개화파의 3일 천하, 갑신정변",
+   "label": "15",
    "count": 4,
    "pages": 65,
    "start": 51
   }
  ],
- "updatedAt": 1797047467759,
+ "updatedAt": 1797679116681,
  "createdAt": 1797044466755,
- "intro": "",
+ "intro": "세도 정치와 농민 봉기, 흥선 대원군의 개혁과 개항까지 흔들리는 조선 말기를 다룬 한국사 입문서예요. 처음 한국사 시리즈 여덟 번째 권이에요.",
+ "cover": "covers/bmxjtvkubnxl6s.jpg",
  "questions": [
   {
    "id": "xmxjvnpzcigc2i",
@@ -612,6 +628,5 @@
    "d": 2,
    "p": 113
   }
- ],
- "tl": 4
+ ]
 }

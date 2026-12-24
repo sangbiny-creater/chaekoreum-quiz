@@ -4,7 +4,7 @@
  "author": "원작 쥘 르나르, 글 양태석, 그림 라임스튜디오",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx4qpa0rl2573.jpg",
+ "tl": 3,
  "count": 33,
  "chapters": [
   {
@@ -192,9 +192,10 @@
    "start": 128
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796132141308,
- "intro": "",
+ "intro": "빨간 머리와 주근깨 때문에 '홍당무'라고 불리는 소년이 가족 사이에서 겪는 일들을 담았어요. 쥘 르나르의 작품을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx4qpa0rl2573.jpg",
  "questions": [
   {
    "id": "xybj7wstcurtjb",
@@ -691,6 +692,5 @@
    "d": 3,
    "p": 135
   }
- ],
- "tl": 3
+ ]
 }

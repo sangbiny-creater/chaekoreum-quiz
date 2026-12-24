@@ -4,7 +4,7 @@
  "author": "짐 벤튼 글, 짐 벤튼 그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxdmnn2nqd9de.jpg",
+ "tl": 3,
  "count": 42,
  "chapters": [
   {
@@ -128,9 +128,10 @@
    "start": 130
   }
  ],
- "updatedAt": 1797505857136,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669542031,
- "intro": "",
+ "intro": "세상을 차지할 방법을 알면서도 쓰지 않는 프래니가 반장 선거에 나가요. 리더와 책임에 대해 생각해 보게 하는 프래니 일곱 번째 이야기예요.",
+ "cover": "covers/bmxdmnn2nqd9de.jpg",
  "questions": [
   {
    "id": "xmxjsyb0ude9l2",
@@ -762,6 +763,5 @@
    "d": 2,
    "p": 137
   }
- ],
- "tl": 3
+ ]
 }

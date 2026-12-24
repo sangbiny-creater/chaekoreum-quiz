@@ -4,12 +4,13 @@
  "author": "김진형 글, 홍그림 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxdb3qe1j01bo.jpg",
+ "tl": 3,
  "count": 18,
  "chapters": [
   {
    "no": 1,
    "title": "숲속 벼룩시장",
+   "label": "1",
    "count": 2,
    "pages": 9,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "고람 VS 토리",
+   "label": "2",
    "count": 2,
    "pages": 8,
    "start": 11
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "이건 내 거야!",
+   "label": "3",
    "count": 2,
    "pages": 8,
    "start": 19
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "솜사탕이 사라졌다",
+   "label": "4",
    "count": 2,
    "pages": 7,
    "start": 27
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "무서운 꿈",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 34
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "걱정 나누기",
+   "label": "6",
    "count": 2,
    "pages": 6,
    "start": 42
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "용기가 불끈!",
+   "label": "7",
    "count": 2,
    "pages": 5,
    "start": 48
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "솜사탕의 진짜 맛은?",
+   "label": "8",
    "count": 2,
    "pages": 5,
    "start": 53
@@ -66,14 +74,16 @@
   {
    "no": 9,
    "title": "뒷이야기",
+   "label": "9",
    "count": 2,
    "pages": 5,
    "start": 58
   }
  ],
- "updatedAt": 1796669814947,
+ "updatedAt": 1797679116681,
  "createdAt": 1796650137433,
- "intro": "",
+ "intro": "숲속 벼룩시장 거미 아저씨의 솜사탕은 다 먹어야 무슨 맛인지 알 수 있어요. 마지막 솜사탕을 두고 다투는 고람이와 토리가 서로를 알아 가는 동화예요.",
+ "cover": "covers/bmxdb3qe1j01bo.jpg",
  "questions": [
   {
    "id": "xmxdmtb49nritn",
@@ -345,6 +355,5 @@
    "d": 1,
    "p": 60
   }
- ],
- "tl": 3
+ ]
 }

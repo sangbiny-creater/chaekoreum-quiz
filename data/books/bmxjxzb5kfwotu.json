@@ -4,20 +4,22 @@
  "author": "모니카 페트 글, 안토니 보라틴스키 그림",
  "publisher": "풀빛",
  "lang": "ko",
- "cover": "covers/bmxjxzb5kfwotu.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 4,
    "pages": 29,
    "start": 1
   }
  ],
- "updatedAt": 1797052031332,
+ "updatedAt": 1797679116681,
  "createdAt": 1797051359288,
- "intro": "",
+ "intro": "음악가와 작가 이름이 적힌 거리 표지판을 닦는 청소부 아저씨가 표지판 속 인물들을 공부하기 시작해요. 배우는 즐거움을 담은 그림책이에요.",
+ "cover": "covers/bmxjxzb5kfwotu.jpg",
  "questions": [
   {
    "id": "xmxjydm9eu8vq2",
@@ -79,6 +81,5 @@
    "d": 3,
    "p": 29
   }
- ],
- "tl": 2
+ ]
 }

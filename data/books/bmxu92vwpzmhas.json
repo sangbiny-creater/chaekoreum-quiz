@@ -4,7 +4,7 @@
  "author": "토베 얀손 원작, 이유진 옮김",
  "publisher": "어린이작가정신",
  "lang": "ko",
- "cover": "covers/bmxu92vwpzmhas.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797674821802,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674663689,
- "intro": "",
+ "intro": "집을 지을 곳을 찾아 길을 떠난 무민 가족이 늪과 설탕 정원을 지나 여행해요. 무민 가족이 무민 골짜기에 오게 된 이야기예요.",
+ "cover": "covers/bmxu92vwpzmhas.jpg",
  "questions": [
   {
    "id": "xmxu967gr77bwi",
@@ -80,6 +81,5 @@
    "d": 1,
    "p": 23
   }
- ],
- "tl": 2
+ ]
 }

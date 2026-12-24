@@ -4,12 +4,13 @@
  "author": "이지현 글, 조원형 그림",
  "publisher": "아이앤북",
  "lang": "ko",
- "cover": "covers/bmxdmhuqylzr6s.jpg",
+ "tl": 2,
  "count": 31,
  "chapters": [
   {
    "no": 1,
    "title": "한 번의 실수",
+   "label": "1",
    "count": 5,
    "pages": 3,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "파주 슈퍼",
+   "label": "2",
    "count": 5,
    "pages": 8,
    "start": 5
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "괴로운 아침",
+   "label": "3",
    "count": 7,
    "pages": 8,
    "start": 13
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "으악, 큰일났다",
+   "label": "4",
    "count": 5,
    "pages": 13,
    "start": 21
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "우리 선생님도 똥 쌌대",
+   "label": "5",
    "count": 6,
    "pages": 12,
    "start": 34
@@ -45,14 +50,16 @@
   {
    "no": 6,
    "title": "나만 그런 거 아니야",
+   "label": "6",
    "count": 3,
    "pages": 11,
    "start": 46
   }
  ],
- "updatedAt": 1797039973104,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669272042,
- "intro": "",
+ "intro": "수업 중에 화장실에 가겠다는 말을 못 해 큰 실수를 한 지호. 창피한 마음을 위로받으며 누구나 실수할 수 있음을 알게 되는 동화예요.",
+ "cover": "covers/bmxdmhuqylzr6s.jpg",
  "questions": [
   {
    "id": "xmxdmzpxg5cvca",
@@ -519,6 +526,5 @@
    "d": 3,
    "p": 50
   }
- ],
- "tl": 2
+ ]
 }

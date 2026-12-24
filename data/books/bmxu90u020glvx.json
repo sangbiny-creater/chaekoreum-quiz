@@ -4,7 +4,7 @@
  "author": "토베 얀손 원작, 이유진 옮김",
  "publisher": "어린이작가정신",
  "lang": "ko",
- "cover": "covers/bmxu90u020glvx.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797674684224,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674567906,
- "intro": "",
+ "intro": "겨울잠을 자던 무민 가족이 '크리스마스'가 온다는 말에 깨어나요. 크리스마스가 무엇인지 모르는 무민 가족의 따뜻한 소동 이야기예요.",
+ "cover": "covers/bmxu90u020glvx.jpg",
  "questions": [
   {
    "id": "xmxu938nbi1v8d",
@@ -80,6 +81,5 @@
    "d": 2,
    "p": 21
   }
- ],
- "tl": 2
+ ]
 }

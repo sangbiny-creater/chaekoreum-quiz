@@ -4,20 +4,22 @@
  "author": "프란치스카 비어만 글,그림",
  "publisher": "주니어 김영사",
  "lang": "ko",
- "cover": "covers/bmxaesn95dxymt.jpg",
+ "tl": 3,
  "count": 12,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 12,
    "pages": 80,
    "start": 1
   }
  ],
- "updatedAt": 1796505720958,
+ "updatedAt": 1797679116681,
  "createdAt": 1796474940090,
- "intro": "",
+ "intro": "자기 책처럼 보이는 책을 받은 여우 아저씨가 추운 핀란드의 작가 피에니를 찾아가요. 산타의 편지 자루가 등장하는 책 먹는 여우의 겨울 이야기예요.",
+ "cover": "covers/bmxaesn95dxymt.jpg",
  "questions": [
   {
    "id": "x26ml64lg2tjf8",
@@ -199,6 +201,5 @@
    "d": 1,
    "p": 79
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "원작 윌리엄 셰익스피어, 장태석 글, 김혜연 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9rzqq1oouty.jpg",
+ "tl": 3,
  "count": 26,
  "chapters": [
   {
    "no": 1,
    "title": "화창한 봄날, 사랑에 빠지다",
+   "label": "1",
    "count": 4,
    "pages": 25,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "베로나의 괴짜 신사",
+   "label": "2",
    "count": 3,
    "pages": 14,
    "start": 28
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "사랑을 찾는 남자들",
+   "label": "3",
    "count": 2,
    "pages": 14,
    "start": 42
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "거침없는 사나이",
+   "label": "4",
    "count": 3,
    "pages": 14,
    "start": 56
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "괴짜 신사와 말괄량이의 만남",
+   "label": "5",
    "count": 3,
    "pages": 16,
    "start": 70
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "뒤죽박죽 결혼식",
+   "label": "6",
    "count": 4,
    "pages": 14,
    "start": 86
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "얌전해진 말괄량이",
+   "label": "7",
    "count": 3,
    "pages": 17,
    "start": 100
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "루첸티오와 비앙카의 비밀 결혼",
+   "label": "8",
    "count": 4,
    "pages": 20,
    "start": 117
   }
  ],
- "updatedAt": 1796440000000,
+ "updatedAt": 1797679116681,
  "createdAt": 1796436640009,
- "intro": "",
+ "intro": "얌전한 비앙카를 원하는 신랑감들과 말괄량이 언니 카테리나에게 나타난 괴짜 신사. 셰익스피어의 희극을 어린이용으로 옮긴 명작이에요.",
+ "cover": "covers/bmx9rzqq1oouty.jpg",
  "questions": [
   {
    "id": "xde8gxd6ncf10e",
@@ -458,6 +467,5 @@
    "d": 3,
    "p": 132
   }
- ],
- "tl": 3
+ ]
 }

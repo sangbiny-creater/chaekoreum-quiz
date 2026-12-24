@@ -4,7 +4,7 @@
  "author": "글 신은경, 그림 신소현",
  "publisher": "비룡소",
  "lang": "ko",
- "cover": "covers/bmx8n84gha602d.jpg",
+ "tl": 4,
  "count": 42,
  "chapters": [
   {
@@ -120,9 +120,10 @@
    "start": 125
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796368166801,
- "intro": "",
+ "intro": "요괴의 피가 섞였다며 따돌림받던 호리가 신비한 조신선을 따라 요괴 객주 호원각에 가게 돼요. 우리 옛이야기 분위기의 판타지 동화예요.",
+ "cover": "covers/bmx8n84gha602d.jpg",
  "questions": [
   {
    "id": "xg5elpik8c6t9j",
@@ -754,6 +755,5 @@
    "d": 1,
    "p": 135
   }
- ],
- "tl": 4
+ ]
 }

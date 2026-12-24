@@ -4,12 +4,13 @@
  "author": "서아람 글, 안병현 그림",
  "publisher": "리곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxbm18km0dagx.jpg",
+ "tl": 4,
  "count": 32,
  "chapters": [
   {
    "no": 1,
    "title": "무인슈퍼",
+   "label": "1",
    "count": 2,
    "pages": 6,
    "start": 1
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "겨울 아이스 찹쌀떡",
+   "label": "2",
    "count": 4,
    "pages": 24,
    "start": 7
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "찰싹 레인보우 파르페",
+   "label": "3",
    "count": 4,
    "pages": 26,
    "start": 31
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "게으름 미숫가루 젤라토",
+   "label": "4",
    "count": 4,
    "pages": 24,
    "start": 57
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "배 빵빵 아이스",
+   "label": "5",
    "count": 2,
    "pages": 4,
    "start": 81
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "무인 아이스크림 가게 웃는 얼굴을 보여 주면 문이 열려요!",
+   "label": "6",
    "count": 4,
    "pages": 20,
    "start": 85
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "변신 튀르키예 아이스크림",
+   "label": "7",
    "count": 4,
    "pages": 28,
    "start": 105
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "퐁퐁 비눗방울 셰이크",
+   "label": "8",
    "count": 4,
    "pages": 26,
    "start": 133
@@ -66,14 +74,16 @@
   {
    "no": 9,
    "title": "솔솔 솔바람 팥빙수",
+   "label": "9",
    "count": 4,
    "pages": 33,
    "start": 159
   }
  ],
- "updatedAt": 1796547982106,
+ "updatedAt": 1797679116681,
  "createdAt": 1796547564454,
- "intro": "",
+ "intro": "웃는 얼굴을 보여 줘야 문이 열리는 무인 아이스크림 가게. 나와 똑같은 아이를 만들어 주는 찹쌀떡처럼 신기한 아이스크림이 아이들의 하루를 바꿔요.",
+ "cover": "covers/bmxbm18km0dagx.jpg",
  "questions": [
   {
    "id": "xmxbm8lztkhnmf",
@@ -555,6 +565,5 @@
    "d": 3,
    "p": 180
   }
- ],
- "tl": 4
+ ]
 }

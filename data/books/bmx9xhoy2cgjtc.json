@@ -4,12 +4,13 @@
  "author": "원작 안네 프랑크",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9xhoy2cgjtc.jpg",
+ "tl": 4,
  "count": 29,
  "chapters": [
   {
    "no": 1,
    "title": "1. 키티는 내 친구",
+   "label": "1",
    "count": 4,
    "pages": 17,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "2. 은신처로 가다",
+   "label": "2",
    "count": 4,
    "pages": 26,
    "start": 21
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "3. 새로운 식구가 오다",
+   "label": "3",
    "count": 3,
    "pages": 11,
    "start": 47
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "4. 열네 살이 된 안네",
+   "label": "4",
    "count": 3,
    "pages": 13,
    "start": 58
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "5. 자유는 정말 소중해",
+   "label": "5",
    "count": 4,
    "pages": 17,
    "start": 71
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "6. 안네의 사춘기",
+   "label": "6",
    "count": 4,
    "pages": 16,
    "start": 88
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "7. 불안한 시간들",
+   "label": "7",
    "count": 4,
    "pages": 16,
    "start": 104
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "8. 《안네의 일기》 그 후",
+   "label": "8",
    "count": 3,
    "pages": 135,
    "start": 120
   }
  ],
- "updatedAt": 1796464504604,
+ "updatedAt": 1797679116681,
  "createdAt": 1796445875594,
- "intro": "",
+ "intro": "생일 선물로 받은 일기장 '키티'에게 마음을 털어놓던 안네가 가족과 함께 은신처에 숨어 살게 돼요. 전쟁 속 한 소녀의 기록을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx9xhoy2cgjtc.jpg",
  "questions": [
   {
    "id": "xk48y8wd4sordz",
@@ -503,6 +512,5 @@
    "d": 2,
    "p": 127
   }
- ],
- "tl": 4
+ ]
 }

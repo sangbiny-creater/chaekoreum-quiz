@@ -4,12 +4,13 @@
  "author": "신전향 글, 인다 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxdaxzlwxjrjs.jpg",
+ "tl": 3,
  "count": 15,
  "chapters": [
   {
    "no": 1,
    "title": "귀찮은 건 딱 질색이야!",
+   "label": "1",
    "count": 4,
    "pages": 22,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "스쿠피 Vs 빠사삭",
+   "label": "2",
    "count": 3,
    "pages": 10,
    "start": 24
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "지 시장의 방문",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 34
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "쫓기는 스쿠 씨와 빠사삭",
+   "label": "4",
    "count": 4,
    "pages": 19,
    "start": 43
@@ -38,14 +42,16 @@
   {
    "no": 5,
    "title": "마지막 이야기",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 62
   }
  ],
- "updatedAt": 1796650178517,
+ "updatedAt": 1797679116681,
  "createdAt": 1796649869444,
- "intro": "",
+ "intro": "오븐에서 태어난 쿠키 '빠사삭'과 귀찮은 건 딱 질색인 스쿠 씨가 한집에 살게 돼요. 생김새가 달라도 친구가 될 수 있다는 이야기를 담은 동화예요.",
+ "cover": "covers/bmxdaxzlwxjrjs.jpg",
  "questions": [
   {
    "id": "xmxdb4golqavil",
@@ -272,6 +278,5 @@
    "d": 2,
    "p": 68
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "강유진 글, 달상 그림",
  "publisher": "그린애플",
  "lang": "ko",
- "cover": "covers/bmxbvow5njw635.jpg",
+ "tl": 3,
  "count": 19,
  "chapters": [
   {
    "no": 1,
    "title": "프롤로그",
+   "label": "프롤로그",
    "count": 2,
    "pages": 7,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "시아의 숙제",
+   "label": "1",
    "count": 2,
    "pages": 11,
    "start": 9
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "출동, 우렁 도령",
+   "label": "2",
    "count": 2,
    "pages": 12,
    "start": 20
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "진짜 숙제",
+   "label": "3",
    "count": 3,
    "pages": 13,
    "start": 32
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "우렁 도령의 안티 팬",
+   "label": "4",
    "count": 2,
    "pages": 12,
    "start": 45
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "위가 문제일까?",
+   "label": "5",
    "count": 2,
    "pages": 9,
    "start": 57
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "숙제 해결",
+   "label": "6",
    "count": 4,
    "pages": 19,
    "start": 66
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "에필로그",
+   "label": "에필로그",
    "count": 2,
    "pages": 1,
    "start": 85
   }
  ],
- "updatedAt": 1796563949825,
+ "updatedAt": 1797679116681,
  "createdAt": 1796563784651,
- "intro": "",
+ "intro": "숙제와 청소를 대신 해 주는 우렁 요정 짱이가 시아 앞에 나타나요. 진짜 숙제와 우정에 대해 생각해 보게 하는 유쾌한 동화예요.",
+ "cover": "covers/bmxbvow5njw635.jpg",
  "questions": [
   {
    "id": "xmxbvsawsvra0r",
@@ -353,6 +362,5 @@
    "d": 2,
    "p": 85
   }
- ],
- "tl": 3
+ ]
 }

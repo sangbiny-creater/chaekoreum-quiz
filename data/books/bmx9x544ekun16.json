@@ -4,12 +4,13 @@
  "author": "원작 루시 모드 몽고메리, 편역 우리오카 에리, 번역 고향옥",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9x544ekun16.jpg",
+ "tl": 4,
  "count": 39,
  "chapters": [
   {
    "no": 1,
    "title": "린드 부인의 호기심",
+   "label": "1",
    "count": 2,
    "pages": 4,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "낯선 여자아이",
+   "label": "2",
    "count": 2,
    "pages": 4,
    "start": 7
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "마차를 타고",
+   "label": "3",
    "count": 2,
    "pages": 6,
    "start": 11
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "슬픔",
+   "label": "4",
    "count": 2,
    "pages": 5,
    "start": 17
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "초록 지붕 집에서 맞이한 아침",
+   "label": "5",
    "count": 1,
    "pages": 2,
    "start": 22
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "앤의 성장 과정",
+   "label": "6",
    "count": 1,
    "pages": 3,
    "start": 24
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "마릴라 아주머니의 결심",
+   "label": "7",
    "count": 1,
    "pages": 3,
    "start": 27
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "기쁨의 눈물",
+   "label": "8",
    "count": 2,
    "pages": 3,
    "start": 30
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "험담",
+   "label": "9",
    "count": 2,
    "pages": 9,
    "start": 33
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "사과",
+   "label": "10",
    "count": 3,
    "pages": 12,
    "start": 42
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "엄숙한 맹세",
+   "label": "11",
    "count": 2,
    "pages": 9,
    "start": 54
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "분노의 폭발",
+   "label": "12",
    "count": 2,
    "pages": 6,
    "start": 63
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "딸기 주스 소동",
+   "label": "13",
    "count": 3,
    "pages": 13,
    "start": 69
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "앤의 간호",
+   "label": "14",
    "count": 3,
    "pages": 10,
    "start": 82
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "멋진 선물",
+   "label": "15",
    "count": 3,
    "pages": 11,
    "start": 92
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "퀸스 학교로",
+   "label": "16",
    "count": 3,
    "pages": 7,
    "start": 103
@@ -122,6 +138,7 @@
   {
    "no": 17,
    "title": "매슈 아저씨의 죽음",
+   "label": "17",
    "count": 2,
    "pages": 7,
    "start": 110
@@ -129,14 +146,16 @@
   {
    "no": 18,
    "title": "새로운 길로",
+   "label": "18",
    "count": 3,
    "pages": 12,
    "start": 117
   }
  ],
- "updatedAt": 1796447422710,
+ "updatedAt": 1797679116681,
  "createdAt": 1796445288735,
- "intro": "",
+ "intro": "남자아이 대신 초록 지붕 집에 오게 된 빨간 머리 여자아이 앤. 상상력 풍부한 앤의 이야기를 어린이가 읽기 쉽게 옮긴 명작이에요.",
+ "cover": "covers/bmx9x544ekun16.jpg",
  "questions": [
   {
    "id": "xz9qmz74bbrm6v",
@@ -723,6 +742,5 @@
    "d": 3,
    "p": 122
   }
- ],
- "tl": 4
+ ]
 }

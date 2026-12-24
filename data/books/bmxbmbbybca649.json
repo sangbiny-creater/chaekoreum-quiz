@@ -4,7 +4,7 @@
  "author": "서아람 글, 안병현 그림",
  "publisher": "리곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxbmbbybca649.jpg",
+ "tl": 4,
  "count": 31,
  "chapters": [
   {
@@ -64,9 +64,10 @@
    "start": 146
   }
  ],
- "updatedAt": 1797138818152,
+ "updatedAt": 1797679116681,
  "createdAt": 1796548035395,
- "intro": "",
+ "intro": "돈 대신 다른 것을 받고 마법 물건을 파는 이상한 무인 문구점. 선거, 아이돌 댄스 등 고민을 안은 아이들이 문구점을 찾아오며 벌어지는 이야기예요.",
+ "cover": "covers/bmxbmbbybca649.jpg",
  "questions": [
   {
    "id": "xmxbmtzizlsej9",
@@ -533,6 +534,5 @@
    "d": 3,
    "p": 162
   }
- ],
- "tl": 4
+ ]
 }

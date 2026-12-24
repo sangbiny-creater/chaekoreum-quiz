@@ -4,20 +4,22 @@
  "author": "김리리 글, 김이랑 그림",
  "publisher": "비룡소",
  "lang": "ko",
- "cover": "covers/bmxkaewav6cwd6.jpg",
+ "tl": 3,
  "count": 17,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 17,
    "pages": 72,
    "start": 1
   }
  ],
- "updatedAt": 1797073147395,
+ "updatedAt": 1797679116681,
  "createdAt": 1797072241927,
- "intro": "",
+ "intro": "늘 함께 웃던 하하 자매의 사이가 멀어지자 꼬랑지와 왕구리가 자매를 위해 떡을 준비해요. 형제자매 사이의 비교와 우애를 다룬 떡집 시리즈예요.",
+ "cover": "covers/bmxkaewav6cwd6.jpg",
  "questions": [
   {
    "id": "xmxkasp1wf61wq",
@@ -274,6 +276,5 @@
    "d": 3,
    "p": 72
   }
- ],
- "tl": 3
+ ]
 }

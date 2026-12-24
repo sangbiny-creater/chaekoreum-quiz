@@ -4,12 +4,13 @@
  "author": "김정호·이희근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxjuljnj7q72z.jpg",
+ "tl": 4,
  "count": 30,
  "chapters": [
   {
    "no": 1,
    "title": "고려 멸망의 시작, 위화도 회군",
+   "label": "1",
    "count": 2,
    "pages": 2,
    "start": 6
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "갈림길에 선 정몽주와 정도전",
+   "label": "2",
    "count": 2,
    "pages": 4,
    "start": 8
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "신진 사대부가 조선을 건국하다",
+   "label": "3",
    "count": 2,
    "pages": 8,
    "start": 12
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "명 황제가 정한 이름, 조선",
+   "label": "4",
    "count": 2,
    "pages": 2,
    "start": 20
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "한양을 도읍으로 삼다",
+   "label": "5",
    "count": 2,
    "pages": 3,
    "start": 22
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "유교 이념이 담긴 계획도시, 한양",
+   "label": "6",
    "count": 2,
    "pages": 3,
    "start": 25
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "조선 남자들의 신분증, 호패",
+   "label": "7",
    "count": 2,
    "pages": 8,
    "start": 28
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "형제들을 죽이고 왕위에 오른 태종",
+   "label": "8",
    "count": 2,
    "pages": 4,
    "start": 36
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "태종이 신문고를 둔 까닭",
+   "label": "9",
    "count": 2,
    "pages": 2,
    "start": 40
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "말썽꾸러기 왕세자 양녕 대군",
+   "label": "10",
    "count": 2,
    "pages": 4,
    "start": 42
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "조선 최고의 성군 세종",
+   "label": "11",
    "count": 2,
    "pages": 2,
    "start": 46
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "백성들을 위해 만든 훈민정음",
+   "label": "12",
    "count": 2,
    "pages": 3,
    "start": 48
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "경제생활의 새로운 표준, 도량형",
+   "label": "13",
    "count": 2,
    "pages": 3,
    "start": 51
@@ -101,14 +114,16 @@
   {
    "no": 14,
    "title": "책을 펴내 백성들을 이롭게 하다 • 62\"",
+   "label": "14",
    "count": 4,
    "pages": 58,
    "start": 54
   }
  ],
- "updatedAt": 1797049205897,
+ "updatedAt": 1797679116681,
  "createdAt": 1797045678271,
- "intro": "",
+ "intro": "위화도 회군과 정몽주·정도전의 갈림길, 조선 건국과 한양 도읍, 태종의 즉위까지를 다룬 한국사 입문서예요. 처음 한국사 시리즈 다섯 번째 권이에요.",
+ "cover": "covers/bmxjuljnj7q72z.jpg",
  "questions": [
   {
    "id": "xmxjwhfc1zvkmi",
@@ -560,6 +575,5 @@
    "d": 3,
    "p": 54
   }
- ],
- "tl": 4
+ ]
 }

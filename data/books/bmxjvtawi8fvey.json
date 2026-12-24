@@ -4,20 +4,22 @@
  "author": "채인선 글, 한지선 그림",
  "publisher": "미세기",
  "lang": "ko",
- "cover": "covers/bmxjvtawi8fvey.jpg",
+ "tl": 1,
  "count": 4,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 4,
    "pages": 21,
    "start": 1
   }
  ],
- "updatedAt": 1797050493092,
+ "updatedAt": 1797679116681,
  "createdAt": 1797047719794,
- "intro": "",
+ "intro": "나와 다른 아이와도 친구가 될 수 있을까요? 친구란 어떤 사람인지, 다툰 뒤 어떻게 다시 가까워지는지 차근차근 알려 주는 그림책이에요.",
+ "cover": "covers/bmxjvtawi8fvey.jpg",
  "questions": [
   {
    "id": "xmxjxgif9znnb0",
@@ -79,6 +81,5 @@
    "d": 2,
    "p": 21
   }
- ],
- "tl": 1
+ ]
 }

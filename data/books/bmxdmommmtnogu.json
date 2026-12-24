@@ -4,12 +4,13 @@
  "author": "짐 벤트 글·그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxdmommmtnogu.jpg",
+ "tl": 2,
  "count": 37,
  "chapters": [
   {
    "no": 1,
    "title": "엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 4,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "엄마는 괴상한 걸 좋아하셔",
+   "label": "2",
    "count": 2,
    "pages": 19,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "화장품 발사기",
+   "label": "3",
    "count": 2,
    "pages": 3,
    "start": 25
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "손톱이 자라는 매니큐어",
+   "label": "4",
    "count": 3,
    "pages": 5,
    "start": 28
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "장대처럼 높은 구두",
+   "label": "5",
    "count": 2,
    "pages": 6,
    "start": 33
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "꼼틀꼼틀 꽁지 머리",
+   "label": "6",
    "count": 3,
    "pages": 10,
    "start": 39
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "이건 엄마도 좋아하실 거야",
+   "label": "7",
    "count": 2,
    "pages": 4,
    "start": 49
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "욕심 많은 머리카락",
+   "label": "8",
    "count": 2,
    "pages": 4,
    "start": 53
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "어쩌다 이 꼴이 된 걸까",
+   "label": "9",
    "count": 3,
    "pages": 12,
    "start": 57
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "머리카락 조랑말",
+   "label": "10",
    "count": 3,
    "pages": 13,
    "start": 69
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "이고르는 최고의 조수야",
+   "label": "11",
    "count": 3,
    "pages": 5,
    "start": 82
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "누가 감히 내 털을 잡아당겨?",
+   "label": "12",
    "count": 3,
    "pages": 7,
    "start": 87
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "머리카락 돼지 땋기",
+   "label": "13",
    "count": 4,
    "pages": 11,
    "start": 94
@@ -101,14 +114,16 @@
   {
    "no": 14,
    "title": "지금 그대로도 멋져",
+   "label": "14",
    "count": 3,
    "pages": 11,
    "start": 105
   }
  ],
- "updatedAt": 1797044241888,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669588111,
- "intro": "",
+ "intro": "꾸미기를 좋아하는 엄마를 이해하고 싶은 프래니가 화장품과 머리 모양을 '연구'하기 시작해요. 머리카락 괴물이 등장하는 프래니 여덟 번째 이야기예요.",
+ "cover": "covers/bmxdmommmtnogu.jpg",
  "questions": [
   {
    "id": "xmxjtn34w9875y",
@@ -665,6 +680,5 @@
    "d": 2,
    "p": 113
   }
- ],
- "tl": 2
+ ]
 }

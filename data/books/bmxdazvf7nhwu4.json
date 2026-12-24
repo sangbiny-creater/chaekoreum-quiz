@@ -4,12 +4,13 @@
  "author": "오드 글, 시미씨 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxdazvf7nhwu4.jpg",
+ "tl": 3,
  "count": 19,
  "chapters": [
   {
    "no": 1,
    "title": "티격태격 합동 작전",
+   "label": "1",
    "count": 2,
    "pages": 5,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "나만 못 가, 해외여행!",
+   "label": "2",
    "count": 2,
    "pages": 11,
    "start": 7
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "마법의 일기장",
+   "label": "3",
    "count": 3,
    "pages": 10,
    "start": 18
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "똥 테러",
+   "label": "4",
    "count": 2,
    "pages": 7,
    "start": 28
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "사랑하세호?",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 35
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "누나는 찬바람이 쌩쌩",
+   "label": "6",
    "count": 2,
    "pages": 6,
    "start": 43
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "콩순이의 마음",
+   "label": "7",
    "count": 2,
    "pages": 8,
    "start": 49
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "반짝반짝 여름 방학",
+   "label": "8",
    "count": 2,
    "pages": 9,
    "start": 57
@@ -66,14 +74,16 @@
   {
    "no": 9,
    "title": "에필로그",
+   "label": "에필로그",
    "count": 2,
    "pages": 3,
    "start": 66
   }
  ],
- "updatedAt": 1796669157751,
+ "updatedAt": 1797679116681,
  "createdAt": 1796649957331,
- "intro": "",
+ "intro": "누나와 티격태격하는 기훈이가 태국에서 온 낡은 일기장을 선물받아요. 쓰는 대로 이상한 일이 생기는 마법의 코끼리 똥 일기장 이야기예요.",
+ "cover": "covers/bmxdazvf7nhwu4.jpg",
  "questions": [
   {
    "id": "xmxdmf8r9x5vfa",
@@ -360,6 +370,5 @@
    "d": 1,
    "p": 68
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "짐 벤트 글·그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxdmjs6cyg3g9.jpg",
+ "tl": 2,
  "count": 34,
  "chapters": [
   {
    "no": 1,
    "title": "엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 2,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "어설픈 엽기 과학자들",
+   "label": "2",
    "count": 2,
    "pages": 5,
    "start": 4
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "취미에 대해 발표하라고?",
+   "label": "3",
    "count": 2,
    "pages": 5,
    "start": 9
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "연구실에서 조수와 함께",
+   "label": "4",
    "count": 2,
    "pages": 8,
    "start": 14
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "아니야, 우린 안 그래",
+   "label": "5",
    "count": 2,
    "pages": 9,
    "start": 22
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "쿠키 따위는 던져 버려",
+   "label": "6",
    "count": 2,
    "pages": 4,
    "start": 31
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "뚝딱뚝딱, 만들어 보자고",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 35
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "로봇을 보니 생각이 달라지지?",
+   "label": "8",
    "count": 2,
    "pages": 6,
    "start": 37
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "카멜레온처럼 몸을 감추자",
+   "label": "9",
    "count": 2,
    "pages": 5,
    "start": 43
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "투명 인간이 될 거야",
+   "label": "10",
    "count": 2,
    "pages": 2,
    "start": 48
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "보이진 않지만 소리가 들려",
+   "label": "11",
    "count": 2,
    "pages": 12,
    "start": 50
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "살금살금 모여든 세 친구",
+   "label": "12",
    "count": 2,
    "pages": 6,
    "start": 62
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "새 로봇은 정말 끝내줘",
+   "label": "13",
    "count": 2,
    "pages": 8,
    "start": 68
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "두 배로 멍청한 로봇",
+   "label": "14",
    "count": 2,
    "pages": 4,
    "start": 76
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "로봇에게 들통난 프래니",
+   "label": "15",
    "count": 2,
    "pages": 7,
    "start": 80
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "프래니, 우리가 도와줄게",
+   "label": "16",
    "count": 2,
    "pages": 10,
    "start": 87
@@ -122,14 +138,16 @@
   {
    "no": 17,
    "title": "이제 우리 요리를 해 볼까?",
+   "label": "17",
    "count": 2,
    "pages": 7,
    "start": 97
   }
  ],
- "updatedAt": 1796670728860,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669362020,
- "intro": "",
+ "intro": "학교에서 취미 발표 숙제를 받은 프래니가 친구들에게 엽기 과학을 알려 주려 해요. 투명인간 소동이 벌어지는 프래니 세 번째 이야기예요.",
+ "cover": "covers/bmxdmjs6cyg3g9.jpg",
  "questions": [
   {
    "id": "xmxdncyc1kssug",
@@ -641,6 +659,5 @@
    "d": 1,
    "p": 102
   }
- ],
- "tl": 2
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "엑토르 말로 원작, 양수현 번역",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx5616egao63k.jpg",
+ "tl": 4,
  "count": 31,
  "chapters": [
   {
    "no": 1,
    "title": "샤바농 마을",
+   "label": "1",
    "count": 3,
    "pages": 14,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "할아버지와의 여행",
+   "label": "2",
    "count": 3,
    "pages": 11,
    "start": 17
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "힘든 나날들",
+   "label": "3",
    "count": 3,
    "pages": 12,
    "start": 28
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "백조호에 탄 레미",
+   "label": "4",
    "count": 2,
    "pages": 7,
    "start": 40
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "영원한 이별",
+   "label": "5",
    "count": 2,
    "pages": 13,
    "start": 47
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "파리의 가로폴리",
+   "label": "6",
    "count": 3,
    "pages": 8,
    "start": 60
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "꽃을 키우는 집",
+   "label": "7",
    "count": 3,
    "pages": 13,
    "start": 68
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "레미 극단",
+   "label": "8",
    "count": 2,
    "pages": 10,
    "start": 81
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "탄광에서",
+   "label": "9",
    "count": 3,
    "pages": 11,
    "start": 91
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "어머니에게 가는 길",
+   "label": "10",
    "count": 2,
    "pages": 8,
    "start": 102
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "드리스콜 가족",
+   "label": "11",
    "count": 2,
    "pages": 8,
    "start": 110
@@ -87,14 +98,16 @@
   {
    "no": 12,
    "title": "드디어 찾은 행복",
+   "label": "12",
    "count": 3,
    "pages": 11,
    "start": 118
   }
  ],
- "updatedAt": 1796390903592,
+ "updatedAt": 1797679116681,
  "createdAt": 1796157890728,
- "intro": "",
+ "intro": "자신이 주워 온 아이라는 것을 알게 된 레미가 떠돌이 극단의 비탈리스 할아버지를 따라 길을 떠나요. 엑토르 말로의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx5616egao63k.jpg",
  "questions": [
   {
    "id": "x6br6eklxpayk7",
@@ -561,6 +574,5 @@
    "d": 2,
    "p": 127
   }
- ],
- "tl": 4
+ ]
 }

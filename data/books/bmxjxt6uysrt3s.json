@@ -4,20 +4,22 @@
  "author": "오스카 와일드 글, 조르주 르루안 그림",
  "publisher": "어린이 작가정신",
  "lang": "ko",
- "cover": "covers/bmxjxt6uysrt3s.jpg",
+ "tl": 2,
  "count": 5,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 5,
    "pages": 32,
    "start": 1
   }
  ],
- "updatedAt": 1797051224353,
+ "updatedAt": 1797679116681,
  "createdAt": 1797051073787,
- "intro": "",
+ "intro": "도시를 내려다보는 행복한 왕자 동상과 이집트로 떠나려던 제비가 가난한 사람들을 도와요. 오스카 와일드의 명작 동화예요.",
+ "cover": "covers/bmxjxt6uysrt3s.jpg",
  "questions": [
   {
    "id": "xmxjxwbkwdoe3n",
@@ -94,6 +96,5 @@
    "d": 3,
    "p": 31
   }
- ],
- "tl": 2
+ ]
 }

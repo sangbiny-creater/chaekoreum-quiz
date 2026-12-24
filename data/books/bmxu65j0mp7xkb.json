@@ -4,7 +4,7 @@
  "author": "신나군 글, 윤봉선 그림",
  "publisher": "이지북",
  "lang": "ko",
- "cover": "covers/bmxu65j0mp7xkb.jpg",
+ "tl": 4,
  "count": 23,
  "chapters": [
   {
@@ -56,9 +56,10 @@
    "start": 81
   }
  ],
- "updatedAt": 1797670591263,
+ "updatedAt": 1797679116681,
  "createdAt": 1797669748102,
- "intro": "",
+ "intro": "은철이가 분해한 시계가 지구의 시간을 관리하는 시계였다면? 시간과 블랙홀, 로봇이 등장하는 과학 상상 동화 모음이에요.",
+ "cover": "covers/bmxu65j0mp7xkb.jpg",
  "questions": [
   {
    "id": "xmxu6nhs8emagj",
@@ -405,6 +406,5 @@
    "d": 1,
    "p": 98
   }
- ],
- "tl": 4
+ ]
 }

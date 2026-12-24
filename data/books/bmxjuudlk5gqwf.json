@@ -4,12 +4,13 @@
  "author": "김정호·이석근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxjuudlk5gqwf.jpg",
+ "tl": 4,
  "count": 43,
  "chapters": [
   {
    "no": 1,
    "title": "위기에 빠진 백제",
+   "label": "1",
    "count": 2,
    "pages": 3,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "당과 손을 잡은 신라",
+   "label": "2",
    "count": 2,
    "pages": 3,
    "start": 7
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "전쟁의 막이 오르다",
+   "label": "3",
    "count": 2,
    "pages": 1,
    "start": 10
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "백제 부흥군, 전의를 불태우다!",
+   "label": "4",
    "count": 2,
    "pages": 3,
    "start": 11
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "불타는 평양성",
+   "label": "5",
    "count": 2,
    "pages": 3,
    "start": 14
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "신라, 삼국을 통일하다!",
+   "label": "6",
    "count": 2,
    "pages": 7,
    "start": 17
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "삼국을 통일한 문무왕의 고민",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 24
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "왕권을 튼튼하게 만든 신문왕",
+   "label": "8",
    "count": 2,
    "pages": 4,
    "start": 26
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "해적을 물리친 해상왕 장보고",
+   "label": "9",
    "count": 2,
    "pages": 2,
    "start": 30
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "신라를 해상 강국으로 이끈 신라 배",
+   "label": "10",
    "count": 2,
    "pages": 6,
    "start": 32
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "고구려 땅에서 발해가 일어나다",
+   "label": "11",
    "count": 2,
    "pages": 3,
    "start": 38
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "당의 콧대를 꺾은 무왕",
+   "label": "12",
    "count": 2,
    "pages": 2,
    "start": 41
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "해상 무역으로 강대국이 된 발해",
+   "label": "13",
    "count": 2,
    "pages": 2,
    "start": 43
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "바다 동쪽의 융성한 나라",
+   "label": "14",
    "count": 2,
    "pages": 7,
    "start": 45
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "사치스러운 생활을 한 진골 귀족",
+   "label": "15",
    "count": 2,
    "pages": 2,
    "start": 52
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "발해는 여러 종족이 모여 사는 국가",
+   "label": "16",
    "count": 3,
    "pages": 10,
    "start": 54
@@ -122,6 +138,7 @@
   {
    "no": 17,
    "title": "서민들도 불교를 믿다",
+   "label": "17",
    "count": 2,
    "pages": 3,
    "start": 64
@@ -129,6 +146,7 @@
   {
    "no": 18,
    "title": "불국사와 석굴암을 지은 김대성",
+   "label": "18",
    "count": 2,
    "pages": 3,
    "start": 67
@@ -136,6 +154,7 @@
   {
    "no": 19,
    "title": "대재앙을 극복하기 위한 노력",
+   "label": "19",
    "count": 2,
    "pages": 3,
    "start": 70
@@ -143,6 +162,7 @@
   {
    "no": 20,
    "title": "문화 발전에 기여한 6두품",
+   "label": "20",
    "count": 2,
    "pages": 2,
    "start": 73
@@ -150,14 +170,16 @@
   {
    "no": 21,
    "title": "발해의 불교문화",
+   "label": "21",
    "count": 2,
    "pages": 5,
    "start": 75
   }
  ],
- "updatedAt": 1797049983109,
+ "updatedAt": 1797679116681,
  "createdAt": 1797046090329,
- "intro": "",
+ "intro": "백제의 위기와 신라·당의 동맹, 삼국 통일 전쟁과 통일 이후 신라의 모습을 다룬 한국사 입문서예요. 처음 한국사 시리즈 두 번째 권이에요.",
+ "cover": "covers/bmxjuudlk5gqwf.jpg",
  "questions": [
   {
    "id": "xmxjx5oao2ntt4",
@@ -804,6 +826,5 @@
    "d": 2,
    "p": 77
   }
- ],
- "tl": 4
+ ]
 }

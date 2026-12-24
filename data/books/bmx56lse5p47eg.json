@@ -4,12 +4,13 @@
  "author": "원작 윌리엄 셰익스피어, 글 송윤섭, 그림 김혜연",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx56lse5p47eg.jpg",
+ "tl": 3,
  "count": 27,
  "chapters": [
   {
    "no": 1,
    "title": "서로 미워하는 두 집안",
+   "label": "1",
    "count": 3,
    "pages": 12,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "캐풀렛의 초대장",
+   "label": "2",
    "count": 2,
    "pages": 8,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "가면무도회",
+   "label": "3",
    "count": 2,
    "pages": 14,
    "start": 23
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "사랑을 약속한 두 사람",
+   "label": "4",
    "count": 2,
    "pages": 9,
    "start": 37
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "비밀 결혼식",
+   "label": "5",
    "count": 2,
    "pages": 14,
    "start": 46
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "티볼트와 로미오의 결투",
+   "label": "6",
    "count": 3,
    "pages": 13,
    "start": 60
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "베로나에서 쫓겨난 로미오",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 73
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "파리스 백작의 방문",
+   "label": "8",
    "count": 1,
    "pages": 6,
    "start": 83
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "함께 보낸 마지막 밤",
+   "label": "9",
    "count": 3,
    "pages": 11,
    "start": 89
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "로렌스 신부의 계획",
+   "label": "10",
    "count": 2,
    "pages": 9,
    "start": 100
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "장례식이 된 결혼식",
+   "label": "11",
    "count": 2,
    "pages": 7,
    "start": 109
@@ -87,14 +98,16 @@
   {
    "no": 12,
    "title": "죽음을 넘어선 사랑",
+   "label": "12",
    "count": 3,
    "pages": 13,
    "start": 116
   }
  ],
- "updatedAt": 1796390894293,
+ "updatedAt": 1797679116681,
  "createdAt": 1796158852349,
- "intro": "",
+ "intro": "서로 원수인 두 집안의 로미오와 줄리엣이 가면무도회에서 만나 사랑에 빠져요. 셰익스피어의 희곡을 어린이가 읽기 쉽게 옮긴 명작이에요.",
+ "cover": "covers/bmx56lse5p47eg.jpg",
  "questions": [
   {
    "id": "xy9fbsb2tuq3gf",
@@ -501,6 +514,5 @@
    "d": 1,
    "p": 127
   }
- ],
- "tl": 3
+ ]
 }

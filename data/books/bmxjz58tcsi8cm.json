@@ -4,12 +4,13 @@
  "author": "이승민 글, 하민석 그림",
  "publisher": "위즈덤하우스",
  "lang": "ko",
- "cover": "covers/bmxjz58tcsi8cm.jpg",
+ "tl": 2,
  "count": 18,
  "chapters": [
   {
    "no": 1,
    "title": "프롤로그",
+   "label": "프롤로그",
    "count": 2,
    "pages": 4,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "개냥이 수사대",
+   "label": "1",
    "count": 2,
    "pages": 6,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "사라진 유물",
+   "label": "2",
    "count": 2,
    "pages": 6,
    "start": 12
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "단서를 찾아라",
+   "label": "3",
    "count": 2,
    "pages": 12,
    "start": 18
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "용의자는 넷",
+   "label": "4",
    "count": 2,
    "pages": 12,
    "start": 30
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "호리병은 어디에?",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 42
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "진짜 범인은 바로 당신!",
+   "label": "6",
    "count": 2,
    "pages": 15,
    "start": 50
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "숨 막히는 추격전",
+   "label": "7",
    "count": 2,
    "pages": 11,
    "start": 65
@@ -66,14 +74,16 @@
   {
    "no": 9,
    "title": "에필로그",
+   "label": "에필로그",
    "count": 2,
    "pages": 2,
    "start": 76
   }
  ],
- "updatedAt": 1797059202355,
+ "updatedAt": 1797679116681,
  "createdAt": 1797053315808,
- "intro": "",
+ "intro": "주인아저씨가 출근하면 몰래 형사로 변신하는 개 개코와 고양이 나비! 박물관에서 유물이 사라진 사건을 단서를 모아 풀어 가는 저학년 추리 동화예요.",
+ "cover": "covers/bmxjz58tcsi8cm.jpg",
  "questions": [
   {
    "id": "xmxk2najjhva7l",
@@ -345,6 +355,5 @@
    "d": 1,
    "p": 77
   }
- ],
- "tl": 2
+ ]
 }

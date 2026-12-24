@@ -4,20 +4,22 @@
  "author": "김인자 글, 조미애 그림",
  "publisher": "내인생의책",
  "lang": "ko",
- "cover": "covers/bmxdmqt325ji36.jpg",
+ "tl": 1,
  "count": 4,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 4,
    "pages": 27,
    "start": 1
   }
  ],
- "updatedAt": 1797045407332,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669689790,
- "intro": "",
+ "intro": "평생 글을 배우고 싶었던 간난 할머니가 1학년이 되어 학교에 다녀요. 배우는 기쁨을 따뜻하게 보여 주는 그림책이에요.",
+ "cover": "covers/bmxdmqt325ji36.jpg",
  "questions": [
   {
    "id": "xmxjufeybz87ow",
@@ -79,6 +81,5 @@
    "d": 3,
    "p": 26
   }
- ],
- "tl": 1
+ ]
 }

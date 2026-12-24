@@ -4,12 +4,13 @@
  "author": "주미 글, 안병현 그림",
  "publisher": "지구별아이",
  "lang": "ko",
- "cover": "covers/bmxbv0pj639lbx.jpg",
+ "tl": 3,
  "count": 19,
  "chapters": [
   {
    "no": 1,
    "title": "알림 소리에 묻힌 골골송 o",
+   "label": "1",
    "count": 3,
    "pages": 12,
    "start": 6
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "빨간 목도리가 걸린 순순집",
+   "label": "2",
    "count": 3,
    "pages": 14,
    "start": 18
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "몸이 바뀌는 고등어구이",
+   "label": "3",
    "count": 4,
    "pages": 20,
    "start": 32
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "t 프롤로그",
+   "label": "4",
    "count": 4,
    "pages": 22,
    "start": 52
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "몽실이를 위한 특별한 선물",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 74
@@ -45,14 +50,16 @@
   {
    "no": 6,
    "title": "고양이 별에서 온 하트 이모티콘",
+   "label": "6",
    "count": 3,
    "pages": 16,
    "start": 82
   }
  ],
- "updatedAt": 1796562869807,
+ "updatedAt": 1797679116681,
  "createdAt": 1796562656322,
- "intro": "",
+ "intro": "휴대폰에 빠진 도윤이 곁에서 마음이 닿지 않아 속상한 고양이 몽실이가 미야옹의 분식점을 찾아가요. 반려동물의 마음을 들여다보는 세 번째 이야기예요.",
+ "cover": "covers/bmxbv0pj639lbx.jpg",
  "questions": [
   {
    "id": "xmxbv50zk6zkge",
@@ -339,6 +346,5 @@
    "d": 2,
    "p": 92
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,7 +4,7 @@
  "author": "토베 얀손 원작, 이유진 옮김",
  "publisher": "어린이작가정신",
  "lang": "ko",
- "cover": "covers/bmxu8vi6vz9ufq.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797674407539,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674319320,
- "intro": "",
+ "intro": "무민 가족이 넣는 것마다 신기하게 변하는 마법의 모자를 발견해요. 무민 골짜기에 벌어지는 소동을 그린 무민 이야기예요.",
+ "cover": "covers/bmxu8vi6vz9ufq.jpg",
  "questions": [
   {
    "id": "xmxu8xb0qtmv53",
@@ -80,6 +81,5 @@
    "d": 1,
    "p": 20
   }
- ],
- "tl": 2
+ ]
 }

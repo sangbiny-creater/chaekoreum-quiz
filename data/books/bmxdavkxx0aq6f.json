@@ -4,12 +4,13 @@
  "author": "인숙민 글, 차상미 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxdavkxx0aq6f.jpg",
+ "tl": 3,
  "count": 13,
  "chapters": [
   {
    "no": 1,
    "title": "5월의 입학식",
+   "label": "1",
    "count": 2,
    "pages": 9,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "진주야, 미안해",
+   "label": "2",
    "count": 4,
    "pages": 21,
    "start": 11
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "코로나가 삼킨 우리 아빠",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 32
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "바이러스에 지지 않아",
+   "label": "4",
    "count": 3,
    "pages": 15,
    "start": 41
@@ -38,14 +42,16 @@
   {
    "no": 5,
    "title": "년 후에 남은 것",
+   "label": "5",
    "count": 2,
    "pages": 7,
    "start": 56
   }
  ],
- "updatedAt": 1796649983728,
+ "updatedAt": 1797679116681,
  "createdAt": 1796649757125,
- "intro": "",
+ "intro": "코로나바이러스 때문에 5월에야 입학식을 하게 된 하윤이가 진주와 친구가 되어요. 격리를 겪은 친구를 대하는 마음을 돌아보게 하는 1학년 학교생활 이야기예요.",
+ "cover": "covers/bmxdavkxx0aq6f.jpg",
  "questions": [
   {
    "id": "xmxdb09ni27ehl",
@@ -242,6 +248,5 @@
    "d": 2,
    "p": 61
   }
- ],
- "tl": 3
+ ]
 }

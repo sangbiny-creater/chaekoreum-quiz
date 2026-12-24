@@ -4,7 +4,7 @@
  "author": "루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx63p2ko5plto.jpg",
+ "tl": 4,
  "count": 26,
  "chapters": [
   {
@@ -96,9 +96,10 @@
    "start": 123
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796214432840,
- "intro": "",
+ "intro": "가난하지만 서로 아끼는 메그, 조, 베스, 에이미 네 자매가 전쟁터에 간 아버지를 기다리며 성장해 가요. 올컷의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx63p2ko5plto.jpg",
  "questions": [
   {
    "id": "xk9pp991hthfl9",
@@ -490,6 +491,5 @@
    "d": 2,
    "p": 129
   }
- ],
- "tl": 4
+ ]
 }

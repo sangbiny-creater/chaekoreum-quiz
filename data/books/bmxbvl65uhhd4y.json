@@ -4,12 +4,13 @@
  "author": "짐 벤튼 글, 그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxbvl65uhhd4y.jpg",
+ "tl": 2,
  "count": 22,
  "chapters": [
   {
    "no": 1,
    "title": "1. 엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 8,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "2. 벼룩투성이 조수",
+   "label": "2",
    "count": 2,
    "pages": 8,
    "start": 11
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "3. 골칫덩어리 강아지",
+   "label": "3",
    "count": 2,
    "pages": 4,
    "start": 19
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "4. 넌 공이나 가지고 놀아",
+   "label": "4",
    "count": 2,
    "pages": 2,
    "start": 23
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "5. 사랑의 카드를 쓰자",
+   "label": "5",
    "count": 2,
    "pages": 6,
    "start": 25
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "6. 프래니의 밸런타인데이 카드",
+   "label": "6",
    "count": 2,
    "pages": 8,
    "start": 31
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "7. 말랑말랑한 말을 찾아라",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 39
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "8. 큐피드는 이렇게 생겼구나",
+   "label": "8",
    "count": 2,
    "pages": 3,
    "start": 41
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "9. 통통하고 귀엽네, 아 시시해",
+   "label": "9",
    "count": 2,
    "pages": 2,
    "start": 44
@@ -73,14 +82,16 @@
   {
    "no": 10,
    "title": "10. 따분하고 지루해",
+   "label": "10",
    "count": 4,
    "pages": 59,
    "start": 46
   }
  ],
- "updatedAt": 1796564353125,
+ "updatedAt": 1797679116681,
  "createdAt": 1796563610994,
- "intro": "",
+ "intro": "자기만의 조수를 바라던 프래니에게 엄마가 강아지 이고르를 데려와요. 밸런타인데이 카드 소동이 벌어지는 엽기과학자 프래니 두 번째 이야기예요.",
+ "cover": "covers/bmxbvl65uhhd4y.jpg",
  "questions": [
   {
    "id": "xmxbw0z11laf15",
@@ -412,6 +423,5 @@
    "d": 3,
    "p": 89
   }
- ],
- "tl": 2
+ ]
 }

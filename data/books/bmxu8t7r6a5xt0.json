@@ -4,7 +4,7 @@
  "author": "장지민 글, 그림",
  "publisher": "드림세어링",
  "lang": "ko",
- "cover": "covers/bmxu8t7r6a5xt0.jpg",
+ "tl": 1,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797674336666,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674212482,
- "intro": "",
+ "intro": "미나 혼자 쓰던 비밀 수영장을 친구들과 함께 쓰게 되면서 생기는 일을 그린 그림책이에요. 함께 쓰는 공간의 규칙과 용서를 생각해 보게 해요.",
+ "cover": "covers/bmxu8t7r6a5xt0.jpg",
  "questions": [
   {
    "id": "xmxu8vsuaeh79h",
@@ -80,6 +81,5 @@
    "d": 3,
    "p": 18
   }
- ],
- "tl": 1
+ ]
 }

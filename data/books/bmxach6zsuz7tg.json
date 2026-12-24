@@ -4,12 +4,13 @@
  "author": "김리리 글, 김이랑 그림",
  "publisher": "비룡소",
  "lang": "ko",
- "cover": "covers/bmxach6zsuz7tg.jpg",
+ "tl": 3,
  "count": 31,
  "chapters": [
   {
    "no": 1,
    "title": "1장",
+   "label": "1",
    "count": 3,
    "pages": 8,
    "start": 1
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "2장",
+   "label": "2",
    "count": 4,
    "pages": 10,
    "start": 9
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "3장",
+   "label": "3",
    "count": 3,
    "pages": 7,
    "start": 19
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "4장",
+   "label": "4",
    "count": 4,
    "pages": 9,
    "start": 26
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "5장",
+   "label": "5",
    "count": 3,
    "pages": 8,
    "start": 35
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "6장",
+   "label": "6",
    "count": 4,
    "pages": 15,
    "start": 43
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "7장",
+   "label": "7",
    "count": 3,
    "pages": 8,
    "start": 58
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "8장",
+   "label": "8",
    "count": 4,
    "pages": 13,
    "start": 66
@@ -66,14 +74,16 @@
   {
    "no": 9,
    "title": "9장",
+   "label": "9",
    "count": 3,
    "pages": 3,
    "start": 79
   }
  ],
- "updatedAt": 1796473208396,
+ "updatedAt": 1797679116681,
  "createdAt": 1796471046569,
- "intro": "",
+ "intro": "모범생으로 보이려고 친구들 잘못을 고자질하는 장돌이에게 왕구리가 다가가요. 친구에게 다가가는 법을 생각해 보게 하는 떡집 시리즈예요.",
+ "cover": "covers/bmxach6zsuz7tg.jpg",
  "questions": [
   {
    "id": "jd8f4ddda1494c",
@@ -540,6 +550,5 @@
    "d": 2,
    "p": 81
   }
- ],
- "tl": 3
+ ]
 }

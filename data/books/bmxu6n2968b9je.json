@@ -4,7 +4,7 @@
  "author": "하은경 글, 이감규 그림",
  "publisher": "노란돼지",
  "lang": "ko",
- "cover": "covers/bmxu6n2968b9je.jpg",
+ "tl": 3,
  "count": 8,
  "chapters": [
   {
@@ -24,9 +24,10 @@
    "start": 43
   }
  ],
- "updatedAt": 1797671054858,
+ "updatedAt": 1797679116681,
  "createdAt": 1797670566186,
- "intro": "",
+ "intro": "구미호 탐정이 은행에서 벌어진 수상한 사건과 검은 요괴 사건을 추리로 풀어요. 작은 단서를 놓치지 않는 재미가 있는 탐정 동화예요.",
+ "cover": "covers/bmxu6n2968b9je.jpg",
  "questions": [
   {
    "id": "xmxu6xf4h0l94k",
@@ -148,6 +149,5 @@
    "d": 2,
    "p": 72
   }
- ],
- "tl": 3
+ ]
 }

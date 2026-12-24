@@ -4,7 +4,7 @@
  "author": "원작 알렉상드르 뒤마, 편역 오카다 요시에, 번역 남궁가윤",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxu5nu8cxwlw3.jpg",
+ "tl": 3,
  "count": 37,
  "chapters": [
   {
@@ -152,9 +152,10 @@
    "start": 110
   }
  ],
- "updatedAt": 1797669157882,
+ "updatedAt": 1797679116681,
  "createdAt": 1797668922828,
- "intro": "",
+ "intro": "결혼을 앞둔 젊은 선원 에드몽 당테스가 억울한 누명을 쓰고 감옥에 갇혀요. 뒤마의 모험 소설을 어린이가 읽기 쉽게 옮긴 명작이에요.",
+ "cover": "covers/bmxu5nu8cxwlw3.jpg",
  "questions": [
   {
    "id": "xmxu5sr7sz2lwa",
@@ -711,6 +712,5 @@
    "d": 2,
    "p": 114
   }
- ],
- "tl": 3
+ ]
 }

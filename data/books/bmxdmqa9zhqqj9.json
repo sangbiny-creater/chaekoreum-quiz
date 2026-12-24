@@ -4,12 +4,13 @@
  "author": "짐 벤튼 글·그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxdmqa9zhqqj9.jpg",
+ "tl": 3,
  "count": 27,
  "chapters": [
   {
    "no": 1,
    "title": "엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 11,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "이고르의 새로운 취미",
+   "label": "2",
    "count": 2,
    "pages": 23,
    "start": 13
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "돌이킬 수 없는 우정",
+   "label": "3",
    "count": 3,
    "pages": 14,
    "start": 36
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "진짜 문제는",
+   "label": "4",
    "count": 2,
    "pages": 4,
    "start": 50
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "기분 분리하기",
+   "label": "5",
    "count": 2,
    "pages": 15,
    "start": 54
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "아무것도 하고 싶지 않아",
+   "label": "6",
    "count": 2,
    "pages": 12,
    "start": 69
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "이런 기분 처음이야",
+   "label": "7",
    "count": 2,
    "pages": 5,
    "start": 81
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "난 너의 의무감이야",
+   "label": "8",
    "count": 2,
    "pages": 22,
    "start": 86
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "흩어진 기분을 잡아라!",
+   "label": "9",
    "count": 2,
    "pages": 22,
    "start": 108
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "꼭꼭 숨어라",
+   "label": "10",
    "count": 2,
    "pages": 9,
    "start": 130
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "모든 재료가 어우러진 수프처럼",
+   "label": "11",
    "count": 2,
    "pages": 29,
    "start": 139
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "치료제 모기",
+   "label": "12",
    "count": 2,
    "pages": 10,
    "start": 168
@@ -94,14 +106,16 @@
   {
    "no": 13,
    "title": "마지막 실험",
+   "label": "13",
    "count": 2,
    "pages": 10,
    "start": 178
   }
  ],
- "updatedAt": 1797045355316,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669665415,
- "intro": "",
+ "intro": "실험에 실패해 화를 내다 조수 이고르와 사이가 틀어진 프래니. 자신의 감정과 우정을 돌아보게 되는 엽기과학자 프래니 열 번째 이야기예요.",
+ "cover": "covers/bmxdmqa9zhqqj9.jpg",
  "questions": [
   {
    "id": "xmxjue85uxi12f",
@@ -508,6 +522,5 @@
    "d": 2,
    "p": 187
   }
- ],
- "tl": 3
+ ]
 }

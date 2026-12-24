@@ -4,117 +4,118 @@
  "author": "황지영 글, 볼키드 그림",
  "publisher": "독서주니어",
  "lang": "ko",
- "cover": "covers/bmx8wca5j0rety.jpg",
+ "tl": 4,
  "count": 38,
  "chapters": [
   {
    "no": 2,
    "title": "요주의 인물",
+   "label": "1",
    "count": 3,
    "pages": 10,
-   "start": 3,
-   "label": "1"
+   "start": 3
   },
   {
    "no": 3,
    "title": "움푹",
+   "label": "2",
    "count": 3,
    "pages": 11,
-   "start": 13,
-   "label": "2"
+   "start": 13
   },
   {
    "no": 4,
    "title": "헛된 기대",
+   "label": "3",
    "count": 1,
    "pages": 8,
-   "start": 24,
-   "label": "3"
+   "start": 24
   },
   {
    "no": 5,
    "title": "잘못된 공약",
+   "label": "4",
    "count": 2,
    "pages": 9,
-   "start": 32,
-   "label": "4"
+   "start": 32
   },
   {
    "no": 6,
    "title": "제자리멀리뛰기",
+   "label": "5",
    "count": 2,
    "pages": 11,
-   "start": 41,
-   "label": "5"
+   "start": 41
   },
   {
    "no": 7,
    "title": "숨바꼭질",
+   "label": "6",
    "count": 3,
    "pages": 17,
-   "start": 52,
-   "label": "6"
+   "start": 52
   },
   {
    "no": 8,
    "title": "꿈 사진",
+   "label": "7",
    "count": 4,
    "pages": 14,
-   "start": 69,
-   "label": "7"
+   "start": 69
   },
   {
    "no": 9,
    "title": "비밀 초대",
+   "label": "8",
    "count": 3,
    "pages": 11,
-   "start": 83,
-   "label": "8"
+   "start": 83
   },
   {
    "no": 10,
    "title": "딱, 한발",
+   "label": "9",
    "count": 3,
    "pages": 14,
-   "start": 94,
-   "label": "9"
+   "start": 94
   },
   {
    "no": 11,
    "title": "구교사 · 이찬",
+   "label": "10",
    "count": 3,
    "pages": 9,
-   "start": 108,
-   "label": "10"
+   "start": 108
   },
   {
    "no": 12,
    "title": "친구는 무슨",
+   "label": "11",
    "count": 2,
    "pages": 11,
-   "start": 117,
-   "label": "11"
+   "start": 117
   },
   {
    "no": 13,
    "title": "비상벨 · 정후",
+   "label": "12",
    "count": 5,
    "pages": 21,
-   "start": 128,
-   "label": "12"
+   "start": 128
   },
   {
    "no": 14,
    "title": "최대한 멀리",
+   "label": "13",
    "count": 4,
    "pages": 10,
-   "start": 149,
-   "label": "13"
+   "start": 149
   }
  ],
- "updatedAt": 1796386520521,
+ "updatedAt": 1797679116681,
  "createdAt": 1796383477352,
- "intro": "",
+ "intro": "새 학년 첫날, 반 아이들이 모두 피하는 '요주의 인물' 이찬이. 정후의 눈으로 따돌림과 진짜 관심의 의미를 생각해 보게 하는 동화예요.",
+ "cover": "covers/bmx8wca5j0rety.jpg",
  "questions": [
   {
    "id": "xb14g8uaz2u8bc",
@@ -686,6 +687,5 @@
    "d": 1,
    "p": 157
   }
- ],
- "tl": 4
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "나은 동화, 보람 그림",
  "publisher": "창비",
  "lang": "ko",
- "cover": "covers/bmxjvykov8d8s3.jpg",
+ "tl": 3,
  "count": 13,
  "chapters": [
   {
    "no": 1,
    "title": "펑펑과 스피노",
+   "label": "1",
    "count": 2,
    "pages": 10,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "마지막 여행을 부탁해",
+   "label": "2",
    "count": 3,
    "pages": 16,
    "start": 12
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "새 학교의 친구들이 궁금해",
+   "label": "3",
    "count": 3,
    "pages": 18,
    "start": 28
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "지구의 미래가 궁금해",
+   "label": "4",
    "count": 3,
    "pages": 16,
    "start": 46
@@ -38,14 +42,16 @@
   {
    "no": 5,
    "title": "냉장고의 비밀",
+   "label": "5",
    "count": 2,
    "pages": 10,
    "start": 62
   }
  ],
- "updatedAt": 1797051766677,
+ "updatedAt": 1797679116681,
  "createdAt": 1797047965759,
- "intro": "",
+ "intro": "펑펑의 안경점에 오래 소식이 없던 여행가 만국이 찾아와 마지막 여행을 부탁해요. 잊고 있던 꿈을 다시 찾는 팥빙수 눈사람 펑펑 두 번째 이야기예요.",
+ "cover": "covers/bmxjvykov8d8s3.jpg",
  "questions": [
   {
    "id": "xmxjxxejqkedso",
@@ -242,6 +248,5 @@
    "d": 2,
    "p": 69
   }
- ],
- "tl": 3
+ ]
 }

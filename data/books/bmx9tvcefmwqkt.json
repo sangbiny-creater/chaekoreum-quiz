@@ -4,12 +4,13 @@
  "author": "고시미즈 리에코 글, 욘 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9tvcefmwqkt.jpg",
+ "tl": 3,
  "count": 31,
  "chapters": [
   {
    "no": 1,
    "title": "궁정 악장이었던 할아버지",
+   "label": "1",
    "count": 4,
    "pages": 17,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "네페 선생님",
+   "label": "2",
    "count": 4,
    "pages": 18,
    "start": 20
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "첫사랑",
+   "label": "3",
    "count": 4,
    "pages": 12,
    "start": 38
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "동경하는 모차르트",
+   "label": "4",
    "count": 4,
    "pages": 19,
    "start": 50
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "또다시 빈으로",
+   "label": "5",
    "count": 3,
    "pages": 15,
    "start": 69
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "악마의 신음 소리",
+   "label": "6",
    "count": 3,
    "pages": 13,
    "start": 84
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "남동생들에게 쓴 편지",
+   "label": "7",
    "count": 5,
    "pages": 19,
    "start": 97
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "기쁨의 노래",
+   "label": "8",
    "count": 4,
    "pages": 17,
    "start": 116
   }
  ],
- "updatedAt": 1796440717460,
+ "updatedAt": 1797679116681,
  "createdAt": 1796439794056,
- "intro": "",
+ "intro": "궁정 악장 할아버지에게 음악의 즐거움을 배운 어린 베토벤이 위대한 작곡가가 되기까지를 따라가는 인물 이야기예요.",
+ "cover": "covers/bmx9tvcefmwqkt.jpg",
  "questions": [
   {
    "id": "x93s80xgo278fo",
@@ -533,6 +542,5 @@
    "d": 2,
    "p": 129
   }
- ],
- "tl": 3
+ ]
 }

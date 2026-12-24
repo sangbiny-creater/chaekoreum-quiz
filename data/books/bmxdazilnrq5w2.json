@@ -4,12 +4,13 @@
  "author": "성주희 글, 박현주 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxdazilnrq5w2.jpg",
+ "tl": 3,
  "count": 13,
  "chapters": [
   {
    "no": 1,
    "title": "맥반석 달걀 방귀",
+   "label": "1",
    "count": 2,
    "pages": 10,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "동방석? 돈방석!",
+   "label": "2",
    "count": 4,
    "pages": 22,
    "start": 12
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "방귀 블랙홀 방석",
+   "label": "3",
    "count": 2,
    "pages": 12,
    "start": 34
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "방귀 뻥튀기 방석",
+   "label": "4",
    "count": 2,
    "pages": 8,
    "start": 46
@@ -38,14 +42,16 @@
   {
    "no": 5,
    "title": "웃음 목욕탕",
+   "label": "5",
    "count": 3,
    "pages": 11,
    "start": 54
   }
  ],
- "updatedAt": 1796668981227,
+ "updatedAt": 1797679116681,
  "createdAt": 1796649940715,
- "intro": "",
+ "intro": "긴장하면 방귀가 나오는 반석이와 손님이 줄어드는 가족의 목욕탕. 도깨비에게 받은 신기한 방석이 등장하는 웃음 가득한 동화예요.",
+ "cover": "covers/bmxdazilnrq5w2.jpg",
  "questions": [
   {
    "id": "xmxdmbfi4d03sg",
@@ -242,6 +248,5 @@
    "d": 2,
    "p": 63
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,7 +4,7 @@
  "author": "김민정 글, 김다정 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxu80csy5chs6.jpg",
+ "tl": 2,
  "count": 17,
  "chapters": [
   {
@@ -72,9 +72,10 @@
    "start": 47
   }
  ],
- "updatedAt": 1797673327472,
+ "updatedAt": 1797679116681,
  "createdAt": 1797672866002,
- "intro": "",
+ "intro": "아침마다 배가 아픈데 아무도 믿어 주지 않는 지호. 아픈 진짜 까닭을 찾아가며 마음을 털어놓는 일의 소중함을 알게 되는 동화예요.",
+ "cover": "covers/bmxu80csy5chs6.jpg",
  "questions": [
   {
    "id": "xmxu89k3ftzq3e",
@@ -331,6 +332,5 @@
    "d": 2,
    "p": 67
   }
- ],
- "tl": 2
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "김정호·이희근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxjurhjm11od7.jpg",
+ "tl": 4,
  "count": 41,
  "chapters": [
   {
    "no": 1,
    "title": "고려의 성립",
+   "label": "1",
    "count": 2,
    "pages": 2,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "천년 왕국 신라의 몰락",
+   "label": "2",
    "count": 2,
    "pages": 2,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "다시 세 나라로",
+   "label": "3",
    "count": 2,
    "pages": 3,
    "start": 8
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "왕건이 고려를 세우다",
+   "label": "4",
    "count": 2,
    "pages": 4,
    "start": 11
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "고려가 후삼국을 통일하다",
+   "label": "5",
    "count": 2,
    "pages": 5,
    "start": 15
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "나라의 모습이 갖추어지다",
+   "label": "6",
    "count": 2,
    "pages": 2,
    "start": 20
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "왕권을 강화한 광종",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 22
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "유교를 통치 이념으로 삼은 성종",
+   "label": "8",
    "count": 3,
    "pages": 8,
    "start": 24
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "과거로 특권층이 된 문벌 귀족",
+   "label": "9",
    "count": 2,
    "pages": 2,
    "start": 32
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "신라 지배층과 문벌 귀족의 차이",
+   "label": "10",
    "count": 2,
    "pages": 2,
    "start": 34
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "문벌 귀족은 사치를 좋아해",
+   "label": "11",
    "count": 2,
    "pages": 8,
    "start": 36
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "문벌 귀족을 위협한 묘청의 난",
+   "label": "12",
    "count": 2,
    "pages": 3,
    "start": 44
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "젊은 문신에게 뺨을 맞은 대장군",
+   "label": "13",
    "count": 2,
    "pages": 3,
    "start": 47
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "무신들의 나라가 된 고려",
+   "label": "14",
    "count": 2,
    "pages": 3,
    "start": 50
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "신분 해방을 외치며 봉기한 만적",
+   "label": "15",
    "count": 2,
    "pages": 7,
    "start": 53
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "거란과 여진의 침략을 막아 내다",
+   "label": "16",
    "count": 2,
    "pages": 3,
    "start": 60
@@ -122,6 +138,7 @@
   {
    "no": 17,
    "title": "몽골 제국의 침략이 시작되다",
+   "label": "17",
    "count": 2,
    "pages": 3,
    "start": 63
@@ -129,6 +146,7 @@
   {
    "no": 18,
    "title": "황제의 사위가 된 고려 왕",
+   "label": "18",
    "count": 2,
    "pages": 3,
    "start": 66
@@ -136,14 +154,16 @@
   {
    "no": 19,
    "title": "무너져 가는 고려 왕조",
+   "label": "19",
    "count": 4,
    "pages": 65,
    "start": 69
   }
  ],
- "updatedAt": 1797049514870,
+ "updatedAt": 1797679116681,
  "createdAt": 1797045955474,
- "intro": "",
+ "intro": "신라 말 혼란 속에 호족이 일어나고, 왕건이 후삼국을 통일해 고려를 세우는 과정을 다룬 한국사 입문서예요. 처음 한국사 시리즈 네 번째 권이에요.",
+ "cover": "covers/bmxjurhjm11od7.jpg",
  "questions": [
   {
    "id": "xmxjwvnt0el3yk",
@@ -760,6 +780,5 @@
    "d": 3,
    "p": 115
   }
- ],
- "tl": 4
+ ]
 }

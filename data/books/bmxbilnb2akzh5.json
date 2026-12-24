@@ -4,12 +4,13 @@
  "author": "고정욱 글, 김다정 그림",
  "publisher": "한솔수북",
  "lang": "ko",
- "cover": "covers/bmxbilnb2akzh5.jpg",
+ "tl": 3,
  "count": 22,
  "chapters": [
   {
    "no": 1,
    "title": "어린이 경제교실에 끌려가다",
+   "label": "1",
    "count": 3,
    "pages": 12,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "감쪽같이 사라진 돈",
+   "label": "2",
    "count": 3,
    "pages": 14,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "대 혼란의 날",
+   "label": "3",
    "count": 3,
    "pages": 16,
    "start": 29
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "원시경제 시대를 살게 되다!",
+   "label": "4",
    "count": 3,
    "pages": 12,
    "start": 45
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "인식표",
+   "label": "5",
    "count": 4,
    "pages": 18,
    "start": 57
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "가상화폐",
+   "label": "6",
    "count": 3,
    "pages": 12,
    "start": 75
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "끝까지 싸워라",
+   "label": "7",
    "count": 3,
    "pages": 14,
    "start": 87
   }
  ],
- "updatedAt": 1796542130915,
+ "updatedAt": 1797679116681,
  "createdAt": 1796541798206,
- "intro": "",
+ "intro": "게임 아이템에 용돈을 다 쓰던 상진이 앞에서 어느 날 돈이 감쪽같이 사라져요. 돈과 경제의 의미를 생각해 보게 하는 고정욱 작가의 동화예요.",
+ "cover": "covers/bmxbilnb2akzh5.jpg",
  "questions": [
   {
    "id": "xmxbiqrogndfoc",
@@ -391,6 +399,5 @@
    "d": 2,
    "p": 92
   }
- ],
- "tl": 3
+ ]
 }

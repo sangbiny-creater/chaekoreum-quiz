@@ -4,12 +4,13 @@
  "author": "마크 트웨인 원작, 나스다 준 편역, 남궁가윤 번역",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxb8m27apmnxd.jpg",
+ "tl": 4,
  "count": 25,
  "chapters": [
   {
    "no": 1,
    "title": "폴리 이모",
+   "label": "1",
    "count": 2,
    "pages": 13,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "귀여운 전학생",
+   "label": "2",
    "count": 4,
    "pages": 18,
    "start": 16
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "한밤중 묘지에서",
+   "label": "3",
    "count": 3,
    "pages": 15,
    "start": 34
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "톰, 해적이 되다",
+   "label": "4",
    "count": 3,
    "pages": 18,
    "start": 49
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "세 아이의 장례식",
+   "label": "5",
    "count": 2,
    "pages": 10,
    "start": 67
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "베키의 위기",
+   "label": "6",
    "count": 2,
    "pages": 9,
    "start": 77
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "유령의 집",
+   "label": "7",
    "count": 4,
    "pages": 17,
    "start": 86
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "동굴 속 두 아이",
+   "label": "8",
    "count": 2,
    "pages": 12,
    "start": 103
@@ -66,14 +74,16 @@
   {
    "no": 9,
    "title": "악인의 최후",
+   "label": "9",
    "count": 3,
    "pages": 15,
    "start": 115
   }
  ],
- "updatedAt": 1796526903972,
+ "updatedAt": 1797679116681,
  "createdAt": 1796525021350,
- "intro": "",
+ "intro": "말썽꾸러기 톰 소여가 친구들과 해적 놀이, 한밤중 묘지 모험을 벌여요. 마크 트웨인의 모험 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmxb8m27apmnxd.jpg",
  "questions": [
   {
    "id": "xmxb9op236qv5e",
@@ -450,6 +460,5 @@
    "d": 1,
    "p": 120
   }
- ],
- "tl": 4
+ ]
 }

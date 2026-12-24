@@ -4,12 +4,13 @@
  "author": "양태석 글, 김혜연 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx65wpanj57in.jpg",
+ "tl": 3,
  "count": 37,
  "chapters": [
   {
    "no": 1,
    "title": "코끼리를 삼킨 보아뱀",
+   "label": "1",
    "count": 3,
    "pages": 3,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "사막과 어린 왕자",
+   "label": "2",
    "count": 3,
    "pages": 11,
    "start": 7
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "소행성 B612",
+   "label": "3",
    "count": 4,
    "pages": 16,
    "start": 18
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "어린 왕자의 장미꽃",
+   "label": "4",
    "count": 4,
    "pages": 18,
    "start": 34
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "어린 왕자가 만난 사람들",
+   "label": "5",
    "count": 6,
    "pages": 26,
    "start": 52
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "어린 왕자와 뱀과 장미꽃",
+   "label": "6",
    "count": 4,
    "pages": 11,
    "start": 78
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "길들인다는 것",
+   "label": "7",
    "count": 5,
    "pages": 13,
    "start": 89
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "철도원과 장사꾼",
+   "label": "8",
    "count": 2,
    "pages": 4,
    "start": 102
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "어린 왕자와의 이별",
+   "label": "9",
    "count": 4,
    "pages": 18,
    "start": 106
@@ -73,14 +82,16 @@
   {
    "no": 10,
    "title": "양의 입마개와 장미꽃의 유리 덮개",
+   "label": "10",
    "count": 2,
    "pages": 5,
    "start": 124
   }
  ],
- "updatedAt": 1796220051180,
+ "updatedAt": 1797679116681,
  "createdAt": 1796218148111,
- "intro": "",
+ "intro": "사막에 불시착한 비행사가 작은 별에서 온 어린 왕자를 만나요. 어른들이 잊은 소중한 것을 일깨우는 생텍쥐페리의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx65wpanj57in.jpg",
  "questions": [
   {
    "id": "x1hepa4tvl06z0",
@@ -637,6 +648,5 @@
    "d": 2,
    "p": 124
   }
- ],
- "tl": 3
+ ]
 }

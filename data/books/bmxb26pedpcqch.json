@@ -4,7 +4,7 @@
  "author": "야마세 다카유키 글, 하세가와 핫치 그림",
  "publisher": "책속물고기",
  "lang": "ko",
- "cover": "covers/bmxb26pedpcqch.jpg",
+ "tl": 3,
  "count": 20,
  "chapters": [
   {
@@ -72,9 +72,10 @@
    "start": 101
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796514227222,
- "intro": "",
+ "intro": "벼룩시장에서 좋아하는 영웅의 변신 벨트를 산 다쿠미가 정말로 변신하게 돼요. 진짜 영웅이 되려면 무엇이 필요한지 생각해 보게 하는 동화예요.",
+ "cover": "covers/bmxb26pedpcqch.jpg",
  "questions": [
   {
    "id": "xmxb2wtob8xhro",
@@ -376,6 +377,5 @@
    "d": 2,
    "p": 103
   }
- ],
- "tl": 3
+ ]
 }

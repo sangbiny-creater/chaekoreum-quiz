@@ -4,12 +4,13 @@
  "author": "박선화 글, 국민지 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxdmib5m48ei3.jpg",
+ "tl": 3,
  "count": 18,
  "chapters": [
   {
    "no": 1,
    "title": "크리스마스이브",
+   "label": "1",
    "count": 3,
    "pages": 12,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "또 24일",
+   "label": "2",
    "count": 2,
    "pages": 8,
    "start": 14
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "누가 산타를 죽였을까?",
+   "label": "3",
    "count": 2,
    "pages": 8,
    "start": 22
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "크리스마스가 올까요?",
+   "label": "4",
    "count": 3,
    "pages": 10,
    "start": 30
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "범인은 누구?",
+   "label": "5",
    "count": 2,
    "pages": 7,
    "start": 40
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "정민이와 수빈이",
+   "label": "6",
    "count": 2,
    "pages": 11,
    "start": 47
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "아빠의 크리스마스이브",
+   "label": "7",
    "count": 2,
    "pages": 5,
    "start": 58
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "크리스마스 돌아오다!",
+   "label": "8",
    "count": 2,
    "pages": 7,
    "start": 63
   }
  ],
- "updatedAt": 1796670245661,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669293306,
- "intro": "",
+ "intro": "크리스마스가 기다려지지 않던 정민이에게 크리스마스이브가 자꾸 다시 찾아와요. 같은 날이 반복되는 까닭을 찾아가는 크리스마스 동화예요.",
+ "cover": "covers/bmxdmib5m48ei3.jpg",
  "questions": [
   {
    "id": "xmxdn2mi1hzfb6",
@@ -338,6 +347,5 @@
    "d": 1,
    "p": 67
   }
- ],
- "tl": 3
+ ]
 }

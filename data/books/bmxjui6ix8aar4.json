@@ -4,12 +4,13 @@
  "author": "김정호·이희근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxjui6ix8aar4.jpg",
+ "tl": 4,
  "count": 37,
  "chapters": [
   {
    "no": 1,
    "title": "다시 만난 훈구파와 사림파",
+   "label": "1",
    "count": 2,
    "pages": 3,
    "start": 6
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "군자의 나라를 만들자",
+   "label": "2",
    "count": 2,
    "pages": 2,
    "start": 9
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "조광조가 왕이 되려 한다고?",
+   "label": "3",
    "count": 2,
    "pages": 3,
    "start": 11
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "외척들의 세상이 되다",
+   "label": "4",
    "count": 2,
    "pages": 3,
    "start": 14
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "큰 스승 이황과 이미",
+   "label": "5",
    "count": 2,
    "pages": 2,
    "start": 17
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "동인과 서인으로 갈라선 사림파",
+   "label": "6",
    "count": 2,
    "pages": 7,
    "start": 19
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "전쟁의 먹구름이 다가오다",
+   "label": "7",
    "count": 2,
    "pages": 2,
    "start": 26
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "물밀듯이 쳐들어온 일본군",
+   "label": "8",
    "count": 2,
    "pages": 4,
    "start": 28
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "이순신과 의병의 활약",
+   "label": "9",
    "count": 2,
    "pages": 2,
    "start": 32
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "전세를 역전시킨 명장들",
+   "label": "10",
    "count": 2,
    "pages": 3,
    "start": 34
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "명 구원군이 도착하다",
+   "label": "11",
    "count": 2,
    "pages": 2,
    "start": 37
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "이순신의 마지막 전투, 노량 해전",
+   "label": "12",
    "count": 3,
    "pages": 9,
    "start": 39
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "서자 출신 광해군의 고민",
+   "label": "13",
    "count": 2,
    "pages": 4,
    "start": 48
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "광해군을 몰아낸 서인",
+   "label": "14",
    "count": 2,
    "pages": 1,
    "start": 52
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "형제의 나라에서 신하의 나라로",
+   "label": "15",
    "count": 2,
    "pages": 3,
    "start": 53
@@ -115,6 +130,7 @@
   {
    "no": 16,
    "title": "청 태종에게 무릎 꿇은 인조",
+   "label": "16",
    "count": 2,
    "pages": 2,
    "start": 56
@@ -122,14 +138,16 @@
   {
    "no": 17,
    "title": "청에 복수하겠노라!",
+   "label": "17",
    "count": 4,
    "pages": 58,
    "start": 58
   }
  ],
- "updatedAt": 1797047847105,
+ "updatedAt": 1797679116681,
  "createdAt": 1797045521289,
- "intro": "",
+ "intro": "훈구파와 사림파의 대립, 조광조의 개혁, 이황과 이이, 임진왜란 직전의 조선을 다룬 한국사 입문서예요. 처음 한국사 시리즈 여섯 번째 권이에요.",
+ "cover": "covers/bmxjui6ix8aar4.jpg",
  "questions": [
   {
    "id": "xmxjvviq2uoj5v",
@@ -686,6 +704,5 @@
    "d": 2,
    "p": 111
   }
- ],
- "tl": 4
+ ]
 }

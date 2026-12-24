@@ -4,20 +4,22 @@
  "author": "김리리 글, 김이랑 그림",
  "publisher": "비룡소",
  "lang": "ko",
- "cover": "covers/bmxkaegfjvus98.jpg",
+ "tl": 2,
  "count": 18,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 18,
    "pages": 59,
    "start": 1
   }
  ],
- "updatedAt": 1797072984614,
+ "updatedAt": 1797679116681,
  "createdAt": 1797072221359,
- "intro": "",
+ "intro": "떡집 일을 돕는 꼬랑지와 겨울잠에서 깨어나 기억을 잃은 왕구리의 이야기예요. 기억과 소원, 왕구리가 떡집에 오게 된 사연이 펼쳐지는 떡집 시리즈예요.",
+ "cover": "covers/bmxkaegfjvus98.jpg",
  "questions": [
   {
    "id": "xmxkaj3cdc5jcs",
@@ -289,6 +291,5 @@
    "d": 3,
    "p": 57
   }
- ],
- "tl": 2
+ ]
 }

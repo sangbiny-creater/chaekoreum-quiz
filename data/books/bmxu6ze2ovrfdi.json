@@ -4,7 +4,7 @@
  "author": "길상효 글, 심보영 그림",
  "publisher": "비룡소",
  "lang": "ko",
- "cover": "covers/bmxu6ze2ovrfdi.jpg",
+ "tl": 3,
  "count": 8,
  "chapters": [
   {
@@ -24,9 +24,10 @@
    "start": 43
   }
  ],
- "updatedAt": 1797671721561,
+ "updatedAt": 1797679116681,
  "createdAt": 1797671141376,
- "intro": "",
+ "intro": "깊은 밤, 필통 속 연필들이 저마다의 소원과 걱정을 이야기해요. 무엇이든 써 보고 싶은 새 연필의 하루를 따라가는 따뜻한 상상 동화예요.",
+ "cover": "covers/bmxu6ze2ovrfdi.jpg",
  "questions": [
   {
    "id": "xmxu7bps6bgeqw",
@@ -148,6 +149,5 @@
    "d": 2,
    "p": 62
   }
- ],
- "tl": 3
+ ]
 }

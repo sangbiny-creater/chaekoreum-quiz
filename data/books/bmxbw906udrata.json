@@ -4,12 +4,13 @@
  "author": "서아람 글, 안병현 그림",
  "publisher": "라곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxbw906udrata.jpg",
+ "tl": 4,
  "count": 28,
  "chapters": [
   {
    "no": 1,
    "title": "절약왕 자린고비 소금빵",
+   "label": "1",
    "count": 4,
    "pages": 23,
    "start": 7
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "찾아라 셜록 홈스 명탐정 도넛",
+   "label": "2",
    "count": 4,
    "pages": 22,
    "start": 30
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "360도 트위스트 꽈배기",
+   "label": "3",
    "count": 4,
    "pages": 20,
    "start": 52
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "잘난 척쟁이 퇴치! 고소 통쾌 깨찰빵",
+   "label": "4",
    "count": 4,
    "pages": 24,
    "start": 72
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "매일 생일 포에버 버스데이 케이크",
+   "label": "5",
    "count": 4,
    "pages": 24,
    "start": 96
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "'베프'를 위한 텔레파시 초코 소라빵",
+   "label": "6",
    "count": 4,
    "pages": 23,
    "start": 120
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "동심 만땅 충전 1976 고로케",
+   "label": "7",
    "count": 4,
    "pages": 28,
    "start": 143
   }
  ],
- "updatedAt": 1796564924436,
+ "updatedAt": 1797679116681,
  "createdAt": 1796564722998,
- "intro": "",
+ "intro": "먹으면 신기한 능력이 생기는 빵을 파는 무인 빵집. 절약, 잃어버린 물건 찾기처럼 아이들의 고민이 빵 한 개로 엉뚱하게 풀리는 이야기예요.",
+ "cover": "covers/bmxbw906udrata.jpg",
  "questions": [
   {
    "id": "xmxbwd5bjrnu1b",
@@ -481,6 +489,5 @@
    "d": 3,
    "p": 161
   }
- ],
- "tl": 4
+ ]
 }

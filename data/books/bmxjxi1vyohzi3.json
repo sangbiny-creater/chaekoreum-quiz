@@ -4,12 +4,13 @@
  "author": "나은 동화, 보람 그림",
  "publisher": "창비",
  "lang": "ko",
- "cover": "covers/bmxjxi1vyohzi3.jpg",
+ "tl": 3,
  "count": 14,
  "chapters": [
   {
    "no": 1,
    "title": "눈꽃 축제에 가다!",
+   "label": "1",
    "count": 3,
    "pages": 15,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "책 제목이 궁금해",
+   "label": "2",
    "count": 3,
    "pages": 16,
    "start": 17
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "썰매 대회 우승자를 알려 줘",
+   "label": "3",
    "count": 3,
    "pages": 15,
    "start": 33
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "보물이 숨겨진 곳을 알려 줘",
+   "label": "4",
    "count": 3,
    "pages": 15,
    "start": 48
@@ -38,14 +42,16 @@
   {
    "no": 5,
    "title": "슈퍼스타 북극곰 스피노",
+   "label": "5",
    "count": 2,
    "pages": 10,
    "start": 63
   }
  ],
- "updatedAt": 1797051889056,
+ "updatedAt": 1797679116681,
  "createdAt": 1797050554126,
- "intro": "",
+ "intro": "펑펑과 스피노가 눈꽃 축제에 가서 어릴 때 좋아한 책을 찾고 싶은 여울이를 만나요. 우정과 추억을 다룬 팥빙수 눈사람 펑펑 네 번째 이야기예요.",
+ "cover": "covers/bmxjxi1vyohzi3.jpg",
  "questions": [
   {
    "id": "xmxjy7bczv1xsd",
@@ -257,6 +263,5 @@
    "d": 2,
    "p": 72
   }
- ],
- "tl": 3
+ ]
 }

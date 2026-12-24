@@ -4,12 +4,13 @@
  "author": "전이슬 글, 김현정 그림",
  "publisher": "소원나무",
  "lang": "ko",
- "cover": "covers/bmxdmipoz7vu6o.jpg",
+ "tl": 3,
  "count": 20,
  "chapters": [
   {
    "no": 1,
    "title": "무서워질 거야!",
+   "label": "1",
    "count": 2,
    "pages": 8,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "어디 가서 배우지?",
+   "label": "2",
    "count": 2,
    "pages": 9,
    "start": 10
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "무서운 양",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 19
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "특별푼련",
+   "label": "4",
    "count": 2,
    "pages": 11,
    "start": 28
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "이제부터 실전!",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 39
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "새로운 친구들",
+   "label": "6",
    "count": 2,
    "pages": 11,
    "start": 47
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "아우우와 크아앙이 뭐냐고?",
+   "label": "7",
    "count": 2,
    "pages": 6,
    "start": 58
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "무너지지 않을 거야!",
+   "label": "8",
    "count": 2,
    "pages": 9,
    "start": 64
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "오직 너를 위한 선물",
+   "label": "9",
    "count": 2,
    "pages": 6,
    "start": 73
@@ -73,14 +82,16 @@
   {
    "no": 10,
    "title": "늑대들을 물리치다",
+   "label": "10",
    "count": 2,
    "pages": 9,
    "start": 79
   }
  ],
- "updatedAt": 1796670550791,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669312147,
- "intro": "",
+ "intro": "착하다는 이유로 무시당하던 늑대 울이 무서워지는 법을 배우러 길을 떠나요. 진짜 강함이 무엇인지 생각해 보게 하는 동화예요.",
+ "cover": "covers/bmxdmipoz7vu6o.jpg",
  "questions": [
   {
    "id": "xmxdn94l754gjn",
@@ -382,6 +393,5 @@
    "d": 2,
    "p": 86
   }
- ],
- "tl": 3
+ ]
 }

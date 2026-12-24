@@ -4,12 +4,13 @@
  "author": "히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김",
  "publisher": "길벗스쿨",
  "lang": "ko",
- "cover": "covers/bmxaf1nkmo7hef.jpg",
+ "tl": 4,
  "count": 35,
  "chapters": [
   {
    "no": 1,
    "title": "프롤로그",
+   "label": "프롤로그",
    "count": 2,
    "pages": 2,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "1장",
+   "label": "1",
    "count": 4,
    "pages": 12,
    "start": 4
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "2장",
+   "label": "2",
    "count": 4,
    "pages": 13,
    "start": 16
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "3장",
+   "label": "3",
    "count": 4,
    "pages": 18,
    "start": 29
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "4장",
+   "label": "4",
    "count": 4,
    "pages": 15,
    "start": 47
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "5장",
+   "label": "5",
    "count": 4,
    "pages": 17,
    "start": 62
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "6장",
+   "label": "6",
    "count": 3,
    "pages": 14,
    "start": 79
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "7장",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 93
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "8장",
+   "label": "8",
    "count": 4,
    "pages": 24,
    "start": 103
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "9장",
+   "label": "9",
    "count": 2,
    "pages": 10,
    "start": 127
@@ -80,14 +90,16 @@
   {
    "no": 11,
    "title": "에필로그",
+   "label": "에필로그",
    "count": 2,
    "pages": 2,
    "start": 137
   }
  ],
- "updatedAt": 1796505709759,
+ "updatedAt": 1797679116681,
  "createdAt": 1796475360406,
- "intro": "",
+ "intro": "희귀한 부엉이를 쫓다 이상한 트러블 여행사에 들어온 리쿠토가 전설의 마법 동물을 돌보는 여행을 떠나요. 트러블여행사 시리즈 두 번째 이야기예요.",
+ "cover": "covers/bmxaf1nkmo7hef.jpg",
  "questions": [
   {
    "id": "xmxakooj43vrav",
@@ -614,6 +626,5 @@
    "d": 2,
    "p": 137
   }
- ],
- "tl": 4
+ ]
 }

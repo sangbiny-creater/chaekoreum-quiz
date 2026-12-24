@@ -4,12 +4,13 @@
  "author": "빅토르 위고 원작, 이지현 글, 라임 스튜디오 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxa8ulu7rl2oq.jpg",
+ "tl": 4,
  "count": 27,
  "chapters": [
   {
    "no": 1,
    "title": "대강당에 모인 사람들",
+   "label": "1",
    "count": 2,
    "pages": 11,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "광인들의 교황",
+   "label": "2",
    "count": 2,
    "pages": 12,
    "start": 14
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "집시 아가씨와 시인",
+   "label": "3",
    "count": 3,
    "pages": 15,
    "start": 26
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "카지모도의 눈물",
+   "label": "4",
    "count": 2,
    "pages": 9,
    "start": 41
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "집시 아가씨, 에스메랄다",
+   "label": "5",
    "count": 2,
    "pages": 13,
    "start": 50
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "마녀재판",
+   "label": "6",
    "count": 4,
    "pages": 20,
    "start": 63
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "신성한 피난처",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 83
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "엇갈린 마음",
+   "label": "8",
    "count": 3,
    "pages": 14,
    "start": 93
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "한밤중의 대격돌",
+   "label": "9",
    "count": 3,
    "pages": 13,
    "start": 107
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "어머니와 딸",
+   "label": "10",
    "count": 2,
    "pages": 11,
    "start": 120
@@ -80,14 +90,16 @@
   {
    "no": 11,
    "title": "사라진 유골",
+   "label": "11",
    "count": 2,
    "pages": 6,
    "start": 131
   }
  ],
- "updatedAt": 1796471254764,
+ "updatedAt": 1797679116681,
  "createdAt": 1796464953871,
- "intro": "",
+ "intro": "파리 노트르담 성당의 종지기 카지모도와 집시 아가씨 에스메랄다의 이야기예요. 빅토르 위고의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmxa8ulu7rl2oq.jpg",
  "questions": [
   {
    "id": "xmxachoyiicijj",
@@ -494,6 +506,5 @@
    "d": 2,
    "p": 134
   }
- ],
- "tl": 4
+ ]
 }

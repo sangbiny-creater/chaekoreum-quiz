@@ -4,7 +4,7 @@
  "author": "글·그림 박진아",
  "publisher": "노란돼지",
  "lang": "ko",
- "cover": "covers/bmxu8lntmbg744.jpg",
+ "tl": 1,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797673986152,
+ "updatedAt": 1797679116681,
  "createdAt": 1797673860058,
- "intro": "",
+ "intro": "친구 준이와 싸운 뒤 허전한 마음을 그린 그림책이에요. 서운함과 미안함, 다시 가까워지는 마음을 아이 눈높이로 보여 줘요.",
+ "cover": "covers/bmxu8lntmbg744.jpg",
  "questions": [
   {
    "id": "xmxu8o9fd0hhl4",
@@ -80,6 +81,5 @@
    "d": 2,
    "p": 15
   }
- ],
- "tl": 1
+ ]
 }

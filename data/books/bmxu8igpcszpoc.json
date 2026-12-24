@@ -4,7 +4,7 @@
  "author": "박민희 글, 안병현 그림",
  "publisher": "라곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxu8igpcszpoc.jpg",
+ "tl": 4,
  "count": 29,
  "chapters": [
   {
@@ -72,9 +72,10 @@
    "start": 119
   }
  ],
- "updatedAt": 1797673920579,
+ "updatedAt": 1797679116681,
  "createdAt": 1797673710864,
- "intro": "",
+ "intro": "고민 있는 아이들 앞에 나타나는 신기한 푸드 트럭! 약속, 예쁜 말, 휴대폰 사용 같은 생활 속 고민을 음식으로 풀어 가는 동화예요.",
+ "cover": "covers/bmxu8igpcszpoc.jpg",
  "questions": [
   {
    "id": "xmxu8mu6lybt4x",
@@ -511,6 +512,5 @@
    "d": 3,
    "p": 139
   }
- ],
- "tl": 4
+ ]
 }

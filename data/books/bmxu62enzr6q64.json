@@ -4,7 +4,7 @@
  "author": "송혜수 글, 란탄 그림",
  "publisher": "창비",
  "lang": "ko",
- "cover": "covers/bmxu62enzr6q64.jpg",
+ "tl": 4,
  "count": 30,
  "chapters": [
   {
@@ -72,9 +72,10 @@
    "start": 86
   }
  ],
- "updatedAt": 1797670432865,
+ "updatedAt": 1797679116681,
  "createdAt": 1797669602495,
- "intro": "",
+ "intro": "할아버지가 돌아가신 뒤 아빠가 만든 만두 맛이 달라졌대요. 뜸이가 가게의 맛과 단골손님을 지키려고 나서는 유쾌한 동화예요.",
+ "cover": "covers/bmxu62enzr6q64.jpg",
  "questions": [
   {
    "id": "xmxu6jcp3wc8da",
@@ -526,6 +527,5 @@
    "d": 1,
    "p": 96
   }
- ],
- "tl": 4
+ ]
 }

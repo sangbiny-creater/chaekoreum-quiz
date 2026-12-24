@@ -4,12 +4,13 @@
  "author": "양태석 글, 조성경 그림 (원작 김만중)",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxbb4j5v3g8pg.jpg",
+ "tl": 4,
  "count": 24,
  "chapters": [
   {
    "no": 1,
    "title": "어진 며느리를 얻다",
+   "label": "1",
    "count": 4,
    "pages": 23,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "둘째 부인을 맞이하다",
+   "label": "2",
    "count": 4,
    "pages": 23,
    "start": 26
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "억울하게 쫓겨난 사 씨",
+   "label": "3",
    "count": 3,
    "pages": 20,
    "start": 49
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "이상한 꿈",
+   "label": "4",
    "count": 4,
    "pages": 25,
    "start": 69
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "놀라운 인연",
+   "label": "5",
    "count": 3,
    "pages": 18,
    "start": 94
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "위기에 빠지다",
+   "label": "6",
    "count": 2,
    "pages": 14,
    "start": 112
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "가족이 다시 만나다",
+   "label": "7",
    "count": 4,
    "pages": 21,
    "start": 126
   }
  ],
- "updatedAt": 1796531800000,
+ "updatedAt": 1797679116681,
  "createdAt": 1796529242371,
- "intro": "",
+ "intro": "어진 사 씨가 둘째 부인 교 씨의 꾀로 억울하게 쫓겨나며 벌어지는 이야기예요. 김만중의 고전 소설을 어린이가 읽기 쉽게 옮긴 책이에요.",
+ "cover": "covers/bmxbb4j5v3g8pg.jpg",
  "questions": [
   {
    "id": "xmxbce3nlw2o55",
@@ -421,6 +429,5 @@
    "d": 3,
    "p": 139
   }
- ],
- "tl": 4
+ ]
 }

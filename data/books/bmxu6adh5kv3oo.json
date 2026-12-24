@@ -4,7 +4,7 @@
  "author": "유다정 글, 이광익 그림",
  "publisher": "와이즈만 BOOKs",
  "lang": "ko",
- "cover": "covers/bmxu6adh5kv3oo.jpg",
+ "tl": 1,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797670920443,
+ "updatedAt": 1797679116681,
  "createdAt": 1797669974201,
- "intro": "",
+ "intro": "고래와 바다 생물들이 왜 플라스틱을 삼키게 되는지, 길에 버린 쓰레기가 어떻게 바다까지 가는지 알려 주는 환경 지식 그림책이에요. 우리가 할 수 있는 일도 함께 생각해 봐요.",
+ "cover": "covers/bmxu6adh5kv3oo.jpg",
  "questions": [
   {
    "id": "xmxu6ujnurc0ir",
@@ -80,6 +81,5 @@
    "d": 1,
    "p": 24
   }
- ],
- "tl": 1
+ ]
 }

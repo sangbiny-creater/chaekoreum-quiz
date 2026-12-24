@@ -4,12 +4,13 @@
  "author": "주미 글, 안병현 그림",
  "publisher": "지구별아이",
  "lang": "ko",
- "cover": "covers/bmxbuq47okuo5n.jpg",
+ "tl": 3,
  "count": 21,
  "chapters": [
   {
    "no": 1,
    "title": "좀비 개가 나타나는 골목",
+   "label": "1",
    "count": 2,
    "pages": 13,
    "start": 6
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "진수가 오게 된 이유 0",
+   "label": "2",
    "count": 2,
    "pages": 7,
    "start": 19
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "용기와 힘이 깃든 핫도그",
+   "label": "3",
    "count": 2,
    "pages": 8,
    "start": 26
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "무적 소년 진수 0",
+   "label": "4",
    "count": 2,
    "pages": 1,
    "start": 34
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "* 프롤로그",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 35
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "핫도그(hot dog)의 부작용 9",
+   "label": "6",
    "count": 3,
    "pages": 16,
    "start": 43
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "수상한 건물",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 59
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "탈출을 위하여",
+   "label": "8",
    "count": 2,
    "pages": 9,
    "start": 69
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "좀비의 소원",
+   "label": "9",
    "count": 2,
    "pages": 12,
    "start": 78
@@ -73,14 +82,16 @@
   {
    "no": 10,
    "title": "응 분식점",
+   "label": "10",
    "count": 2,
    "pages": 3,
    "start": 90
   }
  ],
- "updatedAt": 1796562330629,
+ "updatedAt": 1797679116681,
  "createdAt": 1796562162132,
- "intro": "",
+ "intro": "좀비 개가 나타나는 골목이 무서운 진수가 고양이 미야옹의 마음 분식점에서 마법 음식을 만나요. 두려움과 용기를 다룬 시리즈 첫 권이에요.",
+ "cover": "covers/bmxbuq47okuo5n.jpg",
  "questions": [
   {
    "id": "xmxbuth09wtrtd",
@@ -397,6 +408,5 @@
    "d": 2,
    "p": 91
   }
- ],
- "tl": 3
+ ]
 }

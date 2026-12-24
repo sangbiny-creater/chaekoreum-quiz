@@ -4,20 +4,22 @@
  "author": "박미숙 최향숙 글, 김중석 그림",
  "publisher": "킨더랜드",
  "lang": "ko",
- "cover": "covers/bmxdaz61d5ycap.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 4,
    "pages": 40,
    "start": 1
   }
  ],
- "updatedAt": 1796650558534,
+ "updatedAt": 1797679116681,
  "createdAt": 1796649924433,
- "intro": "",
+ "intro": "지구에 온 외계인들이 정보를 얻으러 도서관에 가요. 공공도서관의 역사와 보존서고, 점자 도서까지 도서관이 하는 일을 재미있게 알려 주는 지식 그림책이에요.",
+ "cover": "covers/bmxdaz61d5ycap.jpg",
  "questions": [
   {
    "id": "xmxdbcna52bisx",
@@ -79,6 +81,5 @@
    "d": 3,
    "p": 25
   }
- ],
- "tl": 2
+ ]
 }

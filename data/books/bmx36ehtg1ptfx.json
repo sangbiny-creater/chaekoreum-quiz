@@ -4,12 +4,13 @@
  "author": "최은옥 글, 김무연 그림",
  "publisher": "주니어김영사",
  "lang": "ko",
- "cover": "covers/bmx36ehtg1ptfx.jpg",
+ "tl": 3,
  "count": 22,
  "chapters": [
   {
    "no": 1,
    "title": "재미없는 하루하루",
+   "label": "1",
    "count": 3,
    "pages": 11,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "신기하고 이상한 달력",
+   "label": "2",
    "count": 3,
    "pages": 10,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "즐거운 현장 학습",
+   "label": "3",
    "count": 3,
    "pages": 10,
    "start": 25
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "최고의 어린이날!",
+   "label": "4",
    "count": 2,
    "pages": 10,
    "start": 35
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "매일매일 신나는 날",
+   "label": "5",
    "count": 3,
    "pages": 11,
    "start": 45
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "날카로운 것의 정체",
+   "label": "6",
    "count": 3,
    "pages": 9,
    "start": 56
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "특별한 하루하루",
+   "label": "7",
    "count": 5,
    "pages": 15,
    "start": 65
   }
  ],
- "updatedAt": 1796468020620,
+ "updatedAt": 1797679116681,
  "createdAt": 1796037579700,
- "intro": "",
+ "intro": "매일 똑같은 하루가 지루한 병우가 원하는 날짜를 긁어서 뽑는 이상한 달력을 발견해요. 신나는 날만 골라 살면 어떻게 될지 따라가 보는 동화예요.",
+ "cover": "covers/bmx36ehtg1ptfx.jpg",
  "questions": [
   {
    "id": "xtyoar89kxm4ky",
@@ -391,6 +399,5 @@
    "d": 1,
    "p": 78
   }
- ],
- "tl": 3
+ ]
 }

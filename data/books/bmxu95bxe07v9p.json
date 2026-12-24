@@ -4,7 +4,7 @@
  "author": "토베 얀손 원작, 이유진 옮김",
  "publisher": "작가정신",
  "lang": "ko",
- "cover": "covers/bmxu95bxe07v9p.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797674905577,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674777762,
- "intro": "",
+ "intro": "무민이 세상에 하나 남은 작은 용을 발견해요. 아끼는 마음과 놓아주는 마음에 대해 생각해 보게 하는 무민 이야기예요.",
+ "cover": "covers/bmxu95bxe07v9p.jpg",
  "questions": [
   {
    "id": "xmxu97zq6v5bjx",
@@ -80,6 +81,5 @@
    "d": 3,
    "p": 24
   }
- ],
- "tl": 2
+ ]
 }

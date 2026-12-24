@@ -4,7 +4,7 @@
  "author": "한라경 글, 정인하 그림",
  "publisher": "토끼섬",
  "lang": "ko",
- "cover": "covers/bmxu89am1ztad8.jpg",
+ "tl": 1,
  "count": 7,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797673426488,
+ "updatedAt": 1797679116681,
  "createdAt": 1797673283065,
- "intro": "",
+ "intro": "케이크를 부러워하며 자신을 '빵점'이라고 생각하는 식빵이 빵집 친구들과 이야기를 나눠요. 저마다 다른 매력을 발견하게 해 주는 그림책이에요.",
+ "cover": "covers/bmxu89am1ztad8.jpg",
  "questions": [
   {
    "id": "xmxu8bx08740m6",
@@ -125,6 +126,5 @@
    "d": 3,
    "p": 31
   }
- ],
- "tl": 1
+ ]
 }

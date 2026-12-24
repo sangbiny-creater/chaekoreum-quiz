@@ -4,12 +4,13 @@
  "author": "윤정 글, 서영 그림",
  "publisher": "그린북",
  "lang": "ko",
- "cover": "covers/bmxjz3yr4i5jyz.jpg",
+ "tl": 2,
  "count": 15,
  "chapters": [
   {
    "no": 1,
    "title": "궁금하면 안 돼?",
+   "label": "1",
    "count": 3,
    "pages": 17,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "남 일에 관심 끄자",
+   "label": "2",
    "count": 2,
    "pages": 5,
    "start": 19
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "절대로 참견하지 말자",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 24
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "필요할 때만 도와주자",
+   "label": "4",
    "count": 2,
    "pages": 9,
    "start": 33
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "토끼 인형 휴대폰",
+   "label": "5",
    "count": 2,
    "pages": 5,
    "start": 42
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "오지랖의 원조",
+   "label": "6",
    "count": 2,
    "pages": 6,
    "start": 47
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "오지랖이 필요할 때",
+   "label": "7",
    "count": 2,
    "pages": 5,
    "start": 53
   }
  ],
- "updatedAt": 1797057296598,
+ "updatedAt": 1797679116681,
  "createdAt": 1797053256113,
- "intro": "",
+ "intro": "남의 일에 자꾸 끼어들어 '오지랖'이라는 말을 듣는 지영이가 참견하지 않기로 다짐해요. 그런데 소중한 친구가 곤란해지자 마음이 흔들려요. 언제 돕고 언제 기다려야 할지 생각해 보게 하는 학교생활 동화예요.",
+ "cover": "covers/bmxjz3yr4i5jyz.jpg",
  "questions": [
   {
    "id": "xmxk1ifl09ai7g",
@@ -286,6 +294,5 @@
    "d": 2,
    "p": 57
   }
- ],
- "tl": 2
+ ]
 }

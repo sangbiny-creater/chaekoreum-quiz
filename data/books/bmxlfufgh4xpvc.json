@@ -4,7 +4,7 @@
  "author": "소향 글, 모차 그림",
  "publisher": "한솔수북",
  "lang": "ko",
- "cover": "covers/bmxlfufgh4xpvc.jpg",
+ "tl": 3,
  "count": 25,
  "chapters": [
   {
@@ -96,9 +96,10 @@
    "start": 82
   }
  ],
- "updatedAt": 1797668779796,
+ "updatedAt": 1797679116681,
  "createdAt": 1797141830849,
- "intro": "",
+ "intro": "물건값 대신 기묘한 이야기를 받는 간판 없는 문구점이 있어요. 새 가족을 받아들이기 힘든 하늘이가 그곳에서 신기한 크레파스를 만나며 이야기가 시작돼요.",
+ "cover": "covers/bmxlfufgh4xpvc.jpg",
  "questions": [
   {
    "id": "xmxu5kmb05ieri",
@@ -475,6 +476,5 @@
    "d": 2,
    "p": 87
   }
- ],
- "tl": 3
+ ]
 }

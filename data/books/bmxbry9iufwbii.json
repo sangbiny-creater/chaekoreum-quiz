@@ -4,12 +4,13 @@
  "author": "신미애 글, 유영근 그림",
  "publisher": "그린애플",
  "lang": "ko",
- "cover": "covers/bmxbry9iufwbii.jpg",
+ "tl": 3,
  "count": 18,
  "chapters": [
   {
    "no": 1,
    "title": "맛있는 게 너무 많아",
+   "label": "1",
    "count": 2,
    "pages": 13,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "엄마의 결심",
+   "label": "2",
    "count": 4,
    "pages": 16,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "어떻게든 해야 해",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 31
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "사는 게 힘들다",
+   "label": "4",
    "count": 2,
    "pages": 7,
    "start": 40
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "헛수고",
+   "label": "5",
    "count": 2,
    "pages": 7,
    "start": 47
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "내가 비만일 리 없잖아",
+   "label": "6",
    "count": 2,
    "pages": 9,
    "start": 54
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "마른 게 싫다고?",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 63
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "운동이 즐겁다니",
+   "label": "8",
    "count": 2,
    "pages": 9,
    "start": 73
   }
  ],
- "updatedAt": 1796561136500,
+ "updatedAt": 1797679116681,
  "createdAt": 1796557503415,
- "intro": "",
+ "intro": "맛있는 게 너무 좋은 건우에게 엄마가 식단을 바꾸겠다고 선언해요. 건강한 식습관과 운동에 대해 생각해 보게 하는 생활 동화예요.",
+ "cover": "covers/bmxbry9iufwbii.jpg",
  "questions": [
   {
    "id": "xmxbu3vpxlk0ub",
@@ -338,6 +347,5 @@
    "d": 1,
    "p": 81
   }
- ],
- "tl": 3
+ ]
 }

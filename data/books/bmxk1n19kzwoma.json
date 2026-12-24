@@ -4,12 +4,13 @@
  "author": "이승민 글, 하민석 그림",
  "publisher": "위즈덤하우스",
  "lang": "ko",
- "cover": "covers/bmxk1n19kzwoma.jpg",
+ "tl": 2,
  "count": 15,
  "chapters": [
   {
    "no": 1,
    "title": "프롤로그",
+   "label": "프롤로그",
    "count": 2,
    "pages": 2,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "환상의 박쥐 섬으로",
+   "label": "1",
    "count": 2,
    "pages": 12,
    "start": 4
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "박쥐 신전 투어",
+   "label": "2",
    "count": 2,
    "pages": 5,
    "start": 16
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "사라진 박쥐 섬의 보물",
+   "label": "3",
    "count": 2,
    "pages": 12,
    "start": 21
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "박쥐 신전의 3가지 함정",
+   "label": "4",
    "count": 2,
    "pages": 12,
    "start": 33
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "레드몽키의 정체",
+   "label": "5",
    "count": 2,
    "pages": 12,
    "start": 45
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "위기에 빠진 개냥이 수사대",
+   "label": "6",
    "count": 3,
    "pages": 26,
    "start": 57
   }
  ],
- "updatedAt": 1797059726267,
+ "updatedAt": 1797679116681,
  "createdAt": 1797057505065,
- "intro": "",
+ "intro": "동물 호텔을 빠져나와 박쥐 섬으로 휴가를 떠난 개코와 나비. 함정이 가득한 신전에서 보물 루비 박쥐상이 사라지자 다시 수사에 나서요.",
+ "cover": "covers/bmxk1n19kzwoma.jpg",
  "questions": [
   {
    "id": "xmxk2yifq5cysa",
@@ -286,6 +294,5 @@
    "d": 1,
    "p": 78
   }
- ],
- "tl": 2
+ ]
 }

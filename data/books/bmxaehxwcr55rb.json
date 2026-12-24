@@ -4,20 +4,22 @@
  "author": "프란치스카 비어만 글,그림",
  "publisher": "주니어 김영사",
  "lang": "ko",
- "cover": "covers/bmxaehxwcr55rb.jpg",
+ "tl": 3,
  "count": 12,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 12,
    "pages": 75,
    "start": 1
   }
  ],
- "updatedAt": 1796505766211,
+ "updatedAt": 1797679116681,
  "createdAt": 1796474440668,
- "intro": "",
+ "intro": "섬 모험 이야기를 모으러 외딴섬으로 떠난 여우 아저씨가 앵무새를 찾는 박사와 보물 지도를 만나요. 책 먹는 여우의 여름 이야기예요.",
+ "cover": "covers/bmxaehxwcr55rb.jpg",
  "questions": [
   {
    "id": "x26ml64lg2tjf8",
@@ -199,6 +201,5 @@
    "d": 1,
    "p": 74
   }
- ],
- "tl": 3
+ ]
 }

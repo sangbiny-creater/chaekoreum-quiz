@@ -4,12 +4,13 @@
  "author": "최은옥 글, 김무연 그림",
  "publisher": "주니어 김영사",
  "lang": "ko",
- "cover": "covers/bmxag0ct8prsch.jpg",
+ "tl": 3,
  "count": 18,
  "chapters": [
   {
    "no": 1,
    "title": "투덜이 산타 툴툴",
+   "label": "1",
    "count": 3,
    "pages": 11,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "산타를 구합니다",
+   "label": "2",
    "count": 3,
    "pages": 11,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "산타 뽑기는 어려워!",
+   "label": "3",
    "count": 3,
    "pages": 13,
    "start": 26
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "산타 뽑기는 정말 어려워!",
+   "label": "4",
    "count": 3,
    "pages": 13,
    "start": 39
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "말도 안 돼!",
+   "label": "5",
    "count": 3,
    "pages": 10,
    "start": 52
@@ -45,14 +50,16 @@
   {
    "no": 6,
    "title": "최고의 산타들",
+   "label": "6",
    "count": 3,
    "pages": 15,
    "start": 62
   }
  ],
- "updatedAt": 1796505684375,
+ "updatedAt": 1797679116681,
  "createdAt": 1796476979420,
- "intro": "",
+ "intro": "투덜이 툴툴 산타가 산타 본부의 편지를 받고 직접 산타를 뽑아야 하게 됐어요. 아무도 지원하지 않는 산타 모집 소동을 그린 내 멋대로 뽑기 시리즈예요.",
+ "cover": "covers/bmxag0ct8prsch.jpg",
  "questions": [
   {
    "id": "xmxakushjlf5pd",
@@ -324,6 +331,5 @@
    "d": 2,
    "p": 69
   }
- ],
- "tl": 3
+ ]
 }

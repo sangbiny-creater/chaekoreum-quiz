@@ -4,7 +4,7 @@
  "author": "원작 메리 셸리, 글 정희성, 그림 윤현우",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx55hzpri3dn5.jpg",
+ "tl": 4,
  "count": 30,
  "chapters": [
   {
@@ -88,9 +88,10 @@
    "start": 122
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796156995599,
- "intro": "",
+ "intro": "생명의 비밀을 알아내려던 과학자 빅토르 프랑켄슈타인이 만든 존재와 그 뒤에 벌어지는 일을 그린 이야기예요. 메리 셸리의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx55hzpri3dn5.jpg",
  "questions": [
   {
    "id": "xdlpnfsup24ypq",
@@ -542,6 +543,5 @@
    "d": 3,
    "p": 136
   }
- ],
- "tl": 4
+ ]
 }

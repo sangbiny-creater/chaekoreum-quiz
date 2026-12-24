@@ -4,12 +4,13 @@
  "author": "나은 글, 보람 그림",
  "publisher": "창비",
  "lang": "ko",
- "cover": "covers/bmxjvunuqz8uwu.jpg",
+ "tl": 3,
  "count": 14,
  "chapters": [
   {
    "no": 1,
    "title": "눈사람 안경점의 펑펑",
+   "label": "1",
    "count": 2,
    "pages": 5,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "수상한 발자국의 정체가 궁금해",
+   "label": "2",
    "count": 4,
    "pages": 19,
    "start": 7
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "소풍 날의 날씨가 궁금해",
+   "label": "3",
    "count": 4,
    "pages": 30,
    "start": 26
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "내 짝꿍이 궁금해",
+   "label": "4",
    "count": 2,
    "pages": 12,
    "start": 56
@@ -38,14 +42,16 @@
   {
    "no": 5,
    "title": "직원을 구합니다",
+   "label": "5",
    "count": 2,
    "pages": 13,
    "start": 68
   }
  ],
- "updatedAt": 1797050992336,
+ "updatedAt": 1797679116681,
  "createdAt": 1797047783234,
- "intro": "",
+ "intro": "보고 싶은 장면을 보여 주는 눈 안경을 만드는 팥빙수 눈사람 펑펑의 안경점 이야기예요. 북극곰 스피노와 처음 만나는 시리즈 첫 권이에요.",
+ "cover": "covers/bmxjvunuqz8uwu.jpg",
  "questions": [
   {
    "id": "xmxjxrck93uo81",
@@ -257,6 +263,5 @@
    "d": 2,
    "p": 77
   }
- ],
- "tl": 3
+ ]
 }

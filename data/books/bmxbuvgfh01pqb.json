@@ -4,12 +4,13 @@
  "author": "주미 글, 안병현 그림",
  "publisher": "지구벌아이",
  "lang": "ko",
- "cover": "covers/bmxbuvgfh01pqb.jpg",
+ "tl": 3,
  "count": 18,
  "chapters": [
   {
    "no": 1,
    "title": "용왕초등학교 친구들 o0o",
+   "label": "1",
    "count": 2,
    "pages": 6,
    "start": 7
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "바닷가 쓰레기 줍기 6",
+   "label": "2",
    "count": 2,
    "pages": 7,
    "start": 13
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "신비한 마음 분식점",
+   "label": "3",
    "count": 4,
    "pages": 17,
    "start": 20
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "아기 바다거북과의 만남 oo",
+   "label": "4",
    "count": 4,
    "pages": 19,
    "start": 37
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "준우의 놀라운 변신",
+   "label": "5",
    "count": 2,
    "pages": 6,
    "start": 56
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "꼬부를 찾아 주세요!",
+   "label": "6",
    "count": 2,
    "pages": 12,
    "start": 62
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "바다거북 삼총사 000",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 74
   }
  ],
- "updatedAt": 1796562619237,
+ "updatedAt": 1797679116681,
  "createdAt": 1796562411245,
- "intro": "",
+ "intro": "바닷가 마을로 전학 온 해수가 강해 보이려 애쓰다 친구들과 바다 쓰레기 줍기에 나서요. 마음 분식점과 아기 바다거북이 등장하는 두 번째 이야기예요.",
+ "cover": "covers/bmxbuvgfh01pqb.jpg",
  "questions": [
   {
    "id": "xmxbuzsikbb833",
@@ -331,6 +339,5 @@
    "d": 2,
    "p": 82
   }
- ],
- "tl": 3
+ ]
 }

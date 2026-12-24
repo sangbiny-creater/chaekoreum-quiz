@@ -4,12 +4,13 @@
  "author": "샬럿 브론테 원작, 양태석 글, 조성경 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxbdtlkzt7lhl.jpg",
+ "tl": 3,
  "count": 24,
  "chapters": [
   {
    "no": 1,
    "title": "가여운 소녀",
+   "label": "1",
    "count": 2,
    "pages": 10,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "무서운 붉은 방",
+   "label": "2",
    "count": 2,
    "pages": 11,
    "start": 13
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "마차를 타고 온 손님",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 24
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "멀고 먼 로우드 학교",
+   "label": "4",
    "count": 2,
    "pages": 12,
    "start": 33
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "슬픔에 빠진 제인",
+   "label": "5",
    "count": 2,
    "pages": 10,
    "start": 45
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "무서운 전염병",
+   "label": "6",
    "count": 2,
    "pages": 11,
    "start": 55
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "선생님이 된 제인",
+   "label": "7",
    "count": 2,
    "pages": 9,
    "start": 66
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "우연한 만남",
+   "label": "8",
    "count": 2,
    "pages": 12,
    "start": 75
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "사랑에 빠진 제인",
+   "label": "9",
    "count": 2,
    "pages": 9,
    "start": 87
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "다시 게이츠헤드 저택으로",
+   "label": "10",
    "count": 2,
    "pages": 8,
    "start": 96
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "슬픈 결혼식",
+   "label": "11",
    "count": 2,
    "pages": 10,
    "start": 104
@@ -87,14 +98,16 @@
   {
    "no": 12,
    "title": "사랑의 힘",
+   "label": "12",
    "count": 2,
    "pages": 15,
    "start": 114
   }
  ],
- "updatedAt": 1796541208994,
+ "updatedAt": 1797679116681,
  "createdAt": 1796533771140,
- "intro": "",
+ "intro": "외숙모 집에서 구박받던 고아 소녀 제인 에어가 로우드 학교로 보내지며 자신의 길을 찾아가요. 샬럿 브론테의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmxbdtlkzt7lhl.jpg",
  "questions": [
   {
    "id": "xmxbi78tk9o5nu",
@@ -456,6 +469,5 @@
    "d": 2,
    "p": 119
   }
- ],
- "tl": 3
+ ]
 }

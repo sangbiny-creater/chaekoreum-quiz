@@ -4,7 +4,7 @@
  "author": "박하연 지음, 국민지 그림",
  "publisher": "팜파스",
  "lang": "ko",
- "cover": "covers/bmxu6wq86cznq8.jpg",
+ "tl": 2,
  "count": 10,
  "chapters": [
   {
@@ -32,9 +32,10 @@
    "start": 32
   }
  ],
- "updatedAt": 1797671468218,
+ "updatedAt": 1797679116681,
  "createdAt": 1797671017158,
- "intro": "",
+ "intro": "전학 온 연우가 새 친구 솜이, 현주와 지내며 지름길에 나타난다는 긴 머리 귀신 소문을 듣게 돼요. 나눔과 우정에 대해 생각해 보게 하는 동화예요.",
+ "cover": "covers/bmxu6wq86cznq8.jpg",
  "questions": [
   {
    "id": "xmxu76b017tfvg",
@@ -186,6 +187,5 @@
    "d": 1,
    "p": 61
   }
- ],
- "tl": 2
+ ]
 }

@@ -4,7 +4,7 @@
  "author": "토베 얀손 원작, 이유진 옮김",
  "publisher": "어린이작가정신",
  "lang": "ko",
- "cover": "covers/bmxu8x2lt4r2qd.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797674481682,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674392433,
- "intro": "",
+ "intro": "무민 가족이 배를 띄워 바다로 모험을 떠나요. 폭풍과 낯선 만남을 지나며 집의 소중함을 느끼는 무민 이야기예요.",
+ "cover": "covers/bmxu8x2lt4r2qd.jpg",
  "questions": [
   {
    "id": "xmxu8ywm6lh6os",
@@ -80,6 +81,5 @@
    "d": 3,
    "p": 24
   }
- ],
- "tl": 2
+ ]
 }

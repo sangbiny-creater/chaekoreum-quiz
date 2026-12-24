@@ -4,12 +4,13 @@
  "author": "고정욱 글, 이예숙 그림",
  "publisher": "한솔수북",
  "lang": "ko",
- "cover": "covers/bmomgone2019.jpg",
+ "tl": 3,
  "count": 25,
  "chapters": [
   {
    "no": 1,
    "title": "이상하고도 무서운 병",
+   "label": "1",
    "count": 3,
    "pages": 14,
    "start": 1
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "엄마가 진짜 사라졌다",
+   "label": "2",
    "count": 3,
    "pages": 12,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "절대 면회 금지!",
+   "label": "3",
    "count": 3,
    "pages": 8,
    "start": 27
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "모든 것이 엉망진창",
+   "label": "4",
    "count": 3,
    "pages": 8,
    "start": 35
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "엄마 찾아 삼만 리",
+   "label": "5",
    "count": 4,
    "pages": 16,
    "start": 43
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "엄마를 구하자!",
+   "label": "6",
    "count": 3,
    "pages": 14,
    "start": 59
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "검은 바이러스 꼼짝 마!",
+   "label": "7",
    "count": 3,
    "pages": 15,
    "start": 73
@@ -59,14 +66,16 @@
   {
    "no": 8,
    "title": "엄마아!",
+   "label": "8",
    "count": 3,
    "pages": 10,
    "start": 88
   }
  ],
- "updatedAt": 1796467250504,
+ "updatedAt": 1797679116681,
  "createdAt": 1795958900000,
- "intro": "",
+ "intro": "엄마들만 걸리는 이상한 웃음병이 퍼지고, 잔소리 없는 세상을 바랐던 상진이의 엄마가 정말 사라져요. 엄마의 빈자리를 느끼게 하는 고정욱 작가의 동화예요.",
+ "cover": "covers/bmomgone2019.jpg",
  "questions": [
   {
    "id": "xcbl8dgk97az0y",
@@ -443,6 +452,5 @@
    "d": 3,
    "p": 94
   }
- ],
- "tl": 3
+ ]
 }

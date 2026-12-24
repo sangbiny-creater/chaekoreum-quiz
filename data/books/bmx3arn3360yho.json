@@ -4,12 +4,13 @@
  "author": "잔 마리 르 프랑스 드 보몽 원작, 이시이 무츠미 편역, 양수현 번역",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx3arn3360yho.jpg",
+ "tl": 3,
  "count": 19,
  "chapters": [
   {
    "no": 1,
    "title": "마을에서 가장 아름다운 아가씨",
+   "label": "1",
    "count": 3,
    "pages": 14,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "좋은 소식과 나쁜 소식",
+   "label": "2",
    "count": 2,
    "pages": 8,
    "start": 17
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "마법의 성",
+   "label": "3",
    "count": 3,
    "pages": 14,
    "start": 25
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "아버지 대신 성으로",
+   "label": "4",
    "count": 3,
    "pages": 9,
    "start": 39
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "성의 새로운 주인",
+   "label": "5",
    "count": 3,
    "pages": 14,
    "start": 48
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "말하는 초상화",
+   "label": "6",
    "count": 2,
    "pages": 7,
    "start": 62
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "야수의 괴로움",
+   "label": "7",
    "count": 3,
    "pages": 8,
    "start": 69
   }
  ],
- "updatedAt": 1796390955527,
+ "updatedAt": 1797679116681,
  "createdAt": 1796044911519,
- "intro": "",
+ "intro": "책을 좋아하는 막내 벨이 아버지 대신 야수의 성으로 가게 돼요. 겉모습 너머의 마음을 보게 하는 프랑스 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx3arn3360yho.jpg",
  "questions": [
   {
    "id": "xbnj15atie1adl",
@@ -346,6 +354,5 @@
    "d": 1,
    "p": 76
   }
- ],
- "tl": 3
+ ]
 }

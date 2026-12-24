@@ -4,12 +4,13 @@
  "author": "최은옥 글, 김무연 그림",
  "publisher": "주니어김영사",
  "lang": "ko",
- "cover": "covers/bmx86p4fgszvzh.jpg",
+ "tl": 3,
  "count": 21,
  "chapters": [
   {
    "no": 1,
    "title": "최악의 마왕쌤!",
+   "label": "1",
    "count": 4,
    "pages": 10,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "다시 개학 날?",
+   "label": "2",
    "count": 2,
    "pages": 14,
    "start": 14
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "최고로 즐거운 날",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 28
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "속 편한 하루하루",
+   "label": "4",
    "count": 2,
    "pages": 9,
    "start": 37
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "감동받은 아이들",
+   "label": "5",
    "count": 3,
    "pages": 11,
    "start": 46
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "뒤바뀐 운명",
+   "label": "6",
    "count": 4,
    "pages": 14,
    "start": 57
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "주문의 비밀",
+   "label": "7",
    "count": 4,
    "pages": 12,
    "start": 71
   }
  ],
- "updatedAt": 1796358827842,
+ "updatedAt": 1797679116681,
  "createdAt": 1796340406444,
- "intro": "",
+ "intro": "잔소리 많은 '마왕쌤'이 또 담임이 되자 건우는 노란 상자에 원하는 선생님을 써 넣어요. 바라던 선생님을 뽑으면 정말 행복해질지 생각해 보게 하는 동화예요.",
+ "cover": "covers/bmx86p4fgszvzh.jpg",
  "questions": [
   {
    "id": "x86cxrymycthoz",
@@ -376,6 +384,5 @@
    "d": 2,
    "p": 81
   }
- ],
- "tl": 3
+ ]
 }

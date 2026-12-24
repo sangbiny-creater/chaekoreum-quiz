@@ -4,12 +4,13 @@
  "author": "고정욱 글, 서현 그림",
  "publisher": "한솔수북",
  "lang": "ko",
- "cover": "covers/bmxbegymaqn3co.jpg",
+ "tl": 3,
  "count": 14,
  "chapters": [
   {
    "no": 1,
    "title": "용감한 도전",
+   "label": "1",
    "count": 2,
    "pages": 12,
    "start": 23
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "하수구 안이라도 좋아",
+   "label": "2",
    "count": 2,
    "pages": 12,
    "start": 35
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "비밀 도서관",
+   "label": "3",
    "count": 2,
    "pages": 14,
    "start": 47
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "우진이에게 들키다",
+   "label": "4",
    "count": 2,
    "pages": 9,
    "start": 61
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "놀라운 승리",
+   "label": "5",
    "count": 3,
    "pages": 16,
    "start": 70
@@ -45,14 +50,16 @@
   {
    "no": 6,
    "title": "선생님아, 안녕하냐?",
+   "label": "6",
    "count": 3,
    "pages": 24,
    "start": 86
   }
  ],
- "updatedAt": 1796535215879,
+ "updatedAt": 1797679116681,
  "createdAt": 1796534861123,
- "intro": "",
+ "intro": "책을 빼앗아 간 외계인들 때문에 아이들이 학교도 못 가고 책도 못 읽게 됐어요. 상진이와 민지가 몰래 비밀 도서관을 찾아 나서는 고정욱 작가의 동화예요.",
+ "cover": "covers/bmxbegymaqn3co.jpg",
  "questions": [
   {
    "id": "xmxbenm4zbflfn",
@@ -264,6 +271,5 @@
    "d": 2,
    "p": 93
   }
- ],
- "tl": 3
+ ]
 }

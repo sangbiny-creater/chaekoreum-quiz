@@ -4,7 +4,7 @@
  "author": "박현숙 글, 권송이 그림",
  "publisher": "국민서관",
  "lang": "ko",
- "cover": "covers/bmxu8dnwi7f7nc.jpg",
+ "tl": 3,
  "count": 11,
  "chapters": [
   {
@@ -32,9 +32,10 @@
    "start": 71
   }
  ],
- "updatedAt": 1797673582359,
+ "updatedAt": 1797679116681,
  "createdAt": 1797673486914,
- "intro": "",
+ "intro": "새 짝꿍 산다라가 싫은 대식이는 짝을 바꾸려고 엉뚱한 일을 벌여요. 서로를 오해하던 두 아이가 조금씩 가까워지는 학교생활 동화예요.",
+ "cover": "covers/bmxu8dnwi7f7nc.jpg",
  "questions": [
   {
    "id": "xmxu8fmu2r9hqg",
@@ -201,6 +202,5 @@
    "d": 2,
    "p": 81
   }
- ],
- "tl": 3
+ ]
 }

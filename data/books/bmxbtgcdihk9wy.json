@@ -4,12 +4,13 @@
  "author": "류미정 글, 고형주 그림",
  "publisher": "그린애플",
  "lang": "ko",
- "cover": "covers/bmxbtgcdihk9wy.jpg",
+ "tl": 3,
  "count": 16,
  "chapters": [
   {
    "no": 1,
    "title": "엄마 몰래 군것질",
+   "label": "1",
    "count": 4,
    "pages": 34,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "달라진 얼굴색",
+   "label": "2",
    "count": 2,
    "pages": 13,
    "start": 36
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "주체할 수 없는 힘",
+   "label": "3",
    "count": 2,
    "pages": 6,
    "start": 49
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "홍삼 향 가득",
+   "label": "4",
    "count": 2,
    "pages": 6,
    "start": 55
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "사라진 힘",
+   "label": "5",
    "count": 2,
    "pages": 9,
    "start": 61
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "진짜 강함",
+   "label": "6",
    "count": 2,
    "pages": 6,
    "start": 70
@@ -52,14 +58,16 @@
   {
    "no": 7,
    "title": "에필로그 X",
+   "label": "에필로그",
    "count": 2,
    "pages": 3,
    "start": 76
   }
  ],
- "updatedAt": 1796561408307,
+ "updatedAt": 1797679116681,
  "createdAt": 1796560026534,
- "intro": "",
+ "intro": "홍삼 젤리를 먹고 힘이 세진 하준이가 놀림에 맞서고 힘을 자랑하다 뜻밖의 일을 겪어요. 진짜 강함을 생각해 보게 하는 동화예요.",
+ "cover": "covers/bmxbtgcdihk9wy.jpg",
  "questions": [
   {
    "id": "xmxbu9rqxe9l1j",
@@ -301,6 +309,5 @@
    "d": 2,
    "p": 77
   }
- ],
- "tl": 3
+ ]
 }

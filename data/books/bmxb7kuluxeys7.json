@@ -4,12 +4,13 @@
  "author": "원작 위다, 편역 니스다 준, 번역 정수현",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxb7kuluxeys7.jpg",
+ "tl": 3,
  "count": 25,
  "chapters": [
   {
    "no": 1,
    "title": "우리는 친구",
+   "label": "1",
    "count": 2,
    "pages": 13,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "파트라슈",
+   "label": "2",
    "count": 3,
    "pages": 14,
    "start": 16
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "보고 싶은 루벤스의 그림",
+   "label": "3",
    "count": 2,
    "pages": 9,
    "start": 30
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "사랑스러운 알루아",
+   "label": "4",
    "count": 3,
    "pages": 14,
    "start": 39
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "넬로의 꿈",
+   "label": "5",
    "count": 3,
    "pages": 14,
    "start": 53
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "빨간 풍차 집",
+   "label": "6",
    "count": 2,
    "pages": 11,
    "start": 67
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "하늘로 떠난 할아버지",
+   "label": "7",
    "count": 2,
    "pages": 10,
    "start": 78
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "슬픈 크리스마스이브",
+   "label": "8",
    "count": 2,
    "pages": 9,
    "start": 88
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "마지막 부탁",
+   "label": "9",
    "count": 3,
    "pages": 18,
    "start": 97
@@ -73,14 +82,16 @@
   {
    "no": 10,
    "title": "언제까지나 함께",
+   "label": "10",
    "count": 3,
    "pages": 13,
    "start": 115
   }
  ],
- "updatedAt": 1796524733816,
+ "updatedAt": 1797679116681,
  "createdAt": 1796523285234,
- "intro": "",
+ "intro": "가난한 소년 넬로와 버려진 개 파트라슈가 서로 의지하며 지내요. 루벤스의 그림을 보고 싶은 넬로의 꿈을 그린 위다의 명작이에요.",
+ "cover": "covers/bmxb7kuluxeys7.jpg",
  "questions": [
   {
    "id": "xmxb841o3ovjge",
@@ -457,6 +468,5 @@
    "d": 1,
    "p": 118
   }
- ],
- "tl": 3
+ ]
 }

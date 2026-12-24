@@ -4,7 +4,7 @@
  "author": "원작 제임스 매슈 배리, 글 양태석, 그림 한송이",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx1wlo26rg9ff.jpg",
+ "tl": 3,
  "count": 36,
  "chapters": [
   {
@@ -104,9 +104,10 @@
    "start": 115
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1795960652046,
- "intro": "",
+ "intro": "어느 밤 웬디네 방에 그림자를 잃어버린 소년 피터 팬이 찾아와요. 웬디와 동생들이 네버랜드로 날아가 모험하는 배리의 명작이에요.",
+ "cover": "covers/bmx1wlo26rg9ff.jpg",
  "questions": [
   {
    "id": "xepnrjtkmz7e0l",
@@ -648,6 +649,5 @@
    "d": 1,
    "p": 121
   }
- ],
- "tl": 3
+ ]
 }

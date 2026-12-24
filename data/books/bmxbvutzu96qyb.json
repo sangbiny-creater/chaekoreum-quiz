@@ -4,12 +4,13 @@
  "author": "서아람 글, 안병현 그림",
  "publisher": "리곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxbvutzu96qyb.jpg",
+ "tl": 4,
  "count": 24,
  "chapters": [
   {
    "no": 1,
    "title": "빛나라 진짜 라푼젤면",
+   "label": "1",
    "count": 4,
    "pages": 21,
    "start": 7
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "교양이 쑥쑥 자라면",
+   "label": "2",
    "count": 4,
    "pages": 22,
    "start": 28
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "활활 불타올라면",
+   "label": "3",
    "count": 4,
    "pages": 20,
    "start": 50
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "진실의 참이라면",
+   "label": "4",
    "count": 4,
    "pages": 23,
    "start": 70
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "비밀은 없어 왕거울면",
+   "label": "5",
    "count": 4,
    "pages": 46,
    "start": 93
@@ -45,14 +50,16 @@
   {
    "no": 6,
    "title": "마법의 스프 수달라면",
+   "label": "6",
    "count": 4,
    "pages": 30,
    "start": 139
   }
  ],
- "updatedAt": 1796564664042,
+ "updatedAt": 1797679116681,
  "createdAt": 1796564061786,
- "intro": "",
+ "intro": "주인 없는 무인 라면 가게에서 마법 라면을 먹으면 바라던 일이 이루어져요. 긴 머리, 교양 같은 소원을 이룬 아이들에게 생기는 일을 그린 이야기예요.",
+ "cover": "covers/bmxbvutzu96qyb.jpg",
  "questions": [
   {
    "id": "xmxbw7k0mxgucc",
@@ -414,6 +421,5 @@
    "d": 3,
    "p": 161
   }
- ],
- "tl": 4
+ ]
 }

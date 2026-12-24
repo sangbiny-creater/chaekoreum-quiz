@@ -4,7 +4,7 @@
  "author": "토베 얀손 원작, 이유진 옮김",
  "publisher": "어린이작가정신",
  "lang": "ko",
- "cover": "covers/bmxu8zu08uuq91.jpg",
+ "tl": 2,
  "count": 4,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797674588203,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674521256,
- "intro": "",
+ "intro": "무민 가족과 친구들이 비밀의 섬에서 해티패티와 다가오는 폭풍우를 만나요. 모험과 우정이 담긴 무민 이야기예요.",
+ "cover": "covers/bmxu8zu08uuq91.jpg",
  "questions": [
   {
    "id": "xmxu913y9fcaf7",
@@ -80,6 +81,5 @@
    "d": 3,
    "p": 23
   }
- ],
- "tl": 2
+ ]
 }

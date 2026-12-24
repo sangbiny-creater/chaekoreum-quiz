@@ -4,7 +4,7 @@
  "author": "박현숙 글, 모차 그림",
  "publisher": "다산 어린이",
  "lang": "ko",
- "cover": "covers/bmxu5sefyb8p6j.jpg",
+ "tl": 4,
  "count": 12,
  "chapters": [
   {
@@ -32,9 +32,10 @@
    "start": 77
   }
  ],
- "updatedAt": 1797669426509,
+ "updatedAt": 1797679116681,
  "createdAt": 1797669135646,
- "intro": "",
+ "intro": "키가 작아 속상한 도우, 헛소문에 억울한 나찬이처럼 오해 때문에 마음이 상한 아이들의 이야기를 담았어요. 오해가 풀리는 과정을 보여 주는 동화예요.",
+ "cover": "covers/bmxu5sefyb8p6j.jpg",
  "questions": [
   {
    "id": "xmxu5yjsd9ywt0",
@@ -216,6 +217,5 @@
    "d": 2,
    "p": 109
   }
- ],
- "tl": 4
+ ]
 }

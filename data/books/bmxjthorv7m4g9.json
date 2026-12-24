@@ -4,12 +4,13 @@
  "author": "김정호·이희근 글, 한용욱 그림",
  "publisher": "주니어RHK",
  "lang": "ko",
- "cover": "covers/bmxjthorv7m4g9.jpg",
+ "tl": 4,
  "count": 44,
  "chapters": [
   {
    "no": 1,
    "title": "꿈처럼 다가온 해방",
+   "label": "1",
    "count": 3,
    "pages": 5,
    "start": 4
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "미군과 소련군이 들어오다",
+   "label": "2",
    "count": 3,
    "pages": 3,
    "start": 9
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "신탁 통치 찬반 운동",
+   "label": "3",
    "count": 5,
    "pages": 4,
    "start": 12
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "분단으로 치닫는 남북한",
+   "label": "4",
    "count": 3,
    "pages": 4,
    "start": 16
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "대한민국을 수립하다",
+   "label": "5",
    "count": 3,
    "pages": 8,
    "start": 20
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "분단 이후 더 심해진 좌우 대립",
+   "label": "6",
    "count": 3,
    "pages": 6,
    "start": 28
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "유엔군과 중국군의 참전",
+   "label": "7",
    "count": 4,
    "pages": 6,
    "start": 34
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "어두운 죽음의 시대",
+   "label": "8",
    "count": 2,
    "pages": 2,
    "start": 40
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "독재자가 된 이승만과 김일성",
+   "label": "9",
    "count": 5,
    "pages": 8,
    "start": 42
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "한국의 첫 민주 정부",
+   "label": "10",
    "count": 3,
    "pages": 3,
    "start": 50
@@ -80,14 +90,16 @@
   {
    "no": 11,
    "title": "군화발에 짓밟힌 민주주의",
+   "label": "11",
    "count": 10,
    "pages": 75,
    "start": 53
   }
  ],
- "updatedAt": 1797046797207,
+ "updatedAt": 1797679116681,
  "createdAt": 1797043818667,
- "intro": "",
+ "intro": "광복의 기쁨과 분단, 대한민국 정부 수립과 6·25 전쟁까지 현대사를 다룬 한국사 입문서예요. 처음 한국사 시리즈 마지막 권이에요.",
+ "cover": "covers/bmxjthorv7m4g9.jpg",
  "questions": [
   {
    "id": "xmxjv14xoxj8ml",
@@ -749,6 +761,5 @@
    "d": 2,
    "p": 125
   }
- ],
- "tl": 4
+ ]
 }

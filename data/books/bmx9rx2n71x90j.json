@@ -4,7 +4,7 @@
  "author": "원작 에밀리 브론테, 양태석 글, 조성경 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9rx2n71x90j.jpg",
+ "tl": 3,
  "count": 31,
  "chapters": [
   {
@@ -96,9 +96,10 @@
    "start": 121
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796436515491,
- "intro": "",
+ "intro": "황량한 언덕 위 저택 워더링 하이츠를 찾은 록우드가 히스클리프와 캐서린의 지난 이야기를 듣게 돼요. 에밀리 브론테의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmx9rx2n71x90j.jpg",
  "questions": [
   {
    "id": "xjk4chbqr9mfkm",
@@ -565,6 +566,5 @@
    "d": 2,
    "p": 129
   }
- ],
- "tl": 3
+ ]
 }

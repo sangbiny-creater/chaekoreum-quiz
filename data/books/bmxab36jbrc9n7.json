@@ -4,12 +4,13 @@
  "author": "원작 프랜시스 호지슨 버넷, 양태석 글, 조성경 그림",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxab36jbrc9n7.jpg",
+ "tl": 3,
  "count": 26,
  "chapters": [
   {
    "no": 1,
    "title": "영국에서 온 손님",
+   "label": "1",
    "count": 2,
    "pages": 12,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "세드릭과 좋은 친구들",
+   "label": "2",
    "count": 3,
    "pages": 15,
    "start": 15
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "뉴욕을 떠나는 세드릭",
+   "label": "3",
    "count": 2,
    "pages": 7,
    "start": 30
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "영국의 도린코트",
+   "label": "4",
    "count": 2,
    "pages": 8,
    "start": 37
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "백작 할아버지와의 첫 만남",
+   "label": "5",
    "count": 2,
    "pages": 10,
    "start": 45
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "모던트 목사의 방문",
+   "label": "6",
    "count": 2,
    "pages": 14,
    "start": 55
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "사랑의 힘으로",
+   "label": "7",
    "count": 2,
    "pages": 5,
    "start": 69
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "폰틀로이의 조랑말",
+   "label": "8",
    "count": 2,
    "pages": 9,
    "start": 74
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "가난한 동네",
+   "label": "9",
    "count": 2,
    "pages": 8,
    "start": 83
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "놀라운 일이 벌어지다",
+   "label": "10",
    "count": 2,
    "pages": 7,
    "start": 91
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "가짜 폰틀로이 사건",
+   "label": "11",
    "count": 3,
    "pages": 18,
    "start": 98
@@ -87,14 +98,16 @@
   {
    "no": 12,
    "title": "행복한 생일 파티",
+   "label": "12",
    "count": 2,
    "pages": 11,
    "start": 116
   }
  ],
- "updatedAt": 1796482679353,
+ "updatedAt": 1797679116681,
  "createdAt": 1796468713175,
- "intro": "",
+ "intro": "뉴욕에 살던 소년 세드릭이 영국 백작의 후계자가 되어 엄격한 할아버지를 만나요. 따뜻한 마음이 사람을 바꾸는 버넷의 명작이에요.",
+ "cover": "covers/bmxab36jbrc9n7.jpg",
  "questions": [
   {
    "id": "xmxajdxmg83fda",
@@ -486,6 +499,5 @@
    "d": 1,
    "p": 119
   }
- ],
- "tl": 3
+ ]
 }

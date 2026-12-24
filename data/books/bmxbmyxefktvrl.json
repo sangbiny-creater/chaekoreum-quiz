@@ -4,12 +4,13 @@
  "author": "서아람 글, 안병현 그림",
  "publisher": "리곰스쿨",
  "lang": "ko",
- "cover": "covers/bmxbmyxefktvrl.jpg",
+ "tl": 4,
  "count": 36,
  "chapters": [
   {
    "no": 1,
    "title": "무적 레이저 광선검 핫바",
+   "label": "1",
    "count": 2,
    "pages": 5,
    "start": 6
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "무인 편의점 당신에게 딱 필요한 물건을 팝니다!",
+   "label": "2",
    "count": 4,
    "pages": 20,
    "start": 11
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "반짝반짝 다이아몬드 물젤리",
+   "label": "3",
    "count": 2,
    "pages": 3,
    "start": 31
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "무인 편의점 당신에게 딱 필요한 물건을 팝니다!",
+   "label": "4",
    "count": 4,
    "pages": 21,
    "start": 34
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "스컹크 뿡뿡 너로구나 군고구마",
+   "label": "5",
    "count": 4,
    "pages": 24,
    "start": 55
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "순간 이동 번개몬 빵",
+   "label": "6",
    "count": 2,
    "pages": 4,
    "start": 79
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "무인 편의점",
+   "label": "7",
    "count": 4,
    "pages": 21,
    "start": 83
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "자신감 뿜뿜 보조배터리",
+   "label": "8",
    "count": 4,
    "pages": 24,
    "start": 104
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "무한메뉴 진수성찬 삼각김밥",
+   "label": "9",
    "count": 4,
    "pages": 23,
    "start": 128
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "세치혀 달변가 불맛볶음면",
+   "label": "10",
    "count": 2,
    "pages": 4,
    "start": 151
@@ -80,14 +90,16 @@
   {
    "no": 11,
    "title": "무인 편의점",
+   "label": "11",
    "count": 4,
    "pages": 29,
    "start": 155
   }
  ],
- "updatedAt": 1796549600695,
+ "updatedAt": 1797679116681,
  "createdAt": 1796549136280,
- "intro": "",
+ "intro": "딱 필요한 물건을 파는 무인 편의점. 혼자 하교하기 무서운 대형이가 광선검이 되는 핫바를 얻으며 용기에 대해 알아 가는 이야기 등을 담았어요.",
+ "cover": "covers/bmxbmyxefktvrl.jpg",
  "questions": [
   {
    "id": "xmxbn6i3fla7w3",
@@ -629,6 +641,5 @@
    "d": 3,
    "p": 174
   }
- ],
- "tl": 4
+ ]
 }

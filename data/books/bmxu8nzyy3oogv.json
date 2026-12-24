@@ -4,7 +4,7 @@
  "author": "최은영 글, 시은경 그림",
  "publisher": "봄마중",
  "lang": "ko",
- "cover": "covers/bmxu8nzyy3oogv.jpg",
+ "tl": 3,
  "count": 18,
  "chapters": [
   {
@@ -56,9 +56,10 @@
    "start": 64
   }
  ],
- "updatedAt": 1797674111370,
+ "updatedAt": 1797679116681,
  "createdAt": 1797673969114,
- "intro": "",
+ "intro": "반짝이 색연필로 친구들의 관심을 되찾고 싶은 도야가 원하는 물건으로 바꿔 주는 신기한 가게를 발견해요. 물건보다 소중한 것을 생각하게 하는 동화예요.",
+ "cover": "covers/bmxu8nzyy3oogv.jpg",
  "questions": [
   {
    "id": "xmxu8qyonjp7wd",
@@ -330,6 +331,5 @@
    "d": 2,
    "p": 75
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,7 +4,7 @@
  "author": "Mary Pope Osborne",
  "publisher": "Random house",
  "lang": "en",
- "cover": "covers/bmx39xat7sgr1q.jpg",
+ "tl": 3,
  "count": 19,
  "chapters": [
   {
@@ -80,9 +80,10 @@
    "start": 70
   }
  ],
- "updatedAt": 1797100000000,
+ "updatedAt": 1797679116681,
  "createdAt": 1796043495932,
- "intro": "",
+ "intro": "Jack and Annie follow a mysterious animal into the woods and land on the African plains, where huge herds are migrating. A Magic Tree House adventure about animals, riddles and helping others.",
+ "cover": "covers/bmx39xat7sgr1q.jpg",
  "questions": [
   {
    "id": "x6d9e2aeb4wk8f",
@@ -369,6 +370,5 @@
    "d": 1,
    "p": 71
   }
- ],
- "tl": 3
+ ]
 }

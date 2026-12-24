@@ -4,7 +4,7 @@
  "author": "유병록 글, 벼레 그림",
  "publisher": "토닥스토리",
  "lang": "ko",
- "cover": "covers/bmxu8qp2jnntke.jpg",
+ "tl": 3,
  "count": 16,
  "chapters": [
   {
@@ -64,9 +64,10 @@
    "start": 67
   }
  ],
- "updatedAt": 1797674258014,
+ "updatedAt": 1797679116681,
  "createdAt": 1797674094955,
- "intro": "",
+ "intro": "멜론별 몬스터 통통이 사라진 친구 르르를 찾아 처음으로 지구에 와요. 정체를 들키면 멜론으로 변하는 통통의 좌충우돌 지구 모험 첫 권이에요.",
+ "cover": "covers/bmxu8qp2jnntke.jpg",
  "questions": [
   {
    "id": "xmxu8u3qqho3c4",
@@ -308,6 +309,5 @@
    "d": 2,
    "p": 75
   }
- ],
- "tl": 3
+ ]
 }

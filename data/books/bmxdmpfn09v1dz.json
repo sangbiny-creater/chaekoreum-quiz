@@ -4,12 +4,13 @@
  "author": "짐 벤튼 글·그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxdmpfn09v1dz.jpg",
+ "tl": 3,
  "count": 37,
  "chapters": [
   {
    "no": 1,
    "title": "엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 7,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "오븐 준비 완료",
+   "label": "2",
    "count": 2,
    "pages": 11,
    "start": 9
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "실패한 과자 판매",
+   "label": "3",
    "count": 2,
    "pages": 12,
    "start": 20
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "쿠키 굽기쯤이야",
+   "label": "4",
    "count": 2,
    "pages": 5,
    "start": 32
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "제빵 로봇 만들기",
+   "label": "5",
    "count": 3,
    "pages": 11,
    "start": 37
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "세상 최고의 머핀",
+   "label": "6",
    "count": 3,
    "pages": 10,
    "start": 48
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "머핀이 가져온 행운",
+   "label": "7",
    "count": 2,
    "pages": 6,
    "start": 58
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "머핀을 더 많이 만들려면",
+   "label": "8",
    "count": 2,
    "pages": 3,
    "start": 64
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "머핀맨의 제빵소",
+   "label": "9",
    "count": 2,
    "pages": 3,
    "start": 67
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "머핀에 푹 빠진 아이들",
+   "label": "10",
    "count": 3,
    "pages": 12,
    "start": 70
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "좋은 게 좋은 것이 아닐 수도",
+   "label": "11",
    "count": 3,
    "pages": 20,
    "start": 82
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "똑똑한 아이는 주저앉지 않아",
+   "label": "12",
    "count": 3,
    "pages": 7,
    "start": 102
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "아주 특별한 헬멧",
+   "label": "13",
    "count": 2,
    "pages": 15,
    "start": 109
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "머핀맨과의 작별",
+   "label": "14",
    "count": 4,
    "pages": 12,
    "start": 124
@@ -108,14 +122,16 @@
   {
    "no": 15,
    "title": "이제 난 가마일 뿐",
+   "label": "15",
    "count": 2,
    "pages": 9,
    "start": 136
   }
  ],
- "updatedAt": 1797044788933,
+ "updatedAt": 1797679116681,
  "createdAt": 1796669625708,
- "intro": "",
+ "intro": "과자가 팔리지 않아 속상한 친구들을 위해 프래니가 제빵에 도전해요. 과학과 예술의 가치를 생각해 보게 하는 프래니 아홉 번째 이야기예요.",
+ "cover": "covers/bmxdmpfn09v1dz.jpg",
  "questions": [
   {
    "id": "xmxjtwnalp6twz",
@@ -672,6 +688,5 @@
    "d": 2,
    "p": 140
   }
- ],
- "tl": 3
+ ]
 }

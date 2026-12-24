@@ -4,12 +4,13 @@
  "author": "짐 벤튼 글, 그림",
  "publisher": "사파리",
  "lang": "ko",
- "cover": "covers/bmxbv675abf944.jpg",
+ "tl": 2,
  "count": 32,
  "chapters": [
   {
    "no": 1,
    "title": "엽기 과학자 프래니의 집",
+   "label": "1",
    "count": 2,
    "pages": 5,
    "start": 1
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "프래니의 아주 특별한 방",
+   "label": "2",
    "count": 2,
    "pages": 4,
    "start": 6
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "새 친구들을 만난 프래니",
+   "label": "3",
    "count": 2,
    "pages": 4,
    "start": 10
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "실험이라면 자신 있어",
+   "label": "4",
    "count": 2,
    "pages": 6,
    "start": 14
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "달라도 너무 다른 아이들",
+   "label": "5",
    "count": 2,
    "pages": 10,
    "start": 20
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "친구를 사귀고 싶어",
+   "label": "6",
    "count": 2,
    "pages": 2,
    "start": 30
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "변신에 성공한 프래니",
+   "label": "7",
    "count": 2,
    "pages": 6,
    "start": 32
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "친구가 있다는 건 행복해",
+   "label": "8",
    "count": 2,
    "pages": 5,
    "start": 38
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "쓰레기통 폭발 사건",
+   "label": "9",
    "count": 2,
    "pages": 8,
    "start": 43
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "쓰레기 버릴 땐 조심해야 해",
+   "label": "10",
    "count": 2,
    "pages": 9,
    "start": 51
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "엽기 과학자를 따르라",
+   "label": "11",
    "count": 2,
    "pages": 4,
    "start": 60
@@ -87,6 +98,7 @@
   {
    "no": 12,
    "title": "햄으로 만든 착한 괴물",
+   "label": "12",
    "count": 2,
    "pages": 6,
    "start": 64
@@ -94,6 +106,7 @@
   {
    "no": 13,
    "title": "도시락 괴물의 최후",
+   "label": "13",
    "count": 2,
    "pages": 8,
    "start": 70
@@ -101,6 +114,7 @@
   {
    "no": 14,
    "title": "쉽게 얻은 것은 쉽게 잃는다",
+   "label": "14",
    "count": 2,
    "pages": 2,
    "start": 78
@@ -108,6 +122,7 @@
   {
    "no": 15,
    "title": "다시 따분한 생활로",
+   "label": "15",
    "count": 2,
    "pages": 4,
    "start": 80
@@ -115,14 +130,16 @@
   {
    "no": 16,
    "title": "그래도 난 엽기가 좋아",
+   "label": "16",
    "count": 2,
    "pages": 6,
    "start": 84
   }
  ],
- "updatedAt": 1796563555845,
+ "updatedAt": 1797679116681,
  "createdAt": 1796562912431,
- "intro": "",
+ "intro": "어둡고 무시무시한 방에서 실험을 즐기는 꼬마 과학자 프래니가 새 학교에서 친구를 사귀고 싶어 해요. 엽기과학자 프래니 시리즈 첫 권이에요.",
+ "cover": "covers/bmxbv675abf944.jpg",
  "questions": [
   {
    "id": "xmxbvjueildsa9",
@@ -604,6 +621,5 @@
    "d": 1,
    "p": 86
   }
- ],
- "tl": 2
+ ]
 }

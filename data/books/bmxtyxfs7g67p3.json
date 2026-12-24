@@ -4,7 +4,7 @@
  "author": "김리리 글, 김이랑 그림",
  "publisher": "비룡소",
  "lang": "ko",
- "cover": "covers/bmxtyxfs7g67p3.jpg",
+ "tl": 3,
  "count": 12,
  "chapters": [
   {
@@ -16,9 +16,10 @@
    "start": 1
   }
  ],
- "updatedAt": 1797657865451,
+ "updatedAt": 1797679116681,
  "createdAt": 1797657613351,
- "intro": "",
+ "intro": "친구들에게 인기 많은 해님이와 동생 달님이에게는 말 못 할 사정이 있어요. 왕구리가 남매를 위해 신기한 떡을 준비하는 떡집 시리즈예요.",
+ "cover": "covers/bmxtyxfs7g67p3.jpg",
  "questions": [
   {
    "id": "xmxtz1m7s05io5",
@@ -200,6 +201,5 @@
    "d": 1,
    "p": 76
   }
- ],
- "tl": 3
+ ]
 }

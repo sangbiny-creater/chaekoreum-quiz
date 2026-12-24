@@ -4,20 +4,22 @@
  "author": "프란치스카 비어만 글·그림",
  "publisher": "주니어김영사",
  "lang": "ko",
- "cover": "covers/bmxkafdusi6szx.jpg",
+ "tl": 2,
  "count": 12,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
+   "label": "1",
    "count": 12,
    "pages": 56,
    "start": 1
   }
  ],
- "updatedAt": 1797073069514,
+ "updatedAt": 1797679116681,
  "createdAt": 1797072264677,
- "intro": "",
+ "intro": "책을 먹는 여우 아저씨가 봄 숲에서 분홍색 곤충에 쏘인 뒤 이상하게 변해요. 화가 미라와 만나며 벌어지는 책 먹는 여우의 봄 이야기예요.",
+ "cover": "covers/bmxkafdusi6szx.jpg",
  "questions": [
   {
    "id": "xmxkavaj7zph4j",
@@ -199,6 +201,5 @@
    "d": 3,
    "p": 53
   }
- ],
- "tl": 2
+ ]
 }

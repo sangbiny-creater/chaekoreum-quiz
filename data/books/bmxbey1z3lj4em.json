@@ -4,12 +4,13 @@
  "author": "고정욱 글, 허구 그림",
  "publisher": "한솔수북",
  "lang": "ko",
- "cover": "covers/bmxbey1z3lj4em.jpg",
+ "tl": 3,
  "count": 21,
  "chapters": [
   {
    "no": 1,
    "title": "부서지는 학교",
+   "label": "1",
    "count": 2,
    "pages": 13,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "인공지능아, 고마워",
+   "label": "2",
    "count": 2,
    "pages": 14,
    "start": 16
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "아슬아슬하게 탈출",
+   "label": "3",
    "count": 3,
    "pages": 22,
    "start": 30
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "지하 학교 발견!",
+   "label": "4",
    "count": 3,
    "pages": 26,
    "start": 52
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "끌려가는 아이들",
+   "label": "5",
    "count": 3,
    "pages": 15,
    "start": 78
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "깐따라야, 도와줘!",
+   "label": "6",
    "count": 2,
    "pages": 22,
    "start": 93
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "인공지능을 파괴하라",
+   "label": "7",
    "count": 2,
    "pages": 16,
    "start": 115
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "용감한 세 아이",
+   "label": "8",
    "count": 2,
    "pages": 13,
    "start": 131
@@ -66,14 +74,16 @@
   {
    "no": 9,
    "title": "학교를 다시 짓자!",
+   "label": "9",
    "count": 2,
    "pages": 10,
    "start": 144
   }
  ],
- "updatedAt": 1796541727578,
+ "updatedAt": 1797679116681,
  "createdAt": 1796535658623,
- "intro": "",
+ "intro": "인공지능이 지식을 알려 준다며 학교가 사라진 세상. 상진이와 민지가 그 세상의 비밀을 알아 가는 고정욱 작가의 동화예요.",
+ "cover": "covers/bmxbey1z3lj4em.jpg",
  "questions": [
   {
    "id": "xmxbihqif2q6rt",
@@ -390,6 +400,5 @@
    "d": 1,
    "p": 149
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,7 +4,7 @@
  "author": "요한나 슈피리 원작",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmx9x5pjapnfkx.jpg",
+ "tl": 4,
  "count": 39,
  "chapters": [
   {
@@ -112,9 +112,10 @@
    "start": 114
   }
  ],
- "updatedAt": 1797139349930,
+ "updatedAt": 1797679116681,
  "createdAt": 1796445316486,
- "intro": "",
+ "intro": "알프스 산속 할아버지에게 맡겨진 하이디가 페터, 염소들과 자연 속에서 지내요. 이후 도시 프랑크푸르트로 가며 이야기가 이어지는 명작이에요.",
+ "cover": "covers/bmx9x5pjapnfkx.jpg",
  "questions": [
   {
    "id": "xx2wqe4nawz7vw",
@@ -701,6 +702,5 @@
    "d": 3,
    "p": 127
   }
- ],
- "tl": 4
+ ]
 }

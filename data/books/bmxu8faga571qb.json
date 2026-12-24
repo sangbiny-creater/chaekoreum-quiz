@@ -4,7 +4,7 @@
  "author": "정란희 글, 한호진 그림",
  "publisher": "키다리",
  "lang": "ko",
- "cover": "covers/bmxu8faga571qb.jpg",
+ "tl": 3,
  "count": 20,
  "chapters": [
   {
@@ -48,9 +48,10 @@
    "start": 80
   }
  ],
- "updatedAt": 1797673732491,
+ "updatedAt": 1797679116681,
  "createdAt": 1797673562794,
- "intro": "",
+ "intro": "초대받은 아이만 갈 수 있는 이상한 장난감 백화점과 단추 마녀! 멋진 인형을 갖고 싶은 수인이가 백화점의 비밀에 다가가는 판타지 동화예요.",
+ "cover": "covers/bmxu8faga571qb.jpg",
  "questions": [
   {
    "id": "xmxu8iu665fpfg",
@@ -352,6 +353,5 @@
    "d": 2,
    "p": 97
   }
- ],
- "tl": 3
+ ]
 }

@@ -4,12 +4,13 @@
  "author": "나은 동화, 보람 그림",
  "publisher": "창비",
  "lang": "ko",
- "cover": "covers/bmxjxe56fzcqro.jpg",
+ "tl": 3,
  "count": 15,
  "chapters": [
   {
    "no": 1,
    "title": "스피노의 비밀이 궁금해",
+   "label": "1",
    "count": 2,
    "pages": 9,
    "start": 2
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "내 사과를 부탁해",
+   "label": "2",
    "count": 4,
    "pages": 20,
    "start": 11
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "선생님의 정체가 궁금해",
+   "label": "3",
    "count": 4,
    "pages": 23,
    "start": 31
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "일하는 엄마가 궁금해",
+   "label": "4",
    "count": 3,
    "pages": 15,
    "start": 54
@@ -38,14 +42,16 @@
   {
    "no": 5,
    "title": "눈사람이 태어나고",
+   "label": "5",
    "count": 2,
    "pages": 8,
    "start": 69
   }
  ],
- "updatedAt": 1797051405227,
+ "updatedAt": 1797679116681,
  "createdAt": 1797050371767,
- "intro": "",
+ "intro": "잘못을 숨긴 유주와 수민이가 펑펑의 안경점을 찾아와요. 들키지 않아도 마음에 남는 잘못과 용기 있는 고백을 다룬 펑펑 세 번째 이야기예요.",
+ "cover": "covers/bmxjxe56fzcqro.jpg",
  "questions": [
   {
    "id": "xmxjy07dhizb9s",
@@ -272,6 +278,5 @@
    "d": 2,
    "p": 76
   }
- ],
- "tl": 3
+ ]
 }

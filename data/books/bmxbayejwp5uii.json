@@ -4,12 +4,13 @@
  "author": "마크 트웨인 원작, 무라오카 하나코 편역, 무라오카 미에 편저, 양수현 번역",
  "publisher": "은하수 미디어",
  "lang": "ko",
- "cover": "covers/bmxbayejwp5uii.jpg",
+ "tl": 3,
  "count": 28,
  "chapters": [
   {
    "no": 1,
    "title": "같은 날 태어난 두 아이",
+   "label": "1",
    "count": 2,
    "pages": 7,
    "start": 3
@@ -17,6 +18,7 @@
   {
    "no": 2,
    "title": "왕자와 톰의 만남",
+   "label": "2",
    "count": 2,
    "pages": 12,
    "start": 10
@@ -24,6 +26,7 @@
   {
    "no": 3,
    "title": "왕자가 된 거지 톰",
+   "label": "3",
    "count": 2,
    "pages": 12,
    "start": 22
@@ -31,6 +34,7 @@
   {
    "no": 4,
    "title": "거지가 된 왕자",
+   "label": "4",
    "count": 3,
    "pages": 12,
    "start": 34
@@ -38,6 +42,7 @@
   {
    "no": 5,
    "title": "왕자를 구한 헨든",
+   "label": "5",
    "count": 2,
    "pages": 13,
    "start": 46
@@ -45,6 +50,7 @@
   {
    "no": 6,
    "title": "영국의 왕이 된 톰",
+   "label": "6",
    "count": 3,
    "pages": 15,
    "start": 59
@@ -52,6 +58,7 @@
   {
    "no": 7,
    "title": "숲에서 길을 잃은 왕자",
+   "label": "7",
    "count": 3,
    "pages": 13,
    "start": 74
@@ -59,6 +66,7 @@
   {
    "no": 8,
    "title": "위기의 순간",
+   "label": "8",
    "count": 2,
    "pages": 8,
    "start": 87
@@ -66,6 +74,7 @@
   {
    "no": 9,
    "title": "헨든의 고향으로",
+   "label": "9",
    "count": 2,
    "pages": 7,
    "start": 95
@@ -73,6 +82,7 @@
   {
    "no": 10,
    "title": "대관식 날",
+   "label": "10",
    "count": 2,
    "pages": 5,
    "start": 102
@@ -80,6 +90,7 @@
   {
    "no": 11,
    "title": "두 명의 왕자",
+   "label": "11",
    "count": 3,
    "pages": 14,
    "start": 107
@@ -87,14 +98,16 @@
   {
    "no": 12,
    "title": "국왕 에드워드 6세",
+   "label": "12",
    "count": 2,
    "pages": 8,
    "start": 121
   }
  ],
- "updatedAt": 1796529918865,
+ "updatedAt": 1797679116681,
  "createdAt": 1796528956460,
- "intro": "",
+ "intro": "같은 날 태어난 거지 소년 톰과 에드워드 왕자가 우연히 옷을 바꿔 입으며 서로의 삶을 살게 돼요. 마크 트웨인의 명작을 어린이용으로 옮긴 책이에요.",
+ "cover": "covers/bmxbayejwp5uii.jpg",
  "questions": [
   {
    "id": "xmxbbf4bazbzdp",
@@ -516,6 +529,5 @@
    "d": 2,
    "p": 124
   }
- ],
- "tl": 3
+ ]
 }
