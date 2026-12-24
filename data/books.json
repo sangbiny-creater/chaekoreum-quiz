@@ -9491,6 +9491,37 @@
    "cover": "covers/bmxvtd82nthln.jpg"
   },
   {
+   "id": "bmy263s72te9f1",
+   "title": "브레드 이발소 1",
+   "author": "몬스터스튜디오",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "빅헤드",
+     "label": "1",
+     "count": 5,
+     "pages": 34,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "베이커리타운의 이발사",
+     "label": "2",
+     "count": 6,
+     "pages": 5,
+     "start": 44
+    }
+   ],
+   "updatedAt": 1798153403823,
+   "createdAt": 1798153403823,
+   "intro": "빵과 케이크들이 모여 사는 베이커리타운에 천재 이발사 브레드의 이발소가 있어요. 머리가 너무 커서 놀림받는 컵케이크 빅헤드, 아빠의 이발소를 살리려고 도전장을 내민 건빵소년이 차례로 찾아오지요. 브레드는 이들을 어떻게 맞이할까요?",
+   "cover": "covers/bmy263s72te9f1.jpg"
+  },
+  {
    "id": "bmxu65j0mp7xkb",
    "title": "블랙홀이 땅콩만 하다고?",
    "author": "신나군 글, 윤봉선 그림",
