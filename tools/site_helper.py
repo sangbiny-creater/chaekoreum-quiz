@@ -24,7 +24,9 @@ META_KEYS = ["id", "title", "author", "publisher", "lang", "tl", "level", "curr"
 Q_KEYS = ["id", "chapter", "no", "question", "choices", "answer", "d", "p"]
 CH_KEYS = ["no", "title", "label", "count", "pages", "start"]
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{4,64}$")
-PUBLISH_PATHS = ["data", "covers", "books", "sitemap.xml", "llms.txt", "index.html", "guide"]
+# build_seo.py 가 만드는 파일은 모두 여기 있어야 사이트에 올라간다
+PUBLISH_PATHS = ["data", "covers", "books", "series", "theme", "grade", "guide",
+                 "index.html", "404.html", "feed.xml", "llms.txt", "sitemap*.xml"]
 
 
 def git(*args):
