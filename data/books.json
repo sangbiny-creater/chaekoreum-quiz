@@ -4449,6 +4449,93 @@
    "cover": "covers/bmy16erhphdq18.jpg"
   },
   {
+   "id": "bmy1be7cn414w9",
+   "title": "다판다 편의점 3",
+   "author": "강효미 글, 밤코 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "새로운 사장님",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "사장님 마음대로?",
+     "label": "2",
+     "count": 3,
+     "pages": 10,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "달라진 둥둥",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "3분 멈춰 컵라면",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 38
+    },
+    {
+     "no": 5,
+     "title": "내 동생 망고",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 50
+    },
+    {
+     "no": 6,
+     "title": "두둥처럼",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 58
+    },
+    {
+     "no": 7,
+     "title": "다시 사장님 마음대로",
+     "label": "7",
+     "count": 3,
+     "pages": 14,
+     "start": 68
+    },
+    {
+     "no": 8,
+     "title": "마지막 인사",
+     "label": "8",
+     "count": 3,
+     "pages": 14,
+     "start": 82
+    },
+    {
+     "no": 9,
+     "title": "두둥은 어디로?",
+     "label": "9",
+     "count": 1,
+     "pages": 5,
+     "start": 96
+    }
+   ],
+   "updatedAt": 1798101830624,
+   "createdAt": 1798101830624,
+   "intro": "다판다 편의점의 사장님이 바뀌었어요. 빠르고 친절한 새 사장님 둥둥에게 최고가 신기한 컵라면을 사 가지요. 면이 익는 3분 동안 온 세상이 멈춘다면 무엇을 하고 싶을까요? 최고에게는 꼭 멈추고 싶은 시간이 찾아와요.",
+   "cover": "covers/bmy1be7cn414w9.jpg"
+  },
+  {
    "id": "bmxu8faga571qb",
    "title": "단추마녀의 징글징글 백화점",
    "author": "정란희 글, 한호진 그림",
