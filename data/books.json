@@ -2899,6 +2899,45 @@
    "tl": 1
   },
   {
+   "id": "bmxywtewg03p7b",
+   "title": "나는 혼자가 더 편해",
+   "author": "박윤경 글, 윤의석 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 혼자 하고 싶어",
+     "label": "1",
+     "count": 4,
+     "pages": 19,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제2장 나 좀 도와줄래?",
+     "label": "2",
+     "count": 4,
+     "pages": 29,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "제3장 우리가 같이 한 거야!",
+     "label": "3",
+     "count": 4,
+     "pages": 23,
+     "start": 49
+    }
+   ],
+   "updatedAt": 1798081846738,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03p7b.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxynqj8b01849",
    "title": "나랑 거래할래?",
    "author": "이분희 글, 심윤정 그림",
@@ -4535,6 +4574,45 @@
    "intro": ""
   },
   {
+   "id": "bmxywtewg03o6a",
+   "title": "더러운 게 어때서?",
+   "author": "박비소리 글, 최지영 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 세수는 귀찮아",
+     "label": "1",
+     "count": 4,
+     "pages": 22,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제2장 더러운 건 병균이 좋아해",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "제3장 우리는 모두 깨끗하고 단정한 친구",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 49
+    }
+   ],
+   "updatedAt": 1798081846738,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03o6a.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxdaz61d5ycap",
    "title": "도서관에 간 외계인",
    "author": "박미숙 최향숙 글, 김중석 그림",
@@ -4747,6 +4825,29 @@
    "updatedAt": 1797776166121,
    "createdAt": 1797769204740,
    "cover": "covers/bmxvtd82g6sjq.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxywtewg03k26",
+   "title": "도토리 쫑이의 봄 여름 가을 겨울",
+   "author": "장영복 글, 주리 그림",
+   "publisher": "위즈덤하우스",
+   "lang": "ko",
+   "tl": 2,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 32,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798081846738,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03k26.jpg",
    "intro": ""
   },
   {
@@ -7017,6 +7118,29 @@
    "tl": 3
   },
   {
+   "id": "bmxywtewg03l37",
+   "title": "미안해, 독도 강치야!",
+   "author": "윤문영 글·그림",
+   "publisher": "파랑새",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 17,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798081846738,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03l37.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxbuq47okuo5n",
    "title": "미야옹 마음 분식점1 - 좀비개가 나타나는 골목",
    "author": "주미 글, 안병현 그림",
@@ -7370,6 +7494,45 @@
    "createdAt": 1796650137433,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmxywtewg03q8c",
+   "title": "발표 안 하면 안 될까?",
+   "author": "이현주 글, 천필연 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 발표 시간이 제일 싫어",
+     "label": "1",
+     "count": 4,
+     "pages": 20,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제2장 가슴이 두근두근, 다리가 후들후들",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "제3장 발표도 욕심 부리면 안 돼",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 45
+    }
+   ],
+   "updatedAt": 1798081861598,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03q8c.jpg",
+   "intro": ""
   },
   {
    "id": "bmxyw38z002l38",
@@ -15077,6 +15240,45 @@
    "tl": 3
   },
   {
+   "id": "bmxywtewg03r9d",
+   "title": "왜 나만 시간이 없어!",
+   "author": "박윤경 글, 혜경 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 3,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 시간을 돌릴 수 있다면",
+     "label": "1",
+     "count": 4,
+     "pages": 20,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제2장 시간 일기가 뭐야?",
+     "label": "2",
+     "count": 4,
+     "pages": 33,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "제3장 시간도 관리가 필요해",
+     "label": "3",
+     "count": 3,
+     "pages": 16,
+     "start": 54
+    }
+   ],
+   "updatedAt": 1798081846738,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03r9d.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmx8n84gha602d",
    "title": "요괴 객주 호원각",
    "author": "글 신은경, 그림 신소현",
@@ -21157,6 +21359,69 @@
    "createdAt": 1796365063208,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmxywtewg03m48",
+   "title": "초능력 사용법",
+   "author": "김경미 글, 김준영 그림",
+   "publisher": "잇츠북어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이상한 아이가 전학 왔다",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "마음에 안 들어",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "초능력이 있다고?",
+     "label": "3",
+     "count": 2,
+     "pages": 13,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "증거를 보여 봐",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 31
+    },
+    {
+     "no": 5,
+     "title": "날아라 자전거",
+     "label": "5",
+     "count": 2,
+     "pages": 12,
+     "start": 40
+    },
+    {
+     "no": 6,
+     "title": "초능력 사용법",
+     "label": "6",
+     "count": 2,
+     "pages": 12,
+     "start": 52
+    }
+   ],
+   "updatedAt": 1798081846738,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03m48.jpg",
+   "intro": ""
   },
   {
    "id": "bmxywbj8w02wej",

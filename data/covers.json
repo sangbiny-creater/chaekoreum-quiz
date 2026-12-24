@@ -2127,6 +2127,48 @@
    "kind": "preview",
    "goods": "124188664",
    "at": "2026-12-24"
+  },
+  "bmxywtewg03r9d": {
+   "at": "2026-12-23",
+   "goods": "58577910",
+   "kind": "preview",
+   "src": "yes24"
+  },
+  "bmxywtewg03q8c": {
+   "at": "2026-12-23",
+   "goods": "36860886",
+   "kind": "goods",
+   "src": "yes24"
+  },
+  "bmxywtewg03p7b": {
+   "at": "2026-12-23",
+   "goods": "25144377",
+   "kind": "preview",
+   "src": "yes24"
+  },
+  "bmxywtewg03o6a": {
+   "at": "2026-12-23",
+   "goods": "19954453",
+   "kind": "preview",
+   "src": "yes24"
+  },
+  "bmxywtewg03m48": {
+   "at": "2026-12-23",
+   "goods": "111680813",
+   "kind": "preview",
+   "src": "yes24"
+  },
+  "bmxywtewg03l37": {
+   "at": "2026-12-23",
+   "goods": "37250893",
+   "kind": "goods",
+   "src": "yes24"
+  },
+  "bmxywtewg03k26": {
+   "at": "2026-12-23",
+   "goods": "56333777",
+   "kind": "goods",
+   "src": "yes24"
   }
  }
 }
