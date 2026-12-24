@@ -9176,6 +9176,109 @@
    "cover": "covers/bmxx98aph00b8j.jpg"
   },
   {
+   "id": "bmy1xwbgt9tx9k",
+   "title": "별별 주스 가게",
+   "author": "박은아 글, 김수빈 그림",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 3,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "신비한 주스 가게",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "공짜 주스 쿠폰",
+     "label": "2",
+     "count": 2,
+     "pages": 11,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "똘똘 주스",
+     "label": "3",
+     "count": 2,
+     "pages": 9,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "쌩쌩 주스",
+     "label": "4",
+     "count": 2,
+     "pages": 13,
+     "start": 37
+    },
+    {
+     "no": 5,
+     "title": "수상해! 방지윤",
+     "label": "5",
+     "count": 2,
+     "pages": 7,
+     "start": 50
+    },
+    {
+     "no": 6,
+     "title": "랄라 주스",
+     "label": "6",
+     "count": 2,
+     "pages": 11,
+     "start": 57
+    },
+    {
+     "no": 7,
+     "title": "이런 주스는 싫어",
+     "label": "7",
+     "count": 2,
+     "pages": 10,
+     "start": 68
+    },
+    {
+     "no": 8,
+     "title": "가게 주인의 서비스",
+     "label": "8",
+     "count": 1,
+     "pages": 5,
+     "start": 78
+    },
+    {
+     "no": 9,
+     "title": "활짝 주스의 능력",
+     "label": "9",
+     "count": 2,
+     "pages": 6,
+     "start": 83
+    },
+    {
+     "no": 10,
+     "title": "주스의 비밀",
+     "label": "10",
+     "count": 2,
+     "pages": 6,
+     "start": 89
+    },
+    {
+     "no": 11,
+     "title": "그날 밤의 이야기",
+     "label": "11",
+     "count": 1,
+     "pages": 5,
+     "start": 95
+    }
+   ],
+   "updatedAt": 1798139616702,
+   "createdAt": 1798139616702,
+   "intro": "전학 온 지윤이는 친구를 사귀고 싶지만 말을 걸기가 쉽지 않아요. 그러다 소원을 빌면 마법 주스를 살 수 있는 별별 주스 가게를 찾게 되지요. 똘똘 주스, 쌩쌩 주스, 랄라 주스를 마시면 지윤이는 인기 많은 아이가 될 수 있을까요?",
+   "cover": "covers/bmy1xwbgt9tx9k.jpg"
+  },
+  {
    "id": "bmxubvpzkfcdbd",
    "title": "별이 된 라이카",
    "author": "박병철 글, 신슬기 그림",
