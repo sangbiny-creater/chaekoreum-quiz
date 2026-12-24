@@ -7,7 +7,7 @@
 - [독서 안내](https://book.brown-crab.com/guide/)
 
 ## 시리즈·주제
-- [떡집 시리즈](https://book.brown-crab.com/series/tteokjip/): 5권
+- [떡집 시리즈](https://book.brown-crab.com/series/tteokjip/): 6권
 - [엽기과학자 프래니 시리즈](https://book.brown-crab.com/series/franny/): 10권
 - [개냥이 수사대 시리즈](https://book.brown-crab.com/series/gaenyang/): 3권
 - [무민 시리즈](https://book.brown-crab.com/series/moomin/): 6권
@@ -36,7 +36,7 @@
 ## 독서 퀴즈가 있는 책
 - [(괄호)의 비밀](https://book.brown-crab.com/books/bmxvtd825vlvi/) — 임화선 글, 노아 그림, 13문제
 - [2학년 3반 오지랖 오지영](https://book.brown-crab.com/books/bmxjz3yr4i5jyz/) — 윤정 글, 서영 그림, 15문제
-- [5월의 1학년](https://book.brown-crab.com/books/bmxdavkxx0aq6f/) — 인숙민 글, 차상미 그림, 13문제
+- [5월의 1학년](https://book.brown-crab.com/books/bmxdavkxx0aq6f/) — 안수민 글, 차상미 그림, 13문제
 - [6학년 복면 클럽 1](https://book.brown-crab.com/books/bmxynqj8b01kgl/) — 마커스 에머슨 글·그림, 최린 옮김, 32문제
 - [6학년 복면 클럽 2](https://book.brown-crab.com/books/bmxynqj8b01lhm/) — 마커스 에머슨 글·그림, 최린 옮김, 42문제
 - [6학년 복면 클럽 3](https://book.brown-crab.com/books/bmxynqj8b01min/) — 마커스 에머슨 글·그림, 최린 옮김, 54문제
@@ -100,6 +100,7 @@
 - [단추마녀의 징글징글 백화점](https://book.brown-crab.com/books/bmxu8faga571qb/) — 정란희 글, 한호진 그림, 20문제
 - [달려라, 별!](https://book.brown-crab.com/books/bmxvtd82ci8yj/) — 김하은 글, 이장미 그림, 53문제
 - [달인만두 한판이요!](https://book.brown-crab.com/books/bmxu62enzr6q64/) — 송혜수 글, 란탄 그림, 30문제
+- [달콩이네 떡집](https://book.brown-crab.com/books/bmy147sdr036ot/) — 김리리 글, 김이랑 그림, 6문제
 - [대장 멧돼지 곳니](https://book.brown-crab.com/books/bmxvtd824bmzh/) — 홍종의 글, 이은천 그림, 41문제
 - [더러운 게 어때서?](https://book.brown-crab.com/books/bmxywtewg03o6a/) — 박비소리 글, 최지영 그림, 12문제
 - [도서관에 간 외계인](https://book.brown-crab.com/books/bmxdaz61d5ycap/) — 박미숙 최향숙 글, 김중석 그림, 4문제
@@ -281,6 +282,9 @@
 - [요괴의 아이를 키우고 있습니다1](https://book.brown-crab.com/books/bmy0yo4ju02tbg/) — 히로시마 레이코 글, 미노루 그림, 김지영 옮김, 40문제
 - [요괴의 아이를 키우고 있습니다2](https://book.brown-crab.com/books/bmy0yso8002uch/) — 히로시마 레이코 글, 미노루 그림, 김지영 옮김, 44문제
 - [요괴의 아이를 키우고 있습니다3](https://book.brown-crab.com/books/bmy0yso8002vdi/) — 히로시마 레이코 글, 미노루 그림, 김지영 옮김, 34문제
+- [요괴의 아이를 키우고 있습니다4](https://book.brown-crab.com/books/bmy147sdr033lq/) — 히로시마 레이코 글, 미노루 그림, 김지영 옮김, 38문제
+- [요괴의 아이를 키우고 있습니다5](https://book.brown-crab.com/books/bmy147sdr034mr/) — 히로시마 레이코 글, 미노루 그림, 김지영 옮김, 51문제
+- [요괴의 아이를 키우고 있습니다6](https://book.brown-crab.com/books/bmy147sdr035ns/) — 히로시마 레이코 글, 미노루 그림, 김지영 옮김, 47문제
 - [요주의 인물](https://book.brown-crab.com/books/bmx8wca5j0rety/) — 황지영 글, 볼키드 그림, 38문제
 - [욕 좀 하는 이유나3 - 유나가 랩을 한다](https://book.brown-crab.com/books/bmxud074qdth2f/) — 류재향 글, 이덕화 그림, 18문제
 - [용돈은 항상 부족해!](https://book.brown-crab.com/books/bmxvtd82q597v/) — 이현주 글, 선영란 그림, 14문제

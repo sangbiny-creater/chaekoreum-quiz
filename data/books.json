@@ -137,7 +137,7 @@
   {
    "id": "bmxdavkxx0aq6f",
    "title": "5월의 1학년",
-   "author": "인숙민 글, 차상미 그림",
+   "author": "안수민 글, 차상미 그림",
    "publisher": "소원나무",
    "lang": "ko",
    "tl": 3,
@@ -184,7 +184,7 @@
      "start": 56
     }
    ],
-   "updatedAt": 1797679116681,
+   "updatedAt": 1798090570092,
    "createdAt": 1796649757125,
    "intro": "코로나바이러스 때문에 5월에야 입학식을 하게 된 하윤이가 진주와 친구가 되어요. 격리를 겪은 친구를 대하는 마음을 돌아보게 하는 1학년 학교생활 이야기예요.",
    "cover": "covers/bmxdavkxx0aq6f.jpg"
@@ -4653,6 +4653,29 @@
    "createdAt": 1797669602495,
    "intro": "할아버지가 돌아가신 뒤 아빠가 만든 만두 맛이 달라졌대요. 뜸이가 가게의 맛과 단골손님을 지키려고 나서는 유쾌한 동화예요.",
    "cover": "covers/bmxu62enzr6q64.jpg"
+  },
+  {
+   "id": "bmy147sdr036ot",
+   "title": "달콩이네 떡집",
+   "author": "김리리 글, 김이랑 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 6,
+     "pages": 51,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798089757551,
+   "createdAt": 1798089757551,
+   "intro": "유기견 센터에서 온 달콩이는 말썽만 피우고 봉구에게 마음을 열지 않아요. 달콩이와 헤어지게 될까 봐 걱정하던 봉구 앞에 신기한 떡집이 나타나요. 서로를 알아 가는 따뜻한 떡집 시리즈예요.",
+   "cover": "covers/bmy147sdr036ot.jpg"
   },
   {
    "id": "bmxvtd824bmzh",
@@ -16272,6 +16295,347 @@
    "createdAt": 1798080654240,
    "intro": "요괴 돌보미 야스케의 집에 정체를 알 수 없는 아가씨가 찾아와요. 날마다 싸우는 삼 형제와 길 잃은 수세미까지 손님도 가지가지지요. 요괴들의 사연을 담은 세 번째 이야기예요.",
    "cover": "covers/bmy0yso8002vdi.jpg"
+  },
+  {
+   "id": "bmy147sdr033lq",
+   "title": "요괴의 아이를 키우고 있습니다4",
+   "author": "히로시마 레이코 글, 미노루 그림, 김지영 옮김",
+   "publisher": "넥서스Friends",
+   "lang": "ko",
+   "tl": 5,
+   "count": 38,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "서장",
+     "label": "1",
+     "count": 2,
+     "pages": 3,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "센키치의 소원",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 4
+    },
+    {
+     "no": 3,
+     "title": "구로모리가 맡긴 아이",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "하지카미",
+     "label": "4",
+     "count": 4,
+     "pages": 31,
+     "start": 58
+    },
+    {
+     "no": 5,
+     "title": "규조의 딸",
+     "label": "5",
+     "count": 4,
+     "pages": 27,
+     "start": 89
+    },
+    {
+     "no": 6,
+     "title": "재회",
+     "label": "6",
+     "count": 4,
+     "pages": 32,
+     "start": 116
+    },
+    {
+     "no": 7,
+     "title": "진실",
+     "label": "7",
+     "count": 4,
+     "pages": 27,
+     "start": 148
+    },
+    {
+     "no": 8,
+     "title": "사쿠노미야의 경고",
+     "label": "8",
+     "count": 4,
+     "pages": 17,
+     "start": 175
+    },
+    {
+     "no": 9,
+     "title": "강한 힘을 찾아서",
+     "label": "9",
+     "count": 4,
+     "pages": 16,
+     "start": 192
+    },
+    {
+     "no": 10,
+     "title": "대요괴의 힘",
+     "label": "10",
+     "count": 4,
+     "pages": 18,
+     "start": 208
+    }
+   ],
+   "updatedAt": 1798089757551,
+   "createdAt": 1798089757551,
+   "intro": "요괴 돌보미 야스케에게 구로모리가 수수께끼 같은 아이를 맡기고 가요. 쌍둥이의 아빠 규조에게는 또 다른 딸 이야기도 숨어 있지요. 소중한 사람을 지키려는 마음을 그린 네 번째 이야기예요.",
+   "cover": "covers/bmy147sdr033lq.jpg"
+  },
+  {
+   "id": "bmy147sdr034mr",
+   "title": "요괴의 아이를 키우고 있습니다5",
+   "author": "히로시마 레이코 글, 미노루 그림, 김지영 옮김",
+   "publisher": "넥서스Friends",
+   "lang": "ko",
+   "tl": 5,
+   "count": 51,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "1. 주로 사건",
+     "label": "1",
+     "count": 4,
+     "pages": 13,
+     "start": 2
+    },
+    {
+     "no": 3,
+     "title": "2. 수척해진 아세비",
+     "label": "2",
+     "count": 4,
+     "pages": 13,
+     "start": 15
+    },
+    {
+     "no": 4,
+     "title": "3. 넘쳐흐르는 마음",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 28
+    },
+    {
+     "no": 5,
+     "title": "4. 아세비의 부활과 야스케의 산책",
+     "label": "4",
+     "count": 4,
+     "pages": 14,
+     "start": 44
+    },
+    {
+     "no": 6,
+     "title": "5. 수상한 손님",
+     "label": "5",
+     "count": 4,
+     "pages": 18,
+     "start": 58
+    },
+    {
+     "no": 7,
+     "title": "6. 파계승 겐라쿠",
+     "label": "6",
+     "count": 3,
+     "pages": 10,
+     "start": 76
+    },
+    {
+     "no": 8,
+     "title": "7. 가여운 가라스텐구들",
+     "label": "7",
+     "count": 4,
+     "pages": 18,
+     "start": 86
+    },
+    {
+     "no": 9,
+     "title": "8. 히메가미의 속삭임",
+     "label": "8",
+     "count": 4,
+     "pages": 13,
+     "start": 104
+    },
+    {
+     "no": 10,
+     "title": "9. 붙잡힌 자들",
+     "label": "9",
+     "count": 4,
+     "pages": 20,
+     "start": 117
+    },
+    {
+     "no": 11,
+     "title": "10. 전투",
+     "label": "10",
+     "count": 4,
+     "pages": 25,
+     "start": 137
+    },
+    {
+     "no": 12,
+     "title": "11. 주로의 이야기",
+     "label": "11",
+     "count": 4,
+     "pages": 16,
+     "start": 162
+    },
+    {
+     "no": 13,
+     "title": "에필로그",
+     "label": "12",
+     "count": 2,
+     "pages": 2,
+     "start": 178
+    },
+    {
+     "no": 14,
+     "title": "열흘간의 기억",
+     "label": "13",
+     "count": 2,
+     "pages": 7,
+     "start": 180
+    },
+    {
+     "no": 15,
+     "title": "예기치 못한 조력자",
+     "label": "14",
+     "count": 4,
+     "pages": 21,
+     "start": 187
+    }
+   ],
+   "updatedAt": 1798089757551,
+   "createdAt": 1798089757551,
+   "intro": "중매쟁이 주로가 강력한 힘을 품고 사라지자 요괴 세계가 발칵 뒤집혀요. 야스케와 센키치 형제도 커다란 사건에 휘말리지요. 형제의 믿음과 우정이 시험대에 오르는 다섯 번째 이야기예요.",
+   "cover": "covers/bmy147sdr034mr.jpg"
+  },
+  {
+   "id": "bmy147sdr035ns",
+   "title": "요괴의 아이를 키우고 있습니다6",
+   "author": "히로시마 레이코 글, 미노루 그림, 김지영 옮김",
+   "publisher": "넥서스Friends",
+   "lang": "ko",
+   "tl": 5,
+   "count": 47,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 2,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "1. 결투장",
+     "label": "1",
+     "count": 4,
+     "pages": 12,
+     "start": 3
+    },
+    {
+     "no": 3,
+     "title": "2. 저주받은 쓰쿠요",
+     "label": "2",
+     "count": 4,
+     "pages": 13,
+     "start": 15
+    },
+    {
+     "no": 4,
+     "title": "3. 쓰키나",
+     "label": "3",
+     "count": 4,
+     "pages": 14,
+     "start": 28
+    },
+    {
+     "no": 5,
+     "title": "4. 시로모리",
+     "label": "4",
+     "count": 3,
+     "pages": 11,
+     "start": 42
+    },
+    {
+     "no": 6,
+     "title": "5. 홍역과 형제",
+     "label": "5",
+     "count": 4,
+     "pages": 12,
+     "start": 53
+    },
+    {
+     "no": 7,
+     "title": "6. 센키치와 오미쓰",
+     "label": "6",
+     "count": 4,
+     "pages": 17,
+     "start": 65
+    },
+    {
+     "no": 8,
+     "title": "7. 겐라쿠와 아오베에",
+     "label": "7",
+     "count": 4,
+     "pages": 23,
+     "start": 82
+    },
+    {
+     "no": 9,
+     "title": "8. 말도 안 되는 부탁",
+     "label": "8",
+     "count": 4,
+     "pages": 37,
+     "start": 105
+    },
+    {
+     "no": 10,
+     "title": "9. 야만바의 아이",
+     "label": "9",
+     "count": 4,
+     "pages": 25,
+     "start": 142
+    },
+    {
+     "no": 11,
+     "title": "10. 마이즈루",
+     "label": "10",
+     "count": 4,
+     "pages": 22,
+     "start": 167
+    },
+    {
+     "no": 12,
+     "title": "11. 두 개의 꿈",
+     "label": "11",
+     "count": 4,
+     "pages": 21,
+     "start": 189
+    },
+    {
+     "no": 13,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 3,
+     "start": 210
+    }
+   ],
+   "updatedAt": 1798089757551,
+   "createdAt": 1798089757551,
+   "intro": "요괴 봉행 쓰쿠요에게 화난 요괴의 결투장이 날아와요. 뜻밖의 저주에 걸린 쓰쿠요와, 진짜 요괴가 되고 싶은 야만바의 아이 이치로타까지 만나요. 피보다 진한 가족의 마음을 담은 여섯 번째 이야기예요.",
+   "cover": "covers/bmy147sdr035ns.jpg"
   },
   {
    "id": "bmx8wca5j0rety",
