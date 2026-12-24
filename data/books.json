@@ -25397,6 +25397,69 @@
    "cover": "covers/bmy1g0ch2ypm5p.jpg"
   },
   {
+   "id": "bmy1ltfnkkh42o",
+   "title": "호랑이 빵집 2",
+   "author": "서지원 글, 홍그림 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "인기 폭발, 호랑이 빵집!",
+     "label": "1",
+     "count": 4,
+     "pages": 23,
+     "start": 14
+    },
+    {
+     "no": 2,
+     "title": "청동 방울 도난 사건",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 37
+    },
+    {
+     "no": 3,
+     "title": "범인을 찾아라!",
+     "label": "3",
+     "count": 4,
+     "pages": 7,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "휘파람 도둑단",
+     "label": "4",
+     "count": 4,
+     "pages": 15,
+     "start": 66
+    },
+    {
+     "no": 5,
+     "title": "신단 마을을 지켜라!",
+     "label": "5",
+     "count": 4,
+     "pages": 23,
+     "start": 81
+    },
+    {
+     "no": 6,
+     "title": "신단일보 특별 인터뷰",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 104
+    }
+   ],
+   "updatedAt": 1798119331572,
+   "createdAt": 1798119331572,
+   "intro": "여우 누이가 사라진 신단 마을에 다시 수상한 일이 벌어져요. 공 여사의 청동 방울이 없어지고, 호 셰프가 범인으로 몰리고 말지요. 호 셰프와 람이, 동이는 누명을 벗고 휘파람 도둑단에게서 마을을 지킬 수 있을까요?",
+   "cover": "covers/bmy1ltfnkkh42o.jpg"
+  },
+  {
    "id": "bmy1kh51tzgrmh",
    "title": "호랑이 빵집 3",
    "author": "서지원 글, 홍그림 그림",
