@@ -1915,6 +1915,117 @@
    "intro": ""
   },
   {
+   "id": "bmy0ydlr502p7c",
+   "title": "고양이털 호텔",
+   "author": "차율이 글, 오승민 그림",
+   "publisher": "고래가숨쉬는도서관",
+   "lang": "ko",
+   "tl": 4,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1 길고양이 세세",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2 고양이털 호텔",
+     "label": "2",
+     "count": 2,
+     "pages": 8,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "3 골골 카페",
+     "label": "3",
+     "count": 2,
+     "pages": 6,
+     "start": 15
+    },
+    {
+     "no": 4,
+     "title": "4 꾹꾹이 빵집",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 21
+    },
+    {
+     "no": 5,
+     "title": "5 발라당 가구점",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 30
+    },
+    {
+     "no": 6,
+     "title": "6 똥꼬발랄 장난감 샵",
+     "label": "6",
+     "count": 2,
+     "pages": 7,
+     "start": 35
+    },
+    {
+     "no": 7,
+     "title": "7 오뜨꾸뛰르 복슬 양장점",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 42
+    },
+    {
+     "no": 8,
+     "title": "8 얌얌 레스토랑",
+     "label": "8",
+     "count": 2,
+     "pages": 6,
+     "start": 50
+    },
+    {
+     "no": 9,
+     "title": "9 우다다 스포츠 센터와 맛동산 화장실",
+     "label": "9",
+     "count": 2,
+     "pages": 9,
+     "start": 56
+    },
+    {
+     "no": 10,
+     "title": "10 하악 사우나와 궁디팡팡 안마 시술소",
+     "label": "10",
+     "count": 3,
+     "pages": 9,
+     "start": 65
+    },
+    {
+     "no": 11,
+     "title": "11 뿜뿌리아 공주",
+     "label": "11",
+     "count": 3,
+     "pages": 11,
+     "start": 74
+    },
+    {
+     "no": 12,
+     "title": "12 집사의 세계",
+     "label": "12",
+     "count": 4,
+     "pages": 12,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1798080145440,
+   "createdAt": 1798080145440,
+   "cover": "covers/bmy0ydlr502p7c.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxywtewg042ko",
    "title": "괴롭히려고 한 건 아니야!",
    "author": "김영숙 글, 정경아 그림",
@@ -3448,6 +3559,45 @@
    "tl": 3
   },
   {
+   "id": "bmxywtewg03sae",
+   "title": "내가 하는 말이 왜 나빠?",
+   "author": "이현주 글, 최지영 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 내가 뭘 잘못했어?",
+     "label": "1",
+     "count": 4,
+     "pages": 19,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제2장 나쁜 말은 친구를 아프게 해",
+     "label": "2",
+     "count": 4,
+     "pages": 32,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "제3장 말은 곧 내 얼굴이야",
+     "label": "3",
+     "count": 4,
+     "pages": 21,
+     "start": 52
+    }
+   ],
+   "updatedAt": 1798079759970,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03sae.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxywwx4m048qu",
    "title": "내기 대왕 오진구",
    "author": "최인정 글, 최미란 그림",
@@ -4817,6 +4967,29 @@
    "intro": ""
   },
   {
+   "id": "bmxywtewg03wei",
+   "title": "동생이 아픈 날",
+   "author": "카지리 미나코 글·그림, 최은영 옮김",
+   "publisher": "천개의바람",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 22,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798079759970,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03wei.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxjy1lelptjee",
    "title": "두근두근 팡팡 행운 사용법",
    "author": "고수산나 글, 이수현 그림",
@@ -5829,6 +6002,29 @@
    "createdAt": 1797669482578,
    "intro": "",
    "tl": 3
+  },
+  {
+   "id": "bmy0y9i7602n5a",
+   "title": "만복이네 떡집",
+   "author": "김리리 글, 이승현 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 5,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 5,
+     "pages": 36,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798079759970,
+   "createdAt": 1798079759970,
+   "cover": "covers/bmy0y9i7602n5a.jpg",
+   "intro": ""
   },
   {
    "id": "bmx9rzqq1oouty",
@@ -9873,6 +10069,203 @@
    "intro": ""
   },
   {
+   "id": "bmy0yl4nh02saf",
+   "title": "숨 참고 슛오프",
+   "author": "문경민 글, 오승민 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 4,
+   "count": 43,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1장 메달이 문제가 아니다",
+     "label": "1",
+     "count": 3,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2장 신입 방봉식",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "3장 다시 훈련",
+     "label": "3",
+     "count": 4,
+     "pages": 12,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "4장 각오가 필요한 대화",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "5장 팥빙수 다짐",
+     "label": "5",
+     "count": 4,
+     "pages": 14,
+     "start": 39
+    },
+    {
+     "no": 6,
+     "title": "6장 도약의 순간",
+     "label": "6",
+     "count": 3,
+     "pages": 12,
+     "start": 53
+    },
+    {
+     "no": 7,
+     "title": "7장 문제가 뭐야?",
+     "label": "7",
+     "count": 3,
+     "pages": 11,
+     "start": 65
+    },
+    {
+     "no": 8,
+     "title": "8장 스포츠 축제",
+     "label": "8",
+     "count": 2,
+     "pages": 9,
+     "start": 76
+    },
+    {
+     "no": 9,
+     "title": "9장 영서의 이유",
+     "label": "9",
+     "count": 4,
+     "pages": 14,
+     "start": 85
+    },
+    {
+     "no": 10,
+     "title": "10장 준결승",
+     "label": "10",
+     "count": 4,
+     "pages": 20,
+     "start": 99
+    },
+    {
+     "no": 11,
+     "title": "11장 결승전 1",
+     "label": "11",
+     "count": 3,
+     "pages": 12,
+     "start": 119
+    },
+    {
+     "no": 12,
+     "title": "12장 결승전 2",
+     "label": "12",
+     "count": 3,
+     "pages": 11,
+     "start": 131
+    },
+    {
+     "no": 13,
+     "title": "13장 이런 결과",
+     "label": "13",
+     "count": 2,
+     "pages": 4,
+     "start": 142
+    },
+    {
+     "no": 14,
+     "title": "14장 사과 맛 젤리",
+     "label": "14",
+     "count": 2,
+     "pages": 7,
+     "start": 146
+    },
+    {
+     "no": 15,
+     "title": "15장 우리들의 슛오프",
+     "label": "15",
+     "count": 2,
+     "pages": 10,
+     "start": 153
+    }
+   ],
+   "updatedAt": 1798080302285,
+   "createdAt": 1798080302285,
+   "cover": "covers/bmy0yl4nh02saf.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmy0yf44s02q8d",
+   "title": "숲속 세탁소 시라기쿠 할머니1 마음의 얼룩을 지워 드립니다",
+   "author": "다카모리 미유키 글, 쟈쟈 그림, 이구름 옮김",
+   "publisher": "크레용하우스",
+   "lang": "ko",
+   "tl": 4,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 후쿠타로의 조끼",
+     "label": "1",
+     "count": 4,
+     "pages": 58,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제2장 갈색 원숭이를 빨면",
+     "label": "2",
+     "count": 4,
+     "pages": 50,
+     "start": 59
+    },
+    {
+     "no": 3,
+     "title": "제3장 난 판다야!",
+     "label": "3",
+     "count": 4,
+     "pages": 54,
+     "start": 109
+    }
+   ],
+   "updatedAt": 1798080145440,
+   "createdAt": 1798080145440,
+   "cover": "covers/bmy0yf44s02q8d.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxywtewg03n59",
+   "title": "쉿! 언니는 도깨비",
+   "author": "미혜 글·그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 2,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 72,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798079759970,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03n59.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmx8mlsiju4xug",
    "title": "슈퍼 토끼의 결심",
    "author": "프란치스카 비어만 글, 그림",
@@ -10135,6 +10528,84 @@
    "updatedAt": 1797956166817,
    "createdAt": 1797956166817,
    "cover": "covers/bmxywoh41039rw.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmy0ychyd02o6b",
+   "title": "신선 달구",
+   "author": "조규영 글, 정문주 그림",
+   "publisher": "마음이음",
+   "lang": "ko",
+   "tl": 3,
+   "count": 17,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "신선 계곡의 달구",
+     "label": "1",
+     "count": 4,
+     "pages": 15,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "근두운 타기",
+     "label": "2",
+     "count": 4,
+     "pages": 17,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "신선 계곡도를 찾아라",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 33
+    },
+    {
+     "no": 4,
+     "title": "신선 계곡 이사하기",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 45
+    },
+    {
+     "no": 5,
+     "title": "합동 작전",
+     "label": "5",
+     "count": 3,
+     "pages": 11,
+     "start": 57
+    }
+   ],
+   "updatedAt": 1798079899621,
+   "createdAt": 1798079899621,
+   "cover": "covers/bmy0ychyd02o6b.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxywtewg03vdh",
+   "title": "신이 내린 예술가 미켈란젤로: 시스티나 성당 천장화",
+   "author": "박수현 글·그림",
+   "publisher": "국민서관",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 15,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798079759970,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03vdh.jpg",
    "intro": ""
   },
   {
@@ -14731,6 +15202,307 @@
    "createdAt": 1796368166801,
    "intro": "",
    "tl": 4
+  },
+  {
+   "id": "bmy0yo4ju02tbg",
+   "title": "요괴의 아이를 키우고 있습니다1",
+   "author": "히로시마 레이코 글, 미노루 그림, 김지영 옮김",
+   "publisher": "넥서스Friends",
+   "lang": "ko",
+   "tl": 5,
+   "count": 40,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1 야스케의 결심",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2 성가신 분실물",
+     "label": "2",
+     "count": 4,
+     "pages": 29,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "3 우당탕탕 조개잡이",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 38
+    },
+    {
+     "no": 4,
+     "title": "4 너무 뚱뚱한 참새 도련님",
+     "label": "4",
+     "count": 4,
+     "pages": 31,
+     "start": 54
+    },
+    {
+     "no": 5,
+     "title": "5 사라진 쌍둥이",
+     "label": "5",
+     "count": 4,
+     "pages": 31,
+     "start": 85
+    },
+    {
+     "no": 6,
+     "title": "6 풍요로운 산과 가짜 신",
+     "label": "6",
+     "count": 4,
+     "pages": 33,
+     "start": 116
+    },
+    {
+     "no": 7,
+     "title": "7 산 제물이 된 소녀",
+     "label": "7",
+     "count": 4,
+     "pages": 18,
+     "start": 149
+    },
+    {
+     "no": 8,
+     "title": "8 빛의 아이, 그림자의 아이",
+     "label": "8",
+     "count": 4,
+     "pages": 14,
+     "start": 167
+    },
+    {
+     "no": 9,
+     "title": "9 구로모리의 입맞춤",
+     "label": "9",
+     "count": 4,
+     "pages": 18,
+     "start": 181
+    },
+    {
+     "no": 10,
+     "title": "10 제자로 받아 주세요!",
+     "label": "10",
+     "count": 4,
+     "pages": 14,
+     "start": 199
+    },
+    {
+     "no": 11,
+     "title": "강아지 요괴의 혼잣말",
+     "label": "11",
+     "count": 2,
+     "pages": 7,
+     "start": 213
+    }
+   ],
+   "updatedAt": 1798080442122,
+   "createdAt": 1798080442122,
+   "cover": "covers/bmy0yo4ju02tbg.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmy0yso8002uch",
+   "title": "요괴의 아이를 키우고 있습니다2",
+   "author": "히로시마 레이코 글, 미노루 그림, 김지영 옮김",
+   "publisher": "넥서스Friends",
+   "lang": "ko",
+   "tl": 5,
+   "count": 44,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1 수련의 시작",
+     "label": "1",
+     "count": 4,
+     "pages": 16,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2 화가 난 센키치",
+     "label": "2",
+     "count": 4,
+     "pages": 15,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "3 견신들",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 32
+    },
+    {
+     "no": 4,
+     "title": "4 첫 주술",
+     "label": "4",
+     "count": 4,
+     "pages": 15,
+     "start": 54
+    },
+    {
+     "no": 5,
+     "title": "5 수달 요괴",
+     "label": "5",
+     "count": 4,
+     "pages": 16,
+     "start": 69
+    },
+    {
+     "no": 6,
+     "title": "6 돌아오지 않는 쓰오",
+     "label": "6",
+     "count": 4,
+     "pages": 23,
+     "start": 85
+    },
+    {
+     "no": 7,
+     "title": "7 쓰오의 행방",
+     "label": "7",
+     "count": 3,
+     "pages": 10,
+     "start": 108
+    },
+    {
+     "no": 8,
+     "title": "8 봉인",
+     "label": "8",
+     "count": 3,
+     "pages": 12,
+     "start": 118
+    },
+    {
+     "no": 9,
+     "title": "9 재계",
+     "label": "9",
+     "count": 4,
+     "pages": 24,
+     "start": 130
+    },
+    {
+     "no": 10,
+     "title": "10 사쿠노미야의 본심",
+     "label": "10",
+     "count": 4,
+     "pages": 18,
+     "start": 154
+    },
+    {
+     "no": 11,
+     "title": "첫 만남",
+     "label": "11",
+     "count": 4,
+     "pages": 30,
+     "start": 172
+    },
+    {
+     "no": 12,
+     "title": "부모들의 밤샘",
+     "label": "12",
+     "count": 2,
+     "pages": 9,
+     "start": 202
+    }
+   ],
+   "updatedAt": 1798080654240,
+   "createdAt": 1798080654240,
+   "cover": "covers/bmy0yso8002uch.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmy0yso8002vdi",
+   "title": "요괴의 아이를 키우고 있습니다3",
+   "author": "히로시마 레이코 글, 미노루 그림, 김지영 옮김",
+   "publisher": "넥서스Friends",
+   "lang": "ko",
+   "tl": 5,
+   "count": 34,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "처마 밑에 서 있는 것",
+     "label": "1",
+     "count": 4,
+     "pages": 13,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "사이 나쁜 삼 형제",
+     "label": "2",
+     "count": 4,
+     "pages": 36,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "길을 잃은 수세미",
+     "label": "3",
+     "count": 4,
+     "pages": 44,
+     "start": 50
+    },
+    {
+     "no": 4,
+     "title": "반딧불이 구경",
+     "label": "4",
+     "count": 4,
+     "pages": 28,
+     "start": 94
+    },
+    {
+     "no": 5,
+     "title": "비밀의 차 친구",
+     "label": "5",
+     "count": 4,
+     "pages": 15,
+     "start": 122
+    },
+    {
+     "no": 6,
+     "title": "개구리들의 집 찾기",
+     "label": "6",
+     "count": 4,
+     "pages": 18,
+     "start": 137
+    },
+    {
+     "no": 7,
+     "title": "겨울의 방문",
+     "label": "7",
+     "count": 4,
+     "pages": 22,
+     "start": 155
+    },
+    {
+     "no": 8,
+     "title": "연말맞이 떡 찧기",
+     "label": "8",
+     "count": 4,
+     "pages": 34,
+     "start": 177
+    },
+    {
+     "no": 9,
+     "title": "쓰즈미마루의 털",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 211
+    }
+   ],
+   "updatedAt": 1798080654240,
+   "createdAt": 1798080654240,
+   "cover": "covers/bmy0yso8002vdi.jpg",
+   "intro": ""
   },
   {
    "id": "bmx8wca5j0rety",
@@ -20726,6 +21498,45 @@
    "tl": 1
   },
   {
+   "id": "bmxywtewg03ucg",
+   "title": "칭찬하는 게 어렵다고?",
+   "author": "신현정 글, 찌아 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 칭찬 스티커가 너무해",
+     "label": "1",
+     "count": 3,
+     "pages": 18,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제2장 칭찬 바이러스",
+     "label": "2",
+     "count": 3,
+     "pages": 17,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "제3장 칭찬 탐정 나가신다",
+     "label": "3",
+     "count": 4,
+     "pages": 27,
+     "start": 36
+    }
+   ],
+   "updatedAt": 1798079759970,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03ucg.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxvtd82wfe3s",
    "title": "콩가면 선생님이 또 웃었다?",
    "author": "윤여림 글, 김유대 그림",
@@ -21516,6 +22327,85 @@
    "createdAt": 1796475360406,
    "intro": "",
    "tl": 4
+  },
+  {
+   "id": "bmy0yhrmo02r9e",
+   "title": "트러블여행사3 이글이글 용왕제 대결",
+   "author": "히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김",
+   "publisher": "길벗스쿨",
+   "lang": "ko",
+   "tl": 4,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1장",
+     "label": "1",
+     "count": 3,
+     "pages": 13,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2장",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "3장",
+     "label": "3",
+     "count": 4,
+     "pages": 25,
+     "start": 36
+    },
+    {
+     "no": 4,
+     "title": "4장",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 61
+    },
+    {
+     "no": 5,
+     "title": "5장",
+     "label": "5",
+     "count": 3,
+     "pages": 15,
+     "start": 85
+    },
+    {
+     "no": 6,
+     "title": "6장",
+     "label": "6",
+     "count": 4,
+     "pages": 22,
+     "start": 100
+    },
+    {
+     "no": 7,
+     "title": "7장",
+     "label": "7",
+     "count": 4,
+     "pages": 15,
+     "start": 122
+    },
+    {
+     "no": 8,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 2,
+     "start": 137
+    }
+   ],
+   "updatedAt": 1798080145440,
+   "createdAt": 1798080145440,
+   "cover": "covers/bmy0yhrmo02r9e.jpg",
+   "intro": ""
   },
   {
    "id": "bmxvtd82zzjs6",
