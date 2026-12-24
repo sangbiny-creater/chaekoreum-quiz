@@ -25649,6 +25649,69 @@
    "cover": "covers/bmy1sjfwldp69n.jpg"
   },
   {
+   "id": "bmy1vtjtsd354c",
+   "title": "호랑이 빵집 6",
+   "author": "서지원 글, 홍그림 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이무기의 약점을 찾아라!",
+     "label": "1",
+     "count": 4,
+     "pages": 22,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "출동, 호빵단!",
+     "label": "2",
+     "count": 4,
+     "pages": 20,
+     "start": 34
+    },
+    {
+     "no": 3,
+     "title": "도깨비 왕자",
+     "label": "3",
+     "count": 4,
+     "pages": 17,
+     "start": 54
+    },
+    {
+     "no": 4,
+     "title": "비형 대 이무기의 대결",
+     "label": "4",
+     "count": 4,
+     "pages": 18,
+     "start": 71
+    },
+    {
+     "no": 5,
+     "title": "용을 부르는 피리",
+     "label": "5",
+     "count": 4,
+     "pages": 23,
+     "start": 89
+    },
+    {
+     "no": 6,
+     "title": "신단일보 특별 인터뷰",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 112
+    }
+   ],
+   "updatedAt": 1798136122528,
+   "createdAt": 1798136122528,
+   "intro": "무시무시한 이무기가 깨어나 신단 마을이 꽁꽁 얼어붙어요. 호 셰프와 람이, 동이는 친구들과 호빵단을 만들어 맞서지만 이무기는 너무 강해요. 어느 날 빗자루와 부지깽이를 멘 수상한 아저씨가 빵집에 찾아오는데, 과연 마을을 지킬 수 있을까요?",
+   "cover": "covers/bmy1vtjtsd354c.jpg"
+  },
+  {
    "id": "bmx4qpa0rl2573",
    "title": "홍당무",
    "author": "원작 쥘 르나르, 글 양태석, 그림 라임스튜디오",
