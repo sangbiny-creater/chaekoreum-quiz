@@ -1386,6 +1386,69 @@
    "tl": 2
   },
   {
+   "id": "bmxyw6m1602saf",
+   "title": "개마법사 쿠키와 월요일의 달리기",
+   "author": "이승민 글, 조승연 그림",
+   "publisher": "천개의바람",
+   "lang": "ko",
+   "tl": 2,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "집안일 마법",
+     "label": "2",
+     "count": 2,
+     "pages": 4,
+     "start": 2
+    },
+    {
+     "no": 3,
+     "title": "강이가 왜 밥을 안 먹을까?",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 6
+    },
+    {
+     "no": 4,
+     "title": "지하 세계로 고고!",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 13
+    },
+    {
+     "no": 5,
+     "title": "16강전 시작!",
+     "label": "5",
+     "count": 1,
+     "pages": 2,
+     "start": 17
+    },
+    {
+     "no": 6,
+     "title": "결승전",
+     "label": "6",
+     "count": 2,
+     "pages": 9,
+     "start": 19
+    },
+    {
+     "no": 7,
+     "title": "데모네스는 어디에 있을까?",
+     "label": "7",
+     "count": 1,
+     "pages": 2,
+     "start": 28
+    }
+   ],
+   "updatedAt": 1798075850889,
+   "createdAt": 1797955333386,
+   "cover": "covers/bmxyw6m1602saf.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxynqj8b01405",
    "title": "개마법사 쿠키와 일요일의 돈가스",
    "author": "이승민 글, 조승연 그림",
@@ -3223,6 +3286,37 @@
    "updatedAt": 1797955754143,
    "createdAt": 1797955754143,
    "cover": "covers/bmxywfmov02ygl.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxywtewg03i04",
+   "title": "내 맘대로 학교",
+   "author": "송언 글, 허구 그림",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "자유 놀이",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "뜻밖의 손님",
+     "label": "2",
+     "count": 2,
+     "pages": 6,
+     "start": 7
+    }
+   ],
+   "updatedAt": 1798075850889,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03i04.jpg",
    "intro": ""
   },
   {
@@ -6069,6 +6163,37 @@
    "tl": 3
   },
   {
+   "id": "bmxywtewg03tbf",
+   "title": "먹기 싫은 건 안 먹을래",
+   "author": "김영주 글, 홍지연 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제2장 급식실 비밀 짝꿍",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "제3장 싫은 음식 말하기 대회",
+     "label": "2",
+     "count": 4,
+     "pages": 23,
+     "start": 11
+    }
+   ],
+   "updatedAt": 1798075850889,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03tbf.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxu8qp2jnntke",
    "title": "멜론 몬스터 통통1 - 지구는 처음이야",
    "author": "유병록 글, 벼레 그림",
@@ -8196,6 +8321,61 @@
    "updatedAt": 1797679570098,
    "createdAt": 1797679368272,
    "cover": "covers/bmxubvpzkfcdbd.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxywtewg03xfj",
+   "title": "복덩이가 되는 법",
+   "author": "김지영 글, 김보라 그림",
+   "publisher": "한빛에듀",
+   "lang": "ko",
+   "tl": 2,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "사이다 짝꿍은?",
+     "label": "1",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "복덩이 친구",
+     "label": "2",
+     "count": 2,
+     "pages": 2,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "행운의 캠페인",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 8
+    },
+    {
+     "no": 4,
+     "title": "럭키아파트 한마음잔치",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 12
+    },
+    {
+     "no": 5,
+     "title": "나도 복덩이",
+     "label": "5",
+     "count": 2,
+     "pages": 3,
+     "start": 19
+    }
+   ],
+   "updatedAt": 1798075850889,
+   "createdAt": 1797956397232,
+   "cover": "covers/bmxywtewg03xfj.jpg",
    "intro": ""
   },
   {
@@ -12647,6 +12827,77 @@
    "updatedAt": 1797942763618,
    "createdAt": 1797941158196,
    "cover": "covers/bmxynqj8b01rns.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmxywfmov02zhm",
+   "title": "연필 도둑 한명필",
+   "author": "송재환 글, 조윤주 그림",
+   "publisher": "천개의바람",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "글씨 못 쓰는 명필이",
+     "label": "1",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "한명팔",
+     "label": "2",
+     "count": 1,
+     "pages": 3,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "마법 연필",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 9
+    },
+    {
+     "no": 4,
+     "title": "고민",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 19
+    },
+    {
+     "no": 5,
+     "title": "손에 쥔 마법 연필",
+     "label": "5",
+     "count": 2,
+     "pages": 4,
+     "start": 28
+    },
+    {
+     "no": 6,
+     "title": "마법 연필 주문과 꽉쫙쭉",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 32
+    },
+    {
+     "no": 8,
+     "title": "맞바꾼 마법 연필",
+     "label": "8",
+     "count": 1,
+     "pages": 2,
+     "start": 39
+    }
+   ],
+   "updatedAt": 1798075850889,
+   "createdAt": 1797955754143,
+   "cover": "covers/bmxywfmov02zhm.jpg",
    "intro": ""
   },
   {
