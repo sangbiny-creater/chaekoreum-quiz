@@ -25334,6 +25334,69 @@
    "cover": "covers/bmxvtd831hc3z.jpg"
   },
   {
+   "id": "bmy1g0ch2ypm5p",
+   "title": "호랑이 빵집 1",
+   "author": "서지원 글, 홍그림 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "새로운 사람들",
+     "label": "1",
+     "count": 3,
+     "pages": 12,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "이상하고 신비한 신단 마을",
+     "label": "2",
+     "count": 4,
+     "pages": 20,
+     "start": 22
+    },
+    {
+     "no": 3,
+     "title": "화가 난다, 화가 나!",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 42
+    },
+    {
+     "no": 4,
+     "title": "사과나무 한의원",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 62
+    },
+    {
+     "no": 5,
+     "title": "누가 누가 더?",
+     "label": "5",
+     "count": 5,
+     "pages": 22,
+     "start": 88
+    },
+    {
+     "no": 6,
+     "title": "신단일보 특별 인터뷰",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 110
+    }
+   ],
+   "updatedAt": 1798109578301,
+   "createdAt": 1798109578301,
+   "intro": "신단 마을에 호 셰프의 빵집이 문을 열어요. 할머니 댁에 온 동이는 신단수의 못을 빼 준 뒤 마을 사람들의 진짜 모습을 보게 되지요. 그런데 사이좋던 마을 사람들이 갑자기 싸우기 시작해요. 까만 가루에는 어떤 비밀이 있을까요?",
+   "cover": "covers/bmy1g0ch2ypm5p.jpg"
+  },
+  {
    "id": "bmx4qpa0rl2573",
    "title": "홍당무",
    "author": "원작 쥘 르나르, 글 양태석, 그림 라임스튜디오",
