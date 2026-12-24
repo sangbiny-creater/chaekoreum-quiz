@@ -26060,6 +26060,45 @@
    "cover": "covers/bmxynqj8b02626.jpg"
   },
   {
+   "id": "bmy209el9qbsnd",
+   "title": "후덜덜 식당 1",
+   "author": "강효미 글, 유영근 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "눈물콧물 짬뽕",
+     "label": "1",
+     "count": 7,
+     "pages": 32,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "유명해 분식",
+     "label": "2",
+     "count": 7,
+     "pages": 34,
+     "start": 42
+    },
+    {
+     "no": 3,
+     "title": "노 키즈 통통 만두",
+     "label": "3",
+     "count": 7,
+     "pages": 5,
+     "start": 76
+    }
+   ],
+   "updatedAt": 1798143580701,
+   "createdAt": 1798143580701,
+   "intro": "도둑질만 하려고 하면 온몸이 덜덜 떨리는 엉터리 도둑 후덜덜이 있어요. 소원은 배가 부를 때까지 든든히 먹어 보는 것이지요. 맛집의 금고를 털겠다며 왕 숟가락과 왕 젓가락을 챙겨 나선 후덜덜, 이번에는 성공할 수 있을까요?",
+   "cover": "covers/bmy209el9qbsnd.jpg"
+  },
+  {
    "id": "bmxbtgcdihk9wy",
    "title": "힘을 내요 젤리 파워!",
    "author": "류미정 글, 고형주 그림",
