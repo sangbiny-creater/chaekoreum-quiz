@@ -9522,6 +9522,37 @@
    "cover": "covers/bmy263s72te9f1.jpg"
   },
   {
+   "id": "bmy277f4468lbj",
+   "title": "브레드 이발소 2",
+   "author": "몬스터스튜디오",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "마카롱의 휴일",
+     "label": "1",
+     "count": 6,
+     "pages": 40,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "꽃게과자의 꿈",
+     "label": "2",
+     "count": 5,
+     "pages": 5,
+     "start": 50
+    }
+   ],
+   "updatedAt": 1798155254257,
+   "createdAt": 1798155254257,
+   "intro": "생일날까지 쉴 틈 없이 일하던 인기 가수 마카롱은 매니저를 피해 도망쳤다가 윌크를 만나요. 자기가 진짜 꽃게라고 믿는 꽃게과자 게돌이는 물만 보면 뛰어들려고 하고요. 하고 싶은 일이 따로 있는 마카롱과 게돌이의 소원은 이루어질까요?",
+   "cover": "covers/bmy277f4468lbj.jpg"
+  },
+  {
    "id": "bmxu65j0mp7xkb",
    "title": "블랙홀이 땅콩만 하다고?",
    "author": "신나군 글, 윤봉선 그림",
