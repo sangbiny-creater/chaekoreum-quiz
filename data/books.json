@@ -4536,6 +4536,85 @@
    "cover": "covers/bmy1be7cn414w9.jpg"
   },
   {
+   "id": "bmy1cz4qlsezr4",
+   "title": "다판다 편의점 4",
+   "author": "강효미 글, 밤코 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "돌아온 두둥",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "두둥이 달라졌다?",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "사장님 마음대로",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "단짝 고르기",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "두둥 쫀득 쿠키",
+     "label": "5",
+     "count": 3,
+     "pages": 8,
+     "start": 50
+    },
+    {
+     "no": 6,
+     "title": "우정 두 배? 우정 반쪽!",
+     "label": "6",
+     "count": 4,
+     "pages": 22,
+     "start": 58
+    },
+    {
+     "no": 7,
+     "title": "최악의 사장님",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 80
+    },
+    {
+     "no": 8,
+     "title": "누구 그림자일까?",
+     "label": "8",
+     "count": 1,
+     "pages": 5,
+     "start": 88
+    }
+   ],
+   "updatedAt": 1798104470205,
+   "createdAt": 1798104470205,
+   "intro": "두둥이 번개발 양말을 신고 다판다 편의점으로 돌아왔어요. 전학 와서 아직 친구가 없는 두리는 우정을 두 배로 만들어 준다는 두둥 쫀득 쿠키를 사지요. 그런데 쿠키를 나눠 먹은 친구들에게 뜻밖의 일이 벌어져요. 어떻게 된 일일까요?",
+   "cover": "covers/bmy1cz4qlsezr4.jpg"
+  },
+  {
    "id": "bmxu8faga571qb",
    "title": "단추마녀의 징글징글 백화점",
    "author": "정란희 글, 한호진 그림",
