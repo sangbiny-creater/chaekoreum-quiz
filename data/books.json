@@ -25586,6 +25586,69 @@
    "cover": "covers/bmy1oiijddaacx.jpg"
   },
   {
+   "id": "bmy1sjfwldp69n",
+   "title": "호랑이 빵집 5",
+   "author": "서지원 글, 홍그림 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "수상한 모자 아저씨",
+     "label": "1",
+     "count": 4,
+     "pages": 23,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "이상하다, 이상해!",
+     "label": "2",
+     "count": 4,
+     "pages": 17,
+     "start": 35
+    },
+    {
+     "no": 3,
+     "title": "수상한 피리 소리",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 52
+    },
+    {
+     "no": 4,
+     "title": "모자 아저씨의 정체",
+     "label": "4",
+     "count": 4,
+     "pages": 21,
+     "start": 74
+    },
+    {
+     "no": 5,
+     "title": "황부자 전설",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 95
+    },
+    {
+     "no": 6,
+     "title": "신단일보 특별 인터뷰",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 117
+    }
+   ],
+   "updatedAt": 1798130612037,
+   "createdAt": 1798130612037,
+   "intro": "신단 마을에 이상한 피리 소리가 들리자 사이좋던 주민들이 욕심을 부리며 다투기 시작해요. 동이가 주운 낡은 피리를 가져간 모자 아저씨는 누구일까요? 호 셰프와 람이, 동이가 다리 셋인 강아지 알콩이와 함께 수상한 피리 소리를 쫓아가요.",
+   "cover": "covers/bmy1sjfwldp69n.jpg"
+  },
+  {
    "id": "bmx4qpa0rl2573",
    "title": "홍당무",
    "author": "원작 쥘 르나르, 글 양태석, 그림 라임스튜디오",
