@@ -5,7 +5,6 @@
  "publisher": "위즈덤하우스",
  "lang": "ko",
  "tl": 3,
- "cover": "covers/bmxud074qdth2f.jpg",
  "count": 18,
  "chapters": [
   {
@@ -73,9 +72,10 @@
    "start": 88
   }
  ],
- "updatedAt": 1797943457207,
+ "updatedAt": 1798085337216,
  "createdAt": 1797681256730,
- "intro": "",
+ "intro": "오랫동안 학교에 나오지 않던 이람이가 돌아오자 유나의 마음이 복잡해져요. 게다가 호준이는 발표할 랩을 함께 만들어 달라고 하지요. 솔직한 말의 힘을 보여 주는 이유나 세 번째 이야기예요.",
+ "cover": "covers/bmxud074qdth2f.jpg",
  "questions": [
   {
    "id": "xmxud42j74jdqz",

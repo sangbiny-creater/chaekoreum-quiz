@@ -5,7 +5,6 @@
  "publisher": "킨더랜드",
  "lang": "ko",
  "tl": 3,
- "cover": "covers/bmxv8153l6n0vp.jpg",
  "count": 23,
  "chapters": [
   {
@@ -89,9 +88,10 @@
    "start": 66
   }
  ],
- "updatedAt": 1797943457207,
+ "updatedAt": 1798085337216,
  "createdAt": 1797733368849,
- "intro": "",
+ "intro": "아침부터 나쁜 일만 이어진 9월 16일, 선애는 얼른 하루가 끝나기만 바라요. 그런데 자고 일어나니 또 9월 16일이에요! 되풀이되는 최악의 하루를 살아 내는 선애의 기막힌 이야기예요.",
+ "cover": "covers/bmxv8153l6n0vp.jpg",
  "questions": [
   {
    "id": "xmxvaazng1z8jc",
