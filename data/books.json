@@ -25523,6 +25523,69 @@
    "cover": "covers/bmy1kh51tzgrmh.jpg"
   },
   {
+   "id": "bmy1oiijddaacx",
+   "title": "호랑이 빵집 4",
+   "author": "서지원 글, 홍그림 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "은혜 갚는 천년 들쥐",
+     "label": "1",
+     "count": 4,
+     "pages": 24,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "사랑이 이루어지는 빵",
+     "label": "2",
+     "count": 4,
+     "pages": 21,
+     "start": 36
+    },
+    {
+     "no": 3,
+     "title": "얼굴을 훔치는 가면",
+     "label": "3",
+     "count": 4,
+     "pages": 23,
+     "start": 57
+    },
+    {
+     "no": 4,
+     "title": "짝사랑",
+     "label": "4",
+     "count": 4,
+     "pages": 28,
+     "start": 80
+    },
+    {
+     "no": 5,
+     "title": "다시 작아지다!",
+     "label": "5",
+     "count": 4,
+     "pages": 16,
+     "start": 108
+    },
+    {
+     "no": 6,
+     "title": "신단일보 특별 인터뷰",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 124
+    }
+   ],
+   "updatedAt": 1798123858762,
+   "createdAt": 1798123858762,
+   "intro": "그리운 얼굴로 변신해 주는 천년 들쥐 덕분에 호랑이 빵집은 날마다 북적여요. 그러던 어느 날 신단 마을에 골프장을 짓겠다는 사람들이 찾아오고, 숲에는 수상한 불까지 나지요. 호 셰프와 친구들은 마을과 코코를 지킬 수 있을까요?",
+   "cover": "covers/bmy1oiijddaacx.jpg"
+  },
+  {
    "id": "bmx4qpa0rl2573",
    "title": "홍당무",
    "author": "원작 쥘 르나르, 글 양태석, 그림 라임스튜디오",
