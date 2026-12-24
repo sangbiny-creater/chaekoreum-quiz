@@ -11,7 +11,7 @@
 - [엽기과학자 프래니 시리즈](https://book.brown-crab.com/series/franny/): 10권
 - [개냥이 수사대 시리즈](https://book.brown-crab.com/series/gaenyang/): 3권
 - [무민 시리즈](https://book.brown-crab.com/series/moomin/): 6권
-- [이상한 무인 가게 시리즈](https://book.brown-crab.com/series/muin-gage/): 9권
+- [이상한 무인 가게 시리즈](https://book.brown-crab.com/series/muin-gage/): 8권
 - [처음 한국사 시리즈](https://book.brown-crab.com/series/cheoeum-hanguksa/): 10권
 - [내 멋대로 뽑기 시리즈](https://book.brown-crab.com/series/naemeotdaero/): 5권
 - [미야옹 마음 분식점 시리즈](https://book.brown-crab.com/series/miyaong/): 3권
@@ -323,8 +323,7 @@
 - [이상한 무인 라면 가게](https://book.brown-crab.com/books/bmxbvutzu96qyb/) — 서아람 글, 안병현 그림, 24문제
 - [이상한 무인 문구점](https://book.brown-crab.com/books/bmxbmbbybca649/) — 서아람 글, 안병현 그림, 31문제
 - [이상한 무인 빵집](https://book.brown-crab.com/books/bmxbw906udrata/) — 서아람 글, 안병현 그림, 28문제
-- [이상한 무인 사진관](https://book.brown-crab.com/books/bmxbwebjyala0g/) — 서아람 글, 안병현 그림, 16문제
-- [이상한 무인 사진관](https://book.brown-crab.com/books/bmxbnavwi039vi/) — 서아람 글, 안병현 그림, 32문제
+- [이상한 무인 사진관](https://book.brown-crab.com/books/bmxbwebjyala0g/) — 서아람 글, 안병현 그림, 28문제
 - [이상한 무인 아이스크림 가게](https://book.brown-crab.com/books/bmxbm18km0dagx/) — 서아람 글, 안병현 그림, 32문제
 - [이상한 무인 오락실](https://book.brown-crab.com/books/bmxbwh0nz4wog1/) — 서아람 글, 안병현 그림, 28문제
 - [이상한 무인 옷 가게](https://book.brown-crab.com/books/bmxbldg1z1gij1/) — 서아람 글, 안병현 그림, 38문제

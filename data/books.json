@@ -18226,127 +18226,70 @@
    "author": "서아람 글, 안병현 그림",
    "publisher": "리곰스쿨",
    "lang": "ko",
-   "cover": "covers/bmxbwebjyala0g.jpg",
-   "count": 16,
+   "tl": 4,
+   "count": 28,
    "chapters": [
     {
      "no": 1,
      "title": "나이를 바꿔 주는 어른 네 컷",
+     "label": "1",
      "count": 4,
-     "pages": 41,
+     "pages": 23,
      "start": 8
     },
     {
      "no": 2,
+     "title": "‘좋아요’ 생성 인싸 포토",
+     "label": "2",
+     "count": 4,
+     "pages": 18,
+     "start": 31
+    },
+    {
+     "no": 3,
      "title": "키 커지는 롱롱 필름",
+     "label": "3",
      "count": 4,
      "pages": 20,
      "start": 49
     },
     {
-     "no": 3,
+     "no": 4,
      "title": "집사 전용 캣 스마일",
+     "label": "4",
      "count": 4,
      "pages": 25,
      "start": 69
     },
     {
-     "no": 4,
-     "title": "셀프 편집 패밀리 포토샵",
-     "count": 4,
-     "pages": 77,
-     "start": 94
-    }
-   ],
-   "updatedAt": 1796565144148,
-   "createdAt": 1796564971006,
-   "intro": "",
-   "tl": 4
-  },
-  {
-   "id": "bmxbnavwi039vi",
-   "title": "이상한 무인 사진관",
-   "author": "서아람 글, 안병현 그림",
-   "publisher": "리곰스쿨",
-   "lang": "ko",
-   "cover": "covers/bmxbnavwi039vi.jpg",
-   "count": 32,
-   "chapters": [
-    {
-     "no": 1,
-     "title": "나이를 바꿔 주는 어른 네 컷",
-     "count": 4,
-     "pages": 23,
-     "start": 7
-    },
-    {
-     "no": 2,
-     "title": "‘좋아요’ 생성 인싸 포토",
-     "count": 3,
-     "pages": 12,
-     "start": 30
-    },
-    {
-     "no": 3,
-     "title": "K-제사에 끌려온 초등학생, 과연 조상님 귀신은 나타날 것인가?",
-     "count": 2,
-     "pages": 6,
-     "start": 42
-    },
-    {
-     "no": 4,
-     "title": "키 커지는 롱롱 필름",
-     "count": 3,
-     "pages": 20,
-     "start": 48
-    },
-    {
      "no": 5,
-     "title": "집사 전용 캣 스마일",
+     "title": "셀프 편집 패밀리 포토샵",
+     "label": "5",
      "count": 4,
      "pages": 25,
-     "start": 68
+     "start": 94
     },
     {
      "no": 6,
-     "title": "셀프 편집 패밀리 포토샵",
-     "count": 2,
-     "pages": 1,
-     "start": 93
+     "title": "레전드 프로게이머 폴라로이드",
+     "label": "6",
+     "count": 4,
+     "pages": 24,
+     "start": 119
     },
     {
      "no": 7,
-     "title": "무인 사진관",
-     "count": 4,
-     "pages": 18,
-     "start": 94
-    },
-    {
-     "no": 8,
-     "title": "렌즈를 보고 웃어 주세요, 브이!",
-     "count": 2,
-     "pages": 6,
-     "start": 112
-    },
-    {
-     "no": 9,
-     "title": "레전드 프로게이머 폴라로이드",
-     "count": 4,
-     "pages": 24,
-     "start": 118
-    },
-    {
-     "no": 10,
      "title": "커플 탄생 러브러브 머그잔",
+     "label": "7",
      "count": 4,
-     "pages": 27,
-     "start": 142
+     "pages": 28,
+     "start": 143
     }
    ],
-   "updatedAt": 1796550328898,
-   "createdAt": 1796549694211,
-   "intro": "",
-   "tl": 4
+   "updatedAt": 1798082832586,
+   "createdAt": 1796564971006,
+   "intro": "사진을 찍으면 소원이 이루어지는 이상한 무인 사진관. 어른이 되고 싶은 우주, 인기를 얻고 싶은 지유, 프로게이머가 되고 싶은 민호 등 일곱 이야기가 담겨 있어요.",
+   "cover": "covers/bmxbwebjyala0g.jpg"
   },
   {
    "id": "bmxbm18km0dagx",
