@@ -4291,6 +4291,85 @@
    "cover": "covers/bmx4rs063pdala.jpg"
   },
   {
+   "id": "bmy13oqj2rrfji",
+   "title": "다판다 편의점 1",
+   "author": "강효미 글, 밤코 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이상한 사장님",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "그러거나 말거나",
+     "label": "2",
+     "count": 2,
+     "pages": 14,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "사장님 마음대로",
+     "label": "3",
+     "count": 3,
+     "pages": 14,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "체인지 사탕",
+     "label": "4",
+     "count": 3,
+     "pages": 14,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "수상한 전화",
+     "label": "5",
+     "count": 2,
+     "pages": 10,
+     "start": 56
+    },
+    {
+     "no": 6,
+     "title": "대나무 돋보기",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 66
+    },
+    {
+     "no": 7,
+     "title": "다시 사장님 마음대로",
+     "label": "7",
+     "count": 3,
+     "pages": 14,
+     "start": 74
+    },
+    {
+     "no": 8,
+     "title": "수상한 무리의 정체는?",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 88
+    }
+   ],
+   "updatedAt": 1798088887065,
+   "createdAt": 1798088887065,
+   "intro": "둥실초등학교 앞 편의점의 사장님은 느릿느릿한 판다 두둥이에요. 졸기만 하던 두둥이 어떤 말 한마디를 들으면 딴사람처럼 바뀌지요. 목소리를 바꿔 주는 신기한 사탕을 산 만재에게는 어떤 하루가 펼쳐질까요?",
+   "cover": "covers/bmy13oqj2rrfji.jpg"
+  },
+  {
    "id": "bmxu8faga571qb",
    "title": "단추마녀의 징글징글 백화점",
    "author": "정란희 글, 한호진 그림",
