@@ -6969,6 +6969,29 @@
    "cover": "covers/bmxbry9iufwbii.jpg"
   },
   {
+   "id": "bmy2gr7b61f8h3",
+   "title": "맨날 맨날 혼이 나",
+   "author": "송윤섭 글, 서정해 그림",
+   "publisher": "킨더랜드",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798171293708,
+   "createdAt": 1798171293708,
+   "intro": "늦잠을 자도, 반찬을 골라 먹어도, 친구와 다투어도 맨날 혼이 나요. 어른들은 왜 자꾸 혼을 내는 걸까요? 내가 미워서일까요? 시무룩한 아이에게 괜찮다고 다정하게 말해 주며, 혼이 났을 때 어떻게 하면 좋은지 알려 주는 그림책이에요.",
+   "cover": "covers/bmy2gr7b61f8h3.jpg"
+  },
+  {
    "id": "bmxywtewg03tbf",
    "title": "먹기 싫은 건 안 먹을래",
    "author": "김영주 글, 홍지연 그림",
