@@ -4995,6 +4995,61 @@
    "cover": "covers/bmy1cz4qlsezr4.jpg"
   },
   {
+   "id": "bmy2ur3npus1po",
+   "title": "단추 마녀의 수상한 식당",
+   "author": "정란희 글, 한호진 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "주머니 속 강낭콩",
+     "label": "1",
+     "count": 5,
+     "pages": 16,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "이상한 의사가 나타났다",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 22
+    },
+    {
+     "no": 3,
+     "title": "단추 마녀의 비밀 식당",
+     "label": "3",
+     "count": 6,
+     "pages": 27,
+     "start": 38
+    },
+    {
+     "no": 4,
+     "title": "마녀는 단추를 좋아해",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 65
+    },
+    {
+     "no": 5,
+     "title": "단추를 조심해",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 87
+    }
+   ],
+   "updatedAt": 1798194794821,
+   "createdAt": 1798194794821,
+   "intro": "편식쟁이 민수네 학교에 수상한 의사 할머니가 나타나 편식 점수를 매겨요. 점수가 높은 민수는 칭찬과 함께 비밀 식당 초대장을 받지요. 먹고 싶은 것만 먹을 수 있는 식당에서 무슨 일이 벌어질까요?",
+   "cover": "covers/bmy2ur3npus1po.jpg"
+  },
+  {
    "id": "bmxu8faga571qb",
    "title": "단추마녀의 징글징글 백화점",
    "author": "정란희 글, 한호진 그림",
