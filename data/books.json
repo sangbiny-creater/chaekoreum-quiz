@@ -14992,6 +14992,61 @@
    "cover": "covers/bmy2o7tge9jega.jpg"
   },
   {
+   "id": "bmy2q294ej6rdm",
+   "title": "엉뚱한 기자 김방구 5",
+   "author": "주봄 글, 한승무 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "인기 폭발 방구일보",
+     "label": "1",
+     "count": 5,
+     "pages": 20,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "엉망진창 방구일보",
+     "label": "2",
+     "count": 4,
+     "pages": 15,
+     "start": 28
+    },
+    {
+     "no": 3,
+     "title": "로켓 방귀 젤리",
+     "label": "3",
+     "count": 4,
+     "pages": 13,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "찡코를 찾아서",
+     "label": "4",
+     "count": 4,
+     "pages": 14,
+     "start": 56
+    },
+    {
+     "no": 5,
+     "title": "돌아온 방구일보",
+     "label": "5",
+     "count": 4,
+     "pages": 5,
+     "start": 70
+    }
+   ],
+   "updatedAt": 1798186921993,
+   "createdAt": 1798186921993,
+   "intro": "행운권 이벤트로 방구일보가 큰 인기를 얻었어요. 하지만 독자들의 부탁을 다 들어주려다 김방구는 지쳐 버리고, 신문을 그만 만들기로 하지요. 김방구는 다시 힘을 낼 수 있을까요?",
+   "cover": "covers/bmy2q294ej6rdm.jpg"
+  },
+  {
    "id": "bmxywhldu033lq",
    "title": "여름이 좋아",
    "author": "민느 글, 나탈리 포르티에 그림, 이정주 옮김",
