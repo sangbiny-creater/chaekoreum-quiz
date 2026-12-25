@@ -2325,6 +2325,41 @@
    "goods": "15173331",
    "kind": "goods",
    "src": "yes24"
+  },
+  "bmy2i2fun02i05": {
+   "src": "yes24",
+   "kind": "user",
+   "goods": "193466150",
+   "at": "2026-12-25"
+  },
+  "bmy2i3bv002j16": {
+   "src": "yes24",
+   "kind": "user",
+   "goods": "119952325",
+   "at": "2026-12-25"
+  },
+  "bmy2i5axw02k27": {
+   "src": "yes24",
+   "kind": "user",
+   "goods": "191817172",
+   "at": "2026-12-25"
+  },
+  "bmy2i5axw02l38": {
+   "src": "yes24",
+   "kind": "user",
+   "goods": "116962314",
+   "at": "2026-12-25"
+  },
+  "bmy2i5axw02m49": {
+   "src": "yes24",
+   "kind": "user",
+   "goods": "154823575",
+   "at": "2026-12-25"
+  },
+  "bmy2i7xhv02n5a": {
+   "src": "yes24",
+   "kind": "user",
+   "at": "2026-12-25"
   }
  }
 }

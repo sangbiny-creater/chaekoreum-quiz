@@ -595,6 +595,141 @@
    "cover": "covers/bmxynqj8b01min.jpg"
   },
   {
+   "id": "bmy2i7xhv02n5a",
+   "title": "Frindle",
+   "author": "Andrew Clements, Brian Selznick",
+   "publisher": "Atheneum Books for Young Readers",
+   "lang": "en",
+   "tl": 4,
+   "count": 36,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. Nick",
+     "label": "1",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. Mrs. Granger",
+     "label": "2",
+     "count": 2,
+     "pages": 6,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "3. The Question",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 12
+    },
+    {
+     "no": 4,
+     "title": "4. Word Detective",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 16
+    },
+    {
+     "no": 5,
+     "title": "5. The Report",
+     "label": "5",
+     "count": 4,
+     "pages": 10,
+     "start": 20
+    },
+    {
+     "no": 6,
+     "title": "6. The Big Idea",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 30
+    },
+    {
+     "no": 7,
+     "title": "7. Word Wars",
+     "label": "7",
+     "count": 2,
+     "pages": 3,
+     "start": 35
+    },
+    {
+     "no": 8,
+     "title": "8. Mightier than the Sword",
+     "label": "8",
+     "count": 2,
+     "pages": 6,
+     "start": 38
+    },
+    {
+     "no": 9,
+     "title": "9. Chess",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 44
+    },
+    {
+     "no": 10,
+     "title": "10. Freedom of the Press",
+     "label": "10",
+     "count": 3,
+     "pages": 8,
+     "start": 51
+    },
+    {
+     "no": 11,
+     "title": "11. Extra! Extra! Read All About It!",
+     "label": "11",
+     "count": 2,
+     "pages": 3,
+     "start": 59
+    },
+    {
+     "no": 12,
+     "title": "12. Airwaves",
+     "label": "12",
+     "count": 4,
+     "pages": 13,
+     "start": 62
+    },
+    {
+     "no": 13,
+     "title": "13. Ripples",
+     "label": "13",
+     "count": 2,
+     "pages": 3,
+     "start": 75
+    },
+    {
+     "no": 14,
+     "title": "14. Inside Nick",
+     "label": "14",
+     "count": 2,
+     "pages": 7,
+     "start": 78
+    },
+    {
+     "no": 15,
+     "title": "15. And the Winner Is . . .",
+     "label": "15",
+     "count": 3,
+     "pages": 10,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1798174066396,
+   "createdAt": 1798174066396,
+   "intro": "Nick Allen always has big ideas. When he starts calling a pen a \"frindle,\" his strict teacher, Mrs. Granger, wants him to stop. But the whole school loves the new word, and soon Nick can't control it!",
+   "cover": "covers/bmy2i7xhv02n5a.jpg"
+  },
+  {
    "id": "bmxyxyfds04fy1",
    "title": "Inspector Flytrap",
    "author": "Tom Angleberger, Cece Bell",
@@ -2276,6 +2411,93 @@
    "cover": "covers/bmxynqj8b01738.jpg"
   },
   {
+   "id": "bmy2i5axw02k27",
+   "title": "그래서 그랬어",
+   "author": "강인송 글, 김성라 그림",
+   "publisher": "창비교육",
+   "lang": "ko",
+   "tl": 3,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1부 하나는 그래서 그랬어 - 1장 백 번도 더 말했는데",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "1부 2장 내 마음이 툭!",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "1부 3장 이제 그만 놀자 하고 그만 놀아야지",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 17
+    },
+    {
+     "no": 4,
+     "title": "1부 4장 참 오랜만이야",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 24
+    },
+    {
+     "no": 5,
+     "title": "2부 수지는 그래서 그랬어 - 1장 ‘바를 정(正)’이 스무 개",
+     "label": "5",
+     "count": 2,
+     "pages": 4,
+     "start": 31
+    },
+    {
+     "no": 6,
+     "title": "2부 2장 백 번도 더 까먹었어",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 35
+    },
+    {
+     "no": 7,
+     "title": "2부 3장 진심으로 사과하고 싶다고?",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 43
+    },
+    {
+     "no": 8,
+     "title": "2부 4장 참 오랜만이야",
+     "label": "8",
+     "count": 2,
+     "pages": 11,
+     "start": 48
+    },
+    {
+     "no": 9,
+     "title": "2부 5장 시원한 마음",
+     "label": "9",
+     "count": 2,
+     "pages": 6,
+     "start": 59
+    }
+   ],
+   "updatedAt": 1798173758829,
+   "createdAt": 1798173758829,
+   "intro": "같은 일을 하나와 수지의 눈으로 두 번 들려주는 이야기예요. 돼지고기를 못 먹는 수지와 그걸 자꾸 까먹는 하나. 제일 친한 두 친구의 마음은 어디에서 어긋난 걸까요?",
+   "cover": "covers/bmy2i5axw02k27.jpg"
+  },
+  {
    "id": "bmxu6wq86cznq8",
    "title": "기쁨 아파트에 긴 머리 귀신이 나타났다!",
    "author": "박하연 지음, 국민지 그림",
@@ -3424,6 +3646,164 @@
    "createdAt": 1797941158178,
    "intro": "고물상 마당에 묶여 지내는 봉봉에게 밥을 노리는 고양이들이 찾아와요. 티격태격하던 봉봉은 새로운 만남 속에서 마당 밖을 꿈꾸게 되지요. 낭만 강아지 봉봉의 첫 번째 모험 이야기예요.",
    "cover": "covers/bmxynqj8b0195a.jpg"
+  },
+  {
+   "id": "bmy2i5axw02l38",
+   "title": "낭만 강아지 봉봉 3",
+   "author": "홍민정 글, 김무연 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 으스스한 소문",
+     "label": "1",
+     "count": 2,
+     "pages": 11,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 혼자가 된 봉봉",
+     "label": "2",
+     "count": 2,
+     "pages": 10,
+     "start": 12
+    },
+    {
+     "no": 3,
+     "title": "3. 방랑 고양이 랑랑",
+     "label": "3",
+     "count": 2,
+     "pages": 11,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "4. 혼자는 외로워",
+     "label": "4",
+     "count": 3,
+     "pages": 13,
+     "start": 33
+    },
+    {
+     "no": 5,
+     "title": "5. 비밀 요원 테스트",
+     "label": "5",
+     "count": 3,
+     "pages": 18,
+     "start": 46
+    },
+    {
+     "no": 6,
+     "title": "6. 원수는 흔들다리에서",
+     "label": "6",
+     "count": 2,
+     "pages": 11,
+     "start": 64
+    },
+    {
+     "no": 7,
+     "title": "7. 덩치의 또 다른 이름",
+     "label": "7",
+     "count": 3,
+     "pages": 12,
+     "start": 75
+    },
+    {
+     "no": 8,
+     "title": "8. 우리가 되는 방법",
+     "label": "8",
+     "count": 2,
+     "pages": 7,
+     "start": 87
+    }
+   ],
+   "updatedAt": 1798173758829,
+   "createdAt": 1798173758829,
+   "intro": "너트의 눈을 다치게 한 고양이 덩치가 나타났다는 소문이 돌아요. 길을 잃은 봉봉은 비밀 임무를 한다는 멋진 고양이 랑랑을 만나 비밀 요원 시험에 도전하지요.",
+   "cover": "covers/bmy2i5axw02l38.jpg"
+  },
+  {
+   "id": "bmy2i3bv002j16",
+   "title": "낭만 강아지 봉봉 4",
+   "author": "홍민정 글, 김무연 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 17,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 다시 만난 톱니",
+     "label": "1",
+     "count": 2,
+     "pages": 12,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 시장의 무법자",
+     "label": "2",
+     "count": 3,
+     "pages": 15,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "3. 결투 신청",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "4. 숨겨진 음모",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 36
+    },
+    {
+     "no": 5,
+     "title": "5. 꽁무니를 만나다",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 45
+    },
+    {
+     "no": 6,
+     "title": "6. 어금니가 나타났다",
+     "label": "6",
+     "count": 2,
+     "pages": 9,
+     "start": 53
+    },
+    {
+     "no": 7,
+     "title": "7. 꽁무니 빠지다",
+     "label": "7",
+     "count": 2,
+     "pages": 11,
+     "start": 62
+    },
+    {
+     "no": 8,
+     "title": "8. 봉봉, 꿈을 꾸다",
+     "label": "8",
+     "count": 2,
+     "pages": 9,
+     "start": 73
+    }
+   ],
+   "updatedAt": 1798173530316,
+   "createdAt": 1798173530316,
+   "intro": "봉봉과 친구들이 시장에서 시궁쥐 톱니를 다시 만나요. 그런데 튼튼하던 톱니의 이빨이 부러져 있어요. 도대체 무슨 일이 있었던 걸까요? 친구를 도우려는 봉봉의 네 번째 모험이에요.",
+   "cover": "covers/bmy2i3bv002j16.jpg"
   },
   {
    "id": "bmxywfmov02ygl",
@@ -14556,6 +14936,45 @@
    "cover": "covers/bmxywfmov02zhm.jpg"
   },
   {
+   "id": "bmy2i2fun02i05",
+   "title": "열 살 하다",
+   "author": "김다노 글, 홍그림 그림",
+   "publisher": "책읽는곰",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 하다와 강낭콩과 삐약이와 냥냥이",
+     "label": "1",
+     "count": 4,
+     "pages": 23,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 하다와 회장 뽑기",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 24
+    },
+    {
+     "no": 3,
+     "title": "3. 하다와 현장 학습 전날",
+     "label": "3",
+     "count": 4,
+     "pages": 21,
+     "start": 46
+    }
+   ],
+   "updatedAt": 1798173488831,
+   "createdAt": 1798173488831,
+   "intro": "3학년이 된 하다네 학교에는 하얀 닭 삐약이가 살아요. 하다와 예원이, 재천이는 삐약이를 고양이에게서 지키려다 약한 동물과 강한 동물, 친구와 자연에 대해 새로운 것을 알아 가지요.",
+   "cover": "covers/bmy2i2fun02i05.jpg"
+  },
+  {
    "id": "bmxbv675abf944",
    "title": "엽기과학자 프래니1 - 거대한 도시락 괴물",
    "author": "짐 벤튼 글, 그림",
@@ -23390,6 +23809,85 @@
    "createdAt": 1797955563056,
    "intro": "요리 대회를 앞두고 송곳니의 절구가 감쪽같이 사라졌어요. 몽구리는 남은 자국을 살피며 범인을 쫓지요. 겉모습 때문에 의심받는 친구를 다시 보게 하는 초원의 명탐정 두 번째 이야기예요.",
    "cover": "covers/bmxywbj8w02vdi.jpg"
+  },
+  {
+   "id": "bmy2i5axw02m49",
+   "title": "춘향전",
+   "author": "양태석 글, 라임스튜디오 그림",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 어느 봄날 광한루",
+     "label": "1",
+     "count": 4,
+     "pages": 19,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 사랑에 빠진 이 도령",
+     "label": "2",
+     "count": 3,
+     "pages": 16,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "3. 이별의 아픔",
+     "label": "3",
+     "count": 3,
+     "pages": 15,
+     "start": 36
+    },
+    {
+     "no": 4,
+     "title": "4. 신관 사또가 오다",
+     "label": "4",
+     "count": 3,
+     "pages": 16,
+     "start": 51
+    },
+    {
+     "no": 5,
+     "title": "5. 옥에 갇힌 춘향",
+     "label": "5",
+     "count": 2,
+     "pages": 11,
+     "start": 67
+    },
+    {
+     "no": 6,
+     "title": "6. 장원 급제한 이 도령",
+     "label": "6",
+     "count": 3,
+     "pages": 14,
+     "start": 78
+    },
+    {
+     "no": 7,
+     "title": "7. 거지꼴로 돌아오다",
+     "label": "7",
+     "count": 3,
+     "pages": 18,
+     "start": 92
+    },
+    {
+     "no": 8,
+     "title": "8. 암행어사 출또",
+     "label": "8",
+     "count": 4,
+     "pages": 22,
+     "start": 110
+    }
+   ],
+   "updatedAt": 1798173758829,
+   "createdAt": 1798173758829,
+   "intro": "단옷날 광한루에서 만난 춘향과 이 도령은 평생을 함께하기로 약속해요. 하지만 이 도령은 한양으로 떠나고, 새로 온 사또는 춘향을 괴롭히지요. 끝까지 마음을 지킨 춘향의 우리 고전이에요.",
+   "cover": "covers/bmy2i5axw02m49.jpg"
   },
   {
    "id": "bmxvtd834v9nc",

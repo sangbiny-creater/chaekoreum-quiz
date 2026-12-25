@@ -1,0 +1,677 @@
+{
+ "id": "bmy2i7xhv02n5a",
+ "title": "Frindle",
+ "author": "Andrew Clements, Brian Selznick",
+ "publisher": "Atheneum Books for Young Readers",
+ "lang": "en",
+ "tl": 4,
+ "count": 36,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "1. Nick",
+   "label": "1",
+   "count": 2,
+   "pages": 5,
+   "start": 1
+  },
+  {
+   "no": 2,
+   "title": "2. Mrs. Granger",
+   "label": "2",
+   "count": 2,
+   "pages": 6,
+   "start": 6
+  },
+  {
+   "no": 3,
+   "title": "3. The Question",
+   "label": "3",
+   "count": 2,
+   "pages": 4,
+   "start": 12
+  },
+  {
+   "no": 4,
+   "title": "4. Word Detective",
+   "label": "4",
+   "count": 2,
+   "pages": 4,
+   "start": 16
+  },
+  {
+   "no": 5,
+   "title": "5. The Report",
+   "label": "5",
+   "count": 4,
+   "pages": 10,
+   "start": 20
+  },
+  {
+   "no": 6,
+   "title": "6. The Big Idea",
+   "label": "6",
+   "count": 2,
+   "pages": 5,
+   "start": 30
+  },
+  {
+   "no": 7,
+   "title": "7. Word Wars",
+   "label": "7",
+   "count": 2,
+   "pages": 3,
+   "start": 35
+  },
+  {
+   "no": 8,
+   "title": "8. Mightier than the Sword",
+   "label": "8",
+   "count": 2,
+   "pages": 6,
+   "start": 38
+  },
+  {
+   "no": 9,
+   "title": "9. Chess",
+   "label": "9",
+   "count": 2,
+   "pages": 7,
+   "start": 44
+  },
+  {
+   "no": 10,
+   "title": "10. Freedom of the Press",
+   "label": "10",
+   "count": 3,
+   "pages": 8,
+   "start": 51
+  },
+  {
+   "no": 11,
+   "title": "11. Extra! Extra! Read All About It!",
+   "label": "11",
+   "count": 2,
+   "pages": 3,
+   "start": 59
+  },
+  {
+   "no": 12,
+   "title": "12. Airwaves",
+   "label": "12",
+   "count": 4,
+   "pages": 13,
+   "start": 62
+  },
+  {
+   "no": 13,
+   "title": "13. Ripples",
+   "label": "13",
+   "count": 2,
+   "pages": 3,
+   "start": 75
+  },
+  {
+   "no": 14,
+   "title": "14. Inside Nick",
+   "label": "14",
+   "count": 2,
+   "pages": 7,
+   "start": 78
+  },
+  {
+   "no": 15,
+   "title": "15. And the Winner Is . . .",
+   "label": "15",
+   "count": 3,
+   "pages": 10,
+   "start": 85
+  }
+ ],
+ "updatedAt": 1798174066396,
+ "createdAt": 1798174066396,
+ "intro": "Nick Allen always has big ideas. When he starts calling a pen a \"frindle,\" his strict teacher, Mrs. Granger, wants him to stop. But the whole school loves the new word, and soon Nick can't control it!",
+ "cover": "covers/bmy2i7xhv02n5a.jpg",
+ "questions": [
+  {
+   "id": "xab86ddcb2zgxr",
+   "chapter": 1,
+   "no": 1,
+   "question": "Why did Nick turn up the heat and bring sand to Miss Deaver's class?",
+   "choices": [
+    "To win a science contest",
+    "To make it a tropical island",
+    "To play a trick on Manny",
+    "To make the teacher take a day off"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 1
+  },
+  {
+   "id": "xab86ddcbbuplb",
+   "chapter": 1,
+   "no": 2,
+   "question": "Why did Nick feel bad after making the blackbird sound?",
+   "choices": [
+    "The principal called his mom",
+    "Janet was blamed for it",
+    "His friends laughed at him",
+    "Mrs. Avery began to cry"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 4
+  },
+  {
+   "id": "xab86ddccfbytz",
+   "chapter": 2,
+   "no": 1,
+   "question": "Why were the kids so worried about having Mrs. Granger?",
+   "choices": [
+    "She was always absent",
+    "She was known to be strict",
+    "She told very boring jokes",
+    "She was new to the school"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 7
+  },
+  {
+   "id": "xab86ddccgurgh",
+   "chapter": 2,
+   "no": 2,
+   "question": "What did Mrs. Granger love so much that she almost worshipped it?",
+   "choices": [
+    "The school library",
+    "Her blue uniform",
+    "The dictionary",
+    "Her old pale car"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 8
+  },
+  {
+   "id": "xab86ddcd9vx29",
+   "chapter": 3,
+   "no": 1,
+   "question": "Why did Nick ask where all the words in the dictionary came from?",
+   "choices": [
+    "To please Mrs. Granger",
+    "To find a topic for a report",
+    "To avoid getting homework",
+    "To win a bet with his friends"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 13
+  },
+  {
+   "id": "xab86ddcdmecwn",
+   "chapter": 3,
+   "no": 2,
+   "question": "What happened because of Nick's question?",
+   "choices": [
+    "He got an extra assignment",
+    "Mrs. Granger talked for hours",
+    "The bell rang early",
+    "The class had no homework"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 15
+  },
+  {
+   "id": "xab86ddcdte5lu",
+   "chapter": 4,
+   "no": 1,
+   "question": "Why couldn't Nick go out and play baseball that afternoon?",
+   "choices": [
+    "He had a report to finish",
+    "His mom took his bat away",
+    "He had to help his brother",
+    "It was raining too hard"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 17
+  },
+  {
+   "id": "xab86ddcdhmi5f",
+   "chapter": 4,
+   "no": 2,
+   "question": "What idea made Nick grin at the end of the evening?",
+   "choices": [
+    "He could skip school tomorrow",
+    "He could make the report fun",
+    "James could write it for him",
+    "He could copy a friend's work"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 19
+  },
+  {
+   "id": "xab86ddcevw004",
+   "chapter": 5,
+   "no": 1,
+   "question": "What was Nick secretly trying to do with his long report?",
+   "choices": [
+    "Show that he loved words",
+    "Get a better grade than John",
+    "Make Mrs. Granger angry",
+    "Use up all the class time"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 26
+  },
+  {
+   "id": "xab86ddceld2qu",
+   "chapter": 5,
+   "no": 2,
+   "question": "How did John help Nick's plan during the report?",
+   "choices": [
+    "He yawned loudly to wake the class",
+    "He told Mrs. Granger to sit down",
+    "He asked how long the report would be",
+    "He had a different dictionary"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 25
+  },
+  {
+   "id": "xab86ddcfc9ohm",
+   "chapter": 5,
+   "no": 3,
+   "question": "According to Mrs. Granger, why does \"dog\" mean dog?",
+   "choices": [
+    "Because a king made it a law",
+    "Because it came from French",
+    "Because people agree that it does",
+    "Because it sounds like the animal"
+   ],
+   "answer": 2,
+   "d": 3,
+   "p": 27
+  },
+  {
+   "id": "xab86ddcf9ealu",
+   "chapter": 5,
+   "no": 4,
+   "question": "Why was Nick upset when Mrs. Granger praised him after the report?",
+   "choices": [
+    "He didn't want to be a teacher's pet",
+    "He wanted a prize instead of praise",
+    "He thought his report was too short",
+    "He knew he had copied the report"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 27
+  },
+  {
+   "id": "xab86ddd01xjvu",
+   "chapter": 6,
+   "no": 1,
+   "question": "What gave Nick the idea to call a pen a \"frindle\"?",
+   "choices": [
+    "Finding the word in an old dictionary",
+    "Hearing a baby say it on the street",
+    "Seeing it written on a gold pen",
+    "Learning who decides what words mean"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 31
+  },
+  {
+   "id": "xab86ddd0rq1hd",
+   "chapter": 6,
+   "no": 2,
+   "question": "Why did Nick send his friends to the Penny Pantry one after another?",
+   "choices": [
+    "To teach the lady the new word",
+    "To buy pens for the whole class",
+    "To get candy for a low price",
+    "To find Janet's lost pen"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 34
+  },
+  {
+   "id": "xab86ddd1j1ggy",
+   "chapter": 7,
+   "no": 1,
+   "question": "Why did John make a show of looking for an extra \"frindle\" in class?",
+   "choices": [
+    "So Nick would not have to take a test",
+    "So everyone would hear the word",
+    "So Mrs. Granger would lend one",
+    "So he could sell it to Nick"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 36
+  },
+  {
+   "id": "xab86ddd1e9wtf",
+   "chapter": 7,
+   "no": 2,
+   "question": "Why did Mrs. Granger talk to Nick after class?",
+   "choices": [
+    "She wanted to praise his idea",
+    "She wanted to change his seat",
+    "She wanted him to stop the act",
+    "She wanted to borrow a pen"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 36
+  },
+  {
+   "id": "xab86ddd1yew42",
+   "chapter": 8,
+   "no": 1,
+   "question": "What happened after Mrs. Granger began to punish kids for saying \"frindle\"?",
+   "choices": [
+    "Everyone went back to \"pen\"",
+    "Nick told his friends to stop",
+    "More kids wanted to say it",
+    "Kids were afraid of the word"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 39
+  },
+  {
+   "id": "xab86ddd2nstcq",
+   "chapter": 8,
+   "no": 2,
+   "question": "Why wouldn't Mrs. Granger give Nick the letter right away?",
+   "choices": [
+    "His parents had to read it before him",
+    "She wanted him to say sorry first",
+    "He could read it only when it was over",
+    "She had not finished writing it yet"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 41
+  },
+  {
+   "id": "xab86ddd2zr0ch",
+   "chapter": 9,
+   "no": 1,
+   "question": "Why did the principal visit Nick's home?",
+   "choices": [
+    "To tell them Nick had to leave school",
+    "To give Nick a prize for his word",
+    "To talk about the trouble at school",
+    "To ask for help with a new building"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 45
+  },
+  {
+   "id": "xab86ddd2o6hid",
+   "chapter": 9,
+   "no": 2,
+   "question": "Why did Nick tell his dad he could not stop the word?",
+   "choices": [
+    "It was not just his word anymore",
+    "He had made a bet with Dave",
+    "Mrs. Granger told him to keep going",
+    "He wanted to become famous"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 49
+  },
+  {
+   "id": "xab86ddd3h7btt",
+   "chapter": 10,
+   "no": 1,
+   "question": "Why did Judy Morgan decide to visit Lincoln Elementary?",
+   "choices": [
+    "She wanted to write about the new trees",
+    "Her daughter was kept after school",
+    "She thought there was a real story there",
+    "The principal had asked her to come"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 52
+  },
+  {
+   "id": "xab86ddd3g1tz3",
+   "chapter": 10,
+   "no": 2,
+   "question": "What did Mrs. Granger tell the reporter about the new word?",
+   "choices": [
+    "It was a clever new idea",
+    "It was a fad that would fade",
+    "It would be in the dictionary",
+    "It was the principal's fault"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 55
+  },
+  {
+   "id": "xab86ddd4uq1wy",
+   "chapter": 10,
+   "no": 3,
+   "question": "How did Judy learn which boy was Nick Allen?",
+   "choices": [
+    "From a note on the class picture",
+    "From Nick's own mother",
+    "From Mrs. Freed at the office",
+    "From the kids in the parking lot"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 57
+  },
+  {
+   "id": "xab86ddd59a3q6",
+   "chapter": 11,
+   "no": 1,
+   "question": "Why did the newspaper story cause so much trouble in town?",
+   "choices": [
+    "It said the school would close",
+    "It left out Mrs. Granger's name",
+    "It made it sound like a big battle",
+    "It was full of lies about Nick and Judy"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 60
+  },
+  {
+   "id": "xab86ddd5vsrmb",
+   "chapter": 11,
+   "no": 2,
+   "question": "Why was the school superintendent angry with Mrs. Chatham?",
+   "choices": [
+    "She had talked to the reporter",
+    "She had used the new word",
+    "She had lost the class picture",
+    "She had fired Mrs. Granger"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 60
+  },
+  {
+   "id": "xab86ddd6daqav",
+   "chapter": 12,
+   "no": 1,
+   "question": "What was hard for Nick about being a local hero?",
+   "choices": [
+    "He had to miss a lot of school",
+    "People were always watching him",
+    "His friends stopped liking him",
+    "He had to buy pens for everyone"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 63
+  },
+  {
+   "id": "xab86ddd6nrn8u",
+   "chapter": 12,
+   "no": 2,
+   "question": "Why did Bud Lawrence make pens with \"frindle\" on them?",
+   "choices": [
+    "To give Nick a special birthday gift",
+    "To help Mrs. Granger win",
+    "To earn money from the new word",
+    "To teach kids how to write"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 64
+  },
+  {
+   "id": "xab86ddd6hj76f",
+   "chapter": 12,
+   "no": 3,
+   "question": "How did people all over America first hear about the word?",
+   "choices": [
+    "From a story on the TV news",
+    "From a letter by Mrs. Granger",
+    "From kids who moved away",
+    "From a new kids' dictionary"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 69
+  },
+  {
+   "id": "xab86ddd6uk7sm",
+   "chapter": 12,
+   "no": 4,
+   "question": "Why did Nick's dad ask Bud to keep the check a secret?",
+   "choices": [
+    "So Nick would keep working and saving",
+    "So the school would not ask for money",
+    "So Nick's mother would not be angry",
+    "So Bud would not have to pay more"
+   ],
+   "answer": 0,
+   "d": 3,
+   "p": 74
+  },
+  {
+   "id": "xab86ddd8pivid",
+   "chapter": 13,
+   "no": 1,
+   "question": "What happened to the word \"frindle\" by the middle of February?",
+   "choices": [
+    "It was soon forgotten by everyone",
+    "It was banned by the town council",
+    "It became an ordinary word in town",
+    "It was changed to a new word"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 75
+  },
+  {
+   "id": "xab86ddd82wymr",
+   "chapter": 13,
+   "no": 2,
+   "question": "How did Bud's frindle business help the town?",
+   "choices": [
+    "It built a new school building",
+    "It gave away free pens",
+    "It gave people new jobs",
+    "It paid for a new road"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 76
+  },
+  {
+   "id": "xab86ddd81gdgs",
+   "chapter": 14,
+   "no": 1,
+   "question": "Why did Nick keep his lunch idea to himself?",
+   "choices": [
+    "He was afraid of trouble",
+    "He liked the cafeteria food",
+    "John had thought of it before him",
+    "He thought it would never work"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 79
+  },
+  {
+   "id": "xab86ddd95eup1",
+   "chapter": 14,
+   "no": 2,
+   "question": "What did Mrs. Granger tell Nick on the last day of school?",
+   "choices": [
+    "To say sorry for making up the word",
+    "To write a letter during the summer",
+    "To stop using his word next year",
+    "Not to let hard days make him quiet"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 82
+  },
+  {
+   "id": "xab86ddd9wpoaw",
+   "chapter": 15,
+   "no": 1,
+   "question": "What did Nick find in the new dictionary from Mrs. Granger?",
+   "choices": [
+    "His old spelling test",
+    "A check for his college",
+    "A photo of his fifth-grade class",
+    "His own word, \"frindle\""
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 87
+  },
+  {
+   "id": "xab86ddd9eoncm",
+   "chapter": 15,
+   "no": 2,
+   "question": "What did Mrs. Granger's letter show about the frindle war?",
+   "choices": [
+    "She had chosen to play the villain",
+    "She was still angry at Nick",
+    "She had wanted Nick to quit school",
+    "She had never cared about words"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 89
+  },
+  {
+   "id": "xab86dddadn293",
+   "chapter": 15,
+   "no": 3,
+   "question": "How did Nick thank Mrs. Granger in the end?",
+   "choices": [
+    "With a new classroom building",
+    "With a scholarship fund",
+    "With a job at the frindle company",
+    "With a trip around the world"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 92
+  }
+ ]
+}

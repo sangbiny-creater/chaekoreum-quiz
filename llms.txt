@@ -18,7 +18,7 @@
 - [팥빙수 눈사람 펑펑 시리즈](https://book.brown-crab.com/series/patbingsu/): 5권
 - [책 먹는 여우 시리즈](https://book.brown-crab.com/series/chaek-meongneun-yeou/): 3권
 - [고정욱 '사라진 날' 이야기](https://book.brown-crab.com/series/sarajin-nal/): 4권
-- [초등 세계 명작](https://book.brown-crab.com/theme/world-classics/): 27권
+- [초등 세계 명작](https://book.brown-crab.com/theme/world-classics/): 28권
 - [초등 위인전·인물 이야기](https://book.brown-crab.com/theme/biography/): 4권
 
 ## 안내 글
@@ -40,6 +40,7 @@
 - [6학년 복면 클럽 1](https://book.brown-crab.com/books/bmxynqj8b01kgl/) — 마커스 에머슨 글·그림, 최린 옮김, 32문제
 - [6학년 복면 클럽 2](https://book.brown-crab.com/books/bmxynqj8b01lhm/) — 마커스 에머슨 글·그림, 최린 옮김, 42문제
 - [6학년 복면 클럽 3](https://book.brown-crab.com/books/bmxynqj8b01min/) — 마커스 에머슨 글·그림, 최린 옮김, 54문제
+- [Frindle](https://book.brown-crab.com/books/bmy2i7xhv02n5a/) — Andrew Clements, Brian Selznick, 36문제
 - [Inspector Flytrap](https://book.brown-crab.com/books/bmxyxyfds04fy1/) — Tom Angleberger, Cece Bell, 12문제
 - [Lions at Lunchtime](https://book.brown-crab.com/books/bmx39xat7sgr1q/) — Mary Pope Osborne, 19문제
 - [Soupy Saturdays with the Pain and the Great One](https://book.brown-crab.com/books/bmx37erx2iq0p0/) — Judy Blume, 35문제
@@ -63,6 +64,7 @@
 - [괴물들이 사는 궁궐](https://book.brown-crab.com/books/bmxywtewg03ygk/) — 무돌 글·그림, 4문제
 - [구미호 탐정 사무소](https://book.brown-crab.com/books/bmxu6n2968b9je/) — 하은경 글, 이감규 그림, 8문제
 - [그래, 파도!](https://book.brown-crab.com/books/bmxynqj8b01738/) — 임화선 글, 김진화 그림, 30문제
+- [그래서 그랬어](https://book.brown-crab.com/books/bmy2i5axw02k27/) — 강인송 글, 김성라 그림, 18문제
 - [기쁨 아파트에 긴 머리 귀신이 나타났다!](https://book.brown-crab.com/books/bmxu6wq86cznq8/) — 박하연 지음, 국민지 그림, 10문제
 - [기후 위기를 막아라, 유튜브 스타 금은동](https://book.brown-crab.com/books/bmxvtd826ap1p/) — 임지형 글, 정용환 그림, 36문제
 - [깊은 밤 필통 안에서](https://book.brown-crab.com/books/bmxu6ze2ovrfdi/) — 길상효 글, 심보영 그림, 8문제
@@ -81,6 +83,8 @@
 - [나태평과 진지해](https://book.brown-crab.com/books/bmxywtewg043lp/) — 진수경 글·그림, 4문제
 - [난 수탉이 필요 없어!](https://book.brown-crab.com/books/bmxywoh4103dw0/) — 스벤 누르드크비스트 글·그림, 김경연 옮김, 4문제
 - [낭만 강아지 봉봉 1](https://book.brown-crab.com/books/bmxynqj8b0195a/) — 홍민정 글, 김무연 그림, 16문제
+- [낭만 강아지 봉봉 3](https://book.brown-crab.com/books/bmy2i5axw02l38/) — 홍민정 글, 김무연 그림, 19문제
+- [낭만 강아지 봉봉 4](https://book.brown-crab.com/books/bmy2i3bv002j16/) — 홍민정 글, 김무연 그림, 17문제
 - [내 맘대로 엉뚱 구구단](https://book.brown-crab.com/books/bmxywfmov02ygl/) — 송재환 글, 윤태규 그림, 16문제
 - [내 맘대로 학교](https://book.brown-crab.com/books/bmxywtewg03i04/) — 송언 글, 허구 그림, 4문제
 - [내 멋대로 산타 뽑기4 - 크리스마스축제 대소동](https://book.brown-crab.com/books/bmxb1o4vdibxnl/) — 최은옥 글, 김무연 그림, 15문제
@@ -271,6 +275,7 @@
 - [여우를 위한 불꽃놀이](https://book.brown-crab.com/books/bmxywoh41038qv/) — 스벤 누르드크비스트 글·그림, 김경연 옮김, 4문제
 - [연두의 난독증 극복기](https://book.brown-crab.com/books/bmxynqj8b01rns/) — 최은영 글, 최정인 그림, 12문제
 - [연필 도둑 한명필](https://book.brown-crab.com/books/bmxywfmov02zhm/) — 송재환 글, 조윤주 그림, 12문제
+- [열 살 하다](https://book.brown-crab.com/books/bmy2i2fun02i05/) — 김다노 글, 홍그림 그림, 12문제
 - [엽기과학자 프래니1 - 거대한 도시락 괴물](https://book.brown-crab.com/books/bmxbv675abf944/) — 짐 벤튼 글, 그림, 32문제
 - [엽기과학자 프래니10 - 두꺼비 바이러스에 걸린 프래니](https://book.brown-crab.com/books/bmxdmqa9zhqqj9/) — 짐 벤튼 글·그림, 27문제
 - [엽기과학자 프래니2 - 거인 큐피드의 공격](https://book.brown-crab.com/books/bmxbvl65uhhd4y/) — 짐 벤튼 글, 그림, 22문제
@@ -379,6 +384,7 @@
 - [초능력 사용법](https://book.brown-crab.com/books/bmxywtewg03m48/) — 김경미 글, 김준영 그림, 12문제
 - [초원의 명탐정 몽구리](https://book.brown-crab.com/books/bmxywbj8w02wej/) — 양자현 글, 손지희 그림, 27문제
 - [초원의 명탐정 몽구리 2: 요리 대회의 비밀을 밝혀라](https://book.brown-crab.com/books/bmxywbj8w02vdi/) — 양자현 글, 손지희 그림, 24문제
+- [춘향전](https://book.brown-crab.com/books/bmy2i5axw02m49/) — 양태석 글, 라임스튜디오 그림, 25문제
 - [출동! 횰뚱 감정 요괴단 1: 짜증왕 자롱이](https://book.brown-crab.com/books/bmxvtd834v9nc/) — 주미 글, 김민우 그림, 19문제
 - [친구란 어떤 사람일까?](https://book.brown-crab.com/books/bmxjvtawi8fvey/) — 채인선 글, 한지선 그림, 4문제
 - [칭찬하는 게 어렵다고?](https://book.brown-crab.com/books/bmxywtewg03ucg/) — 신현정 글, 찌아 그림, 10문제
