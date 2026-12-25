@@ -9553,6 +9553,37 @@
    "cover": "covers/bmy277f4468lbj.jpg"
   },
   {
+   "id": "bmy29emctr37r2",
+   "title": "브레드 이발소 3",
+   "author": "몬스터스튜디오",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "카망베르 치즈",
+     "label": "1",
+     "count": 6,
+     "pages": 40,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "아이스크림의 가출",
+     "label": "2",
+     "count": 5,
+     "pages": 5,
+     "start": 50
+    }
+   ],
+   "updatedAt": 1798158950602,
+   "createdAt": 1798158950602,
+   "intro": "냄새 때문에 놀림받던 꼬마 카망베르 치즈는 윌크의 손에 이끌려 브레드 이발소를 찾아가요. 차가운 음식에 질린 아이스크림은 맛있는 것을 먹겠다며 집을 나왔다가 녹기 시작하고요. 마음 착한 윌크와 브레드는 두 친구를 어떻게 도와줄까요?",
+   "cover": "covers/bmy29emctr37r2.jpg"
+  },
+  {
    "id": "bmxu65j0mp7xkb",
    "title": "블랙홀이 땅콩만 하다고?",
    "author": "신나군 글, 윤봉선 그림",
