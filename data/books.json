@@ -17474,6 +17474,69 @@
    "cover": "covers/bmy31fidg2ymft.jpg"
   },
   {
+   "id": "bmy3463ilprx7k",
+   "title": "안녕? 한국사 3: 우리나라는 왜 코리아일까?",
+   "author": "백명식 글·그림, 김동운 감수",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "세 번째 미션: 우리나라는 왜 코리아일까?",
+     "label": "1",
+     "count": 3,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "고려의 건국: 스스로의 힘으로 후삼국을 통일했어",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "문신과 무신: 차별 대우는 못 참아!",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "다른 나라와의 관계: 고려청자 팔아요!",
+     "label": "4",
+     "count": 4,
+     "pages": 16,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "위기와 극복: 끝까지 맞서 싸울 거야!",
+     "label": "5",
+     "count": 4,
+     "pages": 16,
+     "start": 62
+    },
+    {
+     "no": 6,
+     "title": "미션 해결: 코리아는 고려야",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 78
+    }
+   ],
+   "updatedAt": 1798210623530,
+   "createdAt": 1798210623530,
+   "intro": "우리나라를 외국에서는 왜 코리아라고 부를까요? 답을 찾지 못한 두남이를 위해 이번에는 도깨비들이 고려 시대로 날아가요. 푸른 고려청자와 활발한 무역, 전쟁을 이겨 낸 사람들을 차례로 만나는 역사 이야기예요.",
+   "cover": "covers/bmy3463ilprx7k.jpg"
+  },
+  {
    "id": "bmy32iuc303i04",
    "title": "알록달록 쌍둥이 1",
    "author": "소휘 글, 이주희 그림",
