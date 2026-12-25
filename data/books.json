@@ -13616,6 +13616,77 @@
    "cover": "covers/bmxywl9h9036ot.jpg"
   },
   {
+   "id": "bmy3n32p4bu4t6",
+   "title": "사랑해 언니 사랑해 동생",
+   "author": "김수영 글, 김이조 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "사랑하는 마음이 생겼어요",
+     "label": "1",
+     "count": 3,
+     "pages": 14,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "코코아 밥 먹어 봤어?",
+     "label": "2",
+     "count": 3,
+     "pages": 12,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "아빠는 걱정 마세요",
+     "label": "3",
+     "count": 3,
+     "pages": 11,
+     "start": 32
+    },
+    {
+     "no": 4,
+     "title": "할머니 미워",
+     "label": "4",
+     "count": 3,
+     "pages": 11,
+     "start": 43
+    },
+    {
+     "no": 5,
+     "title": "누구세요?",
+     "label": "5",
+     "count": 3,
+     "pages": 13,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "영화 보러 안 갈래?",
+     "label": "6",
+     "count": 3,
+     "pages": 10,
+     "start": 67
+    },
+    {
+     "no": 7,
+     "title": "이층침대",
+     "label": "7",
+     "count": 3,
+     "pages": 5,
+     "start": 77
+    }
+   ],
+   "updatedAt": 1798242391068,
+   "createdAt": 1798242391068,
+   "intro": "1학년 다운이와 3학년 언니 아름이는 하루도 안 싸우는 날이 없어요. 그런데 집이 깜깜해지거나 길을 잃으면 언니 손을 꼭 잡게 되지요. 티격태격하는 자매에게 어떤 일들이 벌어질까요?",
+   "cover": "covers/bmy3n32p4bu4t6.jpg"
+  },
+  {
    "id": "bmxbb4j5v3g8pg",
    "title": "사씨남정기",
    "author": "양태석 글, 조성경 그림 (원작 김만중)",
