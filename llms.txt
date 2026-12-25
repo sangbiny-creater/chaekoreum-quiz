@@ -107,6 +107,7 @@
 - [너랑 짝꿍 하기 싫어!](https://book.brown-crab.com/books/bmxu8dnwi7f7nc/) — 박현숙 글, 권송이 그림, 11문제
 - [너의 이름은 빠사삭](https://book.brown-crab.com/books/bmxdaxzlwxjrjs/) — 신전향 글, 인다 그림, 15문제
 - [누가 내 채소밭을 망쳐 놨지?](https://book.brown-crab.com/books/bmxywoh4103cuz/) — 스벤 누르드크비스트 글·그림, 김경연 옮김, 12문제
+- [눈떠 보니 아이돌](https://book.brown-crab.com/books/bmy3490ue041jn/) — 윤정 글, 권나영 그림, 27문제
 - [눈의 여왕](https://book.brown-crab.com/books/bmx4rs063pdala/) — 원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오, 24문제
 - [다판다 편의점 1](https://book.brown-crab.com/books/bmy13oqj2rrfji/) — 강효미 글, 밤코 그림, 19문제
 - [다판다 편의점 2](https://book.brown-crab.com/books/bmy16erhphdq18/) — 강효미 글, 밤코 그림, 20문제
@@ -245,6 +246,7 @@
 - [손으로 보는 아이, 카밀](https://book.brown-crab.com/books/bmy2y6a7e031jo/) — 토마시 마우코프스키 글, 요안나 루시넥 그림, 최성은 옮김, 40문제
 - [숏폼 지옥](https://book.brown-crab.com/books/bmy30984v036ot/) — 신은영 글, 시은경 그림, 24문제
 - [수달 씨, 작가 되다](https://book.brown-crab.com/books/bmxywhldu031jo/) — 윤여림 글, 김소라 그림, 14문제
+- [수상한 편의점](https://book.brown-crab.com/books/bmy34gv1v043lp/) — 박현숙 글, 장서영 그림, 52문제
 - [수의사 어벤저스1](https://book.brown-crab.com/books/bmxx98aph00ebm/) — 고희정 글, 이창우 그림, 20문제
 - [숙제 안 하고 놀면 안 돼?](https://book.brown-crab.com/books/bmxywtewg041jn/) — 이현주 글, 윤만기 그림, 11문제
 - [숨 참고 슛오프](https://book.brown-crab.com/books/bmy0yl4nh02saf/) — 문경민 글, 오승민 그림, 43문제
@@ -456,6 +458,7 @@
 - [톰 소여의 모험](https://book.brown-crab.com/books/bmxb8m27apmnxd/) — 마크 트웨인 원작, 나스다 준 편역, 남궁가윤 번역, 25문제
 - [트러블여행사2 전설의 마법 동물 돌보기](https://book.brown-crab.com/books/bmxaf1nkmo7hef/) — 히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김, 35문제
 - [트러블여행사3 이글이글 용왕제 대결](https://book.brown-crab.com/books/bmy0yhrmo02r9e/) — 히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김, 28문제
+- [티라노의 열두 달 채소 먹기](https://book.brown-crab.com/books/bmy34b6lc042ko/) — 강지혜 글, 권나영 그림, 28문제
 - [파롱파롱족과 10개의 물약](https://book.brown-crab.com/books/bmxvtd82zzjs6/) — 김민주 글·그림, 11문제
 - [파리의 노트르담](https://book.brown-crab.com/books/bmxa8ulu7rl2oq/) — 빅토르 위고 원작, 이지현 글, 라임 스튜디오 그림, 27문제
 - [팔씨름 고수의 비밀](https://book.brown-crab.com/books/bmxywwx4m049rv/) — 신채연 글, 윤태규 그림, 13문제

@@ -2726,6 +2726,24 @@
    "goods": "17295546",
    "kind": "goods",
    "src": "yes24"
+  },
+  "bmy3490ue041jn": {
+   "at": "2026-12-26",
+   "goods": "174942517",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy34b6lc042ko": {
+   "at": "2026-12-26",
+   "goods": "126703395",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy34gv1v043lp": {
+   "at": "2026-12-26",
+   "goods": "59500077",
+   "kind": "user",
+   "src": "yes24"
   }
  }
 }

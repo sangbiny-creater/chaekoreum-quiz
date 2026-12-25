@@ -5384,6 +5384,93 @@
    "cover": "covers/bmxywoh4103cuz.jpg"
   },
   {
+   "id": "bmy3490ue041jn",
+   "title": "눈떠 보니 아이돌",
+   "author": "윤정 글, 권나영 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 4,
+   "count": 27,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "아이돌이 되고 싶어!",
+     "label": "1",
+     "count": 3,
+     "pages": 15,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "레몬스쿨 멤버라고?",
+     "label": "2",
+     "count": 2,
+     "pages": 11,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "놀라운 리허설",
+     "label": "3",
+     "count": 3,
+     "pages": 15,
+     "start": 27
+    },
+    {
+     "no": 4,
+     "title": "완벽한 아이돌",
+     "label": "4",
+     "count": 4,
+     "pages": 18,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "아이돌의 뒷모습",
+     "label": "5",
+     "count": 3,
+     "pages": 11,
+     "start": 60
+    },
+    {
+     "no": 6,
+     "title": "레몬스쿨, 활동 중지?!",
+     "label": "6",
+     "count": 4,
+     "pages": 19,
+     "start": 71
+    },
+    {
+     "no": 7,
+     "title": "무대를 만드는 사람들",
+     "label": "7",
+     "count": 2,
+     "pages": 9,
+     "start": 90
+    },
+    {
+     "no": 8,
+     "title": "뜻밖의 하루",
+     "label": "8",
+     "count": 3,
+     "pages": 15,
+     "start": 99
+    },
+    {
+     "no": 9,
+     "title": "조금 다른 꿈",
+     "label": "9",
+     "count": 3,
+     "pages": 13,
+     "start": 114
+    }
+   ],
+   "updatedAt": 1798210841503,
+   "createdAt": 1798210841503,
+   "intro": "아이돌이 되고 싶던 열한 살 마리가 하룻밤 사이에 걸그룹 레몬스쿨의 멤버가 돼요. 화려하게만 보이던 무대 뒤에서 땀 흘리는 멤버들과 무대를 만드는 사람들을 만나며, 마리가 진짜 하고 싶은 일을 찾아 가지요.",
+   "cover": "covers/bmy3490ue041jn.jpg"
+  },
+  {
    "id": "bmx4rs063pdala",
    "title": "눈의 여왕",
    "author": "원작 한스 크리스티안 안데르센, 글 양태석, 그림 라임스튜디오",
@@ -14460,6 +14547,149 @@
    "createdAt": 1797955845762,
    "intro": "우체국에서 일하는 수달 씨의 꿈은 어린이책 작가예요. 용기를 내어 글을 보내 보지만 거절 편지만 자꾸 쌓이지요. 꿈을 포기하고 싶을 때 곁에서 응원해 주는 친구의 힘을 느끼게 하는 동화예요.",
    "cover": "covers/bmxywhldu031jo.jpg"
+  },
+  {
+   "id": "bmy34gv1v043lp",
+   "title": "수상한 편의점",
+   "author": "박현숙 글, 장서영 그림",
+   "publisher": "북멘토",
+   "lang": "ko",
+   "tl": 5,
+   "count": 52,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "어쩌다 효도 여행에",
+     "label": "1",
+     "count": 3,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "여행길이 고생길",
+     "label": "2",
+     "count": 4,
+     "pages": 13,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "떠날 것인가, 남을 것인가",
+     "label": "3",
+     "count": 3,
+     "pages": 11,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "편의점 주인의 말이",
+     "label": "4",
+     "count": 4,
+     "pages": 14,
+     "start": 35
+    },
+    {
+     "no": 5,
+     "title": "감기를 얕잡아 봐서는 안 된다",
+     "label": "5",
+     "count": 3,
+     "pages": 10,
+     "start": 49
+    },
+    {
+     "no": 6,
+     "title": "너와는 절교야",
+     "label": "6",
+     "count": 4,
+     "pages": 12,
+     "start": 59
+    },
+    {
+     "no": 7,
+     "title": "이상한 소문",
+     "label": "7",
+     "count": 3,
+     "pages": 11,
+     "start": 71
+    },
+    {
+     "no": 8,
+     "title": "공항에서 4박 5일째",
+     "label": "8",
+     "count": 3,
+     "pages": 11,
+     "start": 82
+    },
+    {
+     "no": 9,
+     "title": "이상한 일",
+     "label": "9",
+     "count": 2,
+     "pages": 9,
+     "start": 93
+    },
+    {
+     "no": 10,
+     "title": "편의점에 빵 귀신이?",
+     "label": "10",
+     "count": 4,
+     "pages": 15,
+     "start": 102
+    },
+    {
+     "no": 11,
+     "title": "헛소문일까, 진짜일까",
+     "label": "11",
+     "count": 3,
+     "pages": 8,
+     "start": 117
+    },
+    {
+     "no": 12,
+     "title": "편의점 앞에 어슬렁거리지 마라",
+     "label": "12",
+     "count": 3,
+     "pages": 10,
+     "start": 125
+    },
+    {
+     "no": 13,
+     "title": "편의점을 지켜라",
+     "label": "13",
+     "count": 3,
+     "pages": 9,
+     "start": 135
+    },
+    {
+     "no": 14,
+     "title": "돌고 도는 빵",
+     "label": "14",
+     "count": 3,
+     "pages": 10,
+     "start": 144
+    },
+    {
+     "no": 15,
+     "title": "어떤 대책도 세울 수 없는 상황",
+     "label": "15",
+     "count": 3,
+     "pages": 11,
+     "start": 154
+    },
+    {
+     "no": 16,
+     "title": "공항에서 7박 8일",
+     "label": "16",
+     "count": 4,
+     "pages": 14,
+     "start": 165
+    }
+   ],
+   "updatedAt": 1798211294843,
+   "createdAt": 1798211294843,
+   "intro": "고모와 섬으로 여행을 간 여진이는 눈 때문에 공항에 갇히고 말아요. 먹을 것이 떨어져 가는데 편의점에는 꼭 필요한 사람만 가져가라는 빵이 하나 남아 있지요. 배고픈 사람들이 서로를 돌아보게 되는 이야기예요.",
+   "cover": "covers/bmy34gv1v043lp.jpg"
   },
   {
    "id": "bmxx98aph00ebm",
@@ -30337,6 +30567,133 @@
    "createdAt": 1798080145440,
    "intro": "단짝 신스케와 크게 다툰 다쿠마가 소원을 이뤄 준다는 용왕제에 끌려요. 낯선 마을에서는 구세주라며 춤꾼이 되어 달라고 하지요. 두 마을의 대결이 펼쳐지는 트러블 여행사 세 번째 이야기예요.",
    "cover": "covers/bmy0yhrmo02r9e.jpg"
+  },
+  {
+   "id": "bmy34b6lc042ko",
+   "title": "티라노의 열두 달 채소 먹기",
+   "author": "강지혜 글, 권나영 그림",
+   "publisher": "아르볼",
+   "lang": "ko",
+   "tl": 3,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 4,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "1월 길쭉길쭉한 우엉은 아삭해",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 5
+    },
+    {
+     "no": 3,
+     "title": "2월 추위에도 쑥쑥 자라는 시금치는 달콤해",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 14
+    },
+    {
+     "no": 4,
+     "title": "3월 방울토마토가 방울방울 열렸어",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 23
+    },
+    {
+     "no": 5,
+     "title": "4월 뾰족뾰족 단단한 당근을 먹을까",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 33
+    },
+    {
+     "no": 6,
+     "title": "5월 동글동글 귀여운 완두콩은 고소해",
+     "label": "5",
+     "count": 2,
+     "pages": 10,
+     "start": 41
+    },
+    {
+     "no": 7,
+     "title": "6월 까도 까도 속이 나오는 양파는 알싸해",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 51
+    },
+    {
+     "no": 8,
+     "title": "7월 감자가 대롱대롱 땅속에 숨었어",
+     "label": "7",
+     "count": 2,
+     "pages": 9,
+     "start": 59
+    },
+    {
+     "no": 9,
+     "title": "8월 노란 옥수수가 알알이 익어 가",
+     "label": "8",
+     "count": 2,
+     "pages": 7,
+     "start": 68
+    },
+    {
+     "no": 10,
+     "title": "9월 땅속 고구마가 오동통 살쪄 가",
+     "label": "9",
+     "count": 2,
+     "pages": 9,
+     "start": 75
+    },
+    {
+     "no": 11,
+     "title": "10월 새하얀 무는 시원 쌉싸름해",
+     "label": "10",
+     "count": 2,
+     "pages": 9,
+     "start": 84
+    },
+    {
+     "no": 12,
+     "title": "11월 브로콜리는 작고 귀여운 나무를 닮았어",
+     "label": "11",
+     "count": 2,
+     "pages": 9,
+     "start": 93
+    },
+    {
+     "no": 13,
+     "title": "12월 푸릇한 상추는 야들야들해",
+     "label": "12",
+     "count": 2,
+     "pages": 7,
+     "start": 102
+    },
+    {
+     "no": 14,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 5,
+     "start": 109
+    }
+   ],
+   "updatedAt": 1798210848288,
+   "createdAt": 1798210848288,
+   "intro": "고기만 좋아해서 변비로 고생하는 티라노네 집 마당에 푸르파 행성의 우주인 푸푸가 떨어져요. 할머니와 누나 스테고가 가꾸는 텃밭에서 열두 달 동안 제철 채소를 맛보며, 티라노의 입맛과 꿈이 조금씩 달라져 가지요.",
+   "cover": "covers/bmy34b6lc042ko.jpg"
   },
   {
    "id": "bmxvtd82zzjs6",
