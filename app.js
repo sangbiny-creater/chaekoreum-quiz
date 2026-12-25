@@ -250,6 +250,7 @@ function userMenu(p){
     A.profiles.length < MAX_PROFILES ? h("button",{type:"button",role:"menuitem",class:"um-add",onclick:()=>{ setOpen(false); openProfileForm(null); }},
       h("span",{class:"um-plus","aria-hidden":"true"},"+"), h("span",null,"사용자 추가하기")) : null,
     h("div",{class:"um-sep"}),
+    item("도서 신청", ()=>openBookRequest()),
     item("계정 설정 · 사용자 관리", ()=>location.hash="account"),
     item("로그아웃", doLogout));
   const setOpen = on => { menu.hidden = !on; btn.setAttribute("aria-expanded", String(on)); wrap.classList.toggle("open", on); };
@@ -401,7 +402,13 @@ const pageSize = grid => { const c = gridCols(grid); return Math.max(c, Math.flo
 function bookGrid(){
   const list = filteredBooks();
   if (S.loadErr) return h("p",{class:"empty"},S.loadErr);
-  if (!list.length) return h("p",{class:"empty"}, S.books.length ? "조건에 맞는 책이 없어요. 검색어나 단계를 바꿔 보세요." : "아직 준비된 책이 없어요.");
+  if (!list.length){
+    const msg = S.books.length ? "조건에 맞는 책이 없어요. 검색어나 단계를 바꿔 보세요." : "아직 준비된 책이 없어요.";
+    const q = S.filter.q.trim();
+    if (!q || !S.books.length) return h("p",{class:"empty"}, msg);
+    return h("div",{class:"empty"}, h("p",null,msg), h("p",null,"찾는 책이 없으면 신청해 주세요."),
+      h("button",{type:"button",class:"btn primary",onclick:()=>openBookRequest(q)},"도서 신청하기"));
+  }
   const grid = h("div",{class:"bl-grid"});
   const sentinel = h("div",{class:"bl-more","aria-hidden":"true"});
   let shown = 0, io = null;
@@ -1062,6 +1069,47 @@ function openProfileForm(p, opt){
   input.focus();
 }
 
+/* ---------- 도서 신청: 책자람에 없는 책을 신청한다 (accounts/{uid}/requests/{제목}, 백오피스 '도서 신청' 탭에서 확인) ---------- */
+const reqCol = () => fs.collection(F.db, "accounts", A.user.uid, "requests");
+// 띄어쓰기·문장 부호를 뺀 제목이 문서 이름 → 한 계정이 같은 책을 두 번 신청하지 않고, 백오피스는 이 이름으로 신청을 묶는다
+const reqKey = t => String(t||"").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
+function openBookRequest(title){
+  if (!profile()){ toast("로그인하면 책을 신청할 수 있어요"); return A.user ? afterLogin() : openAuth("login"); }
+  const d = openModal();
+  const err = errBox();
+  const field = (name, max, ph, v) => h("input",{type:"text",class:"field",name,maxlength:max,placeholder:ph,value:v||"",autocomplete:"off"});
+  const t = field("t","100","예: 긴긴밤", (title||"").slice(0,100)), a = field("a","60","몰라도 괜찮아요"), p = field("p","60","몰라도 괜찮아요");
+  const memo = h("textarea",{class:"field",name:"memo",maxlength:"300",rows:"3",placeholder:"예: 시리즈 2권도 읽고 싶어요"});
+  const f = h("form",{class:"login-in",onsubmit:async e=>{ e.preventDefault(); setErr(err);
+      const key = reqKey(t.value);
+      if (!key){ t.focus(); return setErr(err,"책 제목을 넣어 주세요."); }
+      if (S.books.some(b=>reqKey(b.title)===key)) return setErr(err,"이미 책자람에 있는 책이에요. 도서목록에서 찾아보세요.");
+      try{
+        const isNew = await busy(f.querySelector("[type=submit]"), async ()=>{
+          const ref = fs.doc(reqCol(), key);
+          if ((await fs.getDoc(ref)).exists()) return false;
+          await fs.setDoc(ref, {t:t.value.trim(), a:a.value.trim(), p:p.value.trim(), memo:memo.value.trim(), status:"new", at:fs.serverTimestamp()});
+          return true; });
+        if (!isNew) return setErr(err,"이미 신청한 책이에요. 조금만 기다려 주세요.");
+        if (modal===d) closeModal();
+        toast("도서 신청을 보냈어요"); }
+      catch(x){ setErr(err, x); } }},
+    h("div",{class:"acc-h"}, h("h2",null,"도서 신청"), xBtn()),
+    h("p",{class:"muted small"},"책자람에서 만나고 싶은 책을 알려 주세요. 확인한 뒤 준비할게요."),
+    h("label",{class:"small"},"책 제목 (꼭 넣어 주세요)", t),
+    h("label",{class:"small"},"지은이", a),
+    h("label",{class:"small"},"출판사", p),
+    h("label",{class:"small"},"하고 싶은 말", memo),
+    err,
+    h("div",{class:"row acc-foot"}, h("button",{type:"button",class:"btn",onclick:closeModal},"취소"), h("button",{type:"submit",class:"btn primary"},"신청하기")));
+  d.replaceChildren(f);
+  (t.value ? a : t).focus();
+}
+async function deleteRequests(){
+  const qs = await fs.getDocs(reqCol());
+  for (let i=0;i<qs.docs.length;i+=400){ const b = fs.writeBatch(F.db); qs.docs.slice(i,i+400).forEach(x=>b.delete(x.ref)); await b.commit(); }
+}
+
 /* ---------- 누가 읽을까요? (사용자 고르기) ---------- */
 function openPicker(){
   if (!A.user) return openAuth("login");
@@ -1264,6 +1312,7 @@ function openDeleteAccount(){
       try{ await busy(f.querySelector("[type=submit]"), async ()=>{
           await F.reauth(pw && pw.value);
           for (const p of A.profiles){ await deletePlays(p.id); await DY.deleteDiary(profRef(p.id)); await fs.deleteDoc(profRef(p.id)); }
+          await deleteRequests();
           await fs.deleteDoc(accRef());
           try{ localStorage.removeItem("chaekoreum:"+pidKey()); }catch{}
           await F.removeAuthUser(); });
@@ -1273,7 +1322,7 @@ function openDeleteAccount(){
     h("p",null, h("b",null, A.user.email), " 계정을 지울까요?"),
     h("ul",{class:"small muted del-list"},
       h("li",null,`사용자 ${A.profiles.length}명 (${A.profiles.map(p=>p.name).join(", ")})`),
-      h("li",null,"모든 독서기록, 포인트, 즐겨찾기, 오답노트"),
+      h("li",null,"모든 독서기록, 포인트, 즐겨찾기, 오답노트, 도서 신청"),
       h("li",null,"로그인 계정")),
     pw ? h("label",{class:"small"},"보안을 위해 비밀번호를 한 번 더 넣어 주세요", pw) : h("p",{class:"small muted"},"보안을 위해 구글 로그인을 한 번 더 해요."),
     h("label",{class:"imp small"}, ok, h("span",null,"모두 지워지고 되살릴 수 없다는 것을 알았어요")),

@@ -37,6 +37,11 @@ service cloud.firestore {
       allow read: if isAdmin();
     }
 
+    // 백오피스 '도서 신청': 모든 계정의 신청을 한꺼번에 읽기 (관리자만)
+    match /{path=**}/requests/{id} {
+      allow read: if isAdmin();
+    }
+
     match /accounts/{uid} {
       allow read: if owner(uid) || isAdmin();
       allow create: if owner(uid) && st(request.resource.data) == 'active';
@@ -44,6 +49,21 @@ service cloud.firestore {
       allow update: if (owner(uid) && st(request.resource.data) == st(resource.data))
                     || (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'statusNote', 'statusAt']));
       allow delete: if owner(uid);
+
+      // 도서 신청: 본인이 만들고 지움(탈퇴 때), 관리자는 처리 상태만 바꿈
+      match /requests/{id} {
+        allow read: if owner(uid) || isAdmin();
+        allow create: if owner(uid) && notBlocked(uid)
+                      && request.resource.data.keys().hasOnly(['t', 'a', 'p', 'memo', 'status', 'at'])
+                      && request.resource.data.t is string && request.resource.data.t.size() > 0 && request.resource.data.t.size() <= 100
+                      && request.resource.data.a is string && request.resource.data.a.size() <= 60
+                      && request.resource.data.p is string && request.resource.data.p.size() <= 60
+                      && request.resource.data.memo is string && request.resource.data.memo.size() <= 300
+                      && request.resource.data.status == 'new' && request.resource.data.at == request.time;
+        allow update: if isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+                      && request.resource.data.status in ['new', 'done', 'hold'];
+        allow delete: if owner(uid);
+      }
 
       // 사용자: 칸이 p1~p5 다섯 개라 5명을 넘을 수 없음
       match /profiles/{pid} {
