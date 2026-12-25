@@ -17830,6 +17830,69 @@
    "cover": "covers/bmy34rwq9r1xcp.jpg"
   },
   {
+   "id": "bmy36b3ttdgaji",
+   "title": "안녕? 한국사 5: 조선은 왜 망했을까?",
+   "author": "백명식 글·그림, 김동운 감수",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 2,
+   "count": 23,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "다섯 번째 미션: 조선은 왜 망했을까?",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "달라지는 조선: 이건 어디에 쓰는 물건이오?",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "외국의 침략: 서양과는 가까이 하지 않겠노라!",
+     "label": "3",
+     "count": 5,
+     "pages": 16,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "개화의 시작: 낡은 제도를 없애자!",
+     "label": "4",
+     "count": 5,
+     "pages": 16,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "국권의 상실: 을사조약은 무효다!",
+     "label": "5",
+     "count": 5,
+     "pages": 16,
+     "start": 62
+    },
+    {
+     "no": 6,
+     "title": "미션 해결: 조선 후기의 많은 문제들이 조선을 무너뜨렸어",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 78
+    }
+   ],
+   "updatedAt": 1798214207572,
+   "createdAt": 1798214207572,
+   "intro": "훌륭한 사람이 많았던 조선은 왜 나라를 빼앗기고 말았을까요? 두남이의 숙제를 돕기 위해 도깨비들이 조선 후기로 날아가요. 들고일어난 백성들과 바다를 건너온 낯선 배, 나라를 지키려 애쓴 사람들을 만나는 역사 이야기예요.",
+   "cover": "covers/bmy36b3ttdgaji.jpg"
+  },
+  {
    "id": "bmy32iuc303i04",
    "title": "알록달록 쌍둥이 1",
    "author": "소휘 글, 이주희 그림",
