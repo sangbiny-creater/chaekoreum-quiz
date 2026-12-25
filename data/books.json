@@ -14929,6 +14929,69 @@
    "cover": "covers/bmy2mfq6ju1j7g.jpg"
   },
   {
+   "id": "bmy2o7tge9jega",
+   "title": "엉뚱한 기자 김방구 4",
+   "author": "주봄 글, 한승무 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "아침부터 급똥 소동",
+     "label": "1",
+     "count": 3,
+     "pages": 8,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "회장 후보 김방구?!",
+     "label": "2",
+     "count": 4,
+     "pages": 17,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "누가 봐도 수상한 낙서",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 33
+    },
+    {
+     "no": 4,
+     "title": "30초 마술 종이",
+     "label": "4",
+     "count": 3,
+     "pages": 7,
+     "start": 53
+    },
+    {
+     "no": 5,
+     "title": "드디어 회장 선거",
+     "label": "5",
+     "count": 4,
+     "pages": 17,
+     "start": 60
+    },
+    {
+     "no": 6,
+     "title": "회장은 누구",
+     "label": "6",
+     "count": 3,
+     "pages": 5,
+     "start": 77
+    }
+   ],
+   "updatedAt": 1798183817438,
+   "createdAt": 1798183817438,
+   "intro": "정직하다는 이유로 2학기 회장 후보에 추천된 김방구! 하지만 학교 화장실 벽에 김방구를 놀리는 수상한 낙서가 자꾸 생겨나요. 누가 낙서를 했을까요? 김방구는 회장이 될 수 있을까요?",
+   "cover": "covers/bmy2o7tge9jega.jpg"
+  },
+  {
    "id": "bmxywhldu033lq",
    "title": "여름이 좋아",
    "author": "민느 글, 나탈리 포르티에 그림, 이정주 옮김",
