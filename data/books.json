@@ -16567,6 +16567,77 @@
    "cover": "covers/bmxvtd82pf22j.jpg"
   },
   {
+   "id": "bmy3fe99h92utx",
+   "title": "아빠는 슈퍼맨 나는 슈퍼보이",
+   "author": "정란희 글, 윤지회 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "슈퍼맨 아빠",
+     "label": "1",
+     "count": 3,
+     "pages": 11,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "슈퍼맨의 수첩",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "슈퍼맨과 짜장면",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "원더우먼을 위하여",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "짓밟힌 아빠 얼굴",
+     "label": "5",
+     "count": 3,
+     "pages": 12,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "존경하는 아빠께",
+     "label": "6",
+     "count": 3,
+     "pages": 14,
+     "start": 66
+    },
+    {
+     "no": 7,
+     "title": "나는 슈퍼보이다",
+     "label": "7",
+     "count": 3,
+     "pages": 5,
+     "start": 80
+    }
+   ],
+   "updatedAt": 1798229481180,
+   "createdAt": 1798229481180,
+   "intro": "자동차를 파는 명수 아빠는 슈퍼맨 옷을 입고 어디든 달려가요. 하지만 손님 일로 바빠 가족과의 약속은 자꾸 어기지요. 아빠가 밉고 창피하기만 하던 명수가 아빠의 마음을 조금씩 알아 가는 이야기예요.",
+   "cover": "covers/bmy3fe99h92utx.jpg"
+  },
+  {
    "id": "bmxywoh41037pu",
    "title": "아주 특별한 생일 케이크",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
