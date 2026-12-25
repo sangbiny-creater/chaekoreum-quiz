@@ -9584,6 +9584,37 @@
    "cover": "covers/bmy29emctr37r2.jpg"
   },
   {
+   "id": "bmy2c8d7sykuzv",
+   "title": "브레드 이발소 4",
+   "author": "몬스터스튜디오",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "케이크여왕의 다이어트",
+     "label": "1",
+     "count": 6,
+     "pages": 40,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "감자칩의 칩",
+     "label": "2",
+     "count": 5,
+     "pages": 5,
+     "start": 50
+    }
+   ],
+   "updatedAt": 1798163694795,
+   "createdAt": 1798163694795,
+   "intro": "십 년 만에 국민 앞에 서야 하는 케이크여왕은 살이 많이 쪄서 걱정이에요. 여왕의 신하들에게 끌려간 브레드는 여왕을 날씬하게 만들어야 하지요. 한편 맞은편 미용실의 감자칩은 브레드를 망하게 하려고 이상한 칩을 만들어요. 브레드에게 닥친 위기는 어떻게 될까요?",
+   "cover": "covers/bmy2c8d7sykuzv.jpg"
+  },
+  {
    "id": "bmxu65j0mp7xkb",
    "title": "블랙홀이 땅콩만 하다고?",
    "author": "신나군 글, 윤봉선 그림",
