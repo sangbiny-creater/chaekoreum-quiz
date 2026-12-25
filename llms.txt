@@ -18,7 +18,7 @@
 - [팥빙수 눈사람 펑펑 시리즈](https://book.brown-crab.com/series/patbingsu/): 5권
 - [책 먹는 여우 시리즈](https://book.brown-crab.com/series/chaek-meongneun-yeou/): 3권
 - [고정욱 '사라진 날' 이야기](https://book.brown-crab.com/series/sarajin-nal/): 4권
-- [초등 세계 명작](https://book.brown-crab.com/theme/world-classics/): 28권
+- [초등 세계 명작](https://book.brown-crab.com/theme/world-classics/): 31권
 - [초등 위인전·인물 이야기](https://book.brown-crab.com/theme/biography/): 4권
 
 ## 안내 글
@@ -65,6 +65,7 @@
 - [구미호 탐정 사무소](https://book.brown-crab.com/books/bmxu6n2968b9je/) — 하은경 글, 이감규 그림, 8문제
 - [그래, 파도!](https://book.brown-crab.com/books/bmxynqj8b01738/) — 임화선 글, 김진화 그림, 30문제
 - [그래서 그랬어](https://book.brown-crab.com/books/bmy2i5axw02k27/) — 강인송 글, 김성라 그림, 18문제
+- [글자 먹는 고양이](https://book.brown-crab.com/books/bmy2v8y7r02q8d/) — 박서진 글, 홍그림 그림, 21문제
 - [기쁨 아파트에 긴 머리 귀신이 나타났다!](https://book.brown-crab.com/books/bmxu6wq86cznq8/) — 박하연 지음, 국민지 그림, 10문제
 - [기후 위기를 막아라, 유튜브 스타 금은동](https://book.brown-crab.com/books/bmxvtd826ap1p/) — 임지형 글, 정용환 그림, 36문제
 - [깊은 밤 필통 안에서](https://book.brown-crab.com/books/bmxu6ze2ovrfdi/) — 길상효 글, 심보영 그림, 8문제
@@ -125,6 +126,7 @@
 - [돈이 사라진 날](https://book.brown-crab.com/books/bmxbilnb2akzh5/) — 고정욱 글, 김다정 그림, 22문제
 - [돌아온 유튜브 스타 금은동](https://book.brown-crab.com/books/bmxvtd82ijcw1/) — 임지형 글, 정용환 그림, 37문제
 - [동생이 아픈 날](https://book.brown-crab.com/books/bmxywtewg03wei/) — 카지리 미나코 글·그림, 최은영 옮김, 4문제
+- [두근두근 클라이밍](https://book.brown-crab.com/books/bmy2vbm3w02saf/) — 김환희 글, 오삼이 그림, 28문제
 - [두근두근 팡팡 행운 사용법](https://book.brown-crab.com/books/bmxjy1lelptjee/) — 고수산나 글, 이수현 그림, 14문제
 - [땅속 변호사 감탄: 뭐든지 해결해 드립니다!](https://book.brown-crab.com/books/bmxywwx4m04asw/) — 즐하 글, 윤동 그림, 17문제
 - [또 또 또! 수요일](https://book.brown-crab.com/books/bmxv8153l6n0vp/) — 이승민 글, 윤태규 그림, 23문제
@@ -132,6 +134,7 @@
 - [똑부러지게 결정 반지](https://book.brown-crab.com/books/bmxyw8hb602uch/) — 송승주 글, 간장 그림, 18문제
 - [똥꿈 삽니다](https://book.brown-crab.com/books/bmxvtd82kwi2q/) — 전은희 글, 조히 그림, 17문제
 - [뜨개 아이 다정이](https://book.brown-crab.com/books/bmxyw6m1602r9e/) — 배인주 글, 김소라 그림, 14문제
+- [레 미제라블](https://book.brown-crab.com/books/bmy2vbm3w02tbg/) — 빅토르 위고 원작, 오카다 요시에 편역, 양수현 번역, 37문제
 - [로미오와 줄리엣](https://book.brown-crab.com/books/bmx56lse5p47eg/) — 원작 윌리엄 셰익스피어, 글 송윤섭, 그림 김혜연, 27문제
 - [마녀 문구점](https://book.brown-crab.com/books/bmxywhldu034mr/) — 임태리 글, 노아 그림, 13문제
 - [마법의 코끼리 똥 일기장](https://book.brown-crab.com/books/bmxdazvf7nhwu4/) — 오드 글, 시미씨 그림, 19문제
@@ -204,9 +207,11 @@
 - [비밀의 화원](https://book.brown-crab.com/books/bmx8ztf6z26n8p/) — 프랜시스 호지슨 버넷 원작, 37문제
 - [빙글빙글 무인 문구점](https://book.brown-crab.com/books/bmx8hpvl3atset/) — 이명희 글, 정은선 그림, 20문제
 - [빨간 머리 앤](https://book.brown-crab.com/books/bmx9x544ekun16/) — 원작 루시 모드 몽고메리, 편역 우리오카 에리, 번역 고향옥, 39문제
+- [뽑기를 했을 뿐인데 과학이 따라왔어!](https://book.brown-crab.com/books/bmy2vbm3w02r9e/) — 정원영 글, 이정화 그림, 28문제
 - [사라진 그림](https://book.brown-crab.com/books/bmxyvwblr02i05/) — 김해우 글, 다나 그림, 26문제
 - [사라진 축구공](https://book.brown-crab.com/books/bmxywl9h9036ot/) — 최은옥 글, 유설화 그림, 22문제
 - [사씨남정기](https://book.brown-crab.com/books/bmxbb4j5v3g8pg/) — 양태석 글, 조성경 그림 (원작 김만중), 24문제
+- [삼총사](https://book.brown-crab.com/books/bmy2v8y7r02o6b/) — 알렉상드르 뒤마 원작, 오카다 요시에 편역, 양수현 번역, 30문제
 - [선생님은 무섭단 말이야!](https://book.brown-crab.com/books/bmxywtewg040im/) — 안수민 글, 김성영 그림, 11문제
 - [세상에서 가장 큰 아이 피오](https://book.brown-crab.com/books/bmxvtd83054q4/) — 에밀리 샤즈랑 글, 마리 미뇨 그림, 이주희 옮김, 4문제
 - [소공녀 세라](https://book.brown-crab.com/books/bmx52dxhpyc0k4/) — 원작 프랜시스 호지슨 버넷, 만화 오가타 요시에, 번역 박은미, 31문제
@@ -297,6 +302,7 @@
 - [오소리 쿠키](https://book.brown-crab.com/books/bmxyw6m1602q8d/) — 조영서 글, 애슝 그림, 12문제
 - [오스발도의 행복 여행](https://book.brown-crab.com/books/bmxynqj8b02515/) — 토마 바스 글·그림, 이정주 옮김, 4문제
 - [오즈의 마법사](https://book.brown-crab.com/books/bmx9r62fztvhn9/) — 원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥, 31문제
+- [오페라의 유령](https://book.brown-crab.com/books/bmy2vbm3w02uch/) — 가스통 르루 원작, 후지키 린 편역, 양수현 번역, 26문제
 - [오해의 달인](https://book.brown-crab.com/books/bmxu5sefyb8p6j/) — 박현숙 글, 모차 그림, 12문제
 - [올해의 선생님, 라일라 그리어](https://book.brown-crab.com/books/bmxywtewg044mq/) — 안드레아 비티 글, 데이비드 로버츠 그림, 김혜진 옮김, 4문제
 - [완벽한 친구를 만나는 방법](https://book.brown-crab.com/books/bmxynqj8b01sot/) — 정유리 글, 원정민 그림, 12문제
@@ -421,6 +427,7 @@
 - [피터팬](https://book.brown-crab.com/books/bmx1wlo26rg9ff/) — 원작 제임스 매슈 배리, 글 양태석, 그림 한송이, 36문제
 - [핀두스, 너 어디 있니?](https://book.brown-crab.com/books/bmxywoh4103bty/) — 스벤 누르드크비스트 글·그림, 김경연 옮김, 4문제
 - [핀두스가 이사를 간대요](https://book.brown-crab.com/books/bmxywoh4103ex1/) — 스벤 누르드크비스트 글·그림, 김경연 옮김, 4문제
+- [하다와 화장실 귀신](https://book.brown-crab.com/books/bmy2v8y7r02p7c/) — 김다노 글, 홍그림 그림, 4문제
 - [하이파이브를 할 때도 동의가 필요해](https://book.brown-crab.com/books/bmxv4vput4ir2h/) — 김정 글, 은돌이 그림, 16문제
 - [하하 자매 떡 집](https://book.brown-crab.com/books/bmxkaewav6cwd6/) — 김리리 글, 김이랑 그림, 17문제
 - [학교가 사라진 날](https://book.brown-crab.com/books/bmxbey1z3lj4em/) — 고정욱 글, 허구 그림, 21문제

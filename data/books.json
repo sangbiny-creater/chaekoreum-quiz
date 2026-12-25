@@ -2498,6 +2498,101 @@
    "cover": "covers/bmy2i5axw02k27.jpg"
   },
   {
+   "id": "bmy2v8y7r02q8d",
+   "title": "글자 먹는 고양이",
+   "author": "박서진 글, 홍그림 그림",
+   "publisher": "보랏빛소어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "내 이름은 둥이",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "얼음 후추",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "글자의 맛",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 16
+    },
+    {
+     "no": 4,
+     "title": "글자의 힘",
+     "label": "4",
+     "count": 3,
+     "pages": 10,
+     "start": 24
+    },
+    {
+     "no": 5,
+     "title": "예의 없는 고양이",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 34
+    },
+    {
+     "no": 6,
+     "title": "떨어진 후추",
+     "label": "6",
+     "count": 2,
+     "pages": 7,
+     "start": 42
+    },
+    {
+     "no": 7,
+     "title": "침착해!",
+     "label": "7",
+     "count": 2,
+     "pages": 7,
+     "start": 49
+    },
+    {
+     "no": 8,
+     "title": "후추의 상처",
+     "label": "8",
+     "count": 2,
+     "pages": 7,
+     "start": 56
+    },
+    {
+     "no": 9,
+     "title": "감정을 표현해 봐",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 63
+    },
+    {
+     "no": 10,
+     "title": "머리를 맞대고",
+     "label": "10",
+     "count": 2,
+     "pages": 7,
+     "start": 70
+    }
+   ],
+   "updatedAt": 1798196031052,
+   "createdAt": 1798196031052,
+   "intro": "먹고 자는 게 제일 좋은 뚱뚱한 고양이 둥이가 어느 날 시집 속 글자를 핥고 신기한 맛을 느껴요. 글자의 힘을 알게 된 둥이가 까칠한 옆집 고양이 후추와 마음을 나누는 이야기예요.",
+   "cover": "covers/bmy2v8y7r02q8d.jpg"
+  },
+  {
    "id": "bmxu6wq86cznq8",
    "title": "기쁨 아파트에 긴 머리 귀신이 나타났다!",
    "author": "박하연 지음, 국민지 그림",
@@ -6014,6 +6109,109 @@
    "cover": "covers/bmxywtewg03wei.jpg"
   },
   {
+   "id": "bmy2vbm3w02saf",
+   "title": "두근두근 클라이밍",
+   "author": "김환희 글, 오삼이 그림",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 4,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "절대 오를 수 없는 벽",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "담장 위의 고양이",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "남친 작전",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 17
+    },
+    {
+     "no": 4,
+     "title": "세 번째 방법",
+     "label": "4",
+     "count": 3,
+     "pages": 11,
+     "start": 27
+    },
+    {
+     "no": 5,
+     "title": "어쩌다 클라이밍",
+     "label": "5",
+     "count": 3,
+     "pages": 10,
+     "start": 38
+    },
+    {
+     "no": 6,
+     "title": "참치 없는 참치김밥",
+     "label": "6",
+     "count": 3,
+     "pages": 10,
+     "start": 48
+    },
+    {
+     "no": 7,
+     "title": "쫄보 대 금붕어",
+     "label": "7",
+     "count": 2,
+     "pages": 9,
+     "start": 58
+    },
+    {
+     "no": 8,
+     "title": "밝혀진 진실",
+     "label": "8",
+     "count": 3,
+     "pages": 10,
+     "start": 67
+    },
+    {
+     "no": 9,
+     "title": "실패 모음집",
+     "label": "9",
+     "count": 3,
+     "pages": 10,
+     "start": 77
+    },
+    {
+     "no": 10,
+     "title": "마지막 문제",
+     "label": "10",
+     "count": 3,
+     "pages": 12,
+     "start": 87
+    },
+    {
+     "no": 11,
+     "title": "벽을 넘어서",
+     "label": "11",
+     "count": 2,
+     "pages": 5,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798195751852,
+   "createdAt": 1798195751852,
+   "intro": "무엇이든 완벽하게 잘하고 싶은 5학년 리나는 담장을 훌쩍 오르는 도현이에게 마음이 끌려요. 도현이를 따라 클라이밍을 시작한 리나가 떨어지고 다시 오르며 자라는 이야기예요.",
+   "cover": "covers/bmy2vbm3w02saf.jpg"
+  },
+  {
    "id": "bmxjy1lelptjee",
    "title": "두근두근 팡팡 행운 사용법",
    "author": "고수산나 글, 이수현 그림",
@@ -6525,6 +6723,165 @@
    "createdAt": 1797955333386,
    "intro": "뜨개질을 좋아하는 주리 아줌마가 털실로 다정한 아이를 만들어요. 학교에 가고 싶어진 다정이는 조금 다르다는 까닭으로 낯선 눈길을 받지요. 다름과 따뜻함을 생각해 보게 하는 동화예요.",
    "cover": "covers/bmxyw6m1602r9e.jpg"
+  },
+  {
+   "id": "bmy2vbm3w02tbg",
+   "title": "레 미제라블",
+   "author": "빅토르 위고 원작, 오카다 요시에 편역, 양수현 번역",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 37,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 수상한 남자",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 미리엘 주교와 은촛대",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 5
+    },
+    {
+     "no": 3,
+     "title": "3. 마들렌 시장",
+     "label": "3",
+     "count": 2,
+     "pages": 6,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "4. 팡틴",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 25
+    },
+    {
+     "no": 5,
+     "title": "5. 내가 장 발장이다!",
+     "label": "5",
+     "count": 2,
+     "pages": 6,
+     "start": 33
+    },
+    {
+     "no": 6,
+     "title": "6. 코제트",
+     "label": "6",
+     "count": 2,
+     "pages": 11,
+     "start": 39
+    },
+    {
+     "no": 7,
+     "title": "7. 막다른 길에 몰리다",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 50
+    },
+    {
+     "no": 8,
+     "title": "8. 불사신인 남자",
+     "label": "8",
+     "count": 2,
+     "pages": 8,
+     "start": 55
+    },
+    {
+     "no": 9,
+     "title": "9. 시간이 흐르다",
+     "label": "9",
+     "count": 2,
+     "pages": 4,
+     "start": 63
+    },
+    {
+     "no": 10,
+     "title": "10. 코제트의 첫사랑",
+     "label": "10",
+     "count": 2,
+     "pages": 4,
+     "start": 67
+    },
+    {
+     "no": 11,
+     "title": "11. 우연한 만남",
+     "label": "11",
+     "count": 2,
+     "pages": 8,
+     "start": 71
+    },
+    {
+     "no": 12,
+     "title": "12. 엇갈림",
+     "label": "12",
+     "count": 2,
+     "pages": 5,
+     "start": 79
+    },
+    {
+     "no": 13,
+     "title": "13. 바리케이드",
+     "label": "13",
+     "count": 2,
+     "pages": 5,
+     "start": 84
+    },
+    {
+     "no": 14,
+     "title": "14. 아버지의 마음",
+     "label": "14",
+     "count": 2,
+     "pages": 4,
+     "start": 89
+    },
+    {
+     "no": 15,
+     "title": "15. 하수도를 지나",
+     "label": "15",
+     "count": 2,
+     "pages": 7,
+     "start": 93
+    },
+    {
+     "no": 16,
+     "title": "16. 자베르 형사의 결심",
+     "label": "16",
+     "count": 2,
+     "pages": 2,
+     "start": 100
+    },
+    {
+     "no": 17,
+     "title": "17. 코제트의 결혼",
+     "label": "17",
+     "count": 2,
+     "pages": 3,
+     "start": 102
+    },
+    {
+     "no": 18,
+     "title": "18. 장 발장의 유언",
+     "label": "18",
+     "count": 2,
+     "pages": 4,
+     "start": 105
+    }
+   ],
+   "updatedAt": 1798195751852,
+   "createdAt": 1798195751852,
+   "intro": "빵 하나를 훔친 죄로 19년이나 감옥에 있던 장 발장은 미리엘 주교를 만나 새로운 사람이 되기로 해요. 쫓기면서도 가엾은 코제트를 지키며 사랑과 용서를 실천하는 이야기예요.",
+   "cover": "covers/bmy2vbm3w02tbg.jpg"
   },
   {
    "id": "bmx56lse5p47eg",
@@ -10727,6 +11084,133 @@
    "cover": "covers/bmx9x544ekun16.jpg"
   },
   {
+   "id": "bmy2vbm3w02r9e",
+   "title": "뽑기를 했을 뿐인데 과학이 따라왔어!",
+   "author": "정원영 글, 이정화 그림",
+   "publisher": "상상아카데미",
+   "lang": "ko",
+   "tl": 3,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "햄스터 인형이 갖고 싶어",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "원하는 게 왜 안 나오지?",
+     "label": "2",
+     "count": 2,
+     "pages": 8,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "동전이 필요해",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 15
+    },
+    {
+     "no": 4,
+     "title": "뽑기 기계가 고장 났어",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 23
+    },
+    {
+     "no": 5,
+     "title": "캡슐은 왜 동그란 걸까?",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 33
+    },
+    {
+     "no": 6,
+     "title": "그냥 버리면 안 돼!",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 41
+    },
+    {
+     "no": 7,
+     "title": "뿐따를 위한 깜짝 선물",
+     "label": "7",
+     "count": 2,
+     "pages": 4,
+     "start": 49
+    },
+    {
+     "no": 8,
+     "title": "칭찬 스티커 완성",
+     "label": "8",
+     "count": 2,
+     "pages": 6,
+     "start": 53
+    },
+    {
+     "no": 9,
+     "title": "또 실패야!",
+     "label": "9",
+     "count": 2,
+     "pages": 10,
+     "start": 59
+    },
+    {
+     "no": 10,
+     "title": "눈 똑바로 떴거든?",
+     "label": "10",
+     "count": 2,
+     "pages": 8,
+     "start": 69
+    },
+    {
+     "no": 11,
+     "title": "너만 있으면 될 줄 알았는데",
+     "label": "11",
+     "count": 2,
+     "pages": 8,
+     "start": 77
+    },
+    {
+     "no": 12,
+     "title": "집게가 자꾸 흔들려",
+     "label": "12",
+     "count": 2,
+     "pages": 8,
+     "start": 85
+    },
+    {
+     "no": 13,
+     "title": "자꾸자꾸 뽑고 싶어",
+     "label": "13",
+     "count": 2,
+     "pages": 8,
+     "start": 93
+    },
+    {
+     "no": 14,
+     "title": "무엇보다 특별한 선물",
+     "label": "14",
+     "count": 2,
+     "pages": 5,
+     "start": 101
+    }
+   ],
+   "updatedAt": 1798195751852,
+   "createdAt": 1798195751852,
+   "intro": "별이가 뽑기 기계에서 뽑은 햄스터 인형이 말을 해요! 천재 햄스터 뿐따와 함께 확률, 톱니바퀴, 마찰력처럼 뽑기 속에 숨은 과학을 재미있게 알아 가는 삼 남매의 이야기예요.",
+   "cover": "covers/bmy2vbm3w02r9e.jpg"
+  },
+  {
    "id": "bmxyvwblr02i05",
    "title": "사라진 그림",
    "author": "김해우 글, 다나 그림",
@@ -11010,6 +11494,141 @@
    "createdAt": 1796529242371,
    "intro": "어진 사 씨가 둘째 부인 교 씨의 꾀로 억울하게 쫓겨나며 벌어지는 이야기예요. 김만중의 고전 소설을 어린이가 읽기 쉽게 옮긴 책이에요.",
    "cover": "covers/bmxbb4j5v3g8pg.jpg"
+  },
+  {
+   "id": "bmy2v8y7r02o6b",
+   "title": "삼총사",
+   "author": "알렉상드르 뒤마 원작, 오카다 요시에 편역, 양수현 번역",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 30,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 다르타냥, 파리로 가다",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 수상한 귀족 부인",
+     "label": "2",
+     "count": 2,
+     "pages": 5,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "3. 트레빌 대장의 저택",
+     "label": "3",
+     "count": 2,
+     "pages": 5,
+     "start": 13
+    },
+    {
+     "no": 4,
+     "title": "4. 결투, 결투, 결투",
+     "label": "4",
+     "count": 2,
+     "pages": 11,
+     "start": 18
+    },
+    {
+     "no": 5,
+     "title": "5. 루이 13세의 상",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 29
+    },
+    {
+     "no": 6,
+     "title": "6. 리슐리외 추기경의 음모",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 37
+    },
+    {
+     "no": 7,
+     "title": "7. 상냥한 콩스탕스",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 42
+    },
+    {
+     "no": 8,
+     "title": "8. 왕비의 목걸이",
+     "label": "8",
+     "count": 2,
+     "pages": 9,
+     "start": 47
+    },
+    {
+     "no": 9,
+     "title": "9. 런던으로",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 56
+    },
+    {
+     "no": 10,
+     "title": "10. 숨어 있는 적들",
+     "label": "10",
+     "count": 2,
+     "pages": 11,
+     "start": 63
+    },
+    {
+     "no": 11,
+     "title": "11. 혼자만의 싸움",
+     "label": "11",
+     "count": 2,
+     "pages": 7,
+     "start": 74
+    },
+    {
+     "no": 12,
+     "title": "12. 버킹엄 공작",
+     "label": "12",
+     "count": 2,
+     "pages": 11,
+     "start": 81
+    },
+    {
+     "no": 13,
+     "title": "13. 무도회",
+     "label": "13",
+     "count": 2,
+     "pages": 11,
+     "start": 92
+    },
+    {
+     "no": 14,
+     "title": "14. 왕비의 선물",
+     "label": "14",
+     "count": 2,
+     "pages": 4,
+     "start": 103
+    },
+    {
+     "no": 15,
+     "title": "15. 다시 만나다!",
+     "label": "15",
+     "count": 2,
+     "pages": 9,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798195952393,
+   "createdAt": 1798195952393,
+   "intro": "총사가 되고 싶은 소년 다르타냥이 파리로 떠나요. 용감한 아토스, 포르토스, 아라미스를 만나 친구가 되고, 왕비를 곤란하게 하려는 추기경의 음모에 맞서 위험한 모험을 시작하는 이야기예요.",
+   "cover": "covers/bmy2v8y7r02o6b.jpg"
   },
   {
    "id": "bmxywtewg040im",
@@ -17008,6 +17627,101 @@
    "createdAt": 1796435255519,
    "intro": "회오리바람에 휩쓸려 오즈의 나라에 떨어진 도로시가 허수아비, 양철 나무꾼, 겁쟁이 사자와 함께 노란 벽돌 길을 따라가요. 바움의 명작을 어린이용으로 옮긴 책이에요.",
    "cover": "covers/bmx9r62fztvhn9.jpg"
+  },
+  {
+   "id": "bmy2vbm3w02uch",
+   "title": "오페라의 유령",
+   "author": "가스통 르루 원작, 후지키 린 편역, 양수현 번역",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 26,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 오페라 극장의 유령",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 고집 센 인기 가수",
+     "label": "2",
+     "count": 2,
+     "pages": 10,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "3. 유령의 수업",
+     "label": "3",
+     "count": 3,
+     "pages": 14,
+     "start": 21
+    },
+    {
+     "no": 4,
+     "title": "4. 떨어진 샹들리에",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 35
+    },
+    {
+     "no": 5,
+     "title": "5. 파리 경찰, 유령을 쫓다",
+     "label": "5",
+     "count": 2,
+     "pages": 12,
+     "start": 47
+    },
+    {
+     "no": 6,
+     "title": "6. 멋진 귀족 라울",
+     "label": "6",
+     "count": 2,
+     "pages": 12,
+     "start": 59
+    },
+    {
+     "no": 7,
+     "title": "7. 가면 속 얼굴",
+     "label": "7",
+     "count": 3,
+     "pages": 14,
+     "start": 71
+    },
+    {
+     "no": 8,
+     "title": "8. 오싹한 미궁",
+     "label": "8",
+     "count": 3,
+     "pages": 14,
+     "start": 85
+    },
+    {
+     "no": 9,
+     "title": "9. 마지막 무대",
+     "label": "9",
+     "count": 4,
+     "pages": 20,
+     "start": 99
+    },
+    {
+     "no": 10,
+     "title": "10. 새빨간 장미를 당신에게",
+     "label": "10",
+     "count": 2,
+     "pages": 3,
+     "start": 119
+    }
+   ],
+   "updatedAt": 1798196275722,
+   "createdAt": 1798196275722,
+   "intro": "파리 오페라 극장의 신인 가수 크리스틴에게 얼굴을 숨긴 수수께끼의 목소리가 노래를 가르쳐 줘요. 유령이라 불리는 그는 누구일까요? 외로운 유령과 크리스틴의 슬프고 아름다운 이야기예요.",
+   "cover": "covers/bmy2vbm3w02uch.jpg"
   },
   {
    "id": "bmxu5sefyb8p6j",
@@ -26348,6 +27062,29 @@
    "createdAt": 1797956166817,
    "intro": "새벽마다 침대에서 뛰고 싶은 핀두스가 따로 이사를 가겠다고 해요. 할아버지는 서운하지만 새집을 마련해 주지요. 떨어져 있어도 이어지는 두 친구의 마음을 담은 그림책이에요.",
    "cover": "covers/bmxywoh4103ex1.jpg"
+  },
+  {
+   "id": "bmy2v8y7r02p7c",
+   "title": "하다와 화장실 귀신",
+   "author": "김다노 글, 홍그림 그림",
+   "publisher": "책읽는곰",
+   "lang": "ko",
+   "tl": 2,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 42,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798195952393,
+   "createdAt": 1798195952393,
+   "intro": "올해 1학년이 된 하다는 학교 화장실이 무서워요. 물 내려가는 소리도 크고, 화장실 귀신 이야기까지 들었거든요. 하다가 친구들과 함께 낯선 학교에 조금씩 익숙해지는 이야기예요.",
+   "cover": "covers/bmy2v8y7r02p7c.jpg"
   },
   {
    "id": "bmxv4vput4ir2h",
