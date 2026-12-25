@@ -24916,6 +24916,29 @@
    "cover": "covers/bmxjxj1oeipzwv.jpg"
   },
   {
+   "id": "bmy2gcng0jbeir",
+   "title": "팥죽 할멈과 호랑이",
+   "author": "박윤규 글, 백희나 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798170616086,
+   "createdAt": 1798170616086,
+   "intro": "깊은 산골에 사는 팥죽 할멈 앞에 집채만 한 호랑이가 나타나 할멈을 잡아먹겠다고 해요. 할멈은 동짓날 팥죽을 먹고 나서 잡아먹으라고 하지요. 약속한 날, 울고 있는 할멈에게 알밤과 자라, 송곳이 찾아와요. 할멈은 무사할 수 있을까요?",
+   "cover": "covers/bmy2gcng0jbeir.jpg"
+  },
+  {
    "id": "bmx9rx2n71x90j",
    "title": "폭풍의 언덕",
    "author": "원작 에밀리 브론테, 양태석 글, 조성경 그림",
