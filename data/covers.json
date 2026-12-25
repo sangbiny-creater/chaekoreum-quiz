@@ -2744,6 +2744,12 @@
    "goods": "59500077",
    "kind": "user",
    "src": "yes24"
+  },
+  "bmy34rwq9r1xcp": {
+   "at": "2026-12-24",
+   "goods": "17295565",
+   "kind": "goods",
+   "src": "yes24"
   }
  }
 }

@@ -17767,6 +17767,69 @@
    "cover": "covers/bmy3463ilprx7k.jpg"
   },
   {
+   "id": "bmy34rwq9r1xcp",
+   "title": "안녕? 한국사 4: 조선에 에디슨이 살았다고?",
+   "author": "백명식 글·그림, 김동운 감수",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 2,
+   "count": 23,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "네 번째 미션: 조선에 에디슨이 살았다고?",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "조선의 건국: 고려를 버리고 새 나라를 세워야 해",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "문화와 과학 기술: 백성을 사랑하여 한글을 만들었어",
+     "label": "3",
+     "count": 5,
+     "pages": 16,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "왜란과 호란: 거북선을 앞세워 왜군을 물리쳤어",
+     "label": "4",
+     "count": 5,
+     "pages": 16,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "영조와 정조: 어느 한쪽 편도 들지 않겠노라!",
+     "label": "5",
+     "count": 5,
+     "pages": 16,
+     "start": 62
+    },
+    {
+     "no": 6,
+     "title": "미션 해결: 백성을 사랑한 조선의 에디슨",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 78
+    }
+   ],
+   "updatedAt": 1798211642725,
+   "createdAt": 1798211642725,
+   "intro": "조선 시대에도 에디슨 같은 발명가가 있었을까요? 두남이의 숙제를 돕기 위해 도깨비들이 조선으로 날아가요. 한글을 만든 세종 대왕과 장영실, 거북선을 이끈 이순신, 화성을 세운 정약용을 차례로 만나는 역사 이야기예요.",
+   "cover": "covers/bmy34rwq9r1xcp.jpg"
+  },
+  {
    "id": "bmy32iuc303i04",
    "title": "알록달록 쌍둥이 1",
    "author": "소휘 글, 이주희 그림",
