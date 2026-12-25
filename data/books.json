@@ -15870,6 +15870,181 @@
    "cover": "covers/bmy2q294ej6rdm.jpg"
   },
   {
+   "id": "bmy2xlxpx02ygl",
+   "title": "에디슨",
+   "author": "하야노 미치요 글, 아시 지로 그림, 김태길 번역",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 40,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 호기심 많은 아이",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 거위의 알",
+     "label": "2",
+     "count": 2,
+     "pages": 4,
+     "start": 5
+    },
+    {
+     "no": 3,
+     "title": "3. 집이 학교가 된 날",
+     "label": "3",
+     "count": 2,
+     "pages": 6,
+     "start": 9
+    },
+    {
+     "no": 4,
+     "title": "4. 실험이 좋아!",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 15
+    },
+    {
+     "no": 5,
+     "title": "5. 작은 과학자",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 19
+    },
+    {
+     "no": 6,
+     "title": "6. 신문 팔며 배운 세상",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 24
+    },
+    {
+     "no": 7,
+     "title": "7. 내가 만든 신문",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 29
+    },
+    {
+     "no": 8,
+     "title": "8. 전신 공부",
+     "label": "8",
+     "count": 2,
+     "pages": 7,
+     "start": 34
+    },
+    {
+     "no": 9,
+     "title": "9. 발명으로 가는 길",
+     "label": "9",
+     "count": 2,
+     "pages": 3,
+     "start": 41
+    },
+    {
+     "no": 10,
+     "title": "10. 수많은 실패",
+     "label": "10",
+     "count": 2,
+     "pages": 7,
+     "start": 44
+    },
+    {
+     "no": 11,
+     "title": "11. 성공의 순간",
+     "label": "11",
+     "count": 2,
+     "pages": 5,
+     "start": 51
+    },
+    {
+     "no": 12,
+     "title": "12. 슬픔과 기쁨이 함께한 날",
+     "label": "12",
+     "count": 2,
+     "pages": 5,
+     "start": 56
+    },
+    {
+     "no": 13,
+     "title": "13. 메리의 작은 양",
+     "label": "13",
+     "count": 2,
+     "pages": 4,
+     "start": 61
+    },
+    {
+     "no": 14,
+     "title": "14. 절대 포기하지 않아!",
+     "label": "14",
+     "count": 2,
+     "pages": 8,
+     "start": 65
+    },
+    {
+     "no": 15,
+     "title": "15. 빛나는 마을",
+     "label": "15",
+     "count": 2,
+     "pages": 5,
+     "start": 73
+    },
+    {
+     "no": 16,
+     "title": "16. 새 연구소에서의 도전",
+     "label": "16",
+     "count": 2,
+     "pages": 6,
+     "start": 78
+    },
+    {
+     "no": 17,
+     "title": "17. 영사기와 촬영기",
+     "label": "17",
+     "count": 2,
+     "pages": 6,
+     "start": 84
+    },
+    {
+     "no": 18,
+     "title": "18. 발명왕 에디슨",
+     "label": "18",
+     "count": 2,
+     "pages": 6,
+     "start": 90
+    },
+    {
+     "no": 19,
+     "title": "19. 에디슨과 친구들",
+     "label": "19",
+     "count": 2,
+     "pages": 7,
+     "start": 96
+    },
+    {
+     "no": 20,
+     "title": "20. 전 세계를 밝힌 발명왕",
+     "label": "20",
+     "count": 2,
+     "pages": 6,
+     "start": 103
+    }
+   ],
+   "updatedAt": 1798200283863,
+   "createdAt": 1798200283863,
+   "intro": "궁금한 것은 끝까지 알아내야 하던 아이 에디슨은 수없이 실패하면서도 포기하지 않았어요. 신문을 팔고 전신을 배우던 소년이 전구와 축음기로 세상을 바꾼 발명왕이 되기까지의 이야기예요.",
+   "cover": "covers/bmy2xlxpx02ygl.jpg"
+  },
+  {
    "id": "bmxywhldu033lq",
    "title": "여름이 좋아",
    "author": "민느 글, 나탈리 포르티에 그림, 이정주 옮김",
@@ -22020,6 +22195,228 @@
    "cover": "covers/bmxynqj8b021y2.jpg"
   },
   {
+   "id": "bmy2xlxpx02wej",
+   "title": "인형의 집",
+   "author": "헨리크 입센 원작, 양태석 글",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 행복한 노라",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 노라와 린데 부인",
+     "label": "2",
+     "count": 2,
+     "pages": 14,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "3. 노라의 비밀",
+     "label": "3",
+     "count": 2,
+     "pages": 9,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "4. 음흉한 크로그스타",
+     "label": "4",
+     "count": 2,
+     "pages": 11,
+     "start": 34
+    },
+    {
+     "no": 5,
+     "title": "5. 불안한 종달새",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 45
+    },
+    {
+     "no": 6,
+     "title": "6. 회색빛 크리스마스",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 53
+    },
+    {
+     "no": 7,
+     "title": "7. 흔들리는 마음",
+     "label": "7",
+     "count": 2,
+     "pages": 10,
+     "start": 61
+    },
+    {
+     "no": 8,
+     "title": "8. 크로그스타의 편지",
+     "label": "8",
+     "count": 2,
+     "pages": 9,
+     "start": 71
+    },
+    {
+     "no": 9,
+     "title": "9. 가장무도회 연습",
+     "label": "9",
+     "count": 2,
+     "pages": 6,
+     "start": 80
+    },
+    {
+     "no": 10,
+     "title": "10. 린데 부인이 만난 사람",
+     "label": "10",
+     "count": 2,
+     "pages": 12,
+     "start": 86
+    },
+    {
+     "no": 11,
+     "title": "11. 위기에 빠진 노라",
+     "label": "11",
+     "count": 2,
+     "pages": 8,
+     "start": 98
+    },
+    {
+     "no": 12,
+     "title": "12. 노라의 결심",
+     "label": "12",
+     "count": 2,
+     "pages": 12,
+     "start": 106
+    }
+   ],
+   "updatedAt": 1798200282502,
+   "createdAt": 1798200282502,
+   "intro": "남편 헬메르에게 귀여움을 받으며 사는 노라에게는 아무에게도 말하지 못한 비밀이 있어요. 비밀을 아는 사람이 나타나자 행복해 보이던 집이 흔들려요. 노라가 진짜 자기 모습을 찾아가는 이야기예요.",
+   "cover": "covers/bmy2xlxpx02wej.jpg"
+  },
+  {
+   "id": "bmy2xlxpx02xfk",
+   "title": "잃어버린 세계",
+   "author": "아서 코난 도일 원작, 아시베 다쿠 편역, 양수현 번역",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 27,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 괴물에게 쫓기다",
+     "label": "1",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 모험의 시작",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "3. 프테로닥틸루스의 등장",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "4. 첫발을 내딛다",
+     "label": "4",
+     "count": 2,
+     "pages": 6,
+     "start": 30
+    },
+    {
+     "no": 5,
+     "title": "5. 메이플 화이트 랜드",
+     "label": "5",
+     "count": 2,
+     "pages": 11,
+     "start": 36
+    },
+    {
+     "no": 6,
+     "title": "6. 원숭이일까? 사람일까?",
+     "label": "6",
+     "count": 2,
+     "pages": 7,
+     "start": 47
+    },
+    {
+     "no": 7,
+     "title": "7. 스테고사우루스다!",
+     "label": "7",
+     "count": 2,
+     "pages": 4,
+     "start": 54
+    },
+    {
+     "no": 8,
+     "title": "8. 한밤의 습격",
+     "label": "8",
+     "count": 2,
+     "pages": 10,
+     "start": 58
+    },
+    {
+     "no": 9,
+     "title": "9. 원주민 마을로",
+     "label": "9",
+     "count": 2,
+     "pages": 6,
+     "start": 68
+    },
+    {
+     "no": 10,
+     "title": "10. 잃어버린 세계",
+     "label": "10",
+     "count": 4,
+     "pages": 16,
+     "start": 74
+    },
+    {
+     "no": 11,
+     "title": "11. 고원을 탈출하다",
+     "label": "11",
+     "count": 2,
+     "pages": 7,
+     "start": 90
+    },
+    {
+     "no": 12,
+     "title": "12. 가자, 다시 한번!",
+     "label": "12",
+     "count": 2,
+     "pages": 9,
+     "start": 97
+    }
+   ],
+   "updatedAt": 1798200283195,
+   "createdAt": 1798200283195,
+   "intro": "신문 기자 멀론은 공룡이 살아 있다고 우기는 챌린저 교수를 따라 아마존으로 떠나요. 깎아지른 절벽 위에는 정말로 공룡이 사는 세계가 있었어요. 돌아갈 길마저 끊긴 탐험대의 아슬아슬한 모험 이야기예요.",
+   "cover": "covers/bmy2xlxpx02xfk.jpg"
+  },
+  {
    "id": "bmx63p2ko5plto",
    "title": "작은 아씨들",
    "author": "루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림",
@@ -25248,6 +25645,125 @@
    "cover": "covers/bmxywtewg03ucg.jpg"
   },
   {
+   "id": "bmy2xlxpx02zhm",
+   "title": "코코 샤넬",
+   "author": "카나지 나오미 글, 토모 그림, 김태길 번역",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 4,
+   "count": 31,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 3,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "1. 수도원에 간 가브리엘 샤넬",
+     "label": "1",
+     "count": 3,
+     "pages": 14,
+     "start": 4
+    },
+    {
+     "no": 3,
+     "title": "2. 가수가 된 코코",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "3. 작고 귀여운 모자",
+     "label": "3",
+     "count": 2,
+     "pages": 12,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "4. 파리의 모자 가게",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 44
+    },
+    {
+     "no": 6,
+     "title": "5. '샤넬'의 시작",
+     "label": "5",
+     "count": 3,
+     "pages": 12,
+     "start": 54
+    },
+    {
+     "no": 7,
+     "title": "6. 화려한 성공",
+     "label": "6",
+     "count": 3,
+     "pages": 14,
+     "start": 66
+    },
+    {
+     "no": 8,
+     "title": "7. 이별과 좌절",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 80
+    },
+    {
+     "no": 9,
+     "title": "8. 예술가들과의 만남",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 88
+    },
+    {
+     "no": 10,
+     "title": "9. '샤넬 넘버5'의 탄생",
+     "label": "9",
+     "count": 3,
+     "pages": 13,
+     "start": 93
+    },
+    {
+     "no": 11,
+     "title": "10. 위기의 코코 샤넬",
+     "label": "10",
+     "count": 2,
+     "pages": 9,
+     "start": 106
+    },
+    {
+     "no": 12,
+     "title": "11. 코코 샤넬의 부활",
+     "label": "11",
+     "count": 2,
+     "pages": 8,
+     "start": 115
+    },
+    {
+     "no": 13,
+     "title": "12. 여성을 자유롭게",
+     "label": "12",
+     "count": 2,
+     "pages": 4,
+     "start": 123
+    }
+   ],
+   "updatedAt": 1798200284599,
+   "createdAt": 1798200284599,
+   "intro": "수도원에서 외롭게 자란 가브리엘은 자기만의 일을 찾고 싶었어요. 작은 모자 가게에서 시작해 여성들에게 편하고 멋진 옷을 선물한 디자이너 코코 샤넬의 도전과 용기를 담은 이야기예요.",
+   "cover": "covers/bmy2xlxpx02zhm.jpg"
+  },
+  {
    "id": "bmxvtd82wfe3s",
    "title": "콩가면 선생님이 또 웃었다?",
    "author": "윤여림 글, 김유대 그림",
@@ -26770,6 +27286,109 @@
    "createdAt": 1796436515491,
    "intro": "황량한 언덕 위 저택 워더링 하이츠를 찾은 록우드가 히스클리프와 캐서린의 지난 이야기를 듣게 돼요. 에밀리 브론테의 명작을 어린이용으로 옮긴 책이에요.",
    "cover": "covers/bmx9rx2n71x90j.jpg"
+  },
+  {
+   "id": "bmy2xlxpx02vdi",
+   "title": "폴리애나",
+   "author": "엘리너 H. 포터 원작, 타치하라 에리카 편역, 양수현 번역",
+   "publisher": "은하수미디어",
+   "lang": "ko",
+   "tl": 4,
+   "count": 29,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 다락방 대청소",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 폴리애나가 오다",
+     "label": "2",
+     "count": 3,
+     "pages": 12,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "3. 행복 놀이의 시작",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 23
+    },
+    {
+     "no": 4,
+     "title": "4. 외톨이 펜들턴",
+     "label": "4",
+     "count": 3,
+     "pages": 13,
+     "start": 35
+    },
+    {
+     "no": 5,
+     "title": "5. 다리를 다친 펜들턴",
+     "label": "5",
+     "count": 3,
+     "pages": 13,
+     "start": 48
+    },
+    {
+     "no": 6,
+     "title": "6. 도망친 지미",
+     "label": "6",
+     "count": 3,
+     "pages": 13,
+     "start": 61
+    },
+    {
+     "no": 7,
+     "title": "7. 옛날에 있었던 많은 일",
+     "label": "7",
+     "count": 3,
+     "pages": 11,
+     "start": 74
+    },
+    {
+     "no": 8,
+     "title": "8. 빨간 숄과 장미꽃",
+     "label": "8",
+     "count": 3,
+     "pages": 12,
+     "start": 85
+    },
+    {
+     "no": 9,
+     "title": "9. 달라진 폴리 이모",
+     "label": "9",
+     "count": 2,
+     "pages": 11,
+     "start": 97
+    },
+    {
+     "no": 10,
+     "title": "10. 달려가는 지미",
+     "label": "10",
+     "count": 2,
+     "pages": 11,
+     "start": 108
+    },
+    {
+     "no": 11,
+     "title": "11. 폴리애나의 편지",
+     "label": "11",
+     "count": 2,
+     "pages": 2,
+     "start": 119
+    }
+   ],
+   "updatedAt": 1798200281648,
+   "createdAt": 1798200281648,
+   "intro": "부모를 잃은 소녀 폴리애나는 무뚝뚝한 폴리 이모와 함께 살게 돼요. 어떤 일에서든 기쁨을 찾아내는 폴리애나의 놀이는 마을 사람들의 마음을 하나둘 바꾸어 놓아요. 그런데 폴리애나에게도 큰 시련이 찾아와요.",
+   "cover": "covers/bmy2xlxpx02vdi.jpg"
   },
   {
    "id": "bmx55hzpri3dn5",

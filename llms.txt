@@ -18,7 +18,7 @@
 - [팥빙수 눈사람 펑펑 시리즈](https://book.brown-crab.com/series/patbingsu/): 5권
 - [책 먹는 여우 시리즈](https://book.brown-crab.com/series/chaek-meongneun-yeou/): 3권
 - [고정욱 '사라진 날' 이야기](https://book.brown-crab.com/series/sarajin-nal/): 4권
-- [초등 세계 명작](https://book.brown-crab.com/theme/world-classics/): 31권
+- [초등 세계 명작](https://book.brown-crab.com/theme/world-classics/): 36권
 - [초등 위인전·인물 이야기](https://book.brown-crab.com/theme/biography/): 4권
 
 ## 안내 글
@@ -285,6 +285,7 @@
 - [엉뚱한 기자 김방구 3](https://book.brown-crab.com/books/bmy2mfq6ju1j7g/) — 주봄 글, 한승무 그림, 21문제
 - [엉뚱한 기자 김방구 4](https://book.brown-crab.com/books/bmy2o7tge9jega/) — 주봄 글, 한승무 그림, 21문제
 - [엉뚱한 기자 김방구 5](https://book.brown-crab.com/books/bmy2q294ej6rdm/) — 주봄 글, 한승무 그림, 21문제
+- [에디슨](https://book.brown-crab.com/books/bmy2xlxpx02ygl/) — 하야노 미치요 글, 아시 지로 그림, 김태길 번역, 40문제
 - [여름이 좋아](https://book.brown-crab.com/books/bmxywhldu033lq/) — 민느 글, 나탈리 포르티에 그림, 이정주 옮김, 12문제
 - [여우를 위한 불꽃놀이](https://book.brown-crab.com/books/bmxywoh41038qv/) — 스벤 누르드크비스트 글·그림, 김경연 옮김, 12문제
 - [연두의 난독증 극복기](https://book.brown-crab.com/books/bmxynqj8b01rns/) — 최은영 글, 최정인 그림, 12문제
@@ -367,6 +368,8 @@
 - [이상한 무인 편의점](https://book.brown-crab.com/books/bmxbmyxefktvrl/) — 서아람 글, 안병현 그림, 36문제
 - [이해한다고 괜찮은 건 아니야](https://book.brown-crab.com/books/bmxynqj8b020x1/) — 황선미 글, 김현영 그림, 24문제
 - [인간의 음악은 불법입니다](https://book.brown-crab.com/books/bmxynqj8b021y2/) — 신지영 글, 김이조 그림, 26문제
+- [인형의 집](https://book.brown-crab.com/books/bmy2xlxpx02wej/) — 헨리크 입센 원작, 양태석 글, 24문제
+- [잃어버린 세계](https://book.brown-crab.com/books/bmy2xlxpx02xfk/) — 아서 코난 도일 원작, 아시베 다쿠 편역, 양수현 번역, 27문제
 - [작은 아씨들](https://book.brown-crab.com/books/bmx63p2ko5plto/) — 루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림, 26문제
 - [잔소리카락을 뽑아라](https://book.brown-crab.com/books/bmxud2i97d0dbp/) — 김경미 글, 이주희 그림, 15문제
 - [장돌이네 떡집](https://book.brown-crab.com/books/bmxach6zsuz7tg/) — 김리리 글, 김이랑 그림, 31문제
@@ -403,6 +406,7 @@
 - [출동! 횰뚱 감정 요괴단 1: 짜증왕 자롱이](https://book.brown-crab.com/books/bmxvtd834v9nc/) — 주미 글, 김민우 그림, 19문제
 - [친구란 어떤 사람일까?](https://book.brown-crab.com/books/bmxjvtawi8fvey/) — 채인선 글, 한지선 그림, 12문제
 - [칭찬하는 게 어렵다고?](https://book.brown-crab.com/books/bmxywtewg03ucg/) — 신현정 글, 찌아 그림, 30문제
+- [코코 샤넬](https://book.brown-crab.com/books/bmy2xlxpx02zhm/) — 카나지 나오미 글, 토모 그림, 김태길 번역, 31문제
 - [콩가면 선생님이 또 웃었다?](https://book.brown-crab.com/books/bmxvtd82wfe3s/) — 윤여림 글, 김유대 그림, 26문제
 - [콩가면 선생님이 웃었다](https://book.brown-crab.com/books/bmxvtd82xnj2c/) — 윤여림 글, 김유대 그림, 23문제
 - [콩알 아이](https://book.brown-crab.com/books/bmxywh6pa030in/) — 윤여림 글, 김고은 그림, 24문제
@@ -423,6 +427,7 @@
 - [팥빙수 눈사람 펑펑5](https://book.brown-crab.com/books/bmxjxj1oeipzwv/) — 나은 동화, 보람 그림, 15문제
 - [팥죽 할멈과 호랑이](https://book.brown-crab.com/books/bmy2gcng0jbeir/) — 박윤규 글, 백희나 그림, 16문제
 - [폭풍의 언덕](https://book.brown-crab.com/books/bmx9rx2n71x90j/) — 원작 에밀리 브론테, 양태석 글, 조성경 그림, 31문제
+- [폴리애나](https://book.brown-crab.com/books/bmy2xlxpx02vdi/) — 엘리너 H. 포터 원작, 타치하라 에리카 편역, 양수현 번역, 29문제
 - [프랑켄슈타인](https://book.brown-crab.com/books/bmx55hzpri3dn5/) — 원작 메리 셸리, 글 정희성, 그림 윤현우, 30문제
 - [플랜더스의 개](https://book.brown-crab.com/books/bmxb7kuluxeys7/) — 원작 위다, 편역 니스다 준, 번역 정수현, 25문제
 - [피터팬](https://book.brown-crab.com/books/bmx1wlo26rg9ff/) — 원작 제임스 매슈 배리, 글 양태석, 그림 한송이, 36문제
