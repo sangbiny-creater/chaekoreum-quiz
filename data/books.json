@@ -9646,6 +9646,37 @@
    "cover": "covers/bmy2drjrnrmsgy.jpg"
   },
   {
+   "id": "bmy2ffxrwrjm20",
+   "title": "브레드 이발소 6",
+   "author": "몬스터스튜디오",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "초코의 면접",
+     "label": "1",
+     "count": 6,
+     "pages": 40,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "회상",
+     "label": "2",
+     "count": 5,
+     "pages": 5,
+     "start": 50
+    }
+   ],
+   "updatedAt": 1798169090803,
+   "createdAt": 1798169090803,
+   "intro": "잔소리 대장 초코는 어떻게 브레드 이발소에서 일하게 되었을까요? 이발 천재 브레드는 처음부터 이발사가 꿈이었을까요? 브레드가 윌크에게 들려주는 두 가지 옛이야기예요. 초코의 별난 면접과 젊은 브레드의 꿈 이야기를 만나 보세요.",
+   "cover": "covers/bmy2ffxrwrjm20.jpg"
+  },
+  {
    "id": "bmxu65j0mp7xkb",
    "title": "블랙홀이 땅콩만 하다고?",
    "author": "신나군 글, 윤봉선 그림",
