@@ -9615,6 +9615,37 @@
    "cover": "covers/bmy2c8d7sykuzv.jpg"
   },
   {
+   "id": "bmy2drjrnrmsgy",
+   "title": "브레드 이발소 5",
+   "author": "몬스터스튜디오",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "마법의 가위",
+     "label": "1",
+     "count": 6,
+     "pages": 40,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "저주받은 저택",
+     "label": "2",
+     "count": 5,
+     "pages": 5,
+     "start": 50
+    }
+   ],
+   "updatedAt": 1798166272889,
+   "createdAt": 1798166272889,
+   "intro": "창고를 청소하던 윌크가 낡은 가위 하나를 찾아내요. 그 가위로 손님의 머리를 자르자 놀라운 일이 벌어지지요. 또 보물이 숨겨져 있다는 으스스한 저택에는 유령이 나온다는 소문이 돌아요. 브레드와 윌크, 초코에게는 어떤 일이 기다리고 있을까요?",
+   "cover": "covers/bmy2drjrnrmsgy.jpg"
+  },
+  {
    "id": "bmxu65j0mp7xkb",
    "title": "블랙홀이 땅콩만 하다고?",
    "author": "신나군 글, 윤봉선 그림",
