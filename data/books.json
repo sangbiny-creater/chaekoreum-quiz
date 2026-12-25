@@ -16208,6 +16208,69 @@
    "cover": "covers/bmy302u98coaih.jpg"
   },
   {
+   "id": "bmy31fidg2ymft",
+   "title": "안녕? 한국사 2: 최후의 승자는 누구일까?",
+   "author": "백명식 글·그림, 김동운 감수",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "두 번째 미션: 최후의 승자는 누구일까?",
+     "label": "1",
+     "count": 3,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "고구려: 광개토 대왕처럼 용감해지고 싶어!",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "백제: 뛰어난 문화유산이 가득해",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "신라: 차근차근 힘을 키워 통일을 이루었어",
+     "label": "4",
+     "count": 4,
+     "pages": 16,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "통일 신라와 발해: 완전한 삼국 통일을 위하여",
+     "label": "5",
+     "count": 4,
+     "pages": 16,
+     "start": 62
+    },
+    {
+     "no": 6,
+     "title": "미션 해결: 꾸준히 준비하고 성장한 신라의 승리",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 78
+    }
+   ],
+   "updatedAt": 1798206019327,
+   "createdAt": 1798206019327,
+   "intro": "고구려, 백제, 신라 가운데 삼국을 통일한 나라는 어디일까요? 고민에 빠진 두남이를 위해 도깨비들이 이번에는 삼국 시대로 날아가요. 나라마다 어떻게 힘을 키우고 겨루었는지 신나게 따라가는 역사 이야기예요.",
+   "cover": "covers/bmy31fidg2ymft.jpg"
+  },
+  {
    "id": "bmx9x5pjapnfkx",
    "title": "알프스 소녀 하이디",
    "author": "요한나 슈피리 원작",
