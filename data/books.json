@@ -12999,6 +12999,29 @@
    "cover": "covers/bmx9x544ekun16.jpg"
   },
   {
+   "id": "bmy3anthzbqwjs",
+   "title": "빨간 부채 파란 부채",
+   "author": "이상교 글, 심은숙 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 1,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 16,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798221515543,
+   "createdAt": 1798221515543,
+   "intro": "가난한 김 서방이 길에서 부채 두 개를 주워요. 빨간 부채로 부치면 코가 늘어나고, 파란 부채로 부치면 도로 줄어드는 신기한 부채였지요. 부자가 되고 싶은 김 서방은 이 부채로 무슨 일을 꾸밀까요? 웃음이 나는 옛이야기예요.",
+   "cover": "covers/bmy3anthzbqwjs.jpg"
+  },
+  {
    "id": "bmy2vbm3w02r9e",
    "title": "뽑기를 했을 뿐인데 과학이 따라왔어!",
    "author": "정원영 글, 이정화 그림",
