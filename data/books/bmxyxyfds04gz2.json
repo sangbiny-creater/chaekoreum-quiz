@@ -5,18 +5,18 @@
  "publisher": "Bloomsbury",
  "lang": "en",
  "tl": 3,
- "count": 10,
+ "count": 30,
  "chapters": [
   {
    "no": 1,
    "title": "전체 이야기",
    "label": "1",
-   "count": 10,
+   "count": 30,
    "pages": 173,
    "start": 1
   }
  ],
- "updatedAt": 1798085337216,
+ "updatedAt": 1798199037922,
  "createdAt": 1797958310752,
  "intro": "Ellie's family is moving to a new house, a new town, and a new school, and nobody asked her first. She fills her journal with words and cartoons as she looks for friends and a place to belong.",
  "cover": "covers/bmxyxyfds04gz2.jpg",
@@ -166,6 +166,306 @@
     "Be friendly to other new kids",
     "Never try to change a school rule",
     "Stop writing to her old friends"
+   ],
+   "answer": 1,
+   "d": 3,
+   "p": 173
+  },
+  {
+   "id": "x9eaafb5c5k4gf",
+   "chapter": 1,
+   "no": 11,
+   "question": "Who is Ophelia?",
+   "choices": [
+    "Ellie's older sister",
+    "The school librarian",
+    "A girl next door",
+    "Ellie's pet rat"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 102
+  },
+  {
+   "id": "x9eaafb5dnwwku",
+   "chapter": 1,
+   "no": 12,
+   "question": "What do Josh and the others do with the scary Mrs. Claus doll?",
+   "choices": [
+    "They give it to a neighbor",
+    "They sell it to buy pizza",
+    "They hide it from Ben-Ben",
+    "They use it to prank Mom"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 43
+  },
+  {
+   "id": "x9eaafb5dbprbn",
+   "chapter": 1,
+   "no": 13,
+   "question": "What is the group journal for?",
+   "choices": [
+    "Writing down the school rules",
+    "Planning the lunch line protest",
+    "Sharing news with her old friends",
+    "Keeping score of family games"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 7
+  },
+  {
+   "id": "x9eaafb5egry4v",
+   "chapter": 1,
+   "no": 14,
+   "question": "Why does Ellie want to die of embarrassment while shopping?",
+   "choices": [
+    "She breaks a mirror in the store",
+    "Kids see her in her underwear",
+    "Mom makes her wear a pink dress",
+    "She falls down in front of a boy"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 30
+  },
+  {
+   "id": "x9eaafb5e1r191",
+   "chapter": 1,
+   "no": 15,
+   "question": "Why is the first library visit good for Ellie?",
+   "choices": [
+    "She meets Travis and his three sisters",
+    "Miss Claire talks about books with her",
+    "Miss Claire asks her to draw a poster",
+    "She finds a map back to her old town"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 21
+  },
+  {
+   "id": "x9eaafb5fpevwi",
+   "chapter": 1,
+   "no": 16,
+   "question": "What upsets Mom about the Mrs. Claus prank?",
+   "choices": [
+    "The kids joke instead of unpacking",
+    "The kids play it on the new neighbors",
+    "The kids play it on the neighbors",
+    "The kids break her favorite Santa"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 44
+  },
+  {
+   "id": "x9eaafb60u97w1",
+   "chapter": 1,
+   "no": 17,
+   "question": "Why does Ellie feel out of place on the first day of school?",
+   "choices": [
+    "She can't read the class sign",
+    "The other kids are much older",
+    "The other girls wear dresses",
+    "She forgets her new backpack"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 71
+  },
+  {
+   "id": "x9eaafb60aqvbn",
+   "chapter": 1,
+   "no": 18,
+   "question": "What keeps going wrong with Ellie's name at school?",
+   "choices": [
+    "Teachers and kids say it wrong",
+    "Travis writes it on the board",
+    "It is missing from the lunch list",
+    "Another girl has the same name"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 72
+  },
+  {
+   "id": "x9eaafb617am7l",
+   "chapter": 1,
+   "no": 19,
+   "question": "Why is the visit to Luci's house boring for Ellie?",
+   "choices": [
+    "She has to wash all of Luci's dishes",
+    "She only watches Luci play a game",
+    "She waits hours for Luci to get home",
+    "She has to read alone in the kitchen"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 88
+  },
+  {
+   "id": "x9eaafb62nfjw9",
+   "chapter": 1,
+   "no": 20,
+   "question": "How does Ellie get back at Josh for the socks?",
+   "choices": [
+    "She locks him out of the house",
+    "She puts Mrs. Claus in his bedroom",
+    "The family won't pass him potatoes",
+    "She hides all of his shoes in the attic"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 92
+  },
+  {
+   "id": "x9eaafb63yrx3g",
+   "chapter": 1,
+   "no": 21,
+   "question": "How do Ellie and Travis keep from being caught in the ghost game?",
+   "choices": [
+    "They dress up as the ghost",
+    "They hide in the same tree",
+    "They run faster than everyone",
+    "Each watches half of the yard"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 95
+  },
+  {
+   "id": "x9eaafb649g0rd",
+   "chapter": 1,
+   "no": 22,
+   "question": "What does Ellie learn about Mo after visiting her house?",
+   "choices": [
+    "She is jealous of Ellie's drawings",
+    "Her family is moving away very soon",
+    "She doesn't want to be Ellie's friend",
+    "Few friends come over because of Thomas"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 115
+  },
+  {
+   "id": "x9eaafb64yyg1p",
+   "chapter": 1,
+   "no": 23,
+   "question": "Why does Mo call Ellie a hero?",
+   "choices": [
+    "She saves Moonie the dog",
+    "She wins the art contest",
+    "She is kind to Thomas",
+    "She shares her chips"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 115
+  },
+  {
+   "id": "x9eaafb6436v80",
+   "chapter": 1,
+   "no": 24,
+   "question": "Why does Ellie bring Ophelia to school?",
+   "choices": [
+    "To find a new home for her pet",
+    "To win a prize for the best pet",
+    "To show protest and texture",
+    "To scare the girls who laughed at her"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 121
+  },
+  {
+   "id": "x9eaafb65trmk3",
+   "chapter": 1,
+   "no": 25,
+   "question": "What helps Ellie find an idea for the art contest?",
+   "choices": [
+    "Looking at old posters in her room",
+    "Watching Rachel's puppet blow smoke",
+    "Making paper dolls for Thomas and Diana",
+    "Copying a flower from a famous painting"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 142
+  },
+  {
+   "id": "x9eaafb66igq89",
+   "chapter": 1,
+   "no": 26,
+   "question": "What does Ellie make for the art contest?",
+   "choices": [
+    "A clay model of her old house",
+    "A comic book about her family",
+    "A painting of flowers up close",
+    "A foam-board cutout of herself"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 144
+  },
+  {
+   "id": "x9eaafb66po74n",
+   "chapter": 1,
+   "no": 27,
+   "question": "What does Ellie learn at the art gallery?",
+   "choices": [
+    "Only famous artists win contests",
+    "There is room for all kinds of art",
+    "Good art always takes years",
+    "Cartoons are not really art"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 154
+  },
+  {
+   "id": "x9eaafb67wi8pu",
+   "chapter": 1,
+   "no": 28,
+   "question": "Why do the friends choose the crossed-out Q as their symbol?",
+   "choices": [
+    "It is easy to read and copy",
+    "It was on a T-shirt already",
+    "It looks like a hot dog",
+    "It is Mrs. Whittam's favorite letter"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 152
+  },
+  {
+   "id": "x9eaafb684y1uw",
+   "chapter": 1,
+   "no": 29,
+   "question": "What do Mrs. Whittam and Mr. Brendall do when they find the kids decorating?",
+   "choices": [
+    "They help put things up",
+    "They call the principal",
+    "They take down the signs",
+    "They send the kids outside"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 162
+  },
+  {
+   "id": "x9eaafb69dg9i2",
+   "chapter": 1,
+   "no": 30,
+   "question": "Why does Ellie say the end of her diary is \"only the beginning\"?",
+   "choices": [
+    "She is moving to a new town again",
+    "She now has friends and a new start",
+    "She has to begin another protest",
+    "She has not finished her homework"
    ],
    "answer": 1,
    "d": 3,
