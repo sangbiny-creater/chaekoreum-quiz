@@ -4132,6 +4132,213 @@
    "cover": "covers/bmxud7isfgr322.jpg"
   },
   {
+   "id": "bmy3brogf6nosy",
+   "title": "나에게 들려주는 예쁜 말",
+   "author": "김종원 글, 나래 그림",
+   "publisher": "상상아이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "꿈을 떠올릴 때 내 눈은",
+     "label": "2",
+     "count": 1,
+     "pages": 2,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "누군가 버린 행운을 주워요",
+     "label": "3",
+     "count": 1,
+     "pages": 2,
+     "start": 10
+    },
+    {
+     "no": 4,
+     "title": "되는 게 하나도 없는 날",
+     "label": "4",
+     "count": 1,
+     "pages": 2,
+     "start": 12
+    },
+    {
+     "no": 5,
+     "title": "느끼는 대로 그리면",
+     "label": "5",
+     "count": 1,
+     "pages": 2,
+     "start": 14
+    },
+    {
+     "no": 6,
+     "title": "친구와 나는 다를 수 있어요",
+     "label": "6",
+     "count": 1,
+     "pages": 2,
+     "start": 16
+    },
+    {
+     "no": 7,
+     "title": "멋지게 인사하면",
+     "label": "7",
+     "count": 1,
+     "pages": 2,
+     "start": 18
+    },
+    {
+     "no": 8,
+     "title": "마음에 씨앗을 많이 심어요",
+     "label": "8",
+     "count": 1,
+     "pages": 2,
+     "start": 20
+    },
+    {
+     "no": 9,
+     "title": "실패는 소중한 보물",
+     "label": "9",
+     "count": 1,
+     "pages": 2,
+     "start": 22
+    },
+    {
+     "no": 10,
+     "title": "미안할 때는",
+     "label": "10",
+     "count": 1,
+     "pages": 2,
+     "start": 24
+    },
+    {
+     "no": 11,
+     "title": "오늘 내 기분은 노랑",
+     "label": "11",
+     "count": 1,
+     "pages": 2,
+     "start": 26
+    },
+    {
+     "no": 12,
+     "title": "거짓말은 나와 어울리지 않아",
+     "label": "12",
+     "count": 1,
+     "pages": 2,
+     "start": 28
+    },
+    {
+     "no": 13,
+     "title": "덕분에, 곁에 있어서",
+     "label": "13",
+     "count": 1,
+     "pages": 2,
+     "start": 30
+    },
+    {
+     "no": 14,
+     "title": "지금 내 마음은",
+     "label": "14",
+     "count": 1,
+     "pages": 2,
+     "start": 32
+    },
+    {
+     "no": 15,
+     "title": "실수해도 괜찮아",
+     "label": "15",
+     "count": 1,
+     "pages": 2,
+     "start": 34
+    },
+    {
+     "no": 16,
+     "title": "어떤 맛일까?",
+     "label": "16",
+     "count": 1,
+     "pages": 2,
+     "start": 36
+    },
+    {
+     "no": 17,
+     "title": "장난감보다 소중한 것",
+     "label": "17",
+     "count": 1,
+     "pages": 2,
+     "start": 38
+    },
+    {
+     "no": 18,
+     "title": "틀리는 게 더 멋져",
+     "label": "18",
+     "count": 1,
+     "pages": 2,
+     "start": 40
+    },
+    {
+     "no": 19,
+     "title": "꽃처럼 말해요",
+     "label": "19",
+     "count": 1,
+     "pages": 2,
+     "start": 42
+    },
+    {
+     "no": 20,
+     "title": "있는 그대로 사랑해요",
+     "label": "20",
+     "count": 1,
+     "pages": 2,
+     "start": 44
+    },
+    {
+     "no": 21,
+     "title": "상상하는 것보다 더",
+     "label": "21",
+     "count": 1,
+     "pages": 2,
+     "start": 46
+    },
+    {
+     "no": 22,
+     "title": "나라서 소중한 거야",
+     "label": "22",
+     "count": 1,
+     "pages": 2,
+     "start": 48
+    },
+    {
+     "no": 23,
+     "title": "우리의 하루는",
+     "label": "23",
+     "count": 1,
+     "pages": 2,
+     "start": 50
+    },
+    {
+     "no": 24,
+     "title": "세상에서 가장 아름다운 기적",
+     "label": "24",
+     "count": 1,
+     "pages": 2,
+     "start": 52
+    },
+    {
+     "no": 25,
+     "title": "모든 순간이 다 소중해",
+     "label": "25",
+     "count": 1,
+     "pages": 4,
+     "start": 54
+    }
+   ],
+   "updatedAt": 1798223381263,
+   "createdAt": 1798223381263,
+   "intro": "실수했을 때, 화가 날 때, 친구와 생각이 다를 때 우리는 어떤 말을 하면 좋을까요? 하루에 만나는 여러 순간마다 나에게 들려줄 수 있는 예쁜 말을 골라 담았어요. 오늘 하루를 아름답게 바꾸는 말을 함께 찾아보세요.",
+   "cover": "covers/bmy3brogf6nosy.jpg"
+  },
+  {
    "id": "bmx672gudp5t4x",
    "title": "나이팅게일",
    "author": "글 다카하시 우라라, 번역 태오",
