@@ -17893,6 +17893,77 @@
    "cover": "covers/bmy36b3ttdgaji.jpg"
   },
   {
+   "id": "bmy38m7ktwi7q5",
+   "title": "안녕? 한국사 6: 우리는 왜 남북으로 갈라졌을까?",
+   "author": "백명식 글·그림, 김동운 감수",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 2,
+   "count": 23,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "마지막 미션: 우리는 왜 남북으로 갈라졌을까?",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "민족의 수난: 나라 잃은 백성은 서러워",
+     "label": "2",
+     "count": 3,
+     "pages": 12,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "독립을 위한 노력: 반드시 나라를 되찾을 거야!",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "광복과 분단: 둘로 갈라진 남과 북",
+     "label": "4",
+     "count": 4,
+     "pages": 16,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "민주주의를 위하여: 국민의 힘은 막을 수 없어!",
+     "label": "5",
+     "count": 4,
+     "pages": 16,
+     "start": 58
+    },
+    {
+     "no": 6,
+     "title": "대한민국의 발전: 남과 북은 하나야!",
+     "label": "6",
+     "count": 4,
+     "pages": 16,
+     "start": 74
+    },
+    {
+     "no": 7,
+     "title": "미션 해결: 평화 통일은 우리 민족의 숙제야",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 90
+    }
+   ],
+   "updatedAt": 1798218090546,
+   "createdAt": 1798218090546,
+   "intro": "같은 민족인 남한과 북한은 왜 둘로 갈라졌을까요? 두남이의 마지막 궁금증을 풀기 위해 도깨비들이 다시 과거로 떠나요. 나라를 빼앗겼던 때부터 독립과 전쟁, 민주주의를 지켜 낸 날들까지 차례로 만나는 역사 이야기예요.",
+   "cover": "covers/bmy38m7ktwi7q5.jpg"
+  },
+  {
    "id": "bmy32iuc303i04",
    "title": "알록달록 쌍둥이 1",
    "author": "소휘 글, 이주희 그림",
