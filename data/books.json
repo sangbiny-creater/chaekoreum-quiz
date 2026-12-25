@@ -14874,6 +14874,61 @@
    "cover": "covers/bmy2kronr5vxw6.jpg"
   },
   {
+   "id": "bmy2mfq6ju1j7g",
+   "title": "엉뚱한 기자 김방구 3",
+   "author": "주봄 글, 한승무 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "으스스한 아침, 으스스한 인형",
+     "label": "1",
+     "count": 5,
+     "pages": 25,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "비명 소리",
+     "label": "2",
+     "count": 4,
+     "pages": 14,
+     "start": 33
+    },
+    {
+     "no": 3,
+     "title": "이상한 크로바 문방구",
+     "label": "3",
+     "count": 4,
+     "pages": 11,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "사탄 인형의 저주",
+     "label": "4",
+     "count": 4,
+     "pages": 11,
+     "start": 58
+    },
+    {
+     "no": 5,
+     "title": "인형의 정체",
+     "label": "5",
+     "count": 4,
+     "pages": 5,
+     "start": 69
+    }
+   ],
+   "updatedAt": 1798180831428,
+   "createdAt": 1798180831428,
+   "intro": "비 오는 아침, 하루도 쉰 적 없던 크로바 문방구가 문을 닫았어요. 창백한 얼굴의 문방구 아줌마는 아이들에게 공짜로 인형을 나눠 주지요. 기탄이는 그 인형이 사탄 인형이라고 외치는데, 정말일까요?",
+   "cover": "covers/bmy2mfq6ju1j7g.jpg"
+  },
+  {
    "id": "bmxywhldu033lq",
    "title": "여름이 좋아",
    "author": "민느 글, 나탈리 포르티에 그림, 이정주 옮김",
