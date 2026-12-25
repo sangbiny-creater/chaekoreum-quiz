@@ -6869,6 +6869,85 @@
    "cover": "covers/bmxywtewg03o6a.jpg"
   },
   {
+   "id": "bmy3a74jtkbmfb",
+   "title": "도마 이발소의 생선들",
+   "author": "박상률 글, 이유진 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 2,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "첫 번째, 꿀꿀 돼지가 웃는 집",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "두 번째, 발사 아저씨의 옳은 말씀",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "세 번째, 구둣솔 같고 고슴도치 가시 같은 내 머리",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "네 번째, 엿장수 맘 아니 이발사 맘",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 28
+    },
+    {
+     "no": 5,
+     "title": "다섯 번째, 머리 병원에 가자고요?",
+     "label": "5",
+     "count": 2,
+     "pages": 6,
+     "start": 35
+    },
+    {
+     "no": 6,
+     "title": "여섯 번째, 둘러대기 1등 우리 아빠",
+     "label": "6",
+     "count": 3,
+     "pages": 9,
+     "start": 41
+    },
+    {
+     "no": 7,
+     "title": "일곱 번째, 지리산 오르내리는 동안 생긴 일",
+     "label": "7",
+     "count": 3,
+     "pages": 7,
+     "start": 50
+    },
+    {
+     "no": 8,
+     "title": "여덟 번째, 도마 위 생선",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 57
+    }
+   ],
+   "updatedAt": 1798220741395,
+   "createdAt": 1798220741395,
+   "intro": "머리를 멋지게 기르고 싶은 훈이는 오늘도 아빠 손에 이끌려 이발소에 가요. 머리는 내 머리인데 자르는 건 이발사 아저씨 마음대로래요. 도마 위 생선이 된 기분으로 앉은 훈이와 아빠에게 어떤 일이 벌어질까요?",
+   "cover": "covers/bmy3a74jtkbmfb.jpg"
+  },
+  {
    "id": "bmxdaz61d5ycap",
    "title": "도서관에 간 외계인",
    "author": "박미숙 최향숙 글, 김중석 그림",
