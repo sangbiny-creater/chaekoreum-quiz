@@ -18050,6 +18050,45 @@
    "cover": "covers/bmxdmpfn09v1dz.jpg"
   },
   {
+   "id": "bmy2ypp8fdbxiv",
+   "title": "오빠와 나",
+   "author": "김양미 글, 김효은 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "복수할 거야",
+     "label": "2",
+     "count": 7,
+     "pages": 36,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "난 짜장면 곱빼기!",
+     "label": "3",
+     "count": 7,
+     "pages": 28,
+     "start": 44
+    },
+    {
+     "no": 4,
+     "title": "단추의 말 주머니",
+     "label": "4",
+     "count": 7,
+     "pages": 5,
+     "start": 72
+    }
+   ],
+   "updatedAt": 1798201453106,
+   "createdAt": 1798201453106,
+   "intro": "일곱 살 단추에게는 날마다 약을 올리는 열네 살 오빠가 있어요. 복수를 다짐하다가도 어느새 오빠 손을 잡고 걷게 되는 단추의 마음을 따라가며, 티격태격하면서도 서로를 아끼는 남매의 하루하루를 만나요.",
+   "cover": "covers/bmy2ypp8fdbxiv.jpg"
+  },
+  {
    "id": "bmxyw6m1602q8d",
    "title": "오소리 쿠키",
    "author": "조영서 글, 애슝 그림",
