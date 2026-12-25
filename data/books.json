@@ -2632,6 +2632,101 @@
    "cover": "covers/bmxu6wq86cznq8.jpg"
   },
   {
+   "id": "bmy2y7feo035ns",
+   "title": "기억을 파는 향기 가게",
+   "author": "신은영 글, 김다정 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 냄새",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 기억이 나지 않아!",
+     "label": "2",
+     "count": 2,
+     "pages": 11,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "3. K향기 가게",
+     "label": "3",
+     "count": 3,
+     "pages": 15,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "4. 그때 그 냄새",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 34
+    },
+    {
+     "no": 5,
+     "title": "5. 도와주세요",
+     "label": "5",
+     "count": 2,
+     "pages": 10,
+     "start": 39
+    },
+    {
+     "no": 6,
+     "title": "6. S아저씨",
+     "label": "6",
+     "count": 3,
+     "pages": 11,
+     "start": 49
+    },
+    {
+     "no": 7,
+     "title": "7. 제안",
+     "label": "7",
+     "count": 4,
+     "pages": 17,
+     "start": 60
+    },
+    {
+     "no": 8,
+     "title": "8. 레시피 노트",
+     "label": "8",
+     "count": 3,
+     "pages": 11,
+     "start": 77
+    },
+    {
+     "no": 9,
+     "title": "9. 후회",
+     "label": "9",
+     "count": 2,
+     "pages": 5,
+     "start": 88
+    },
+    {
+     "no": 10,
+     "title": "10. 신비한 향기 가게",
+     "label": "10",
+     "count": 2,
+     "pages": 9,
+     "start": 93
+    }
+   ],
+   "updatedAt": 1798200595392,
+   "createdAt": 1798200595392,
+   "intro": "기억을 잃어 가는 할머니를 돕고 싶은 수향이는 추억의 냄새를 만들어 주는 향기 가게를 찾아가요. 믿음과 의심 사이에서 흔들리던 수향이가 사람과 사람을 이어 주는 향기의 힘을 알아 가는 이야기예요.",
+   "cover": "covers/bmy2y7feo035ns.jpg"
+  },
+  {
    "id": "bmxvtd826ap1p",
    "title": "기후 위기를 막아라, 유튜브 스타 금은동",
    "author": "임지형 글, 정용환 그림",
@@ -5634,6 +5729,101 @@
    "cover": "covers/bmxvtd824bmzh.jpg"
   },
   {
+   "id": "bmy2y6rgo032kp",
+   "title": "댓글왕 곰손 선생님",
+   "author": "양승현 글, 이갑규 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 27,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "학교 일기, 비밀 일기",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "내기왕 한솔이",
+     "label": "2",
+     "count": 2,
+     "pages": 5,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "뽑기왕과 설명왕",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 13
+    },
+    {
+     "no": 4,
+     "title": "곰손 금손",
+     "label": "4",
+     "count": 2,
+     "pages": 6,
+     "start": 20
+    },
+    {
+     "no": 5,
+     "title": "댓글왕은 누굴까?",
+     "label": "5",
+     "count": 3,
+     "pages": 13,
+     "start": 26
+    },
+    {
+     "no": 6,
+     "title": "유행왕…… 따?",
+     "label": "6",
+     "count": 3,
+     "pages": 14,
+     "start": 39
+    },
+    {
+     "no": 7,
+     "title": "나는, 나는 될 터이다",
+     "label": "7",
+     "count": 4,
+     "pages": 18,
+     "start": 53
+    },
+    {
+     "no": 8,
+     "title": "오자왕은 누굴까?",
+     "label": "8",
+     "count": 3,
+     "pages": 14,
+     "start": 71
+    },
+    {
+     "no": 9,
+     "title": "만화왕, 아니 수호천사를 찾아라!",
+     "label": "9",
+     "count": 2,
+     "pages": 9,
+     "start": 85
+    },
+    {
+     "no": 10,
+     "title": "우리 반 비밀 산타",
+     "label": "10",
+     "count": 4,
+     "pages": 15,
+     "start": 94
+    }
+   ],
+   "updatedAt": 1798200564360,
+   "createdAt": 1798200564360,
+   "intro": "곰처럼 크고 두꺼운 손을 가진 선생님과 별별 왕이 다 모인 3학년 2반의 이야기예요. 비밀방에 지혜로운 댓글을 다는 댓글왕은 과연 누구일까요? 웃음 속에서 친구를 아끼는 마음을 배울 수 있어요.",
+   "cover": "covers/bmy2y6rgo032kp.jpg"
+  },
+  {
    "id": "bmxywtewg03o6a",
    "title": "더러운 게 어때서?",
    "author": "박비소리 글, 최지영 그림",
@@ -7568,6 +7758,69 @@
    "createdAt": 1796436640009,
    "intro": "얌전한 비앙카를 원하는 신랑감들과 말괄량이 언니 카테리나에게 나타난 괴짜 신사. 셰익스피어의 희극을 어린이용으로 옮긴 명작이에요.",
    "cover": "covers/bmx9rzqq1oouty.jpg"
+  },
+  {
+   "id": "bmy2y7ejz033lq",
+   "title": "말썽쟁이 푸딩을 키우려면",
+   "author": "조 버거 글·그림, 서애경 옮김",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "동굴",
+     "label": "1",
+     "count": 3,
+     "pages": 21,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "1. 상상 속 치즈버거 거짓말",
+     "label": "2",
+     "count": 3,
+     "pages": 27,
+     "start": 22
+    },
+    {
+     "no": 3,
+     "title": "2. 간식 상자 거짓말",
+     "label": "3",
+     "count": 3,
+     "pages": 26,
+     "start": 49
+    },
+    {
+     "no": 4,
+     "title": "3. 푸딩에 대한 거짓말",
+     "label": "4",
+     "count": 4,
+     "pages": 42,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "4. 독가스 구름 거짓말",
+     "label": "5",
+     "count": 4,
+     "pages": 71,
+     "start": 117
+    },
+    {
+     "no": 6,
+     "title": "5. 푸딩에 대한 진실",
+     "label": "6",
+     "count": 2,
+     "pages": 7,
+     "start": 188
+    }
+   ],
+   "updatedAt": 1798200594287,
+   "createdAt": 1798200594287,
+   "intro": "거짓말쟁이로 소문난 샘은 고양이 푸딩을 지키려면 거짓말을 하지 말아야 해요. 그런데 집에서는 이상한 사건이 자꾸 일어나고 학교에는 무서운 피니가 기다리지요. 진실을 말하는 용기를 다룬 이야기예요.",
+   "cover": "covers/bmy2y7ejz033lq.jpg"
   },
   {
    "id": "bmxu8nzyy3oogv",
@@ -12243,6 +12496,181 @@
    "createdAt": 1797941158203,
    "intro": "빵 만들기에 지친 유삐와 친구들이 푸드 트럭을 타고 여행을 떠나요. 그러다 진짜 빵이 되고 싶은 유령빵들을 만나게 되지요. 일하는 즐거움을 되찾는 위시위시 베이커리 다섯 번째 이야기예요.",
    "cover": "covers/bmxynqj8b01yuz.jpg"
+  },
+  {
+   "id": "bmy2y6a7e031jo",
+   "title": "손으로 보는 아이, 카밀",
+   "author": "토마시 마우코프스키 글, 요안나 루시넥 그림, 최성은 옮김",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 40,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "강아지를 위한 저녁 식사",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "고모는 또 놀러 오실 거야",
+     "label": "2",
+     "count": 2,
+     "pages": 6,
+     "start": 7
+    },
+    {
+     "no": 3,
+     "title": "개 습격 사건",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 13
+    },
+    {
+     "no": 4,
+     "title": "미끄럼틀을 타고 호수로 풍덩!",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 20
+    },
+    {
+     "no": 5,
+     "title": "와장창 깨진 유리창",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 27
+    },
+    {
+     "no": 6,
+     "title": "코끼리와 말벌",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 35
+    },
+    {
+     "no": 7,
+     "title": "자전거 충돌 사고",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 41
+    },
+    {
+     "no": 8,
+     "title": "여기서 장애인은 누구?",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 49
+    },
+    {
+     "no": 9,
+     "title": "벌거벗은 엉덩이",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 54
+    },
+    {
+     "no": 10,
+     "title": "카밀은 어디에?",
+     "label": "10",
+     "count": 2,
+     "pages": 7,
+     "start": 61
+    },
+    {
+     "no": 11,
+     "title": "층층 크리스마스트리",
+     "label": "11",
+     "count": 2,
+     "pages": 9,
+     "start": 68
+    },
+    {
+     "no": 12,
+     "title": "카밀, 옆으로 방향을 틀어라!",
+     "label": "12",
+     "count": 2,
+     "pages": 9,
+     "start": 77
+    },
+    {
+     "no": 13,
+     "title": "마법사의 냄비 요리",
+     "label": "13",
+     "count": 2,
+     "pages": 8,
+     "start": 86
+    },
+    {
+     "no": 14,
+     "title": "여기는 우리 집이 아닌데?",
+     "label": "14",
+     "count": 2,
+     "pages": 6,
+     "start": 94
+    },
+    {
+     "no": 15,
+     "title": "할아버지는 운동선수",
+     "label": "15",
+     "count": 2,
+     "pages": 9,
+     "start": 100
+    },
+    {
+     "no": 16,
+     "title": "겁 많은 엘라와 회전목마",
+     "label": "16",
+     "count": 2,
+     "pages": 8,
+     "start": 109
+    },
+    {
+     "no": 17,
+     "title": "장난감 블록으로 지은 도시",
+     "label": "17",
+     "count": 2,
+     "pages": 9,
+     "start": 117
+    },
+    {
+     "no": 18,
+     "title": "카밀은 커서 무엇이 될까?",
+     "label": "18",
+     "count": 2,
+     "pages": 7,
+     "start": 126
+    },
+    {
+     "no": 19,
+     "title": "곰이야, 자동차야?",
+     "label": "19",
+     "count": 2,
+     "pages": 6,
+     "start": 133
+    },
+    {
+     "no": 20,
+     "title": "거북이 프랭클린과 UFO",
+     "label": "20",
+     "count": 2,
+     "pages": 7,
+     "start": 139
+    }
+   ],
+   "updatedAt": 1798200541994,
+   "createdAt": 1798200541994,
+   "intro": "카밀은 태어날 때부터 앞을 보지 못하지만 자전거도 타고 축구도 하는 씩씩한 아이예요. 손과 귀로 세상을 보며 누나 주지아와 함께 날마다 새로운 일에 부딪히는 유쾌한 이야기 스무 편을 담았어요.",
+   "cover": "covers/bmy2y6a7e031jo.jpg"
   },
   {
    "id": "bmxywhldu031jo",
@@ -18250,6 +18678,101 @@
    "createdAt": 1797956397232,
    "intro": "하경이는 늘 시간이 모자라요. 늦잠을 자고 텔레비전을 보다 보면 숙제할 때를 놓치지요. 하루 동안 한 일을 적어 보며 시간을 알차게 쓰는 법을 배우는 생활 동화예요.",
    "cover": "covers/bmxywtewg03r9d.jpg"
+  },
+  {
+   "id": "bmy2y7eyz034mr",
+   "title": "외계인 편의점",
+   "author": "박선화 글, 이경국 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 26,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "불시착",
+     "label": "1",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "외계인 편의점",
+     "label": "2",
+     "count": 2,
+     "pages": 6,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "편의점으로의 초대",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 12
+    },
+    {
+     "no": 4,
+     "title": "지구인 알바",
+     "label": "4",
+     "count": 3,
+     "pages": 15,
+     "start": 22
+    },
+    {
+     "no": 5,
+     "title": "나이 든 지구인 박맹금 여사",
+     "label": "5",
+     "count": 4,
+     "pages": 21,
+     "start": 37
+    },
+    {
+     "no": 6,
+     "title": "사고 치고 우주로",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 58
+    },
+    {
+     "no": 7,
+     "title": "신나는 여름방학",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 66
+    },
+    {
+     "no": 8,
+     "title": "헬크랩의 습격",
+     "label": "8",
+     "count": 3,
+     "pages": 14,
+     "start": 71
+    },
+    {
+     "no": 9,
+     "title": "슈퍼 알바맨",
+     "label": "9",
+     "count": 4,
+     "pages": 23,
+     "start": 85
+    },
+    {
+     "no": 10,
+     "title": "다시 지구로",
+     "label": "10",
+     "count": 2,
+     "pages": 11,
+     "start": 108
+    }
+   ],
+   "updatedAt": 1798200594827,
+   "createdAt": 1798200594827,
+   "intro": "게임을 좋아하는 혜성은 배달을 시키려다 외계인 알파와 라우렐의 편의점에서 알바를 하게 돼요. 우주선 버튼을 잘못 눌러 우주로 날아간 셋은 악당 헬크랩을 이기고 지구로 돌아올 수 있을까요?",
+   "cover": "covers/bmy2y7eyz034mr.jpg"
   },
   {
    "id": "bmx8n84gha602d",
@@ -28417,6 +28940,101 @@
    "createdAt": 1798136122528,
    "intro": "무시무시한 이무기가 깨어나 신단 마을이 꽁꽁 얼어붙어요. 호 셰프와 람이, 동이는 친구들과 호빵단을 만들어 맞서지만 이무기는 너무 강해요. 어느 날 빗자루와 부지깽이를 멘 수상한 아저씨가 빵집에 찾아오는데, 과연 마을을 지킬 수 있을까요?",
    "cover": "covers/bmy1vtjtsd354c.jpg"
+  },
+  {
+   "id": "bmy2y48m1030in",
+   "title": "호미는 참지 않아 1: 아이 돌보미 편",
+   "author": "정예란 글, 국무영 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "앞 이야기",
+     "label": "1",
+     "count": 1,
+     "pages": 2,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "이상한 돌보미",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 3
+    },
+    {
+     "no": 3,
+     "title": "뾰족한 송곳니와 날카로운 손톱",
+     "label": "3",
+     "count": 2,
+     "pages": 11,
+     "start": 17
+    },
+    {
+     "no": 4,
+     "title": "금강산 구경도 식후경",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 28
+    },
+    {
+     "no": 5,
+     "title": "힘이 불끈불끈!",
+     "label": "5",
+     "count": 4,
+     "pages": 15,
+     "start": 40
+    },
+    {
+     "no": 6,
+     "title": "호랑이 이야기",
+     "label": "6",
+     "count": 2,
+     "pages": 9,
+     "start": 55
+    },
+    {
+     "no": 7,
+     "title": "동물원에 가다",
+     "label": "7",
+     "count": 4,
+     "pages": 17,
+     "start": 64
+    },
+    {
+     "no": 8,
+     "title": "호미는 참지 않아",
+     "label": "8",
+     "count": 2,
+     "pages": 10,
+     "start": 81
+    },
+    {
+     "no": 9,
+     "title": "뒷 이야기",
+     "label": "9",
+     "count": 2,
+     "pages": 5,
+     "start": 91
+    },
+    {
+     "no": 10,
+     "title": "호미의 편지",
+     "label": "10",
+     "count": 2,
+     "pages": 3,
+     "start": 96
+    }
+   ],
+   "updatedAt": 1798200593740,
+   "createdAt": 1798200593740,
+   "intro": "은재와 은아 남매 앞에 어딘가 수상한 돌보미 호미가 나타났어요. 달걀도 젓가락도 모르지만 힘은 엄청나게 세지요. 위험에 빠진 아이를 보면 절대 참지 않는 호미와 남매가 가족처럼 가까워지는 이야기예요.",
+   "cover": "covers/bmy2y48m1030in.jpg"
   },
   {
    "id": "bmx4qpa0rl2573",
