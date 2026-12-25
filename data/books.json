@@ -15305,6 +15305,69 @@
    "cover": "covers/bmxv86dtaov3sz.jpg"
   },
   {
+   "id": "bmy302u98coaih",
+   "title": "안녕? 한국사 1: 우리 조상이 곰이라고?",
+   "author": "백명식 글·그림, 김동운 감수",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "첫 번째 미션: 우리 조상이 곰이라고?",
+     "label": "1",
+     "count": 3,
+     "pages": 14,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "구석기 시대: 개 도깨비, 곰을 찾아라!",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "신석기 시대: 빗살무늬 토기에 담긴 밥은 맛있어!",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 36
+    },
+    {
+     "no": 4,
+     "title": "청동기 시대: 번쩍번쩍 청동 칼이 갖고 싶어",
+     "label": "4",
+     "count": 4,
+     "pages": 16,
+     "start": 52
+    },
+    {
+     "no": 5,
+     "title": "고조선: 곰이 사람이 되었다고?",
+     "label": "5",
+     "count": 4,
+     "pages": 16,
+     "start": 68
+    },
+    {
+     "no": 6,
+     "title": "미션 해결: 두남이의 조상은 단군왕검이야!",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 84
+    }
+   ],
+   "updatedAt": 1798203752404,
+   "createdAt": 1798203752404,
+   "intro": "우리 조상이 곰이라는 말, 정말일까요? 친구와 내기를 한 두남이를 돕기 위해 도깨비들이 과거로 떠나요. 구석기 시대부터 고조선까지, 엉뚱한 도깨비들과 함께 옛사람들의 삶을 만나는 첫 역사 이야기예요.",
+   "cover": "covers/bmy302u98coaih.jpg"
+  },
+  {
    "id": "bmx9x5pjapnfkx",
    "title": "알프스 소녀 하이디",
    "author": "요한나 슈피리 원작",
