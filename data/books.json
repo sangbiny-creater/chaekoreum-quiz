@@ -14756,6 +14756,61 @@
    "cover": "covers/bmxuctwx3hauuh.jpg"
   },
   {
+   "id": "bmy2iyahinylhd",
+   "title": "엉뚱한 기자 김방구 1",
+   "author": "주봄 글, 한승무 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "김병구 기자의 말 못 할 고민",
+     "label": "1",
+     "count": 5,
+     "pages": 20,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "잠에서 깬 두꺼비",
+     "label": "2",
+     "count": 5,
+     "pages": 22,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "나방, 달팽이, 지네",
+     "label": "3",
+     "count": 3,
+     "pages": 8,
+     "start": 48
+    },
+    {
+     "no": 4,
+     "title": "태백산 딱지딱지",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 56
+    },
+    {
+     "no": 5,
+     "title": "강찬의 비밀",
+     "label": "5",
+     "count": 5,
+     "pages": 5,
+     "start": 68
+    }
+   ],
+   "updatedAt": 1798174986914,
+   "createdAt": 1798174986914,
+   "intro": "신문 병구일보를 만드는 기자 김병구에게는 고민이 있어요. 사람들 앞에서 말하려고만 하면 목이 꿀렁거리지요. 혹시 목에 두꺼비가 살고 있는 걸까요? 엉뚱한 친구 시온이, 기탄이와 함께하는 요절복통 취재가 시작돼요.",
+   "cover": "covers/bmy2iyahinylhd.jpg"
+  },
+  {
    "id": "bmxywhldu033lq",
    "title": "여름이 좋아",
    "author": "민느 글, 나탈리 포르티에 그림, 이정주 옮김",
