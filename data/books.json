@@ -4339,6 +4339,29 @@
    "cover": "covers/bmy3brogf6nosy.jpg"
   },
   {
+   "id": "bmy3isbi261syc",
+   "title": "나의 첫 심부름",
+   "author": "홍우리 글·그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 15,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798235166801,
+   "createdAt": 1798235166801,
+   "intro": "처음으로 할머니 댁에 심부름을 간 아이가 할머니가 아끼는 그릇을 그만 깨뜨리고 말아요. 놀라고, 화나고, 슬픈 마음이 차례로 찾아오지요. 아이는 엉망이 된 마음을 어떻게 추스를까요?",
+   "cover": "covers/bmy3isbi261syc.jpg"
+  },
+  {
    "id": "bmx672gudp5t4x",
    "title": "나이팅게일",
    "author": "글 다카하시 우라라, 번역 태오",
