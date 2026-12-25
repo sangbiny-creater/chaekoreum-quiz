@@ -14811,6 +14811,69 @@
    "cover": "covers/bmy2iyahinylhd.jpg"
   },
   {
+   "id": "bmy2kronr5vxw6",
+   "title": "엉뚱한 기자 김방구 2",
+   "author": "주봄 글, 한승무 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이상한 아침",
+     "label": "1",
+     "count": 4,
+     "pages": 12,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "이상한 이시온",
+     "label": "2",
+     "count": 3,
+     "pages": 10,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "이시온의 비밀",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "최고의 영웅, 눈썹맨",
+     "label": "4",
+     "count": 3,
+     "pages": 10,
+     "start": 44
+    },
+    {
+     "no": 5,
+     "title": "역시 크로바 문방구",
+     "label": "5",
+     "count": 3,
+     "pages": 12,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "눈썹맨의 비밀",
+     "label": "6",
+     "count": 4,
+     "pages": 5,
+     "start": 66
+    }
+   ],
+   "updatedAt": 1798178038781,
+   "createdAt": 1798178038781,
+   "intro": "월요일 아침, 크로바 문방구 앞에 긴 줄이 늘어섰어요. 친구 시온이는 한여름에 털모자를 쓰고 나타나 자꾸 눈을 피하지요. 시온이가 숨기는 비밀은 무엇일까요? 김방구 기자가 특종을 찾아 취재에 나서요.",
+   "cover": "covers/bmy2kronr5vxw6.jpg"
+  },
+  {
    "id": "bmxywhldu033lq",
    "title": "여름이 좋아",
    "author": "민느 글, 나탈리 포르티에 그림, 이정주 옮김",
