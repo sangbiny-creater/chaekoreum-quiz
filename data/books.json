@@ -7849,6 +7849,77 @@
    "cover": "covers/bmxyw1z0f02k27.jpg"
   },
   {
+   "id": "bmy2sa0j7n2the",
+   "title": "무지개 목욕탕",
+   "author": "강효미 글, 밤코 그림",
+   "publisher": "브릭하우스",
+   "lang": "ko",
+   "tl": 2,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "무지개 목욕탕의 우개",
+     "label": "1",
+     "count": 3,
+     "pages": 10,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "조수가 되고 싶은 할아버지",
+     "label": "2",
+     "count": 3,
+     "pages": 11,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "잔소리쟁이 조수",
+     "label": "3",
+     "count": 3,
+     "pages": 8,
+     "start": 29
+    },
+    {
+     "no": 4,
+     "title": "길을 잃은 봄이",
+     "label": "4",
+     "count": 3,
+     "pages": 16,
+     "start": 37
+    },
+    {
+     "no": 5,
+     "title": "할아버지의 부탁",
+     "label": "5",
+     "count": 3,
+     "pages": 16,
+     "start": 53
+    },
+    {
+     "no": 6,
+     "title": "하트 점이 있는 흰 개",
+     "label": "6",
+     "count": 3,
+     "pages": 14,
+     "start": 69
+    },
+    {
+     "no": 7,
+     "title": "돌아온 기억",
+     "label": "7",
+     "count": 3,
+     "pages": 5,
+     "start": 83
+    }
+   ],
+   "updatedAt": 1798190638387,
+   "createdAt": 1798190638387,
+   "intro": "이승을 떠난 개들이 무지개다리를 건너기 전에 들르는 목욕탕이 있어요. 까칠한 목욕 관리사 우개 앞에 어느 날 조수가 되겠다는 할아버지가 나타나요. 할아버지는 왜 이곳에 왔을까요?",
+   "cover": "covers/bmy2sa0j7n2the.jpg"
+  },
+  {
    "id": "bmxvtd82m8iun",
    "title": "물개 할망",
    "author": "오미경 글, 이명애 그림",
