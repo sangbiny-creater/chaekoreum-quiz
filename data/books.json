@@ -1733,6 +1733,244 @@
    "cover": "covers/bmxynqj8b01405.jpg"
   },
   {
+   "id": "bmy30j58y03dw0",
+   "title": "거꾸로 교실",
+   "author": "김점선 글, 심보영 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 마음약국 프로젝트",
+     "label": "1",
+     "count": 3,
+     "pages": 16,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 거꾸로 교실",
+     "label": "2",
+     "count": 3,
+     "pages": 16,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "3. 29번 다다",
+     "label": "3",
+     "count": 3,
+     "pages": 16,
+     "start": 33
+    },
+    {
+     "no": 4,
+     "title": "4. 전학생 이필남",
+     "label": "4",
+     "count": 3,
+     "pages": 16,
+     "start": 49
+    },
+    {
+     "no": 5,
+     "title": "5. 칭찬 샤워",
+     "label": "5",
+     "count": 3,
+     "pages": 14,
+     "start": 65
+    },
+    {
+     "no": 6,
+     "title": "6. 달려라 뱅뱅이",
+     "label": "6",
+     "count": 3,
+     "pages": 14,
+     "start": 79
+    },
+    {
+     "no": 7,
+     "title": "7. 쿵쾅 귀신과 백발 할멈",
+     "label": "7",
+     "count": 3,
+     "pages": 14,
+     "start": 93
+    }
+   ],
+   "updatedAt": 1798204501330,
+   "createdAt": 1798204501330,
+   "intro": "목소리가 커지는 약을 파는 마음약국, 거꾸로 뒤집힌 교실, 학교에 다니는 강아지와 할머니까지 한 학교에서 신기한 일이 벌어져요. 서로 다른 친구들이 마음을 열고 가까워지는 일곱 편의 이야기예요.",
+   "cover": "covers/bmy30j58y03dw0.jpg"
+  },
+  {
+   "id": "bmy30rqwr03gz3",
+   "title": "거울폭포와 탐별",
+   "author": "정설아 글, 신은정 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 5,
+   "count": 38,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 도깨비 이야기는 지긋지긋해",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 우리 반의 진짜 스타",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "3. 아이돌이 되고 싶어",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 17
+    },
+    {
+     "no": 4,
+     "title": "4. 학급 학예회",
+     "label": "4",
+     "count": 2,
+     "pages": 15,
+     "start": 24
+    },
+    {
+     "no": 5,
+     "title": "5. 거울에서 나온 가비",
+     "label": "5",
+     "count": 2,
+     "pages": 18,
+     "start": 39
+    },
+    {
+     "no": 6,
+     "title": "6. 도깨비사초를 따 줄게",
+     "label": "6",
+     "count": 2,
+     "pages": 20,
+     "start": 57
+    },
+    {
+     "no": 7,
+     "title": "7. 거울 뒤 도깨비 나라",
+     "label": "7",
+     "count": 2,
+     "pages": 18,
+     "start": 77
+    },
+    {
+     "no": 8,
+     "title": "8. 춤노래판과 둔갑술",
+     "label": "8",
+     "count": 2,
+     "pages": 17,
+     "start": 95
+    },
+    {
+     "no": 9,
+     "title": "9. 길달의 제안",
+     "label": "9",
+     "count": 2,
+     "pages": 12,
+     "start": 112
+    },
+    {
+     "no": 10,
+     "title": "10. 첫 번째 탐",
+     "label": "10",
+     "count": 2,
+     "pages": 13,
+     "start": 124
+    },
+    {
+     "no": 11,
+     "title": "11. 마음에 들 만한 일",
+     "label": "11",
+     "count": 2,
+     "pages": 13,
+     "start": 137
+    },
+    {
+     "no": 12,
+     "title": "12. 뒤바뀐 두나와 언니",
+     "label": "12",
+     "count": 2,
+     "pages": 9,
+     "start": 150
+    },
+    {
+     "no": 13,
+     "title": "13. 만 원 탐",
+     "label": "13",
+     "count": 2,
+     "pages": 11,
+     "start": 159
+    },
+    {
+     "no": 14,
+     "title": "14. 거울 속의 털북숭이",
+     "label": "14",
+     "count": 2,
+     "pages": 5,
+     "start": 170
+    },
+    {
+     "no": 15,
+     "title": "15. 다시 도깨비 나라로",
+     "label": "15",
+     "count": 2,
+     "pages": 14,
+     "start": 175
+    },
+    {
+     "no": 16,
+     "title": "16. 가비를 살리려면",
+     "label": "16",
+     "count": 2,
+     "pages": 9,
+     "start": 189
+    },
+    {
+     "no": 17,
+     "title": "17. 노력해서 얻은 방망이",
+     "label": "17",
+     "count": 2,
+     "pages": 8,
+     "start": 198
+    },
+    {
+     "no": 18,
+     "title": "18. 탐과 탐별",
+     "label": "18",
+     "count": 2,
+     "pages": 21,
+     "start": 206
+    },
+    {
+     "no": 19,
+     "title": "19. 진정한 친구",
+     "label": "19",
+     "count": 2,
+     "pages": 10,
+     "start": 227
+    }
+   ],
+   "updatedAt": 1798204902651,
+   "createdAt": 1798204902651,
+   "intro": "아이돌이 되고 싶은 두나는 거울에서 나온 도깨비 가비를 따라 도깨비 나라에 들어가요. 갖고 싶은 것을 별처럼 빛나는 탐으로 바꾸면서 두나 곁에는 이상한 일이 생기지요. 욕심과 진정한 친구를 돌아보는 이야기예요.",
+   "cover": "covers/bmy30rqwr03gz3.jpg"
+  },
+  {
    "id": "bmxywhldu032kp",
    "title": "거짓말쟁이, 우리들",
    "author": "양은진 글, 주성희 그림",
@@ -1802,6 +2040,101 @@
    "createdAt": 1797955845762,
    "intro": "아빠를 잃은 소미는 모든 걸 가진 듯한 단짝 채연이가 점점 불편해져요. 지고 싶지 않아 꺼낸 거짓말은 자꾸만 커져 가지요. 친구 사이의 질투와 솔직한 마음을 돌아보게 하는 동화예요.",
    "cover": "covers/bmxywhldu032kp.jpg"
+  },
+  {
+   "id": "bmy30hgba03bty",
+   "title": "걱정을 없애 주는 마카롱",
+   "author": "성주희 글, 유경화 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 걱정두병",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 이상한 하루",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "3. 걱정을 없애 주는 마카롱",
+     "label": "3",
+     "count": 2,
+     "pages": 14,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "4. 내 단짝은 바로 너야!",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "5. 우주까지 날아올라",
+     "label": "5",
+     "count": 2,
+     "pages": 6,
+     "start": 42
+    },
+    {
+     "no": 6,
+     "title": "6. 내게도 이런 일이",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 48
+    },
+    {
+     "no": 7,
+     "title": "7. 감기 걸린 나진주",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 54
+    },
+    {
+     "no": 8,
+     "title": "8. 최악의 하루",
+     "label": "8",
+     "count": 2,
+     "pages": 10,
+     "start": 59
+    },
+    {
+     "no": 9,
+     "title": "9. 엉망이 된 하루",
+     "label": "9",
+     "count": 2,
+     "pages": 17,
+     "start": 69
+    },
+    {
+     "no": 10,
+     "title": "10. 괜찮은 하루",
+     "label": "10",
+     "count": 2,
+     "pages": 6,
+     "start": 86
+    }
+   ],
+   "updatedAt": 1798204422358,
+   "createdAt": 1798204422358,
+   "intro": "걱정이 많은 기우는 어느 날 걱정을 없애 준다는 신기한 마카롱을 얻게 돼요. 마카롱을 먹자 하는 일마다 술술 풀리는 것만 같지요. 걱정과 함께 살아가는 법을 배우는 기우의 이야기예요.",
+   "cover": "covers/bmy30hgba03bty.jpg"
   },
   {
    "id": "bmxvtd823puzw",
@@ -5348,6 +5681,117 @@
    "createdAt": 1797673562794,
    "intro": "초대받은 아이만 갈 수 있는 이상한 장난감 백화점과 단추 마녀! 멋진 인형을 갖고 싶은 수인이가 백화점의 비밀에 다가가는 판타지 동화예요.",
    "cover": "covers/bmxu8faga571qb.jpg"
+  },
+  {
+   "id": "bmy30hgba03cuz",
+   "title": "단톡방을 나갔습니다",
+   "author": "신은영 글, 히쩌미 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 새 학기",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 단톡방 초대",
+     "label": "2",
+     "count": 2,
+     "pages": 11,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "3. 발표",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 21
+    },
+    {
+     "no": 4,
+     "title": "4. 피구 시합",
+     "label": "4",
+     "count": 2,
+     "pages": 11,
+     "start": 29
+    },
+    {
+     "no": 5,
+     "title": "5. 회사 행사",
+     "label": "5",
+     "count": 2,
+     "pages": 7,
+     "start": 40
+    },
+    {
+     "no": 6,
+     "title": "6. 거짓말",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 47
+    },
+    {
+     "no": 7,
+     "title": "7. 단톡방을 나갔습니다",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 55
+    },
+    {
+     "no": 8,
+     "title": "8. 뒷담화",
+     "label": "8",
+     "count": 2,
+     "pages": 7,
+     "start": 63
+    },
+    {
+     "no": 9,
+     "title": "9. 또 단톡방",
+     "label": "9",
+     "count": 2,
+     "pages": 11,
+     "start": 70
+    },
+    {
+     "no": 10,
+     "title": "10. 콜라는 싫어!",
+     "label": "10",
+     "count": 2,
+     "pages": 8,
+     "start": 81
+    },
+    {
+     "no": 11,
+     "title": "11. 약속",
+     "label": "11",
+     "count": 2,
+     "pages": 8,
+     "start": 89
+    },
+    {
+     "no": 12,
+     "title": "12. 또 단톡방을 나갔습니다",
+     "label": "12",
+     "count": 2,
+     "pages": 10,
+     "start": 97
+    }
+   ],
+   "updatedAt": 1798204422358,
+   "createdAt": 1798204422358,
+   "intro": "새 학기를 걱정하던 초록이는 새리와 친구들의 단톡방에 초대받아 무척 기뻐해요. 하지만 거짓말과 오해가 쌓이면서 단톡방은 점점 불편한 곳이 되지요. 진짜 친구가 무엇인지 스스로 답을 찾는 이야기예요.",
+   "cover": "covers/bmy30hgba03cuz.jpg"
   },
   {
    "id": "bmxvtd82ci8yj",
@@ -9583,6 +10027,93 @@
    "cover": "covers/bmxyw38z002p7c.jpg"
   },
   {
+   "id": "bmy30kjav03ex1",
+   "title": "방귀쟁이 푸딩과 함께라면",
+   "author": "조 버거 글·그림, 서애경 옮김",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 진실만 말하기 도전",
+     "label": "1",
+     "count": 2,
+     "pages": 23,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 고약한 진실의 늪",
+     "label": "2",
+     "count": 2,
+     "pages": 18,
+     "start": 24
+    },
+    {
+     "no": 3,
+     "title": "3. 할아버지의 순무 피클",
+     "label": "3",
+     "count": 2,
+     "pages": 21,
+     "start": 42
+    },
+    {
+     "no": 4,
+     "title": "4. 솔직하기는 어려워",
+     "label": "4",
+     "count": 2,
+     "pages": 23,
+     "start": 63
+    },
+    {
+     "no": 5,
+     "title": "5. 축제까지 3일",
+     "label": "5",
+     "count": 2,
+     "pages": 16,
+     "start": 86
+    },
+    {
+     "no": 6,
+     "title": "6. 수상한 소포",
+     "label": "6",
+     "count": 2,
+     "pages": 32,
+     "start": 102
+    },
+    {
+     "no": 7,
+     "title": "7. 세탁 작전",
+     "label": "7",
+     "count": 2,
+     "pages": 24,
+     "start": 134
+    },
+    {
+     "no": 8,
+     "title": "8. 마을 축제",
+     "label": "8",
+     "count": 2,
+     "pages": 32,
+     "start": 158
+    },
+    {
+     "no": 9,
+     "title": "9. 푸딩의 비밀",
+     "label": "9",
+     "count": 2,
+     "pages": 14,
+     "start": 190
+    }
+   ],
+   "updatedAt": 1798204566199,
+   "createdAt": 1798204566199,
+   "intro": "거짓말을 잘하는 샘이 영화를 보려고 3주 동안 진실만 말하기에 도전해요. 그런데 감춰 둔 옛 비밀이 소포로 돌아오고 고양이 푸딩의 방귀는 날로 고약해지지요. 솔직해지는 일의 어려움과 기쁨을 담은 유쾌한 이야기예요.",
+   "cover": "covers/bmy30kjav03ex1.jpg"
+  },
+  {
    "id": "bmxywtewg03fy2",
    "title": "백령도 점박이물범 두올이",
    "author": "이퐁 글, 아이완 그림",
@@ -11001,6 +11532,85 @@
    "createdAt": 1797679465893,
    "intro": "친구 집에서 물고기 달래와 나리를 몰래 데려온 아이는 혼날까 봐 책상 서랍에 숨겨요. 하지만 비밀을 지키기란 쉽지 않지요. 작은 생명을 돌보는 책임과 이별을 배우게 하는 이야기예요.",
    "cover": "covers/bmxubxtb98x4wk.jpg"
+  },
+  {
+   "id": "bmy30e2vi03asx",
+   "title": "비밀을 들어주는 토끼",
+   "author": "장유위 글, 마오위 그림, 김영희 옮김",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 2,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 샤오투의 비밀 배낭",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 와! 비밀이다",
+     "label": "2",
+     "count": 2,
+     "pages": 18,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "3. 편지",
+     "label": "3",
+     "count": 2,
+     "pages": 15,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "4. 외할머니께 쓴 편지",
+     "label": "4",
+     "count": 2,
+     "pages": 18,
+     "start": 41
+    },
+    {
+     "no": 5,
+     "title": "5. 비밀을 말해 줘, 비밀을 들어 줘",
+     "label": "5",
+     "count": 2,
+     "pages": 14,
+     "start": 59
+    },
+    {
+     "no": 6,
+     "title": "6. 이건 다 비밀 때문에 벌어진 일이잖아!",
+     "label": "6",
+     "count": 2,
+     "pages": 9,
+     "start": 73
+    },
+    {
+     "no": 7,
+     "title": "7. 신비로운 비밀꽃",
+     "label": "7",
+     "count": 2,
+     "pages": 11,
+     "start": 82
+    },
+    {
+     "no": 8,
+     "title": "8. 진정한 즐거움",
+     "label": "8",
+     "count": 1,
+     "pages": 4,
+     "start": 93
+    }
+   ],
+   "updatedAt": 1798204264974,
+   "createdAt": 1798204264974,
+   "intro": "긴 귀를 가진 토끼 샤오투는 친구들의 비밀을 들어주고 배낭에 담아 지켜요. 그런데 비밀이 늘어날수록 배낭도 마음도 점점 무거워지지요. 비밀을 지키는 일과 진정한 즐거움을 생각하게 하는 이야기예요.",
+   "cover": "covers/bmy30e2vi03asx.jpg"
   },
   {
    "id": "bmx8ztf6z26n8p",
@@ -12673,6 +13283,117 @@
    "cover": "covers/bmy2y6a7e031jo.jpg"
   },
   {
+   "id": "bmy30984v036ot",
+   "title": "숏폼 지옥",
+   "author": "신은영 글, 시은경 그림",
+   "publisher": "썬더키즈",
+   "lang": "ko",
+   "tl": 4,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 로제 생일",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 힘찬이 이야기",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "3. 예랑이 이야기",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "4. 대만이 이야기",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 28
+    },
+    {
+     "no": 5,
+     "title": "5. 로제 이야기",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 38
+    },
+    {
+     "no": 6,
+     "title": "6. 전학생",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 46
+    },
+    {
+     "no": 7,
+     "title": "7. 논술 학원",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 56
+    },
+    {
+     "no": 8,
+     "title": "8. 우리 친구하자",
+     "label": "8",
+     "count": 2,
+     "pages": 9,
+     "start": 64
+    },
+    {
+     "no": 9,
+     "title": "9. 좀비 월드",
+     "label": "9",
+     "count": 2,
+     "pages": 11,
+     "start": 73
+    },
+    {
+     "no": 10,
+     "title": "10. 나는 그냥 나야!",
+     "label": "10",
+     "count": 2,
+     "pages": 9,
+     "start": 84
+    },
+    {
+     "no": 11,
+     "title": "11. 사실은 나도 그래",
+     "label": "11",
+     "count": 2,
+     "pages": 7,
+     "start": 93
+    },
+    {
+     "no": 12,
+     "title": "12. 디지털 단식 어때?",
+     "label": "12",
+     "count": 2,
+     "pages": 11,
+     "start": 100
+    }
+   ],
+   "updatedAt": 1798204038511,
+   "createdAt": 1798204038511,
+   "intro": "로제와 힘찬이, 예랑이, 대만이는 짧은 영상에 푹 빠져 생일 파티도 숙제도 뒷전이에요. 영상 속 모습을 따라 할수록 아이들의 하루는 자꾸 엉망이 되지요. 휴대폰을 내려놓고 진짜 나를 찾아가는 이야기예요.",
+   "cover": "covers/bmy30984v036ot.jpg"
+  },
+  {
    "id": "bmxywhldu031jo",
    "title": "수달 씨, 작가 되다",
    "author": "윤여림 글, 김소라 그림",
@@ -12994,6 +13715,125 @@
    "createdAt": 1798080145440,
    "intro": "깊은 숲속 세탁소의 시라기쿠 할머니는 옷에 밴 마음의 얼룩까지 살펴 줘요. 둥지에서 나오지 않는 올빼미와 혼자 남은 고양이가 찾아오지요. 지친 마음을 어루만지는 첫 번째 이야기예요.",
    "cover": "covers/bmy0yf44s02q8d.jpg"
+  },
+  {
+   "id": "bmy30bntt038qv",
+   "title": "숲의 아이, 스완",
+   "author": "신은영 글, 최도은 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 26,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 스완의 탄생",
+     "label": "1",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 가시숲의 저주",
+     "label": "2",
+     "count": 2,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "3. 너는 별종이 아니야!",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 14
+    },
+    {
+     "no": 4,
+     "title": "4. 가시숲을 찾아온 독수리들",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 22
+    },
+    {
+     "no": 5,
+     "title": "5. 마을 재판",
+     "label": "5",
+     "count": 2,
+     "pages": 7,
+     "start": 31
+    },
+    {
+     "no": 6,
+     "title": "6. 자작나무숲",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 38
+    },
+    {
+     "no": 7,
+     "title": "7. 행복한 마을 재판",
+     "label": "7",
+     "count": 2,
+     "pages": 10,
+     "start": 48
+    },
+    {
+     "no": 8,
+     "title": "8. 마법사의 저주",
+     "label": "8",
+     "count": 2,
+     "pages": 10,
+     "start": 58
+    },
+    {
+     "no": 9,
+     "title": "9. 가시숲으로",
+     "label": "9",
+     "count": 2,
+     "pages": 6,
+     "start": 68
+    },
+    {
+     "no": 10,
+     "title": "10. 거대한 호박",
+     "label": "10",
+     "count": 2,
+     "pages": 12,
+     "start": 74
+    },
+    {
+     "no": 11,
+     "title": "11. 호박 수프",
+     "label": "11",
+     "count": 2,
+     "pages": 6,
+     "start": 86
+    },
+    {
+     "no": 12,
+     "title": "12. 레스야, 안 돼!",
+     "label": "12",
+     "count": 2,
+     "pages": 8,
+     "start": 92
+    },
+    {
+     "no": 13,
+     "title": "13. 다시 달빛숲",
+     "label": "13",
+     "count": 2,
+     "pages": 5,
+     "start": 100
+    }
+   ],
+   "updatedAt": 1798204152161,
+   "createdAt": 1798204152161,
+   "intro": "가시나무 요정들이 사는 가시숲에서 스완은 혼자만 가시 없이 태어나 별종이라고 놀림을 받아요. 처음으로 숲 밖에 나간 스완은 전혀 다른 요정들을 만나지요. 다름을 받아들이며 저주에 맞서는 이야기예요.",
+   "cover": "covers/bmy30bntt038qv.jpg"
   },
   {
    "id": "bmxywtewg03n59",
@@ -20238,6 +21078,204 @@
    "cover": "covers/bmxucxx2qclx1t.jpg"
   },
   {
+   "id": "bmy30okkx03fy2",
+   "title": "우정 챌린지",
+   "author": "박상기 글, 불곰 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 26,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 요즘 왜 이러지",
+     "label": "1",
+     "count": 2,
+     "pages": 13,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2. 승혁이가?",
+     "label": "2",
+     "count": 2,
+     "pages": 10,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "3. 우정 챌린지",
+     "label": "3",
+     "count": 2,
+     "pages": 6,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "4. 마라탕 챌린지",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 30
+    },
+    {
+     "no": 5,
+     "title": "5. 플레스텝 챌린지",
+     "label": "5",
+     "count": 2,
+     "pages": 13,
+     "start": 40
+    },
+    {
+     "no": 6,
+     "title": "6. 자빠지기 챌린지",
+     "label": "6",
+     "count": 2,
+     "pages": 16,
+     "start": 53
+    },
+    {
+     "no": 7,
+     "title": "7. 혼나기 챌린지",
+     "label": "7",
+     "count": 2,
+     "pages": 11,
+     "start": 69
+    },
+    {
+     "no": 8,
+     "title": "8. 챌린지가 이상해",
+     "label": "8",
+     "count": 2,
+     "pages": 11,
+     "start": 80
+    },
+    {
+     "no": 9,
+     "title": "9. 고백",
+     "label": "9",
+     "count": 2,
+     "pages": 12,
+     "start": 91
+    },
+    {
+     "no": 10,
+     "title": "10. 절교",
+     "label": "10",
+     "count": 2,
+     "pages": 9,
+     "start": 103
+    },
+    {
+     "no": 11,
+     "title": "11. 개인 톡",
+     "label": "11",
+     "count": 2,
+     "pages": 10,
+     "start": 112
+    },
+    {
+     "no": 12,
+     "title": "12. 토요일의 약속",
+     "label": "12",
+     "count": 2,
+     "pages": 11,
+     "start": 122
+    },
+    {
+     "no": 13,
+     "title": "13. 진짜 우정 챌린지",
+     "label": "13",
+     "count": 2,
+     "pages": 13,
+     "start": 133
+    }
+   ],
+   "updatedAt": 1798204754481,
+   "createdAt": 1798204754481,
+   "intro": "채연과 단짝 도경은 인기 유튜버가 연 우정 챌린지에 도전해요. 단계가 올라갈수록 둘의 마음은 자꾸 어긋나기만 하지요. 짧은 영상에 빠진 아이들이 진짜 우정이 무엇인지 찾아가는 이야기예요.",
+   "cover": "covers/bmy30okkx03fy2.jpg"
+  },
+  {
+   "id": "bmy30984v037pu",
+   "title": "우주해적이 돌아왔다",
+   "author": "박선화 글, 이경국 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "은하맨션의 외계인 가족",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "마버인을 구하라!",
+     "label": "2",
+     "count": 2,
+     "pages": 11,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "오싹오싹 유령 은하로!",
+     "label": "3",
+     "count": 2,
+     "pages": 15,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "모래 폭풍 행성",
+     "label": "4",
+     "count": 3,
+     "pages": 19,
+     "start": 34
+    },
+    {
+     "no": 5,
+     "title": "초초파리 대왕",
+     "label": "5",
+     "count": 3,
+     "pages": 16,
+     "start": 53
+    },
+    {
+     "no": 6,
+     "title": "헬크랩 위에 헐크랩",
+     "label": "6",
+     "count": 4,
+     "pages": 19,
+     "start": 69
+    },
+    {
+     "no": 7,
+     "title": "다크 여왕과 알파의 별",
+     "label": "7",
+     "count": 4,
+     "pages": 28,
+     "start": 88
+    },
+    {
+     "no": 8,
+     "title": "친구가 된 지구인과 외계인",
+     "label": "8",
+     "count": 2,
+     "pages": 7,
+     "start": 116
+    }
+   ],
+   "updatedAt": 1798204038511,
+   "createdAt": 1798204038511,
+   "intro": "은하맨션에 사는 외계인 알파와 라우렐은 위험에 빠진 마버인을 구하러 떠나요. 지구 아이 혜성도 함께 우주선에 올라 모래 폭풍 행성과 초초파리 대왕을 만나지요. 다시 나타난 우주해적에 맞서는 신나는 모험이에요.",
+   "cover": "covers/bmy30984v037pu.jpg"
+  },
+  {
    "id": "bmxywwx4m046os",
    "title": "월화수토토토일",
    "author": "신채연 글, 신민재 그림",
@@ -23301,6 +24339,101 @@
    "createdAt": 1796471046569,
    "intro": "모범생으로 보이려고 친구들 잘못을 고자질하는 장돌이에게 왕구리가 다가가요. 친구에게 다가가는 법을 생각해 보게 하는 떡집 시리즈예요.",
    "cover": "covers/bmxach6zsuz7tg.jpg"
+  },
+  {
+   "id": "bmy30e2vi039rw",
+   "title": "재까닥 캠프",
+   "author": "김점선 글, 국민지 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1장. 미루기 선수",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "2장. 협상",
+     "label": "2",
+     "count": 2,
+     "pages": 7,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "3장. 재까닥 캠프",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 16
+    },
+    {
+     "no": 4,
+     "title": "4장. 클레이 인형",
+     "label": "4",
+     "count": 2,
+     "pages": 14,
+     "start": 24
+    },
+    {
+     "no": 5,
+     "title": "5장. 엉뚱 놀이터",
+     "label": "5",
+     "count": 2,
+     "pages": 7,
+     "start": 38
+    },
+    {
+     "no": 6,
+     "title": "6장. 클레이 밀림",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 45
+    },
+    {
+     "no": 7,
+     "title": "7장. 생명수를 찾아서",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 51
+    },
+    {
+     "no": 8,
+     "title": "8장. 숨바꼭질역",
+     "label": "8",
+     "count": 2,
+     "pages": 6,
+     "start": 59
+    },
+    {
+     "no": 9,
+     "title": "9장. 이파리역",
+     "label": "9",
+     "count": 2,
+     "pages": 9,
+     "start": 65
+    },
+    {
+     "no": 10,
+     "title": "10장. 재까닥 캠프의 비밀",
+     "label": "10",
+     "count": 2,
+     "pages": 11,
+     "start": 74
+    }
+   ],
+   "updatedAt": 1798204264974,
+   "createdAt": 1798204264974,
+   "intro": "무엇이든 나중으로 미루는 미루가 엄마와 협상한 끝에 재까닥 캠프에 가요. 살아 움직이는 동물들과 놀던 미루에게 서둘러 해야 할 일이 생기지요. 미루는 버릇 때문에 벌어진 일을 스스로 풀어 가는 모험이에요.",
+   "cover": "covers/bmy30e2vi039rw.jpg"
   },
   {
    "id": "bmxywwx4m047pt",

@@ -2534,6 +2534,72 @@
    "goods": "17294196",
    "kind": "goods",
    "src": "yes24"
+  },
+  "bmy30984v036ot": {
+   "at": "2026-12-25",
+   "goods": "128134795",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30984v037pu": {
+   "at": "2026-12-25",
+   "goods": "94153425",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30bntt038qv": {
+   "at": "2026-12-25",
+   "goods": "100297423",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30e2vi039rw": {
+   "at": "2026-12-25",
+   "goods": "102907155",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30e2vi03asx": {
+   "at": "2026-12-25",
+   "goods": "104862529",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30hgba03bty": {
+   "at": "2026-12-25",
+   "goods": "105489776",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30hgba03cuz": {
+   "at": "2026-12-25",
+   "goods": "107063256",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30j58y03dw0": {
+   "at": "2026-12-25",
+   "goods": "110165954",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30kjav03ex1": {
+   "at": "2026-12-25",
+   "goods": "90075573",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30okkx03fy2": {
+   "at": "2026-12-25",
+   "goods": "146051286",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy30rqwr03gz3": {
+   "at": "2026-12-25",
+   "goods": "89493578",
+   "kind": "user",
+   "src": "yes24"
   }
  }
 }
