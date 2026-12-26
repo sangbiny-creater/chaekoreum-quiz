@@ -7374,6 +7374,53 @@
    "cover": "covers/bmxdaz61d5ycap.jpg"
   },
   {
+   "id": "bmy3uhhrm5eezz",
+   "title": "도서관에 달팽이라니!",
+   "author": "안지은",
+   "publisher": "머핀북",
+   "lang": "ko",
+   "tl": 1,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "책을 찾는 윤이",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "책 읽는 달팽이",
+     "label": "2",
+     "count": 3,
+     "pages": 14,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "함께 읽고 함께 달리고",
+     "label": "3",
+     "count": 4,
+     "pages": 16,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "달팽이도 도서관 회원",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 44
+    }
+   ],
+   "updatedAt": 1798254812722,
+   "createdAt": 1798254812722,
+   "intro": "책 읽기 숙제를 미루다 마지못해 도서관에 간 윤이. 겨우 찾아낸 책에는 먼저 책을 읽고 있는 달팽이가 붙어 있어요. 느릿느릿한 달팽이와 책을 두고 다투던 윤이에게 놀라운 일이 벌어져요.",
+   "cover": "covers/bmy3uhhrm5eezz.jpg"
+  },
+  {
    "id": "bmxywejjm02xfk",
    "title": "도시 어부 챔피언",
    "author": "남온유 글, 임윤미 그림",
