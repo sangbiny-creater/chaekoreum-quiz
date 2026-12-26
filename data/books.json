@@ -33712,6 +33712,149 @@
    "cover": "covers/bmxvtd833i9e1.jpg"
   },
   {
+   "id": "bmy3t5ga4zumue",
+   "title": "황금나무 숲",
+   "author": "이은 글, 이가라시 미키오 그림",
+   "publisher": "한솔수북",
+   "lang": "ko",
+   "tl": 4,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "황금나무숲 친구들",
+     "label": "1",
+     "count": 1,
+     "pages": 4,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "달곰이와 곰곰이",
+     "label": "2",
+     "count": 1,
+     "pages": 5,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "달곰이의 반달 연주",
+     "label": "3",
+     "count": 1,
+     "pages": 5,
+     "start": 16
+    },
+    {
+     "no": 4,
+     "title": "부기, 산토, 돌돌이",
+     "label": "4",
+     "count": 1,
+     "pages": 4,
+     "start": 21
+    },
+    {
+     "no": 5,
+     "title": "황금나무 열매",
+     "label": "5",
+     "count": 1,
+     "pages": 7,
+     "start": 25
+    },
+    {
+     "no": 6,
+     "title": "두지, 어른이 되다",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 32
+    },
+    {
+     "no": 7,
+     "title": "꼬찌네 뚱딴지밭",
+     "label": "7",
+     "count": 1,
+     "pages": 7,
+     "start": 40
+    },
+    {
+     "no": 8,
+     "title": "산딸기가 제일 맛있는 시간",
+     "label": "8",
+     "count": 2,
+     "pages": 9,
+     "start": 47
+    },
+    {
+     "no": 9,
+     "title": "을마 의들양 이잡손왼",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 56
+    },
+    {
+     "no": 10,
+     "title": "개망초 꽃밭",
+     "label": "10",
+     "count": 2,
+     "pages": 7,
+     "start": 63
+    },
+    {
+     "no": 11,
+     "title": "착한 조로",
+     "label": "11",
+     "count": 1,
+     "pages": 7,
+     "start": 70
+    },
+    {
+     "no": 12,
+     "title": "친구 만들기",
+     "label": "12",
+     "count": 2,
+     "pages": 8,
+     "start": 77
+    },
+    {
+     "no": 13,
+     "title": "소중한 친구",
+     "label": "13",
+     "count": 2,
+     "pages": 7,
+     "start": 85
+    },
+    {
+     "no": 14,
+     "title": "돌돌이네 집, 그리고 산토네 집",
+     "label": "14",
+     "count": 2,
+     "pages": 9,
+     "start": 92
+    },
+    {
+     "no": 15,
+     "title": "부기의 구르는 언덕",
+     "label": "15",
+     "count": 2,
+     "pages": 11,
+     "start": 101
+    },
+    {
+     "no": 16,
+     "title": "황금나무 아래로 모여라!",
+     "label": "16",
+     "count": 1,
+     "pages": 5,
+     "start": 112
+    }
+   ],
+   "updatedAt": 1798252571308,
+   "createdAt": 1798252571308,
+   "intro": "황금빛 나무가 자라는 숲에서 반달을 떼어 피리를 부는 달곰이와 생각 많은 곰곰이, 부엉이 붕이, 로봇 조로가 어울려 살아요. 서로 다른 숲속 친구들이 오해하고 용서하며 소중한 친구가 되어 가는 열다섯 편의 이야기예요.",
+   "cover": "covers/bmy3t5ga4zumue.jpg"
+  },
+  {
    "id": "bmxynqj8b02626",
    "title": "황현호 보내기",
    "author": "김다노 글, 심보영 그림",
