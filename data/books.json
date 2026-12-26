@@ -4606,6 +4606,45 @@
    "cover": "covers/bmxywoh4103dw0.jpg"
   },
   {
+   "id": "bmy3twp97mfgow",
+   "title": "날개옷을 훔쳐 간 나무꾼은 어떻게 됐을까?",
+   "author": "이향안",
+   "publisher": "가나출판사",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "막내 선녀 구하기 대작전!",
+     "label": "1",
+     "count": 4,
+     "pages": 31,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "해리왕자와 잠자는 백설공주",
+     "label": "2",
+     "count": 4,
+     "pages": 28,
+     "start": 43
+    },
+    {
+     "no": 3,
+     "title": "팥쥐도 슬펐대!",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 71
+    }
+   ],
+   "updatedAt": 1798253851635,
+   "createdAt": 1798253851635,
+   "intro": "나무꾼은 정말 착한 사람이었을까요? 공주의 잠은 꼭 용감한 왕자만 깨울 수 있을까요? 팥쥐에게도 속상한 일이 있지 않았을까요? 우리가 잘 아는 옛이야기 세 편을 새롭게 뒤집어 들려줘요.",
+   "cover": "covers/bmy3twp97mfgow.jpg"
+  },
+  {
    "id": "bmxynqj8b0195a",
    "title": "낭만 강아지 봉봉 1",
    "author": "홍민정 글, 김무연 그림",
