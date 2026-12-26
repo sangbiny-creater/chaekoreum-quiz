@@ -4069,6 +4069,85 @@
    "cover": "covers/bmxu89am1ztad8.jpg"
   },
   {
+   "id": "bmy3vjtq8m6pq0",
+   "title": "나는 싸기 대장의 형님",
+   "author": "조성자 글, 김병하 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "싸기 대장 때문에",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "나도 아기가 되고 싶어",
+     "label": "2",
+     "count": 3,
+     "pages": 10,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "나만 미워해",
+     "label": "3",
+     "count": 3,
+     "pages": 19,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "집을 나왔어요!",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 43
+    },
+    {
+     "no": 5,
+     "title": "여기가 어디일까?",
+     "label": "5",
+     "count": 2,
+     "pages": 9,
+     "start": 55
+    },
+    {
+     "no": 6,
+     "title": "보람이 형",
+     "label": "6",
+     "count": 3,
+     "pages": 18,
+     "start": 64
+    },
+    {
+     "no": 7,
+     "title": "엄마의 헝클어진 머리",
+     "label": "7",
+     "count": 2,
+     "pages": 10,
+     "start": 82
+    },
+    {
+     "no": 8,
+     "title": "나는 기영이의 형님",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 92
+    }
+   ],
+   "updatedAt": 1798256609231,
+   "createdAt": 1798256609231,
+   "intro": "동생이 태어난 뒤로 엄마 아빠의 사랑을 빼앗겼다고 느끼는 기훈이. 오줌과 똥만 싸는 동생을 싸기 대장이라 부르던 기훈이가 집을 나섰다가, 가족의 사랑을 깨닫고 의젓한 형님이 되어 가는 이야기예요.",
+   "cover": "covers/bmy3vjtq8m6pq0.jpg"
+  },
+  {
    "id": "bmxywtewg03p7b",
    "title": "나는 혼자가 더 편해",
    "author": "박윤경 글, 윤의석 그림",
