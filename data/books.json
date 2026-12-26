@@ -8797,6 +8797,37 @@
    "cover": "covers/bmy3zjptm4yhta.jpg"
   },
   {
+   "id": "bmy418ypq3ie4l",
+   "title": "똥볶이 할멈 3",
+   "author": "강효미 글, 김무연 그림",
+   "publisher": "슈크림북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "첫 번째 이야기 : 아무도 오지 않은 생일 파티",
+     "label": "1",
+     "count": 6,
+     "pages": 61,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "두 번째 이야기 : 이사장의 비밀",
+     "label": "2",
+     "count": 6,
+     "pages": 5,
+     "start": 67
+    }
+   ],
+   "updatedAt": 1798266178643,
+   "createdAt": 1798266178643,
+   "intro": "이사장 때문에 손님이 뚝 끊긴 할멈은 집으로 찾아가 떡볶이를 만들어 주기 시작해요. 혼자 생일을 보내는 봄이와 못된 이사장이 마음속에 숨겨 둔 슬픔을 알게 되는 이야기예요.",
+   "cover": "covers/bmy418ypq3ie4l.jpg"
+  },
+  {
    "id": "bmy3fr9wkafeyp",
    "title": "똥통에 풍덩",
    "author": "원유순 글, 김동영 그림",
