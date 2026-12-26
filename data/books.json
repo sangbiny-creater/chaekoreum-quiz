@@ -8828,6 +8828,37 @@
    "cover": "covers/bmy418ypq3ie4l.jpg"
   },
   {
+   "id": "bmy430jgmsrcfs",
+   "title": "똥볶이 할멈 4",
+   "author": "강효미 글, 김무연 그림",
+   "publisher": "슈크림북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "첫 번째 이야기 : 나의 반려동물봇",
+     "label": "1",
+     "count": 6,
+     "pages": 61,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "두 번째 이야기 : 1학년 할아버지",
+     "label": "2",
+     "count": 6,
+     "pages": 5,
+     "start": 67
+    }
+   ],
+   "updatedAt": 1798269146275,
+   "createdAt": 1798269146275,
+   "intro": "진짜 동물과 똑같은 반려동물봇이 아이들 사이에서 큰 인기를 끌어요. 그런데 귤이는 왜 시무룩할까요? 1학년이 된 할아버지와 손자 태오의 비밀까지, 두 가지 고민을 할멈이 풀어 가요.",
+   "cover": "covers/bmy430jgmsrcfs.jpg"
+  },
+  {
    "id": "bmy3fr9wkafeyp",
    "title": "똥통에 풍덩",
    "author": "원유순 글, 김동영 그림",
