@@ -23553,6 +23553,109 @@
    "cover": "covers/bmxdmhuqylzr6s.jpg"
   },
   {
+   "id": "bmy3owm2yhy949",
+   "title": "우리 선생님을 돌려주세요",
+   "author": "류호선 글, 현태준 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "일 학년이 되는 첫날이에요",
+     "label": "1",
+     "count": 2,
+     "pages": 12,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "뭐든지 척척 혼자서도 잘해요",
+     "label": "2",
+     "count": 2,
+     "pages": 8,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "학교는 뭐든지 크고 많아요",
+     "label": "3",
+     "count": 2,
+     "pages": 5,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "이건 아니에요",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 31
+    },
+    {
+     "no": 5,
+     "title": "학교는 어땠니?",
+     "label": "5",
+     "count": 2,
+     "pages": 6,
+     "start": 36
+    },
+    {
+     "no": 6,
+     "title": "비행기 타러 가고 싶어요",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 42
+    },
+    {
+     "no": 7,
+     "title": "멋진 코치님을 만나고 싶어요",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 48
+    },
+    {
+     "no": 8,
+     "title": "아이들 얼굴이 변하고 있어요 - 1단계",
+     "label": "8",
+     "count": 1,
+     "pages": 3,
+     "start": 53
+    },
+    {
+     "no": 9,
+     "title": "아이들 얼굴이 변하고 있어요 - 2단계",
+     "label": "9",
+     "count": 2,
+     "pages": 6,
+     "start": 56
+    },
+    {
+     "no": 10,
+     "title": "아이들 얼굴이 변하고 있어요 - 3단계",
+     "label": "10",
+     "count": 2,
+     "pages": 10,
+     "start": 62
+    },
+    {
+     "no": 11,
+     "title": "선생님을 돌려주세요",
+     "label": "11",
+     "count": 2,
+     "pages": 5,
+     "start": 72
+    }
+   ],
+   "updatedAt": 1798245440458,
+   "createdAt": 1798245440458,
+   "intro": "설레는 마음으로 1학년이 된 또실이. 그런데 담임 선생님이 마음에 들지 않아 옆 반으로 가고 싶기만 해요. 선생님이 싫다고 생각할수록 교실에서는 이상한 일이 벌어지는데, 또실이는 학교를 좋아하게 될까요?",
+   "cover": "covers/bmy3owm2yhy949.jpg"
+  },
+  {
    "id": "bmxucxx2qclx1t",
    "title": "우리 학교 걱정왕",
    "author": "최형미 글, 황K 그림",
