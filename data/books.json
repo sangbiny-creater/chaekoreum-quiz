@@ -2917,6 +2917,101 @@
    "cover": "covers/bmxu6n2968b9je.jpg"
   },
   {
+   "id": "bmy3uwy4x045nr",
+   "title": "궁금해요, 안중근",
+   "author": "안선모 글, 한용욱 그림",
+   "publisher": "풀빛",
+   "lang": "ko",
+   "tl": 3,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "내 이름은 안응칠",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "청계동의 개구쟁이",
+     "label": "2",
+     "count": 2,
+     "pages": 10,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "명포수로 이름을 날리다",
+     "label": "3",
+     "count": 2,
+     "pages": 11,
+     "start": 21
+    },
+    {
+     "no": 4,
+     "title": "도마 안중근",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 32
+    },
+    {
+     "no": 5,
+     "title": "강제로 맺은 을사늑약",
+     "label": "5",
+     "count": 2,
+     "pages": 10,
+     "start": 41
+    },
+    {
+     "no": 6,
+     "title": "러시아에서 의병 부대를 이끌다",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 51
+    },
+    {
+     "no": 7,
+     "title": "열두 명의 동지들, 거사를 모의하다",
+     "label": "7",
+     "count": 2,
+     "pages": 7,
+     "start": 61
+    },
+    {
+     "no": 8,
+     "title": "하얼빈의 총소리",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 68
+    },
+    {
+     "no": 9,
+     "title": "날치기 재판",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 73
+    },
+    {
+     "no": 10,
+     "title": "영웅의 죽음",
+     "label": "10",
+     "count": 2,
+     "pages": 8,
+     "start": 80
+    }
+   ],
+   "updatedAt": 1798255670690,
+   "createdAt": 1798255670690,
+   "intro": "가슴과 배에 북두칠성 같은 점 일곱 개를 지니고 태어난 응칠이는 활쏘기를 좋아하는 개구쟁이였어요. 나라가 위태로워지자 학교를 세우고 의병을 이끌며 온몸으로 나라를 지키려 한 안중근의 삶을 따라가요.",
+   "cover": "covers/bmy3uwy4x045nr.jpg"
+  },
+  {
    "id": "bmxynqj8b01738",
    "title": "그래, 파도!",
    "author": "임화선 글, 김진화 그림",
@@ -8962,6 +9057,93 @@
    "createdAt": 1796158852349,
    "intro": "서로 원수인 두 집안의 로미오와 줄리엣이 가면무도회에서 만나 사랑에 빠져요. 셰익스피어의 희곡을 어린이가 읽기 쉽게 옮긴 명작이에요.",
    "cover": "covers/bmx56lse5p47eg.jpg"
+  },
+  {
+   "id": "bmy3uwy4x044mq",
+   "title": "로알드 달의 무섭고 징그럽고 끔찍한 동물들",
+   "author": "로알드 달 글, 퀜틴 블레이크 그림, 천미나 옮김",
+   "publisher": "담푸스",
+   "lang": "ko",
+   "tl": 2,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "똑똑한 돼지",
+     "label": "1",
+     "count": 2,
+     "pages": 5,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "악랄한 악어",
+     "label": "2",
+     "count": 2,
+     "pages": 4,
+     "start": 6
+    },
+    {
+     "no": 3,
+     "title": "고기를 좋아하는 사자",
+     "label": "3",
+     "count": 1,
+     "pages": 2,
+     "start": 10
+    },
+    {
+     "no": 4,
+     "title": "쏘기 대장 전갈",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 12
+    },
+    {
+     "no": 5,
+     "title": "개미 먹는 개미핥기",
+     "label": "5",
+     "count": 2,
+     "pages": 7,
+     "start": 16
+    },
+    {
+     "no": 6,
+     "title": "뾰족 가시 고슴도치",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 23
+    },
+    {
+     "no": 7,
+     "title": "하늘을 나는 암소",
+     "label": "7",
+     "count": 2,
+     "pages": 3,
+     "start": 29
+    },
+    {
+     "no": 8,
+     "title": "두꺼비와 달팽이",
+     "label": "8",
+     "count": 3,
+     "pages": 12,
+     "start": 32
+    },
+    {
+     "no": 9,
+     "title": "배 속의 괴물",
+     "label": "9",
+     "count": 2,
+     "pages": 3,
+     "start": 44
+    }
+   ],
+   "updatedAt": 1798255670690,
+   "createdAt": 1798255670690,
+   "intro": "똑똑한 돼지, 악랄한 악어, 버릇없는 로이네 개미핥기까지 무섭고 징그럽고 끔찍한 동물들이 줄지어 나와요. 상상도 못 한 결말에 깜짝 놀라다가 웃음이 터지는, 로알드 달의 아홉 가지 이야기예요.",
+   "cover": "covers/bmy3uwy4x044mq.jpg"
   },
   {
    "id": "bmxywhldu034mr",

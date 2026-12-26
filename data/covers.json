@@ -2870,6 +2870,18 @@
    "goods": "134633849",
    "kind": "goods",
    "src": "yes24"
+  },
+  "bmy3uwy4x044mq": {
+   "at": "2026-12-26",
+   "goods": "60524534",
+   "kind": "user",
+   "src": "yes24"
+  },
+  "bmy3uwy4x045nr": {
+   "at": "2026-12-26",
+   "goods": "89574199",
+   "kind": "user",
+   "src": "yes24"
   }
  }
 }
