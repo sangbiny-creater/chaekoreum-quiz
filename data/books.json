@@ -2287,6 +2287,29 @@
    "cover": "covers/bmy30hgba03bty.jpg"
   },
   {
+   "id": "bmy3topo2hfkpn",
+   "title": "걱정을 없애는 방법",
+   "author": "안수민 글, 김현주 그림",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 1,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 14,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798253494511,
+   "createdAt": 1798253494511,
+   "intro": "엄마가 아직 집에 오지 않은 밤, 걱정이 꼬리에 꼬리를 물어 아이는 도무지 잠들 수가 없어요. 그런 아이에게 아빠가 눈을 감고 따라 해 보자며 걱정을 없애는 특별한 방법을 알려 주지요.",
+   "cover": "covers/bmy3topo2hfkpn.jpg"
+  },
+  {
    "id": "bmxvtd823puzw",
    "title": "고래굴의 비밀",
    "author": "박재형 글, 이용규 그림",
