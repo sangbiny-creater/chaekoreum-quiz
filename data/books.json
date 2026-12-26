@@ -10018,6 +10018,133 @@
    "cover": "covers/bmxu8lntmbg744.jpg"
   },
   {
+   "id": "bmy4yhnrrum9e4",
+   "title": "마트 사장 구드래곤",
+   "author": "박현숙 글, 이경석 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "어서 오세요, ‘다 있소! 용용 마트’입니다",
+     "label": "1",
+     "count": 1,
+     "pages": 10,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "용이 될 구렁이, 구드래곤",
+     "label": "2",
+     "count": 1,
+     "pages": 12,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "명탐정 사건 일지",
+     "label": "3",
+     "count": 1,
+     "pages": 7,
+     "start": 33
+    },
+    {
+     "no": 4,
+     "title": "셜록 홈스 같은 이름을 주세요",
+     "label": "4",
+     "count": 1,
+     "pages": 14,
+     "start": 40
+    },
+    {
+     "no": 5,
+     "title": "폼생폼사 조아용",
+     "label": "5",
+     "count": 1,
+     "pages": 14,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "뒤죽박죽 뒤바뀐 이름",
+     "label": "6",
+     "count": 1,
+     "pages": 11,
+     "start": 68
+    },
+    {
+     "no": 7,
+     "title": "교환 말고 반품",
+     "label": "7",
+     "count": 1,
+     "pages": 8,
+     "start": 79
+    },
+    {
+     "no": 8,
+     "title": "잃어버린 이름",
+     "label": "8",
+     "count": 1,
+     "pages": 9,
+     "start": 87
+    },
+    {
+     "no": 9,
+     "title": "양심이냐? 용이냐?",
+     "label": "9",
+     "count": 1,
+     "pages": 10,
+     "start": 96
+    },
+    {
+     "no": 10,
+     "title": "이름을 바꾼 진짜 이유",
+     "label": "10",
+     "count": 1,
+     "pages": 9,
+     "start": 106
+    },
+    {
+     "no": 11,
+     "title": "강룡이 일으킨 기적",
+     "label": "11",
+     "count": 1,
+     "pages": 7,
+     "start": 115
+    },
+    {
+     "no": 12,
+     "title": "이렇게 감동받으면 곤란한데",
+     "label": "12",
+     "count": 1,
+     "pages": 11,
+     "start": 122
+    },
+    {
+     "no": 13,
+     "title": "안 시시한 구렁이, 구드래곤",
+     "label": "13",
+     "count": 1,
+     "pages": 9,
+     "start": 133
+    },
+    {
+     "no": 14,
+     "title": "다시 만난 용몽록",
+     "label": "14",
+     "count": 1,
+     "pages": 5,
+     "start": 142
+    }
+   ],
+   "updatedAt": 1798322012520,
+   "createdAt": 1798322012520,
+   "intro": "천둥 번개 치는 비 오는 날에만 문을 여는 수상한 마트. 용이 되려고 아이 이름이 필요한 구렁이 구드래곤과, 이름을 바꿔서라도 달라지고 싶은 세 아이가 서로의 마음을 알아 가는 이야기예요.",
+   "cover": "covers/bmy4yhnrrum9e4.jpg"
+  },
+  {
    "id": "bmxu5zu4yj8og2",
    "title": "만나서 말 좀 하자",
    "author": "김경옥 글, 주성희 그림",
