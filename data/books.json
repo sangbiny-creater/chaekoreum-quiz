@@ -8859,6 +8859,37 @@
    "cover": "covers/bmy430jgmsrcfs.jpg"
   },
   {
+   "id": "bmy44trov80hnx",
+   "title": "똥볶이 할멈 5",
+   "author": "강효미 글, 김무연 그림",
+   "publisher": "슈크림북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "첫 번째 이야기 : 할멈 VS 할망",
+     "label": "1",
+     "count": 6,
+     "pages": 59,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "두 번째 이야기 : 악플러를 찾아라!",
+     "label": "2",
+     "count": 6,
+     "pages": 5,
+     "start": 65
+    }
+   ],
+   "updatedAt": 1798272195962,
+   "createdAt": 1798272195962,
+   "intro": "하윤이를 돌봐 주던 할머니가 쪽지 한 장을 남기고 사라졌어요. 인기 아이돌 차르는 나쁜 댓글에 시달리면서도 신고를 못 하고요. 할멈이 두 사람의 숨은 사정을 밝혀 가는 이야기예요.",
+   "cover": "covers/bmy44trov80hnx.jpg"
+  },
+  {
    "id": "bmy3fr9wkafeyp",
    "title": "똥통에 풍덩",
    "author": "원유순 글, 김동영 그림",
