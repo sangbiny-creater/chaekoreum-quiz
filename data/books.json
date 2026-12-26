@@ -8921,6 +8921,37 @@
    "cover": "covers/bmy46jhwb8f5i7.jpg"
   },
   {
+   "id": "bmy48wl4yrhfkp",
+   "title": "똥볶이 할멈 7",
+   "author": "강효미 글, 김무연 그림",
+   "publisher": "슈크림북",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "첫 번째 이야기 : 인기 고양이 만두 1",
+     "label": "1",
+     "count": 6,
+     "pages": 40,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "두 번째 이야기 : 인기 고양이 만두 2",
+     "label": "2",
+     "count": 6,
+     "pages": 5,
+     "start": 46
+    }
+   ],
+   "updatedAt": 1798279039341,
+   "createdAt": 1798279039341,
+   "intro": "만세의 동생은 백만 명이 구독하는 스타 고양이 만두예요. 그런데 만세는 만두가 동생이 아니었으면 좋겠대요. 할멈이 과거로 가서 도우려다 만두와 조수 치즈의 운명이 뒤바뀌고 마는 이야기예요.",
+   "cover": "covers/bmy48wl4yrhfkp.jpg"
+  },
+  {
    "id": "bmy3fr9wkafeyp",
    "title": "똥통에 풍덩",
    "author": "원유순 글, 김동영 그림",
