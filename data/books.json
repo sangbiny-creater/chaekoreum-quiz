@@ -10976,13 +10976,13 @@
    "publisher": "머핀북",
    "lang": "ko",
    "tl": 1,
-   "count": 17,
+   "count": 12,
    "chapters": [
     {
      "no": 1,
      "title": "손님 없는 빵집",
      "label": "1",
-     "count": 3,
+     "count": 2,
      "pages": 9,
      "start": 4
     },
@@ -10990,7 +10990,7 @@
      "no": 2,
      "title": "미용실에 간 공룡 씨",
      "label": "2",
-     "count": 5,
+     "count": 4,
      "pages": 18,
      "start": 13
     },
@@ -10998,7 +10998,7 @@
      "no": 3,
      "title": "달라지는 공룡 씨",
      "label": "3",
-     "count": 4,
+     "count": 3,
      "pages": 21,
      "start": 31
     },
@@ -11006,12 +11006,12 @@
      "no": 4,
      "title": "다시 만난 단짝 친구",
      "label": "4",
-     "count": 5,
+     "count": 3,
      "pages": 5,
      "start": 52
     }
    ],
-   "updatedAt": 1798254228343,
+   "updatedAt": 1798254459359,
    "createdAt": 1798254228343,
    "intro": "빵 굽는 일을 가장 좋아하는 공룡 씨의 가게에는 손님이 한 명도 오지 않아요. 무섭게 생긴 얼굴 때문이라고 생각한 공룡 씨는 용기를 내어 미용실 문을 두드려요. 공룡 씨는 멋지게 달라질 수 있을까요?",
    "cover": "covers/bmy3u4yuv8tax2.jpg"
