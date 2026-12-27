@@ -11224,6 +11224,45 @@
    "cover": "covers/bmxbry9iufwbii.jpg"
   },
   {
+   "id": "bmy5ipufnl65ts",
+   "title": "맞춤법이 왜 어렵냐고?",
+   "author": "이은지 지음 / 찌아 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 받아쓰기는 너무 싫어!",
+     "label": "1",
+     "count": 4,
+     "pages": 28,
+     "start": 17
+    },
+    {
+     "no": 2,
+     "title": "제2장 너에게 보내는 비밀 편지",
+     "label": "2",
+     "count": 4,
+     "pages": 35,
+     "start": 45
+    },
+    {
+     "no": 3,
+     "title": "제3장 나만의 맞춤법 공부 비법",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 80
+    }
+   ],
+   "updatedAt": 1798355979347,
+   "createdAt": 1798355979347,
+   "intro": "받아쓰기라면 고개부터 젓는 우주가 짝사랑하는 다연이의 비밀 편지 친구가 돼요. 정성껏 쓴 첫 편지는 틀린 맞춤법 때문에 엉뚱하게 읽히고, 우주는 형에게 비법을 배우며 달라져요.",
+   "cover": "covers/bmy5ipufnl65ts.jpg"
+  },
+  {
    "id": "bmy2gr7b61f8h3",
    "title": "맨날 맨날 혼이 나",
    "author": "송윤섭 글, 서정해 그림",
