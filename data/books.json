@@ -23999,6 +23999,53 @@
    "cover": "covers/bmxdmpfn09v1dz.jpg"
   },
   {
+   "id": "bmy5n1m5h9y4q8",
+   "title": "엿서리 특공대",
+   "author": "박상률 지음 / 이상권 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 엿장수가 왔다",
+     "label": "1",
+     "count": 2,
+     "pages": 12,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "제2장 엿서리 특공대",
+     "label": "2",
+     "count": 3,
+     "pages": 8,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "제3장 솔이가 들고 온 것",
+     "label": "3",
+     "count": 3,
+     "pages": 10,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "제4장 아끼고 나누고 다시 쓰고",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 38
+    }
+   ],
+   "updatedAt": 1798363264982,
+   "createdAt": 1798363264982,
+   "intro": "엿장수가 마을에 들어온 날 밤, 몽이는 친구들을 모아 엿서리 특공대를 만들어요. 떨리는 마음으로 엿판에 손을 뻗은 솔이는 무엇을 들고 나왔을까요? 먹을 것이 귀하던 시절 아이들의 이야기예요.",
+   "cover": "covers/bmy5n1m5h9y4q8.jpg"
+  },
+  {
    "id": "bmy2ypp8fdbxiv",
    "title": "오빠와 나",
    "author": "김양미 글, 김효은 그림",
