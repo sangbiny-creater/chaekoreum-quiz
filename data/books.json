@@ -21719,6 +21719,101 @@
    "cover": "covers/bmxywtewg03gz3.jpg"
   },
   {
+   "id": "bmy5mtho6jqewb",
+   "title": "엄마랑 둘이서",
+   "author": "이옥수 지음 / 김이랑 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 마스크 맨",
+     "label": "1",
+     "count": 1,
+     "pages": 7,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 엄마 없는 밤",
+     "label": "2",
+     "count": 1,
+     "pages": 10,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "제3장 무지개 공부방",
+     "label": "3",
+     "count": 2,
+     "pages": 11,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "제4장 동호, 나빴어!",
+     "label": "4",
+     "count": 1,
+     "pages": 8,
+     "start": 37
+    },
+    {
+     "no": 5,
+     "title": "제5장 엄마 따로 해나 따로",
+     "label": "5",
+     "count": 1,
+     "pages": 8,
+     "start": 45
+    },
+    {
+     "no": 6,
+     "title": "제6장 위험한 물놀이",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 53
+    },
+    {
+     "no": 7,
+     "title": "제7장 뭐, 어떻다고?",
+     "label": "7",
+     "count": 1,
+     "pages": 8,
+     "start": 63
+    },
+    {
+     "no": 8,
+     "title": "제8장 별나라 꽃나라 공주",
+     "label": "8",
+     "count": 1,
+     "pages": 8,
+     "start": 71
+    },
+    {
+     "no": 9,
+     "title": "제9장 장미꽃 선물",
+     "label": "9",
+     "count": 2,
+     "pages": 11,
+     "start": 79
+    },
+    {
+     "no": 10,
+     "title": "제10장 조해나와 조공주",
+     "label": "10",
+     "count": 1,
+     "pages": 5,
+     "start": 90
+    }
+   ],
+   "updatedAt": 1798362867894,
+   "createdAt": 1798362867894,
+   "intro": "2학년 해나는 엄마와 단둘이 살아요. 아빠 얼굴이 궁금하고 놀림을 받아 속상한 날도 있지만, 다투고 웃으며 서로를 보살피는 사이 두 사람은 누구보다 든든한 가족이 되어 가요.",
+   "cover": "covers/bmy5mtho6jqewb.jpg"
+  },
+  {
    "id": "bmxuctwx3hauuh",
    "title": "엄마를 돌려줘",
    "author": "김애란 글, 배현정 그림",
