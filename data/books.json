@@ -18866,6 +18866,133 @@
    "cover": "covers/bmy5yfnjib6quy.jpg"
   },
   {
+   "id": "bmy5yv671w9kts",
+   "title": "시간 고양이 3: 해저 도시와 바다 괴물",
+   "author": "박미연 지음 / 박냠 그림",
+   "publisher": "이지북",
+   "lang": "ko",
+   "tl": 5,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 고래가 밀려온 해변",
+     "label": "1",
+     "count": 1,
+     "pages": 20,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "제2장 난데없는 시간 여행",
+     "label": "2",
+     "count": 1,
+     "pages": 17,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "제3장 이렇게나 끔찍한 미래",
+     "label": "3",
+     "count": 1,
+     "pages": 20,
+     "start": 42
+    },
+    {
+     "no": 4,
+     "title": "제4장 돌아갈 수 있는 방법",
+     "label": "4",
+     "count": 1,
+     "pages": 16,
+     "start": 62
+    },
+    {
+     "no": 5,
+     "title": "제5장 출항 준비",
+     "label": "5",
+     "count": 1,
+     "pages": 19,
+     "start": 78
+    },
+    {
+     "no": 6,
+     "title": "제6장 길잡이 고양이",
+     "label": "6",
+     "count": 1,
+     "pages": 19,
+     "start": 97
+    },
+    {
+     "no": 7,
+     "title": "제7장 지온과 제트",
+     "label": "7",
+     "count": 1,
+     "pages": 22,
+     "start": 116
+    },
+    {
+     "no": 8,
+     "title": "제8장 폭풍우 치는 밤",
+     "label": "8",
+     "count": 1,
+     "pages": 18,
+     "start": 138
+    },
+    {
+     "no": 9,
+     "title": "제9장 은실이의 경고",
+     "label": "9",
+     "count": 1,
+     "pages": 22,
+     "start": 156
+    },
+    {
+     "no": 10,
+     "title": "제10장 지온의 비밀 방",
+     "label": "10",
+     "count": 1,
+     "pages": 22,
+     "start": 178
+    },
+    {
+     "no": 11,
+     "title": "제11장 들켜 버린 정체",
+     "label": "11",
+     "count": 1,
+     "pages": 26,
+     "start": 200
+    },
+    {
+     "no": 12,
+     "title": "제12장 과거와 이어진 음모",
+     "label": "12",
+     "count": 1,
+     "pages": 22,
+     "start": 226
+    },
+    {
+     "no": 13,
+     "title": "제13장 마지막 기회",
+     "label": "13",
+     "count": 1,
+     "pages": 21,
+     "start": 248
+    },
+    {
+     "no": 14,
+     "title": "제14장 드디어 집으로",
+     "label": "14",
+     "count": 1,
+     "pages": 5,
+     "start": 269
+    }
+   ],
+   "updatedAt": 1798383101725,
+   "createdAt": 1798383101725,
+   "intro": "뜻밖에 2150년으로 떨어진 서림이와 고양이 은실이가 바다 괴물이 나타나는 바다와 화려한 해저 도시를 오가며 숨겨진 비밀을 파헤치는 모험 이야기예요. 바다를 지키는 일이 왜 중요한지 생각하게 해요.",
+   "cover": "covers/bmy5yv671w9kts.jpg"
+  },
+  {
    "id": "bmxv4swuegr2oh",
    "title": "시간을 배송하는 하늘 택배",
    "author": "김경미 글, 김무연 그림",
