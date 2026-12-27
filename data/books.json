@@ -3004,6 +3004,61 @@
    "cover": "covers/bmy5x0z1f1tmfm.jpg"
   },
   {
+   "id": "bmy5xcgli54vs3",
+   "title": "괴담특공대 2",
+   "author": "차율이 지음 / 양은봉 그림",
+   "publisher": "고래가숨쉬는도서관",
+   "lang": "ko",
+   "tl": 4,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 커터칼 소녀 괴담",
+     "label": "1",
+     "count": 3,
+     "pages": 37,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "제2장 엄마 귀신 괴담",
+     "label": "2",
+     "count": 3,
+     "pages": 35,
+     "start": 47
+    },
+    {
+     "no": 3,
+     "title": "제3장 화장실 괴담",
+     "label": "3",
+     "count": 2,
+     "pages": 15,
+     "start": 82
+    },
+    {
+     "no": 4,
+     "title": "제4장 아픔인형 괴담",
+     "label": "4",
+     "count": 3,
+     "pages": 35,
+     "start": 97
+    },
+    {
+     "no": 5,
+     "title": "제5장 피아노 괴담",
+     "label": "5",
+     "count": 3,
+     "pages": 5,
+     "start": 132
+    }
+   ],
+   "updatedAt": 1798380549126,
+   "createdAt": 1798380549126,
+   "intro": "학교를 떠나라는 수상한 쪽지를 받은 뱀파이어 소년 휘. 괴담을 사랑하는 세리와 태오, 보임이가 힘을 보태며 저마다 아픈 사연을 품은 귀신들을 만나요. 그런데 쌍둥이 동생 리한이 어둠 속에서 다가와요.",
+   "cover": "covers/bmy5xcgli54vs3.jpg"
+  },
+  {
    "id": "bmxywtewg042ko",
    "title": "괴롭히려고 한 건 아니야!",
    "author": "김영숙 글, 정경아 그림",
