@@ -17238,6 +17238,101 @@
    "cover": "covers/bmxywhldu031jo.jpg"
   },
   {
+   "id": "bmy5rzhn3pmusl",
+   "title": "수상한 이웃집 시노다 1",
+   "author": "도미야스 요코 지음 / 오바 켄야 그림 / 송지현 옮김",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 4,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 말할 수 없는 비밀",
+     "label": "1",
+     "count": 1,
+     "pages": 9,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "제2장 재난은 달밤에 다가온다",
+     "label": "2",
+     "count": 1,
+     "pages": 22,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "제3장 욕실에 둥지를 튼 꼬마 용",
+     "label": "3",
+     "count": 1,
+     "pages": 22,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "제4장 이모할머니의 불길한 예언",
+     "label": "4",
+     "count": 2,
+     "pages": 25,
+     "start": 65
+    },
+    {
+     "no": 5,
+     "title": "제5장 새로운 재앙의 그림자",
+     "label": "5",
+     "count": 1,
+     "pages": 18,
+     "start": 90
+    },
+    {
+     "no": 6,
+     "title": "제6장 뱀이 되어 가는 동생",
+     "label": "6",
+     "count": 1,
+     "pages": 25,
+     "start": 108
+    },
+    {
+     "no": 7,
+     "title": "제7장 아직 끝나지 않은 재앙",
+     "label": "7",
+     "count": 1,
+     "pages": 17,
+     "start": 133
+    },
+    {
+     "no": 8,
+     "title": "제8장 엄마의 작전",
+     "label": "8",
+     "count": 1,
+     "pages": 20,
+     "start": 150
+    },
+    {
+     "no": 9,
+     "title": "제9장 잘 가, 꼬마 용!",
+     "label": "9",
+     "count": 2,
+     "pages": 24,
+     "start": 170
+    },
+    {
+     "no": 10,
+     "title": "제10장 어느새 한여름",
+     "label": "10",
+     "count": 1,
+     "pages": 5,
+     "start": 194
+    }
+   ],
+   "updatedAt": 1798371557049,
+   "createdAt": 1798371557049,
+   "intro": "엄마는 여우, 아빠는 사람인 시노다 가족에게는 남모를 비밀이 있어요. 어느 여름밤 욕실에 새끼 용이 날아들고, 말썽꾼 여우 친척들까지 찾아오면서 집 안은 날마다 소동이에요. 힘을 모아 재난을 넘는 삼 남매의 이야기예요.",
+   "cover": "covers/bmy5rzhn3pmusl.jpg"
+  },
+  {
    "id": "bmy34gv1v043lp",
    "title": "수상한 편의점",
    "author": "박현숙 글, 장서영 그림",
