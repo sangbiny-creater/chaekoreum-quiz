@@ -21256,6 +21256,109 @@
    "cover": "covers/bmy3fe99h92utx.jpg"
   },
   {
+   "id": "bmy6hopnfwmowc",
+   "title": "아이돌 구드래곤",
+   "author": "박현숙 글, 이경석 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "빛이 나는 아이돌",
+     "label": "1",
+     "count": 1,
+     "pages": 12,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "흙 속의 진주",
+     "label": "2",
+     "count": 1,
+     "pages": 15,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "올데이 프로젝트",
+     "label": "3",
+     "count": 1,
+     "pages": 6,
+     "start": 38
+    },
+    {
+     "no": 4,
+     "title": "과자의 왕 초코 과자",
+     "label": "4",
+     "count": 1,
+     "pages": 10,
+     "start": 44
+    },
+    {
+     "no": 5,
+     "title": "강력한 라이벌",
+     "label": "5",
+     "count": 1,
+     "pages": 9,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "다이어트보다 힘든 것",
+     "label": "6",
+     "count": 1,
+     "pages": 11,
+     "start": 63
+    },
+    {
+     "no": 7,
+     "title": "첫 무대",
+     "label": "7",
+     "count": 1,
+     "pages": 13,
+     "start": 74
+    },
+    {
+     "no": 8,
+     "title": "쓰러진 우찬",
+     "label": "8",
+     "count": 1,
+     "pages": 10,
+     "start": 87
+    },
+    {
+     "no": 9,
+     "title": "1호 팬",
+     "label": "9",
+     "count": 1,
+     "pages": 9,
+     "start": 97
+    },
+    {
+     "no": 10,
+     "title": "순동이와 몽주의 비밀",
+     "label": "10",
+     "count": 1,
+     "pages": 8,
+     "start": 106
+    },
+    {
+     "no": 11,
+     "title": "나는 구드래곤",
+     "label": "11",
+     "count": 1,
+     "pages": 5,
+     "start": 114
+    }
+   ],
+   "updatedAt": 1798414727182,
+   "createdAt": 1798414727182,
+   "intro": "진정한 용이 되려면 빛이 나야 하는 구드래곤은 기획사 사장의 눈에 들어 아이돌 연습생이 돼요. 순동이, 몽주와 함께 힘든 다이어트와 춤 연습을 견디며 데뷔 무대를 꿈꾸는 이야기예요.",
+   "cover": "covers/bmy6hopnfwmowc.jpg"
+  },
+  {
    "id": "bmxywoh41037pu",
    "title": "아주 특별한 생일 케이크",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
