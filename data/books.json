@@ -13532,6 +13532,93 @@
    "cover": "covers/bmy30kjav03ex1.jpg"
   },
   {
+   "id": "bmy6atka5gdxe6",
+   "title": "백 번 산 고양이 백꼬선생 1: 수상한 오두막",
+   "author": "정연철 지음 / 오승민 그림",
+   "publisher": "우리학교",
+   "lang": "ko",
+   "tl": 4,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 1,
+     "pages": 3,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "한밤중의 신호",
+     "label": "1",
+     "count": 1,
+     "pages": 5,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "백꼬선생 그림책방",
+     "label": "2",
+     "count": 1,
+     "pages": 13,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "백꼬오공",
+     "label": "3",
+     "count": 1,
+     "pages": 19,
+     "start": 33
+    },
+    {
+     "no": 5,
+     "title": "첫 번째 작전",
+     "label": "4",
+     "count": 2,
+     "pages": 25,
+     "start": 52
+    },
+    {
+     "no": 6,
+     "title": "누명",
+     "label": "5",
+     "count": 2,
+     "pages": 16,
+     "start": 77
+    },
+    {
+     "no": 7,
+     "title": "백꼬셜록",
+     "label": "6",
+     "count": 2,
+     "pages": 17,
+     "start": 93
+    },
+    {
+     "no": 8,
+     "title": "두 번째 작전",
+     "label": "7",
+     "count": 2,
+     "pages": 19,
+     "start": 110
+    },
+    {
+     "no": 9,
+     "title": "마법 수염",
+     "label": "8",
+     "count": 1,
+     "pages": 5,
+     "start": 129
+    }
+   ],
+   "updatedAt": 1798403182061,
+   "createdAt": 1798403182061,
+   "intro": "수영 시험이 무서워 간절히 빌던 호제 앞에 말하는 고양이가 나타나요. 까칠하지만 속 깊은 백꼬선생과 함께 엉뚱한 작전을 펼치고 억울한 누명도 벗으며, 호제가 자기 마음을 당당히 말하게 되는 이야기예요.",
+   "cover": "covers/bmy6atka5gdxe6.jpg"
+  },
+  {
    "id": "bmxywtewg03fy2",
    "title": "백령도 점박이물범 두올이",
    "author": "이퐁 글, 아이완 그림",
