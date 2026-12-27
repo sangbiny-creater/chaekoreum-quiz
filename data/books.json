@@ -4970,6 +4970,77 @@
    "cover": "covers/bmxywtewg043lp.jpg"
   },
   {
+   "id": "bmy5g11jtoa4sx",
+   "title": "나팔꽃이 말했어요",
+   "author": "이미례",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "낯선 여자아이",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "이상한 주문",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "끝말잇기 놀이",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "나팔 소리",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 35
+    },
+    {
+     "no": 5,
+     "title": "아주 예뻐",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 43
+    },
+    {
+     "no": 6,
+     "title": "힘이 나는 말",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 51
+    },
+    {
+     "no": 7,
+     "title": "활짝 웃자",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 59
+    }
+   ],
+   "updatedAt": 1798351474196,
+   "createdAt": 1798351474196,
+   "intro": "말끝마다 투덜대던 영두가 골목 빈터에서 소리 없이 입만 움직이는 여자아이를 만나요. 보라색 나팔꽃 앞에서 함께 말을 연습하며 두 아이는 친구가 되지요. 고운 말이 마음을 어떻게 바꾸는지 보여 주는 동화예요.",
+   "cover": "covers/bmy5g11jtoa4sx.jpg"
+  },
+  {
    "id": "bmxywoh4103dw0",
    "title": "난 수탉이 필요 없어!",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
