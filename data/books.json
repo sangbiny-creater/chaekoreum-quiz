@@ -28609,6 +28609,45 @@
    "cover": "covers/bmy2xlxpx02xfk.jpg"
   },
   {
+   "id": "bmy5hbu7y7xeua",
+   "title": "작은 생명도 소중해",
+   "author": "김영주 지음 / 모정희 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "무섭지 않아!",
+     "label": "1",
+     "count": 4,
+     "pages": 31,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "매미 잡기 대결",
+     "label": "2",
+     "count": 4,
+     "pages": 25,
+     "start": 42
+    },
+    {
+     "no": 3,
+     "title": "유령 숨바꼭질",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 67
+    }
+   ],
+   "updatedAt": 1798353646270,
+   "createdAt": 1798353646270,
+   "intro": "매미가 무서운 준원이는 겁쟁이라는 놀림에 욱해서 윤기와 매미 잡기 대결을 하게 돼요. 매미에 대해 알아 갈수록 잡고 싶지 않아지지요. 작은 생명을 존중하는 마음을 친구들과 함께 배워 가는 이야기예요.",
+   "cover": "covers/bmy5hbu7y7xeua.jpg"
+  },
+  {
    "id": "bmx63p2ko5plto",
    "title": "작은 아씨들",
    "author": "루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림",
