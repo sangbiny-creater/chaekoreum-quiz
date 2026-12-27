@@ -4447,6 +4447,45 @@
    "cover": "covers/bmxywtewg03p7b.jpg"
   },
   {
+   "id": "bmy5hup5uqnn04",
+   "title": "나도 잘하는 게 있을까?",
+   "author": "박영주 지음 / 홍지연 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "나는 무엇을 잘할 수 있을까?",
+     "label": "1",
+     "count": 4,
+     "pages": 28,
+     "start": 17
+    },
+    {
+     "no": 2,
+     "title": "친구들이 부러워!",
+     "label": "2",
+     "count": 4,
+     "pages": 39,
+     "start": 45
+    },
+    {
+     "no": 3,
+     "title": "친구를 더 반짝이게 하는 재능",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 84
+    }
+   ],
+   "updatedAt": 1798354526178,
+   "createdAt": 1798354526178,
+   "intro": "열매 축제가 다가오자 친구들은 저마다 재능을 뽐낼 준비를 하는데, 준호는 자기만 잘하는 게 없는 것 같아 속상해요. 그림을 잘 그리는 짝꿍 진경이의 수첩을 본 날부터 준호에게 뜻밖의 일이 펼쳐져요.",
+   "cover": "covers/bmy5hup5uqnn04.jpg"
+  },
+  {
    "id": "bmxynqj8b01849",
    "title": "나랑 거래할래?",
    "author": "이분희 글, 심윤정 그림",
