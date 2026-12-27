@@ -35961,6 +35961,53 @@
    "cover": "covers/bmxbey1z3lj4em.jpg"
   },
   {
+   "id": "bmy5nm962d23d1",
+   "title": "한밤중에 강남귀신",
+   "author": "김지연 지음",
+   "publisher": "모래알",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 오백 년 만에 깬 노리",
+     "label": "1",
+     "count": 3,
+     "pages": 12,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "제2장 강 건너 숲속 친구들",
+     "label": "2",
+     "count": 2,
+     "pages": 8,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "제3장 사람들을 재우는 방법",
+     "label": "3",
+     "count": 3,
+     "pages": 6,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "제4장 온 세상에 퍼진 자장가",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 34
+    }
+   ],
+   "updatedAt": 1798364223286,
+   "createdAt": 1798364223286,
+   "intro": "오백 년 만에 깨어난 잠귀신 노리는 밤에도 불이 환한 도시를 보고 깜짝 놀랍니다. 졸린 아이 자미와 귀신 친구들이 잠 못 드는 사람들을 재울 방법을 찾아 나서는 재미난 그림책이에요.",
+   "cover": "covers/bmy5nm962d23d1.jpg"
+  },
+  {
    "id": "bmy3if7nytvha1",
    "title": "할머니가 사라졌다",
    "author": "박현숙 글, 김현영 그림",
