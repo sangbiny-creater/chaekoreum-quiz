@@ -17073,6 +17073,53 @@
    "cover": "covers/bmy34gv1v043lp.jpg"
   },
   {
+   "id": "bmy5mjarc8lqyf",
+   "title": "수영새",
+   "author": "셰르스티 안네스다테르 스콤스볼 지음 / 마리 칸스타 욘센 그림 / 손화수 옮김",
+   "publisher": "책빛",
+   "lang": "ko",
+   "tl": 1,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 나는 법을 배우고 싶어요",
+     "label": "1",
+     "count": 3,
+     "pages": 11,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "제2장 물에 둥둥 떴어요",
+     "label": "2",
+     "count": 3,
+     "pages": 11,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "제3장 도시락과 잠수",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "제4장 엘라가 날아올랐어요",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 40
+    }
+   ],
+   "updatedAt": 1798362407805,
+   "createdAt": 1798362407805,
+   "intro": "여름 방학을 바닷가에서 보내는 엘라는 수영보다 하늘을 나는 법을 배우고 싶어요. 무서운 물속에 할머니 손을 잡고 한 걸음씩 들어가 보지요. 좋아하는 하늘을 떠올리며 두려움을 이겨 내는 이야기예요.",
+   "cover": "covers/bmy5mjarc8lqyf.jpg"
+  },
+  {
    "id": "bmxx98aph00ebm",
    "title": "수의사 어벤저스1",
    "author": "고희정 글, 이창우 그림",
