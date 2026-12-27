@@ -3305,6 +3305,101 @@
    "cover": "covers/bmy2v8y7r02q8d.jpg"
   },
   {
+   "id": "bmy54l42092xrl",
+   "title": "급식 알바 구드래곤",
+   "author": "박현숙 글, 이경석 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "합격입니다, 영양사 구드래곤",
+     "label": "1",
+     "count": 1,
+     "pages": 12,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "표정이 어두운 아이",
+     "label": "2",
+     "count": 1,
+     "pages": 13,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "나쁜 꿈 삽니다",
+     "label": "3",
+     "count": 1,
+     "pages": 10,
+     "start": 36
+    },
+    {
+     "no": 4,
+     "title": "뒤숭숭한 꿈자리",
+     "label": "4",
+     "count": 1,
+     "pages": 12,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "꿈 같은 거 안 믿어요",
+     "label": "5",
+     "count": 1,
+     "pages": 16,
+     "start": 58
+    },
+    {
+     "no": 6,
+     "title": "의리 최고 왕순동",
+     "label": "6",
+     "count": 2,
+     "pages": 14,
+     "start": 74
+    },
+    {
+     "no": 7,
+     "title": "구렁이가 변신한 사람",
+     "label": "7",
+     "count": 1,
+     "pages": 7,
+     "start": 88
+    },
+    {
+     "no": 8,
+     "title": "딱 하나 남았는데",
+     "label": "8",
+     "count": 1,
+     "pages": 8,
+     "start": 95
+    },
+    {
+     "no": 9,
+     "title": "다시 쓰인 명탐정 일지",
+     "label": "9",
+     "count": 1,
+     "pages": 11,
+     "start": 103
+    },
+    {
+     "no": 10,
+     "title": "꿈의 비밀",
+     "label": "10",
+     "count": 2,
+     "pages": 5,
+     "start": 114
+    }
+   ],
+   "updatedAt": 1798332243912,
+   "createdAt": 1798332243912,
+   "intro": "이번엔 학교 급식실에 떨어진 구드래곤. 용이 되려면 아이들의 어두운 마음 열 개를 모아야 해요. 영양사가 되어 나쁜 꿈을 사들이기 시작한 구드래곤 앞에 뜻밖의 일들이 이어지는 이야기예요.",
+   "cover": "covers/bmy54l42092xrl.jpg"
+  },
+  {
    "id": "bmxu6wq86cznq8",
    "title": "기쁨 아파트에 긴 머리 귀신이 나타났다!",
    "author": "박하연 지음, 국민지 그림",
