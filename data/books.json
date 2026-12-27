@@ -2917,6 +2917,77 @@
    "cover": "covers/bmxu6n2968b9je.jpg"
   },
   {
+   "id": "bmy5eq3td4l56s",
+   "title": "구해줘! 홍쓰 2 : 꽃이 피지 않는다고?",
+   "author": "노수미",
+   "publisher": "마루비",
+   "lang": "ko",
+   "tl": 2,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "‘고민’ 중개사 아니고 ‘공인’ 중개사",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "모든 게 엉망진창이야",
+     "label": "2",
+     "count": 2,
+     "pages": 12,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "천재 건축가, 비버",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "꿀 도둑",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 40
+    },
+    {
+     "no": 5,
+     "title": "말벌과의 전투",
+     "label": "5",
+     "count": 2,
+     "pages": 13,
+     "start": 48
+    },
+    {
+     "no": 6,
+     "title": "다시, 숲!",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 61
+    },
+    {
+     "no": 7,
+     "title": "꿀벌을 지키는 방법",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 71
+    }
+   ],
+   "updatedAt": 1798349273041,
+   "createdAt": 1798349273041,
+   "intro": "두꺼비 공인중개사 홍쓰는 꿀벌 가족에게 꽃이 가득한 집을 자신 있게 소개해요. 그런데 봄이 와도 꽃이 하나도 피지 않아요. 억울하게 책임을 떠안은 홍쓰가 숲에서 벌어진 일을 알아 가요.",
+   "cover": "covers/bmy5eq3td4l56s.jpg"
+  },
+  {
    "id": "bmy3uwy4x045nr",
    "title": "궁금해요, 안중근",
    "author": "안선모 글, 한용욱 그림",
