@@ -8956,6 +8956,45 @@
    "cover": "covers/bmxv8153l6n0vp.jpg"
   },
   {
+   "id": "bmy5gip9idqv52",
+   "title": "또박또박 말할래",
+   "author": "백나영 지음 / 홍지연 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "웅얼웅얼, 훌쩍훌쩍",
+     "label": "1",
+     "count": 4,
+     "pages": 30,
+     "start": 17
+    },
+    {
+     "no": 2,
+     "title": "거꾸로 비법이라고?",
+     "label": "2",
+     "count": 4,
+     "pages": 33,
+     "start": 47
+    },
+    {
+     "no": 3,
+     "title": "또박또박 말해요",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 80
+    }
+   ],
+   "updatedAt": 1798352296450,
+   "createdAt": 1798352296450,
+   "intro": "하고 싶은 말이 있어도 웅얼거리다 울고 마는 민아에게 짝꿍 준우가 거꾸로 비법을 알려 줘요. 학교 심부름과 음악 시간, 슈퍼에서 비법을 연습하며 또박또박 말할 용기를 키워 가는 이야기예요.",
+   "cover": "covers/bmy5gip9idqv52.jpg"
+  },
+  {
    "id": "bmxvtd82jtxp3",
    "title": "똑똑, 공룡이 찾아왔어요",
    "author": "탕무니우 글·그림",
