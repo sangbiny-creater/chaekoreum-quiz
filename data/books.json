@@ -12400,6 +12400,45 @@
    "cover": "covers/bmx9tz1ar6zxjb.jpg"
   },
   {
+   "id": "bmy5jg7dc5z21m",
+   "title": "반려동물도 우리 가족이야",
+   "author": "김주희 지음 / 홍지연 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 나만 없어, 동물 가족",
+     "label": "1",
+     "count": 4,
+     "pages": 25,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "제2장 나도 있어, 귀여운 고양이 동생",
+     "label": "2",
+     "count": 4,
+     "pages": 38,
+     "start": 36
+    },
+    {
+     "no": 3,
+     "title": "제3장 나한테도 생겼어, 책임감!",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 74
+    }
+   ],
+   "updatedAt": 1798357209168,
+   "createdAt": 1798357209168,
+   "intro": "친구들의 반려동물이 부러운 길리는 엄마 아빠에게 고양이를 키우자고 졸라요. 드디어 검은 고양이 우주를 입양했지만 우주는 숨기만 해요. 귀여워하는 마음을 넘어 끝까지 돌보는 책임감을 배우는 이야기예요.",
+   "cover": "covers/bmy5jg7dc5z21m.jpg"
+  },
+  {
    "id": "bmxdb3qe1j01bo",
    "title": "반반 솜사탕",
    "author": "김진형 글, 홍그림 그림",
