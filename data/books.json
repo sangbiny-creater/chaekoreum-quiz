@@ -4858,6 +4858,53 @@
    "cover": "covers/bmy3isbi261syc.jpg"
   },
   {
+   "id": "bmy5mcyu68n38v",
+   "title": "나의 초록 스웨터",
+   "author": "엄혜숙 지음 / 권문희 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 헌 스웨터로 만든 새 옷",
+     "label": "1",
+     "count": 3,
+     "pages": 12,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "제2장 취학통지서가 왔어요",
+     "label": "2",
+     "count": 3,
+     "pages": 8,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "제3장 스웨터를 뜨는 동안",
+     "label": "3",
+     "count": 3,
+     "pages": 6,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "제4장 드디어 입학식",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 34
+    }
+   ],
+   "updatedAt": 1798362096990,
+   "createdAt": 1798362096990,
+   "intro": "눈이 소복이 내린 겨울, 혜진이에게 취학통지서가 와요. 엄마는 입학식에 입을 초록 스웨터를 뜨고, 혜진이는 삐뚤빼뚤 이름 쓰기를 연습해요. 손뜨개 옷에 담긴 가족의 사랑과 옛날 입학 준비 풍경을 만나는 그림책이에요.",
+   "cover": "covers/bmy5mcyu68n38v.jpg"
+  },
+  {
    "id": "bmx672gudp5t4x",
    "title": "나이팅게일",
    "author": "글 다카하시 우라라, 번역 태오",
