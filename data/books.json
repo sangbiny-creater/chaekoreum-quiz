@@ -6198,6 +6198,45 @@
    "cover": "covers/bmy5fgseuimn89.jpg"
   },
   {
+   "id": "bmy5g9mlbndjzq",
+   "title": "놀 때도 안전이 필요해!",
+   "author": "김주희 지음 / 찌아 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "놀이터에서 영웅이 되다!",
+     "label": "1",
+     "count": 4,
+     "pages": 24,
+     "start": 17
+    },
+    {
+     "no": 2,
+     "title": "지유의 짜릿짜릿 놀이 기구 사용법",
+     "label": "2",
+     "count": 4,
+     "pages": 35,
+     "start": 41
+    },
+    {
+     "no": 3,
+     "title": "우리는 서로의 안전 지킴이",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 76
+    }
+   ],
+   "updatedAt": 1798351863455,
+   "createdAt": 1798351863455,
+   "intro": "미끄럼틀을 거꾸로 오르는 영웅이가 멋져 보여 지유는 그대로 따라 해요. 안 다치면 괜찮다고 여기던 두 아이에게 뜻밖의 일이 생기지요. 도담이와 함께 서로의 안전 지킴이가 되어 가는 이야기예요.",
+   "cover": "covers/bmy5g9mlbndjzq.jpg"
+  },
+  {
    "id": "bmxywoh4103cuz",
    "title": "누가 내 채소밭을 망쳐 놨지?",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
