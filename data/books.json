@@ -17151,6 +17151,117 @@
    "cover": "covers/bmy6bp687uvbnt.jpg"
   },
   {
+   "id": "bmy6c0e1add59q",
+   "title": "소능력자들 2: 초능력 사냥꾼",
+   "author": "김하연 지음 / 송효정 그림",
+   "publisher": "마술피리",
+   "lang": "ko",
+   "tl": 5,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "제1장 너의 마음",
+     "label": "2",
+     "count": 1,
+     "pages": 9,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "제2장 누명",
+     "label": "3",
+     "count": 1,
+     "pages": 12,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "제3장 소능력자들 + 1",
+     "label": "4",
+     "count": 1,
+     "pages": 13,
+     "start": 36
+    },
+    {
+     "no": 5,
+     "title": "제4장 수상한 편지",
+     "label": "5",
+     "count": 1,
+     "pages": 12,
+     "start": 49
+    },
+    {
+     "no": 6,
+     "title": "제5장 캣보이의 정체",
+     "label": "6",
+     "count": 1,
+     "pages": 15,
+     "start": 61
+    },
+    {
+     "no": 7,
+     "title": "제6장 길고양이 대장, 마오",
+     "label": "7",
+     "count": 1,
+     "pages": 10,
+     "start": 76
+    },
+    {
+     "no": 8,
+     "title": "제7장 등산복 아저씨들을 찾아서",
+     "label": "8",
+     "count": 1,
+     "pages": 17,
+     "start": 86
+    },
+    {
+     "no": 9,
+     "title": "제8장 돌아온 능력",
+     "label": "9",
+     "count": 1,
+     "pages": 12,
+     "start": 103
+    },
+    {
+     "no": 10,
+     "title": "제9장 파랑이의 울음소리",
+     "label": "10",
+     "count": 1,
+     "pages": 15,
+     "start": 115
+    },
+    {
+     "no": 11,
+     "title": "제10장 마술사의 등장",
+     "label": "11",
+     "count": 1,
+     "pages": 11,
+     "start": 130
+    },
+    {
+     "no": 12,
+     "title": "제11장 한밤중의 마술 쇼",
+     "label": "12",
+     "count": 1,
+     "pages": 17,
+     "start": 141
+    },
+    {
+     "no": 13,
+     "title": "제12장 우리들의 능력",
+     "label": "13",
+     "count": 1,
+     "pages": 12,
+     "start": 158
+    }
+   ],
+   "updatedAt": 1798405190918,
+   "createdAt": 1798405190918,
+   "intro": "남의 속마음을 하루에 딱 한 번, 칠 초만 들을 수 있다면? 작은 능력을 감추고 살던 윤수에게 비밀을 나눌 친구들이 생겼어요. 그런데 친구 둘이 감쪽같이 사라지고, 이상한 편지 한 통이 날아와요!",
+   "cover": "covers/bmy6c0e1add59q.jpg"
+  },
+  {
    "id": "bmxynqj8b01uqv",
    "title": "소원빵집 위시위시 베이커리 1",
    "author": "안영은 글, 쏘울크리에이티브 그림",
