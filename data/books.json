@@ -2957,6 +2957,53 @@
    "cover": "covers/bmy5faaskltnj2.jpg"
   },
   {
+   "id": "bmy5x0z1f1tmfm",
+   "title": "괴담특공대 1",
+   "author": "차율이 지음 / 양은봉 그림",
+   "publisher": "고래가숨쉬는도서관",
+   "lang": "ko",
+   "tl": 5,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 액체괴물 괴담",
+     "label": "1",
+     "count": 3,
+     "pages": 65,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "제2장 달팽인 괴담",
+     "label": "2",
+     "count": 3,
+     "pages": 61,
+     "start": 76
+    },
+    {
+     "no": 3,
+     "title": "제3장 찰리찰리 챌린지 괴담",
+     "label": "3",
+     "count": 4,
+     "pages": 80,
+     "start": 137
+    },
+    {
+     "no": 4,
+     "title": "제4장 소녀 독서상 괴담",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 217
+    }
+   ],
+   "updatedAt": 1798380027183,
+   "createdAt": 1798380027183,
+   "intro": "정체를 숨긴 채 전학 온 뱀파이어 소년 휘에게 씩씩한 괴담 마니아 세리가 불쑥 고백해요. 학교에 떠도는 무시무시한 괴담들이 하나둘 진짜로 나타나자, 두 아이는 친구들을 구하려고 힘을 합쳐 맞서기 시작해요.",
+   "cover": "covers/bmy5x0z1f1tmfm.jpg"
+  },
+  {
    "id": "bmxywtewg042ko",
    "title": "괴롭히려고 한 건 아니야!",
    "author": "김영숙 글, 정경아 그림",
