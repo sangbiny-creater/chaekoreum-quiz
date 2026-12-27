@@ -33488,6 +33488,45 @@
    "cover": "covers/bmy0yhrmo02r9e.jpg"
   },
   {
+   "id": "bmy5iylni1ajw6",
+   "title": "틀려도 괜찮아",
+   "author": "이재은 지음 / 튜브링 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 공포의 받아쓰기 시간",
+     "label": "1",
+     "count": 4,
+     "pages": 31,
+     "start": 17
+    },
+    {
+     "no": 2,
+     "title": "제2장 언니의 주문 ‘뭐 어때!’",
+     "label": "2",
+     "count": 4,
+     "pages": 32,
+     "start": 48
+    },
+    {
+     "no": 3,
+     "title": "제3장 틀려야 맞을 수 있어!",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 80
+    }
+   ],
+   "updatedAt": 1798356387870,
+   "createdAt": 1798356387870,
+   "intro": "받아쓰기 시간만 되면 배가 아픈 아린이는 틀리는 게 너무 무서워요. 하지만 언니가 알려 준 ‘뭐 어때’ 정신으로 다시 쓰고 또 도전하면서, 틀리는 건 부끄러운 일이 아니라는 걸 알게 돼요.",
+   "cover": "covers/bmy5iylni1ajw6.jpg"
+  },
+  {
    "id": "bmy34b6lc042ko",
    "title": "티라노의 열두 달 채소 먹기",
    "author": "강지혜 글, 권나영 그림",
