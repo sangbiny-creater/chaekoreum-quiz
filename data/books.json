@@ -16306,6 +16306,45 @@
    "cover": "covers/bmxynqj8b01yuz.jpg"
   },
   {
+   "id": "bmy5l8f785c8s5",
+   "title": "소중한 한 표, 누구를 뽑을까?",
+   "author": "마키타 준 지음 / 오카야마 다카토시 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 마을을 가른 용 문제",
+     "label": "1",
+     "count": 5,
+     "pages": 18,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "제2장 곰 씨가 촌장이 되면",
+     "label": "2",
+     "count": 3,
+     "pages": 10,
+     "start": 24
+    },
+    {
+     "no": 3,
+     "title": "제3장 사슴 씨가 촌장이 되면",
+     "label": "3",
+     "count": 3,
+     "pages": 5,
+     "start": 34
+    }
+   ],
+   "updatedAt": 1798360205300,
+   "createdAt": 1798360205300,
+   "intro": "겨울마다 용이 찾아오는 폴리폴리 마을, 용을 쫓아낼지 말지를 두고 의견이 갈려 촌장 선거가 열려요. 곰 씨와 사슴 씨 가운데 누구를 뽑느냐에 따라 마을의 앞날이 달라지는 투표 체험 그림책이에요.",
+   "cover": "covers/bmy5l8f785c8s5.jpg"
+  },
+  {
    "id": "bmy2y6a7e031jo",
    "title": "손으로 보는 아이, 카밀",
    "author": "토마시 마우코프스키 글, 요안나 루시넥 그림, 최성은 옮김",
