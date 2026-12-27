@@ -11286,6 +11286,45 @@
    "cover": "covers/bmy2gr7b61f8h3.jpg"
   },
   {
+   "id": "bmy5ktam4k1wo0",
+   "title": "머릿니 전성시대",
+   "author": "이상교 지음 / 김중석 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 이 사냥을 가세",
+     "label": "1",
+     "count": 4,
+     "pages": 12,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 자꾸만 옮는 이",
+     "label": "2",
+     "count": 4,
+     "pages": 10,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "제3장 이가 다 없어지면 어쩌지",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 31
+    }
+   ],
+   "updatedAt": 1798359499516,
+   "createdAt": 1798359499516,
+   "intro": "겨울밤이면 아홉 식구가 화로 앞에 모여 이를 잡던 시절 이야기예요. 옷을 삶고 얼리고 참빗으로 머리를 빗어도 이는 자꾸 다시 생겨나요. 가난했지만 식구끼리 복닥복닥 웃던 옛 겨울 풍경을 만날 수 있어요.",
+   "cover": "covers/bmy5ktam4k1wo0.jpg"
+  },
+  {
    "id": "bmxywtewg03tbf",
    "title": "먹기 싫은 건 안 먹을래",
    "author": "김영주 글, 홍지연 그림",
