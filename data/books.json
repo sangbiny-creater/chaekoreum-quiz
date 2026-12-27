@@ -15732,6 +15732,45 @@
    "cover": "covers/bmxywtewg040im.jpg"
   },
   {
+   "id": "bmy5l0t4767sw4",
+   "title": "세계 친구들을 만나는 세계 지도 이불",
+   "author": "정은주 지음 / 이은지 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 동생에게 줄 지도 이불",
+     "label": "1",
+     "count": 4,
+     "pages": 14,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "제2장 초원과 눈밭의 친구들",
+     "label": "2",
+     "count": 4,
+     "pages": 15,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "제3장 세계 친구들이 모인 이불",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 40
+    }
+   ],
+   "updatedAt": 1798359861520,
+   "createdAt": 1798359861520,
+   "intro": "곧 태어날 동생에게 줄 세계 지도 이불을 온 식구가 함께 만들어요. 헌 옷 조각을 꿰매며 지도 속 선의 비밀을 배우고, 초원과 눈밭과 아마존에 사는 특별한 친구들의 이야기도 만나 보아요.",
+   "cover": "covers/bmy5l0t4767sw4.jpg"
+  },
+  {
    "id": "bmy3tah4t1wtpu",
    "title": "세상에 둘도 없는 반짝이 신발",
    "author": "제인 고드윈 글, 안나 워커 그림, 신수진 옮김",
