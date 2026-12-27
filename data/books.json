@@ -25966,6 +25966,61 @@
    "cover": "covers/bmxbvow5njw635.jpg"
   },
   {
+   "id": "bmy5ncl6rg5s0g",
+   "title": "우리 동네 만화방",
+   "author": "송언 지음 / 강화경 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 할머니가 들려준 이야기",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "제2장 만화방에서 만난 이야기 나라",
+     "label": "2",
+     "count": 3,
+     "pages": 8,
+     "start": 11
+    },
+    {
+     "no": 3,
+     "title": "제3장 이발비 삼십 원",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "제4장 작가가 된 소년",
+     "label": "4",
+     "count": 1,
+     "pages": 6,
+     "start": 31
+    },
+    {
+     "no": 5,
+     "title": "제5장 만화로 만나는 이야기 세상",
+     "label": "5",
+     "count": 1,
+     "pages": 5,
+     "start": 37
+    }
+   ],
+   "updatedAt": 1798363758915,
+   "createdAt": 1798363758915,
+   "intro": "이야기를 들려주던 할머니를 떠나보낸 소년은 동네 만화방에서 새로운 이야기 나라를 만나요. 이발할 돈까지 들고 달려간 소년은 어떤 어른이 되었을까요? 만화방의 추억이 담긴 그림책이에요.",
+   "cover": "covers/bmy5ncl6rg5s0g.jpg"
+  },
+  {
    "id": "bmxdb44ga8xdkz",
    "title": "우리 반 나쁜 말 하는 애",
    "author": "임수경 글, 이주희 그림",
