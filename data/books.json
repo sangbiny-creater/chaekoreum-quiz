@@ -3058,6 +3058,125 @@
    "cover": "covers/bmxu6n2968b9je.jpg"
   },
   {
+   "id": "bmy5veghafuc07",
+   "title": "구팡맨 구드래곤",
+   "author": "박현숙 글, 이경석 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 1,
+     "pages": 9,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "용몽록? 용몽주!",
+     "label": "1",
+     "count": 1,
+     "pages": 10,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "내 직업은 구팡맨",
+     "label": "2",
+     "count": 1,
+     "pages": 6,
+     "start": 27
+    },
+    {
+     "no": 4,
+     "title": "사라진 물건",
+     "label": "3",
+     "count": 1,
+     "pages": 10,
+     "start": 33
+    },
+    {
+     "no": 5,
+     "title": "떠오른 기억",
+     "label": "4",
+     "count": 1,
+     "pages": 6,
+     "start": 43
+    },
+    {
+     "no": 6,
+     "title": "두 번째 배달 사고",
+     "label": "5",
+     "count": 1,
+     "pages": 9,
+     "start": 49
+    },
+    {
+     "no": 7,
+     "title": "다리의 주인공은?",
+     "label": "6",
+     "count": 1,
+     "pages": 10,
+     "start": 58
+    },
+    {
+     "no": 8,
+     "title": "확실한 증거",
+     "label": "7",
+     "count": 1,
+     "pages": 15,
+     "start": 68
+    },
+    {
+     "no": 9,
+     "title": "사라진 몽주",
+     "label": "8",
+     "count": 1,
+     "pages": 14,
+     "start": 83
+    },
+    {
+     "no": 10,
+     "title": "게시판에 걸린 그림",
+     "label": "9",
+     "count": 1,
+     "pages": 9,
+     "start": 97
+    },
+    {
+     "no": 11,
+     "title": "배달 사고의 비밀",
+     "label": "10",
+     "count": 1,
+     "pages": 12,
+     "start": 106
+    },
+    {
+     "no": 12,
+     "title": "양심 있는 용",
+     "label": "11",
+     "count": 1,
+     "pages": 7,
+     "start": 118
+    },
+    {
+     "no": 13,
+     "title": "눈부신 푸른빛",
+     "label": "12",
+     "count": 1,
+     "pages": 5,
+     "start": 125
+    }
+   ],
+   "updatedAt": 1798377289433,
+   "createdAt": 1798377289433,
+   "intro": "용이 된 구드래곤은 비늘에서 빛이 나지 않아 다시 인간 세상으로 내려와요. 사람으로 변한 『용몽록』과 함께 구팡맨이 되지만, 배달한 물건이 자꾸 사라져 범인을 찾아 나서는 이야기예요.",
+   "cover": "covers/bmy5veghafuc07.jpg"
+  },
+  {
    "id": "bmy5eq3td4l56s",
    "title": "구해줘! 홍쓰 2 : 꽃이 피지 않는다고?",
    "author": "노수미",
