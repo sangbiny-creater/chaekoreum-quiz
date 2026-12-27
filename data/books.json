@@ -12525,6 +12525,93 @@
    "cover": "covers/bmy3u4yuv8tax2.jpg"
   },
   {
+   "id": "bmy5o2oywjdyhb",
+   "title": "민재가 뿔났다!",
+   "author": "이미지 글 / 이경석 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 2,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 왕재수문구점",
+     "label": "1",
+     "count": 1,
+     "pages": 7,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 닭살 만들기",
+     "label": "2",
+     "count": 1,
+     "pages": 6,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "제3장 억울한 누명",
+     "label": "3",
+     "count": 1,
+     "pages": 7,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "제4장 장풍 연습",
+     "label": "4",
+     "count": 1,
+     "pages": 10,
+     "start": 29
+    },
+    {
+     "no": 5,
+     "title": "제5장 점점 자라나는 뿔",
+     "label": "5",
+     "count": 1,
+     "pages": 8,
+     "start": 39
+    },
+    {
+     "no": 6,
+     "title": "제6장 레슬러와 외팔이 무사의 대결",
+     "label": "6",
+     "count": 1,
+     "pages": 8,
+     "start": 47
+    },
+    {
+     "no": 7,
+     "title": "제7장 작전 짜기",
+     "label": "7",
+     "count": 1,
+     "pages": 8,
+     "start": 55
+    },
+    {
+     "no": 8,
+     "title": "제8장 작전 개시",
+     "label": "8",
+     "count": 1,
+     "pages": 10,
+     "start": 63
+    },
+    {
+     "no": 9,
+     "title": "제9장 외다리 무사의 반격",
+     "label": "9",
+     "count": 2,
+     "pages": 5,
+     "start": 73
+    }
+   ],
+   "updatedAt": 1798364987665,
+   "createdAt": 1798364987665,
+   "intro": "무서운 어른 앞에만 서면 말문이 막히는 민재. 문구점 아저씨에게 자꾸 억울한 일을 당하자 이마의 혹이 뿔처럼 자라나요. 엉뚱한 친구 상우와 함께 속마음을 당당히 말하게 되는 이야기예요.",
+   "cover": "covers/bmy5o2oywjdyhb.jpg"
+  },
+  {
    "id": "bmx9tz1ar6zxjb",
    "title": "반고흐",
    "author": "글 야마모토 마사미, 그림 오즈노 유미",
