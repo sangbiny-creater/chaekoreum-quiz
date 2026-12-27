@@ -25210,6 +25210,37 @@
    "cover": "covers/bmy5w9a2vwcqi5.jpg"
   },
   {
+   "id": "bmy5wk7826nn5m",
+   "title": "왔구마 고구마구마 7: 마음도 튼튼 몸도 튼튼",
+   "author": "전재운 지음 / 쏘울크리에이티브 그림",
+   "publisher": "킨더랜드",
+   "lang": "ko",
+   "tl": 3,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 왔구마 엉뚱 백일장",
+     "label": "1",
+     "count": 6,
+     "pages": 74,
+     "start": 14
+    },
+    {
+     "no": 2,
+     "title": "제2장 청군 이겨라! 백군 이겨라!",
+     "label": "2",
+     "count": 5,
+     "pages": 5,
+     "start": 88
+    }
+   ],
+   "updatedAt": 1798379230610,
+   "createdAt": 1798379230610,
+   "intro": "왔구마학교에 엉뚱한 삼행시 백일장과 퀴즈 대회가 열려요. 이어서 청군과 백군으로 나뉜 운동회도 시작되지요. 글솜씨도 달리기도 저마다 다른 고구마들이 함께 웃고 응원하며 자라는 두 가지 이야기예요.",
+   "cover": "covers/bmy5wk7826nn5m.jpg"
+  },
+  {
    "id": "bmxkaegfjvus98",
    "title": "왕구리네 떡집",
    "author": "김리리 글, 김이랑 그림",
