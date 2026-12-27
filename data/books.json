@@ -21413,6 +21413,53 @@
    "cover": "covers/bmy2q294ej6rdm.jpg"
   },
   {
+   "id": "bmy5ignvqydgmm",
+   "title": "에너지도 아껴 써야 한다고?",
+   "author": "백나영 지음 / 정경아 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "바람을 지배하는 자",
+     "label": "1",
+     "count": 3,
+     "pages": 26,
+     "start": 17
+    },
+    {
+     "no": 2,
+     "title": "바람에 휘둘리는 자",
+     "label": "2",
+     "count": 3,
+     "pages": 27,
+     "start": 43
+    },
+    {
+     "no": 3,
+     "title": "27.5도와 방귀 이불",
+     "label": "3",
+     "count": 3,
+     "pages": 28,
+     "start": 70
+    },
+    {
+     "no": 4,
+     "title": "바람맨, 출동!",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 98
+    }
+   ],
+   "updatedAt": 1798355550950,
+   "createdAt": 1798355550950,
+   "intro": "교실 에어컨을 맡은 바람맨이 된 종혁이는 신이 나서 바람을 켜 대요. 그런데 선생님은 왜 지구를 부탁한다고 했을까요? 친구들과 다투고 정전도 겪으며 에너지를 알맞게 쓰는 법을 배워 가는 이야기예요.",
+   "cover": "covers/bmy5ignvqydgmm.jpg"
+  },
+  {
    "id": "bmy2xlxpx02ygl",
    "title": "에디슨",
    "author": "하야노 미치요 글, 아시 지로 그림, 김태길 번역",
