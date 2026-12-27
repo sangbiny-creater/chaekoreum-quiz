@@ -14549,6 +14549,69 @@
    "cover": "covers/bmxubvpzkfcdbd.jpg"
   },
   {
+   "id": "bmy5xc6ek1do70",
+   "title": "보드 타는 강아지 번개",
+   "author": "전은희 글, 박영 그림",
+   "publisher": "책딱지",
+   "lang": "ko",
+   "tl": 2,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "나는 버려지지 않았어",
+     "label": "1",
+     "count": 4,
+     "pages": 9,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "형, 나 여기 있어!",
+     "label": "2",
+     "count": 4,
+     "pages": 12,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "보드 타는 강아지",
+     "label": "3",
+     "count": 4,
+     "pages": 13,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "인기 스타 번개",
+     "label": "4",
+     "count": 4,
+     "pages": 17,
+     "start": 41
+    },
+    {
+     "no": 5,
+     "title": "번개가 갈게",
+     "label": "5",
+     "count": 4,
+     "pages": 12,
+     "start": 58
+    },
+    {
+     "no": 6,
+     "title": "행복한 기다림",
+     "label": "6",
+     "count": 4,
+     "pages": 5,
+     "start": 70
+    }
+   ],
+   "updatedAt": 1798380579049,
+   "createdAt": 1798380579049,
+   "intro": "교통사고로 재이 형과 헤어진 강아지 번개는 형이 꼭 데리러 올 거라고 믿어요. 보드 타는 강아지로 이름이 알려진 번개가 형을 직접 찾아 나서는 이야기예요.",
+   "cover": "covers/bmy5xc6ek1do70.jpg"
+  },
+  {
    "id": "bmxywtewg03xfj",
    "title": "복덩이가 되는 법",
    "author": "김지영 글, 김보라 그림",
