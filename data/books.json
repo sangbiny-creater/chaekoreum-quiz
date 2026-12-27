@@ -28231,6 +28231,77 @@
    "cover": "covers/bmy2xlxpx02wej.jpg"
   },
   {
+   "id": "bmy5frcdl5mgfe",
+   "title": "일등 한 막내 고양이",
+   "author": "정범종",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "눈을 떠야 할 때",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "공원의 봄날",
+     "label": "2",
+     "count": 2,
+     "pages": 15,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "눈을 뜬 아기 고양이들",
+     "label": "3",
+     "count": 2,
+     "pages": 11,
+     "start": 35
+    },
+    {
+     "no": 4,
+     "title": "일어서기에서는 누가 일등일까?",
+     "label": "4",
+     "count": 2,
+     "pages": 16,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "외톨이",
+     "label": "5",
+     "count": 2,
+     "pages": 14,
+     "start": 62
+    },
+    {
+     "no": 6,
+     "title": "마음속 그림",
+     "label": "6",
+     "count": 2,
+     "pages": 7,
+     "start": 76
+    },
+    {
+     "no": 7,
+     "title": "막내의 웃음",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 83
+    }
+   ],
+   "updatedAt": 1798351010409,
+   "createdAt": 1798351010409,
+   "intro": "도시 공원의 느티나무 굴에서 태어난 아기 고양이 삼 남매 이야기예요. 언니와 오빠가 눈을 뜨고 일어서는 동안 막내 노랑이만 자꾸 늦어져요. 꼴등이라 속상하던 막내가 자기만의 일등을 찾아 가는 따뜻한 동화예요.",
+   "cover": "covers/bmy5frcdl5mgfe.jpg"
+  },
+  {
    "id": "bmy2xlxpx02xfk",
    "title": "잃어버린 세계",
    "author": "아서 코난 도일 원작, 아시베 다쿠 편역, 양수현 번역",
