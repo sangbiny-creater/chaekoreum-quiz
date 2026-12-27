@@ -18647,6 +18647,93 @@
    "cover": "covers/bmxvtd82pf22j.jpg"
   },
   {
+   "id": "bmy5m52bx9l7a4",
+   "title": "아빠가 둘이야?",
+   "author": "임지형 지음 / 윤태규 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 내 맘도 모르면서",
+     "label": "1",
+     "count": 2,
+     "pages": 15,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "제2장 이상한 칭찬",
+     "label": "2",
+     "count": 1,
+     "pages": 16,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "제3장 남자답게, 여자답게?",
+     "label": "3",
+     "count": 1,
+     "pages": 10,
+     "start": 39
+    },
+    {
+     "no": 4,
+     "title": "제4장 아빠 같은 엄마, 딸 같은 아들",
+     "label": "4",
+     "count": 2,
+     "pages": 16,
+     "start": 49
+    },
+    {
+     "no": 5,
+     "title": "제5장 듣고 싶지 않은 말",
+     "label": "5",
+     "count": 1,
+     "pages": 13,
+     "start": 65
+    },
+    {
+     "no": 6,
+     "title": "제6장 혼자 있기 무서워",
+     "label": "6",
+     "count": 1,
+     "pages": 13,
+     "start": 78
+    },
+    {
+     "no": 7,
+     "title": "제7장 여자가 뭐 어때서?",
+     "label": "7",
+     "count": 1,
+     "pages": 10,
+     "start": 91
+    },
+    {
+     "no": 8,
+     "title": "제8장 한밤의 드라이브",
+     "label": "8",
+     "count": 1,
+     "pages": 16,
+     "start": 101
+    },
+    {
+     "no": 9,
+     "title": "제9장 여자답게, 남자답게 아니 사람답게",
+     "label": "9",
+     "count": 2,
+     "pages": 5,
+     "start": 117
+    }
+   ],
+   "updatedAt": 1798361744682,
+   "createdAt": 1798361744682,
+   "intro": "화물차를 모는 짧은 머리의 엄마를 친구들은 자꾸 아빠로 착각해요. 정리를 잘하는 지우는 여성스럽다는 말까지 들어 속상하지요. 남자답게, 여자답게가 아니라 나답게 사는 법을 찾아가는 이야기예요.",
+   "cover": "covers/bmy5m52bx9l7a4.jpg"
+  },
+  {
    "id": "bmy3fe99h92utx",
    "title": "아빠는 슈퍼맨 나는 슈퍼보이",
    "author": "정란희 글, 윤지회 그림",
