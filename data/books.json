@@ -25094,6 +25094,37 @@
    "cover": "covers/bmxynqj8b01sot.jpg"
   },
   {
+   "id": "bmy5vfq99exj1n",
+   "title": "왔구마 고구마구마 1: 왔구마학교는 처음이라",
+   "author": "조주희 지음 / 쏘울크리에이티브 그림",
+   "publisher": "킨더랜드",
+   "lang": "ko",
+   "tl": 2,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 첫날을 조심하구마!",
+     "label": "1",
+     "count": 5,
+     "pages": 87,
+     "start": 13
+    },
+    {
+     "no": 2,
+     "title": "제2장 백 점 만점 고구마",
+     "label": "2",
+     "count": 6,
+     "pages": 5,
+     "start": 100
+    }
+   ],
+   "updatedAt": 1798377355457,
+   "createdAt": 1798377355457,
+   "intro": "작고 동글동글한 작구마가 고구마만 다닐 수 있는 신기한 학교로 전학을 가요. 개성 넘치는 친구들과 보내는 으스스한 첫날, 그리고 아무도 짐작 못 한 엉뚱한 시험까지! 웃음이 빵빵 터지는 학교 이야기예요.",
+   "cover": "covers/bmy5vfq99exj1n.jpg"
+  },
+  {
    "id": "bmxkaegfjvus98",
    "title": "왕구리네 떡집",
    "author": "김리리 글, 김이랑 그림",
