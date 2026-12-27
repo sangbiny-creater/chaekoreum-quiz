@@ -15067,6 +15067,93 @@
    "cover": "covers/bmy2vbm3w02r9e.jpg"
   },
   {
+   "id": "bmy5lpkcsskg88",
+   "title": "삐뚤어질거야",
+   "author": "서석영 지음 / 김영수 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 키 번호 3번",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "제2장 전교 꼴찌",
+     "label": "2",
+     "count": 2,
+     "pages": 13,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "제3장 엄마도 내 편이 아니야",
+     "label": "3",
+     "count": 1,
+     "pages": 8,
+     "start": 32
+    },
+    {
+     "no": 4,
+     "title": "제4장 집을 나가 버릴 거야",
+     "label": "4",
+     "count": 1,
+     "pages": 6,
+     "start": 40
+    },
+    {
+     "no": 5,
+     "title": "제5장 코코아와 캐러멜",
+     "label": "5",
+     "count": 1,
+     "pages": 8,
+     "start": 46
+    },
+    {
+     "no": 6,
+     "title": "제6장 불 꺼진 아파트",
+     "label": "6",
+     "count": 1,
+     "pages": 6,
+     "start": 54
+    },
+    {
+     "no": 7,
+     "title": "제7장 한밤중 지하 계단에서",
+     "label": "7",
+     "count": 1,
+     "pages": 8,
+     "start": 60
+    },
+    {
+     "no": 8,
+     "title": "제8장 한바탕 소동",
+     "label": "8",
+     "count": 1,
+     "pages": 6,
+     "start": 68
+    },
+    {
+     "no": 9,
+     "title": "제9장 자꾸만 벌어지는 입",
+     "label": "9",
+     "count": 1,
+     "pages": 5,
+     "start": 74
+    }
+   ],
+   "updatedAt": 1798361005132,
+   "createdAt": 1798361005132,
+   "intro": "키 작은 경민이는 국어 시험에서 전교 꼴찌라고 놀림받고, 수학은 짝의 답을 베꼈다는 의심까지 받아요. 엄마마저 마음을 몰라주자 삐뚤어지겠다며 집을 나가지요. 추운 하룻밤 동안 경민이가 무엇을 알게 되는지 따라가 봐요.",
+   "cover": "covers/bmy5lpkcsskg88.jpg"
+  },
+  {
    "id": "bmxyvwblr02i05",
    "title": "사라진 그림",
    "author": "김해우 글, 다나 그림",
