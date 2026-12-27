@@ -5678,6 +5678,53 @@
    "cover": "covers/bmx86p4fgszvzh.jpg"
   },
   {
+   "id": "bmy5i6vz8q0n20",
+   "title": "내 용돈은 내 마음대로 쓸 거야",
+   "author": "김은영 지음 / 튜브링 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "용돈 주세요!",
+     "label": "1",
+     "count": 3,
+     "pages": 26,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "거짓말이 늘어났어요",
+     "label": "2",
+     "count": 3,
+     "pages": 30,
+     "start": 36
+    },
+    {
+     "no": 3,
+     "title": "누구나 실수할 수 있어",
+     "label": "3",
+     "count": 3,
+     "pages": 24,
+     "start": 66
+    },
+    {
+     "no": 4,
+     "title": "기분 좋게 쓰는 돈!",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 90
+    }
+   ],
+   "updatedAt": 1798355108791,
+   "createdAt": 1798355108791,
+   "intro": "친구들처럼 용돈을 받고 싶던 효원이가 드디어 첫 용돈을 받아요. 하지만 스티커에 마음을 빼앗겨 꼭 사야 할 공책을 못 사고 거짓말까지 하게 되지요. 돈을 기분 좋게 쓰는 법을 배워 가는 이야기예요.",
+   "cover": "covers/bmy5i6vz8q0n20.jpg"
+  },
+  {
    "id": "bmxywtewg03sae",
    "title": "내가 하는 말이 왜 나빠?",
    "author": "이현주 글, 최지영 그림",
