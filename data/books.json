@@ -18290,6 +18290,53 @@
    "cover": "covers/bmxv4swuegr2oh.jpg"
   },
   {
+   "id": "bmy5oqx6f868ge",
+   "title": "신기한 맛 도깨비 식당 1",
+   "author": "김용세, 김병섭 지음 / 센개 그림",
+   "publisher": "꿈터",
+   "lang": "ko",
+   "tl": 4,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 점 떨어지는 맛",
+     "label": "1",
+     "count": 3,
+     "pages": 27,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 점 옮겨 붙는 맛",
+     "label": "2",
+     "count": 3,
+     "pages": 30,
+     "start": 36
+    },
+    {
+     "no": 3,
+     "title": "제3장 진실을 알려 주는 맛",
+     "label": "3",
+     "count": 2,
+     "pages": 30,
+     "start": 66
+    },
+    {
+     "no": 4,
+     "title": "제4장 요리조리 피하는 맛",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 96
+    }
+   ],
+   "updatedAt": 1798366107255,
+   "createdAt": 1798366107255,
+   "intro": "고민을 안고 헤매는 사람 앞에만 나타나는 수상한 식당이 있어요. 주인 도화랑은 돈 대신 머리카락 한 올을 받고 놀라운 음식을 차려 주지요. 신기한 맛을 본 손님들에게 어떤 일이 벌어질까요?",
+   "cover": "covers/bmy5oqx6f868ge.jpg"
+  },
+  {
    "id": "bmxywoh41039rw",
    "title": "신나는 텐트 치기",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
