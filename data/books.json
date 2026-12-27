@@ -7674,6 +7674,69 @@
    "cover": "covers/bmxvtd82ci8yj.jpg"
   },
   {
+   "id": "bmy5n7rkzq0wc7",
+   "title": "달빛 기차",
+   "author": "전병호 지음 / 박철민 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 기차가 지나는 마을",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "제2장 처음 혼자 타는 기차",
+     "label": "2",
+     "count": 1,
+     "pages": 6,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "제3장 앞자리에 앉은 아저씨",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "제4장 따라오는 달",
+     "label": "4",
+     "count": 2,
+     "pages": 6,
+     "start": 23
+    },
+    {
+     "no": 5,
+     "title": "제5장 달빛 아래 만난 아빠",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 29
+    },
+    {
+     "no": 6,
+     "title": "제6장 추억과 희망의 기차 여행",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 37
+    }
+   ],
+   "updatedAt": 1798363543401,
+   "createdAt": 1798363543401,
+   "intro": "멀리 일하러 간 아빠에게 서류를 전하러 승기가 처음으로 혼자 기차를 탑니다. 낯설고 두려운 밤길 내내 환한 달이 엄마처럼 뒤따라와 지켜 주는, 그리움과 용기가 담긴 따뜻한 그림책이에요.",
+   "cover": "covers/bmy5n7rkzq0wc7.jpg"
+  },
+  {
    "id": "bmxu62enzr6q64",
    "title": "달인만두 한판이요!",
    "author": "송혜수 글, 란탄 그림",
