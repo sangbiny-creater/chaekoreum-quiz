@@ -28094,6 +28094,29 @@
    "cover": "covers/bmy5hl38rq9gt1.jpg"
   },
   {
+   "id": "bmy5yzoyio8jx9",
+   "title": "웃어요",
+   "author": "채상우 글·그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 3,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 3,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798383312666,
+   "createdAt": 1798383312666,
+   "intro": "아기가 얼굴을 찌푸리면 엄마도 찌푸리고, 아기가 하품하면 엄마도 하품해요. 아기의 표정 하나하나를 따라가다 보면 어느새 모두 함께 웃게 되는 아기 그림책이에요.",
+   "cover": "covers/bmy5yzoyio8jx9.jpg"
+  },
+  {
    "id": "bmxywwx4m046os",
    "title": "월화수토토토일",
    "author": "신채연 글, 신민재 그림",
