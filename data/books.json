@@ -35781,6 +35781,77 @@
    "cover": "covers/bmxywoh4103ex1.jpg"
   },
   {
+   "id": "bmy5nvqp8d8lst",
+   "title": "하늘을 나는 고래",
+   "author": "김미희 지음 / 강화경 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 아빠 없는 '아빠와 하룻밤'",
+     "label": "1",
+     "count": 1,
+     "pages": 7,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "제2장 고래를 살려 내는 사람",
+     "label": "2",
+     "count": 1,
+     "pages": 8,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "제3장 아빠 일터",
+     "label": "3",
+     "count": 1,
+     "pages": 15,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "제4장 아빠 꿈은 새 박사",
+     "label": "4",
+     "count": 1,
+     "pages": 11,
+     "start": 37
+    },
+    {
+     "no": 5,
+     "title": "제5장 고래 가로등",
+     "label": "5",
+     "count": 2,
+     "pages": 15,
+     "start": 48
+    },
+    {
+     "no": 6,
+     "title": "제6장 하늘을 나는 고래",
+     "label": "6",
+     "count": 2,
+     "pages": 12,
+     "start": 63
+    },
+    {
+     "no": 7,
+     "title": "제7장 일어나, 고래야!",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 75
+    }
+   ],
+   "updatedAt": 1798364667534,
+   "createdAt": 1798364667534,
+   "intro": "장생포 전기 기술자인 수진이 아빠가 정성껏 만든 고래 가로등에 불이 들어오지 않습니다. 쓰러진 아빠를 위해 수진이가 고래들을 깨우러 사다리에 오르는, 가족의 사랑이 환하게 빛나는 동화예요.",
+   "cover": "covers/bmy5nvqp8d8lst.jpg"
+  },
+  {
    "id": "bmy2v8y7r02p7c",
    "title": "하다와 화장실 귀신",
    "author": "김다노 글, 홍그림 그림",
