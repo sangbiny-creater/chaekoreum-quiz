@@ -2816,6 +2816,53 @@
    "cover": "covers/bmy0ydlr502p7c.jpg"
   },
   {
+   "id": "bmy5faaskltnj2",
+   "title": "과자 나라 수학 탐험대",
+   "author": "김승태 글, 김정진 그림",
+   "publisher": "데이스타",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "과자 나라가 있다고?",
+     "label": "1",
+     "count": 3,
+     "pages": 21,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "숫자를 나열해서 문을 열어",
+     "label": "2",
+     "count": 3,
+     "pages": 19,
+     "start": 28
+    },
+    {
+     "no": 3,
+     "title": "갈림길이 너무 많아",
+     "label": "3",
+     "count": 3,
+     "pages": 17,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "과자를 똑같이 나눠 먹자",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 64
+    }
+   ],
+   "updatedAt": 1798350222899,
+   "createdAt": 1798350222899,
+   "intro": "수학 학원에 가기 싫던 민정이와 혜지가 새로 생긴 과자 가게에 들어갔다가 과자 나라에 갇혀요. 쿠키 집사가 내는 수학 미션을 풀어야 집에 갈 수 있지요. 두 친구가 과자로 수와 셈의 원리를 깨쳐 가는 이야기예요.",
+   "cover": "covers/bmy5faaskltnj2.jpg"
+  },
+  {
    "id": "bmxywtewg042ko",
    "title": "괴롭히려고 한 건 아니야!",
    "author": "김영숙 글, 정경아 그림",
