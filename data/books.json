@@ -31308,6 +31308,29 @@
    "cover": "covers/bmy2xlxpx02xfk.jpg"
   },
   {
+   "id": "bmy68z7pmqwkqf",
+   "title": "임진왜란, 땅과 바다의 이야기",
+   "author": "윤선아 글, 이경석 그림",
+   "publisher": "천개의바람",
+   "lang": "ko",
+   "tl": 1,
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 8,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798400105257,
+   "createdAt": 1798400105257,
+   "intro": "1592년, 일본이 조선에 쳐들어왔어요. 이순신 장군과 의병, 여자와 아이들까지 온 힘을 모아 나라를 지켜 낸 칠 년 동안의 전쟁 이야기를 담은 역사 그림책이에요.",
+   "cover": "covers/bmy68z7pmqwkqf.jpg"
+  },
+  {
    "id": "bmy5hbu7y7xeua",
    "title": "작은 생명도 소중해",
    "author": "김영주 지음 / 모정희 그림",
