@@ -17095,6 +17095,61 @@
    "cover": "covers/bmxywoh41039rw.jpg"
   },
   {
+   "id": "bmy5f0ge2yq3w3",
+   "title": "신비한 괴물 섬과 마법의 열매",
+   "author": "주노",
+   "publisher": "노란돼지",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "악! 괴물이 나타났어",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "마법 열매의 비밀",
+     "label": "2",
+     "count": 3,
+     "pages": 16,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "황금 원숭이들의 노래",
+     "label": "3",
+     "count": 2,
+     "pages": 12,
+     "start": 34
+    },
+    {
+     "no": 4,
+     "title": "왕관을 쓴 거대한 고양이",
+     "label": "4",
+     "count": 3,
+     "pages": 18,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "안녕~ 괴물 섬",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 64
+    }
+   ],
+   "updatedAt": 1798349755898,
+   "createdAt": 1798349755898,
+   "intro": "너구리 남매 포포와 치치가 해변에서 거대한 물고기 괴물에게 삼켜져요. 눈을 뜬 곳은 신기한 열매가 가득한 섬이에요. 치치는 도도새와 함께 열매의 힘을 빌려 사라진 오빠를 찾아 나서요.",
+   "cover": "covers/bmy5f0ge2yq3w3.jpg"
+  },
+  {
    "id": "bmy0ychyd02o6b",
    "title": "신선 달구",
    "author": "조규영 글, 정문주 그림",
