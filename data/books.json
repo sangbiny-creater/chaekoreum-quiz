@@ -1100,6 +1100,29 @@
    "cover": "covers/bmxyxyfds04gz2.jpg"
   },
   {
+   "id": "bmy5ysbqjzxlgv",
+   "title": "가방에 뭐 있어?",
+   "author": "정해영 글·그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 6,
+     "pages": 5,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798382968939,
+   "createdAt": 1798382968939,
+   "intro": "엄마와 지하철을 탄 준이는 심심해서 다른 사람들의 가방 속이 궁금해졌어요. 형과 누나, 할머니의 가방을 하나씩 들여다보며 저마다 다른 삶과 꿈을 만나는 그림책이에요.",
+   "cover": "covers/bmy5ysbqjzxlgv.jpg"
+  },
+  {
    "id": "bmxywoh4103asx",
    "title": "가장 멋진 크리스마스",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
