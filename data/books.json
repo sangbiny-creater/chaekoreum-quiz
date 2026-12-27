@@ -35490,6 +35490,45 @@
    "cover": "covers/bmxvtd833i9e1.jpg"
   },
   {
+   "id": "bmy5h2yi9v3wmz",
+   "title": "화해하고 싶은데 어떡해?",
+   "author": "신현정 지음 / 튜브링 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "삼총사는 너무해",
+     "label": "1",
+     "count": 4,
+     "pages": 35,
+     "start": 17
+    },
+    {
+     "no": 2,
+     "title": "낙서의 비밀",
+     "label": "2",
+     "count": 4,
+     "pages": 33,
+     "start": 52
+    },
+    {
+     "no": 3,
+     "title": "화해 쪽지",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1798353231921,
+   "createdAt": 1798353231921,
+   "intro": "단짝 진솔이가 전학 온 지우와 친해지자 솔이는 속이 상해요. 심통이 나서 한 낙서와 거짓말 때문에 두 친구와 멀어지고 말지요. 사과할 용기를 내고 진심을 바르게 전하는 법을 배워 가는 이야기예요.",
+   "cover": "covers/bmy5h2yi9v3wmz.jpg"
+  },
+  {
    "id": "bmy3t5ga4zumue",
    "title": "황금나무 숲",
    "author": "이은 글, 이가라시 미키오 그림",
