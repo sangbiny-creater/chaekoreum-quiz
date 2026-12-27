@@ -64,6 +64,53 @@
    "cover": "covers/bmxvtd825vlvi.jpg"
   },
   {
+   "id": "bmy5oef87p5i65",
+   "title": "1982 야구 소년",
+   "author": "김기정 지음 / 박정은 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 야구가 하고 싶은 아이들",
+     "label": "1",
+     "count": 3,
+     "pages": 8,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "제2장 첫 시합과 그해 여름",
+     "label": "2",
+     "count": 3,
+     "pages": 10,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "제3장 최고의 생일 선물",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "제4장 프로야구가 태어난 해",
+     "label": "4",
+     "count": 1,
+     "pages": 5,
+     "start": 38
+    }
+   ],
+   "updatedAt": 1798365628284,
+   "createdAt": 1798365628284,
+   "intro": "프로야구가 처음 생긴 1982년, 달동네 아이들은 살 수 없는 야구 장비를 손수 만들어 가며 골목과 운동장을 누볐어요. 생일날 엄마에게 야구장 입장권을 받은 소년에게 잊지 못할 하루가 찾아온답니다.",
+   "cover": "covers/bmy5oef87p5i65.jpg"
+  },
+  {
    "id": "bmxjz3yr4i5jyz",
    "title": "2학년 3반 오지랖 오지영",
    "author": "윤정 글, 서영 그림",
