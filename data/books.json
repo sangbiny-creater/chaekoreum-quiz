@@ -31727,6 +31727,117 @@
    "cover": "covers/bmxywbj8w02vdi.jpg"
   },
   {
+   "id": "bmy5gudvuv5mdh",
+   "title": "축구 감독 구드래곤",
+   "author": "박현숙 글, 이경석 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "다시 온 용용 초등학교",
+     "label": "1",
+     "count": 1,
+     "pages": 10,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "내 이름은 구용",
+     "label": "2",
+     "count": 1,
+     "pages": 13,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "꼴찌 축구부",
+     "label": "3",
+     "count": 1,
+     "pages": 14,
+     "start": 34
+    },
+    {
+     "no": 4,
+     "title": "기억을 잃은 순동이",
+     "label": "4",
+     "count": 1,
+     "pages": 11,
+     "start": 48
+    },
+    {
+     "no": 5,
+     "title": "비밀 작전",
+     "label": "5",
+     "count": 1,
+     "pages": 9,
+     "start": 59
+    },
+    {
+     "no": 6,
+     "title": "여덟 명 vs. 열한 명",
+     "label": "6",
+     "count": 1,
+     "pages": 9,
+     "start": 68
+    },
+    {
+     "no": 7,
+     "title": "친선 경기",
+     "label": "7",
+     "count": 1,
+     "pages": 9,
+     "start": 77
+    },
+    {
+     "no": 8,
+     "title": "축구 영웅과 멋진 감독님",
+     "label": "8",
+     "count": 1,
+     "pages": 13,
+     "start": 86
+    },
+    {
+     "no": 9,
+     "title": "봄 여름 가을 겨울",
+     "label": "9",
+     "count": 1,
+     "pages": 8,
+     "start": 99
+    },
+    {
+     "no": 10,
+     "title": "새로운 작전",
+     "label": "10",
+     "count": 1,
+     "pages": 10,
+     "start": 107
+    },
+    {
+     "no": 11,
+     "title": "제일 잘한 사람",
+     "label": "11",
+     "count": 1,
+     "pages": 9,
+     "start": 117
+    },
+    {
+     "no": 12,
+     "title": "마지막 기회",
+     "label": "12",
+     "count": 1,
+     "pages": 5,
+     "start": 126
+    }
+   ],
+   "updatedAt": 1798352831946,
+   "createdAt": 1798352831946,
+   "intro": "용용 초등학교에 떨어진 구드래곤은 한 번의 승리를 해야 용이 될 수 있어요. 선글라스를 쓰고 점을 찍은 채 축구 감독이 되는데, 만난 아이들은 저마다 자기만 골을 넣으려는 꼴찌 축구부였어요.",
+   "cover": "covers/bmy5gudvuv5mdh.jpg"
+  },
+  {
    "id": "bmy2i5axw02m49",
    "title": "춘향전",
    "author": "양태석 글, 라임스튜디오 그림",
