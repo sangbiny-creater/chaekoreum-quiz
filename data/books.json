@@ -26020,6 +26020,53 @@
    "cover": "covers/bmxynqj8b02515.jpg"
   },
   {
+   "id": "bmy6bbf7a4g2td",
+   "title": "오싹한 경고장",
+   "author": "정명섭, 문화류씨, 김동식, 김선민 지음 / 박은미 그림",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 5,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 미호 문방구",
+     "label": "1",
+     "count": 3,
+     "pages": 85,
+     "start": 13
+    },
+    {
+     "no": 2,
+     "title": "제2장 보물 찾기",
+     "label": "2",
+     "count": 3,
+     "pages": 49,
+     "start": 98
+    },
+    {
+     "no": 3,
+     "title": "제3장 동네에서 가장 강한 고양이",
+     "label": "3",
+     "count": 3,
+     "pages": 60,
+     "start": 147
+    },
+    {
+     "no": 4,
+     "title": "제4장 토끼 무덤",
+     "label": "4",
+     "count": 3,
+     "pages": 5,
+     "start": 207
+    }
+   ],
+   "updatedAt": 1798404024838,
+   "createdAt": 1798404024838,
+   "intro": "이상한 물건과 낯선 사람을 조심하라는 네 가지 경고가 담긴 공포 단편집이에요. 외롭고 억울한 아이들의 마음을 파고드는 유혹, 그리고 그 유혹을 이겨 내는 용기를 오싹하게 들려주어요.",
+   "cover": "covers/bmy6bbf7a4g2td.jpg"
+  },
+  {
    "id": "bmx9r62fztvhn9",
    "title": "오즈의 마법사",
    "author": "원작 라이먼 프랭크 바움, 편역 다치하라 에리카, 번역 고향옥",
