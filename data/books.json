@@ -26392,6 +26392,53 @@
    "cover": "covers/bmxucxx2qclx1t.jpg"
   },
   {
+   "id": "bmy5nhpe14sbck",
+   "title": "우리들의 시간은 빛나고 있어",
+   "author": "박티팔 지음 / 그료 그림",
+   "publisher": "책빛",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 무리를 놓친 까미",
+     "label": "1",
+     "count": 3,
+     "pages": 8,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "제2장 함께 나는 밤하늘",
+     "label": "2",
+     "count": 3,
+     "pages": 6,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "제3장 길어지는 기다림",
+     "label": "3",
+     "count": 2,
+     "pages": 6,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "제4장 여전히 빛나는 시간",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 26
+    }
+   ],
+   "updatedAt": 1798363997641,
+   "createdAt": 1798363997641,
+   "intro": "무리를 놓친 까마귀 까미와 날 수 있다고 말하는 아이 누리가 만나 밤하늘을 함께 납니다. 누리가 자라며 둘은 멀어지지만, 함께한 시간은 오래도록 빛난다는 것을 들려주는 그림책이에요.",
+   "cover": "covers/bmy5nhpe14sbck.jpg"
+  },
+  {
    "id": "bmy33iu8m03ygk",
    "title": "우정 머니를 충전합니다",
    "author": "금수정 글, 해랑 그림",
