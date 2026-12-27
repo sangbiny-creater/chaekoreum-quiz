@@ -14091,6 +14091,69 @@
    "cover": "covers/bmxvtd82nthln.jpg"
   },
   {
+   "id": "bmy5lgem395kd7",
+   "title": "불량 아빠 만세",
+   "author": "김경옥 지음 / 소복이 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 꼴찌 아빠, 1등 아들",
+     "label": "1",
+     "count": 2,
+     "pages": 18,
+     "start": 13
+    },
+    {
+     "no": 2,
+     "title": "제2장 아빠는 너무해",
+     "label": "2",
+     "count": 2,
+     "pages": 14,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "제3장 누구를 닮을까",
+     "label": "3",
+     "count": 2,
+     "pages": 18,
+     "start": 45
+    },
+    {
+     "no": 4,
+     "title": "제4장 불량 아빠",
+     "label": "4",
+     "count": 2,
+     "pages": 18,
+     "start": 63
+    },
+    {
+     "no": 5,
+     "title": "제5장 혼자는 외로워",
+     "label": "5",
+     "count": 2,
+     "pages": 14,
+     "start": 81
+    },
+    {
+     "no": 6,
+     "title": "제6장 불량 아빠를 지켜 줘",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 95
+    }
+   ],
+   "updatedAt": 1798360577787,
+   "createdAt": 1798360577787,
+   "intro": "찬우 아빠는 회사에 다니지 않고, 달리기는 꼴찌에 요리도 서툴러요. 할머니에게는 불량스럽다는 말까지 듣지요. 아빠가 창피하고 밉기도 했던 찬우가 아빠의 외로움과 노력을 알아 가며 다시 단짝이 되는 이야기예요.",
+   "cover": "covers/bmy5lgem395kd7.jpg"
+  },
+  {
    "id": "bmy263s72te9f1",
    "title": "브레드 이발소 1",
    "author": "몬스터스튜디오",
