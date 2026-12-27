@@ -27158,6 +27158,53 @@
    "cover": "covers/bmxvtd82razhi.jpg"
   },
   {
+   "id": "bmy5o8skd5nymo",
+   "title": "으악, 쥐다!",
+   "author": "한태희 지음",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 석이네 쥐 소동",
+     "label": "1",
+     "count": 3,
+     "pages": 11,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "제2장 새 식구 치타",
+     "label": "2",
+     "count": 3,
+     "pages": 9,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "제3장 떠나간 치타",
+     "label": "3",
+     "count": 3,
+     "pages": 10,
+     "start": 27
+    },
+    {
+     "no": 4,
+     "title": "제4장 쥐잡기 운동 이야기",
+     "label": "4",
+     "count": 1,
+     "pages": 5,
+     "start": 37
+    }
+   ],
+   "updatedAt": 1798365261469,
+   "createdAt": 1798365261469,
+   "intro": "밤마다 천장에서 쥐들이 달리기를 하는 석이네 집. 쥐를 잡아 글짓기 상도 받고 싶은 석이 앞에 작은 고양이 치타가 나타나요. 쥐잡기 운동이 한창이던 옛 시절의 정다운 이야기예요.",
+   "cover": "covers/bmy5o8skd5nymo.jpg"
+  },
+  {
    "id": "bmxx9dhqw01516",
    "title": "의사 어벤저스1",
    "author": "고희정 글, 조승연 그림",
