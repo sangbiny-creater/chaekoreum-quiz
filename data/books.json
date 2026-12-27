@@ -6040,6 +6040,93 @@
    "cover": "covers/bmxdaxzlwxjrjs.jpg"
   },
   {
+   "id": "bmy5fgseuimn89",
+   "title": "노랑 학년 노랑 반 노랑 선생님",
+   "author": "정진랑 글, 하연 그림",
+   "publisher": "지혜머리동화",
+   "lang": "ko",
+   "tl": 2,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "노랑 선생님",
+     "label": "1",
+     "count": 1,
+     "pages": 2,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "내 단짝 친구, 지혜 반장",
+     "label": "2",
+     "count": 1,
+     "pages": 3,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "내가 반장이었다면",
+     "label": "3",
+     "count": 1,
+     "pages": 3,
+     "start": 12
+    },
+    {
+     "no": 4,
+     "title": "무슨 말이야?",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 15
+    },
+    {
+     "no": 5,
+     "title": "나 좀 도와줘",
+     "label": "5",
+     "count": 2,
+     "pages": 3,
+     "start": 19
+    },
+    {
+     "no": 6,
+     "title": "사실은 말이에요",
+     "label": "6",
+     "count": 1,
+     "pages": 3,
+     "start": 22
+    },
+    {
+     "no": 7,
+     "title": "전학 가고 싶어",
+     "label": "7",
+     "count": 2,
+     "pages": 4,
+     "start": 25
+    },
+    {
+     "no": 8,
+     "title": "우리는 하늘구름",
+     "label": "8",
+     "count": 2,
+     "pages": 6,
+     "start": 29
+    },
+    {
+     "no": 9,
+     "title": "다 같이 불러 봐요 · 놀러 오세요",
+     "label": "9",
+     "count": 1,
+     "pages": 5,
+     "start": 35
+    }
+   ],
+   "updatedAt": 1798350517974,
+   "createdAt": 1798350517974,
+   "intro": "노랑 선생님이 이끄는 노랑 반에 어느 날 반장 지혜를 헐뜯는 헛소문이 퍼져요. 지혜의 단짝 예슬이는 소문이 어디서 시작됐는지 알아보기로 해요. 친구의 상처를 보듬고 진심으로 사과하는 법을 배우는 이야기예요.",
+   "cover": "covers/bmy5fgseuimn89.jpg"
+  },
+  {
    "id": "bmxywoh4103cuz",
    "title": "누가 내 채소밭을 망쳐 놨지?",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
