@@ -2191,6 +2191,93 @@
    "cover": "covers/bmy30rqwr03gz3.jpg"
   },
   {
+   "id": "bmy6k9ljscbfit",
+   "title": "거짓말을 했어!",
+   "author": "이성률 글, 김효은 그림",
+   "publisher": "시공주니어",
+   "lang": "ko",
+   "tl": 3,
+   "count": 9,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "착한 애일까, 나쁜 애일까?",
+     "label": "1",
+     "count": 1,
+     "pages": 11,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "뻔하지, 뭐",
+     "label": "2",
+     "count": 1,
+     "pages": 7,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "짝꿍",
+     "label": "3",
+     "count": 1,
+     "pages": 10,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "구경만 하는 아이",
+     "label": "4",
+     "count": 1,
+     "pages": 3,
+     "start": 35
+    },
+    {
+     "no": 5,
+     "title": "문구점 사건",
+     "label": "5",
+     "count": 1,
+     "pages": 9,
+     "start": 38
+    },
+    {
+     "no": 6,
+     "title": "윽, 들통 났어!",
+     "label": "6",
+     "count": 1,
+     "pages": 13,
+     "start": 47
+    },
+    {
+     "no": 7,
+     "title": "내기 시합",
+     "label": "7",
+     "count": 1,
+     "pages": 13,
+     "start": 60
+    },
+    {
+     "no": 8,
+     "title": "향기 나는 거짓말",
+     "label": "8",
+     "count": 1,
+     "pages": 7,
+     "start": 73
+    },
+    {
+     "no": 9,
+     "title": "야호!",
+     "label": "9",
+     "count": 1,
+     "pages": 5,
+     "start": 80
+    }
+   ],
+   "updatedAt": 1798419056298,
+   "createdAt": 1798419056298,
+   "intro": "새 동네로 이사 온 우진이는 놀림받기 싫어서 아빠 직업을 거짓으로 둘러대요. 그러다 반 친구에게 들키고 마는데, 길고양이 두 마리가 우진이를 지켜보며 옥신각신하는 이야기예요.",
+   "cover": "covers/bmy6k9ljscbfit.jpg"
+  },
+  {
    "id": "bmy5gsqt2le8ef",
    "title": "거짓말이 툭 튀어나왔어",
    "author": "김은영 지음 / 모정희 그림",
