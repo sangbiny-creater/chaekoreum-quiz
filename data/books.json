@@ -30661,6 +30661,53 @@
    "cover": "covers/bmy78cxbp7nuup.jpg"
   },
   {
+   "id": "bmy78pf9pqk20f",
+   "title": "유난히 별나게 나타난 과학 쌤의 유별난 과학 시간 2",
+   "author": "이진규 글, 나인완 그림",
+   "publisher": "신나는원숭이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1교시 물질로 세상이 와글거려!",
+     "label": "1",
+     "count": 4,
+     "pages": 43,
+     "start": 20
+    },
+    {
+     "no": 2,
+     "title": "2교시 마법 같은 물질의 변신!",
+     "label": "2",
+     "count": 4,
+     "pages": 45,
+     "start": 63
+    },
+    {
+     "no": 3,
+     "title": "3교시 물질을 알면 새로워지는 맛",
+     "label": "3",
+     "count": 4,
+     "pages": 54,
+     "start": 108
+    },
+    {
+     "no": 4,
+     "title": "4교시 끝없는 물질의 세계",
+     "label": "4",
+     "count": 4,
+     "pages": 5,
+     "start": 162
+    }
+   ],
+   "updatedAt": 1798460105983,
+   "createdAt": 1798460105983,
+   "intro": "공기는 왜 눈에 보이지 않을까요? 깎아 놓은 사과는 왜 갈색으로 변할까요? 공기와 물, 부엌 속 음식, 플라스틱까지 우리 둘레의 물질에 숨은 궁금증 예순 가지를 재미있는 그림과 함께 풀어 주는 과학책이에요.",
+   "cover": "covers/bmy78pf9pqk20f.jpg"
+  },
+  {
    "id": "bmxvtd82razhi",
    "title": "유튜브 스타 금은동",
    "author": "임지형 글, 정용환 그림",
