@@ -19085,6 +19085,77 @@
    "cover": "covers/bmy5rzhn3pmusl.jpg"
   },
   {
+   "id": "bmy791rw0qug8p",
+   "title": "수상한 캠핑카",
+   "author": "임태리 글, 정진희 그림",
+   "publisher": "고래가숨쉬는도서관",
+   "lang": "ko",
+   "tl": 3,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 진구 씨는 못 말려",
+     "label": "1",
+     "count": 1,
+     "pages": 13,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 수상한 내비게이션",
+     "label": "2",
+     "count": 2,
+     "pages": 15,
+     "start": 22
+    },
+    {
+     "no": 3,
+     "title": "제3장 사자의 고민",
+     "label": "3",
+     "count": 2,
+     "pages": 19,
+     "start": 37
+    },
+    {
+     "no": 4,
+     "title": "제4장 나를 품어 줘!",
+     "label": "4",
+     "count": 2,
+     "pages": 24,
+     "start": 56
+    },
+    {
+     "no": 5,
+     "title": "제5장 삼겹살 구워 줘!",
+     "label": "5",
+     "count": 2,
+     "pages": 23,
+     "start": 80
+    },
+    {
+     "no": 6,
+     "title": "제6장 귀신 전문 작가 김진구 씨",
+     "label": "6",
+     "count": 1,
+     "pages": 11,
+     "start": 103
+    },
+    {
+     "no": 7,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 1,
+     "pages": 5,
+     "start": 114
+    }
+   ],
+   "updatedAt": 1798460672112,
+   "createdAt": 1798460672112,
+   "intro": "귀신 이야기를 쓰는 작가가 되고 싶은 진구 씨가 가족과 새 캠핑카를 타고 첫 캠핑을 떠나요. 수상한 내비게이션을 따라간 깊은 산속에서 저승사자를 만나고, 떠도는 귀신들의 억울한 사연을 듣게 돼요.",
+   "cover": "covers/bmy791rw0qug8p.jpg"
+  },
+  {
    "id": "bmy34gv1v043lp",
    "title": "수상한 편의점",
    "author": "박현숙 글, 장서영 그림",
