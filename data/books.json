@@ -40646,6 +40646,133 @@
    "cover": "covers/bmxtyxfs7g67p3.jpg"
   },
   {
+   "id": "bmy79vrzgrixmq",
+   "title": "햇빛 전쟁",
+   "author": "이순미 글, 이영환 그림",
+   "publisher": "보랏빛소어린이",
+   "lang": "ko",
+   "tl": 5,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "나비가 사는 집",
+     "label": "1",
+     "count": 1,
+     "pages": 7,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "나쁜 꿈",
+     "label": "2",
+     "count": 1,
+     "pages": 5,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "햇빛 단지와 회색 유령",
+     "label": "3",
+     "count": 1,
+     "pages": 11,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "느끼지 못한 사이",
+     "label": "4",
+     "count": 1,
+     "pages": 15,
+     "start": 33
+    },
+    {
+     "no": 5,
+     "title": "하늘에서 레이저를 쏴!",
+     "label": "5",
+     "count": 1,
+     "pages": 15,
+     "start": 48
+    },
+    {
+     "no": 6,
+     "title": "개미집",
+     "label": "6",
+     "count": 1,
+     "pages": 16,
+     "start": 63
+    },
+    {
+     "no": 7,
+     "title": "햇빛 전쟁",
+     "label": "7",
+     "count": 1,
+     "pages": 13,
+     "start": 79
+    },
+    {
+     "no": 8,
+     "title": "텅 빈 숲",
+     "label": "8",
+     "count": 1,
+     "pages": 14,
+     "start": 92
+    },
+    {
+     "no": 9,
+     "title": "생명의 문",
+     "label": "9",
+     "count": 1,
+     "pages": 14,
+     "start": 106
+    },
+    {
+     "no": 10,
+     "title": "환호하는 사람들",
+     "label": "10",
+     "count": 1,
+     "pages": 20,
+     "start": 120
+    },
+    {
+     "no": 11,
+     "title": "해가 된 마을",
+     "label": "11",
+     "count": 1,
+     "pages": 20,
+     "start": 140
+    },
+    {
+     "no": 12,
+     "title": "구름 나무",
+     "label": "12",
+     "count": 1,
+     "pages": 11,
+     "start": 160
+    },
+    {
+     "no": 13,
+     "title": "문을 닫는다",
+     "label": "13",
+     "count": 1,
+     "pages": 11,
+     "start": 171
+    },
+    {
+     "no": 14,
+     "title": "나비를 기다리는 집",
+     "label": "14",
+     "count": 1,
+     "pages": 5,
+     "start": 182
+    }
+   ],
+   "updatedAt": 1798462084014,
+   "createdAt": 1798462084014,
+   "intro": "엄마를 잃은 루아는 아픈 동생 모아를 위해 산속 집으로 이사해요. 그런데 싹은 하룻밤 사이에 시들고, 마을에는 회색 유령 소문이 떠돌아요. 따뜻하던 햇빛이 무서워진 세상에서 함께 살아갈 길을 찾는 이야기예요.",
+   "cover": "covers/bmy79vrzgrixmq.jpg"
+  },
+  {
    "id": "bmxjxt6uysrt3s",
    "title": "행복한 왕자",
    "author": "오스카 와일드 글, 조르주 르루안 그림",
