@@ -7259,6 +7259,61 @@
    "cover": "covers/bmy7rxhjyskuq6.jpg"
   },
   {
+   "id": "bmy7sgp30qdcpd",
+   "title": "다람쥐 치로는 요리하고 싶어",
+   "author": "박소명 글, 신외근 그림",
+   "publisher": "하늘우물",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "요리 대회에 나갈 거야",
+     "label": "1",
+     "count": 1,
+     "pages": 6,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "비밀이라는 친구들",
+     "label": "2",
+     "count": 1,
+     "pages": 8,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "특별한 재료를 찾아서",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "꼬마 알밤",
+     "label": "4",
+     "count": 1,
+     "pages": 10,
+     "start": 28
+    },
+    {
+     "no": 5,
+     "title": "마음이 담긴 요리",
+     "label": "5",
+     "count": 1,
+     "pages": 5,
+     "start": 38
+    }
+   ],
+   "updatedAt": 1798493281020,
+   "createdAt": 1798493281020,
+   "intro": "요리를 잘 못하는 다람쥐 치로가 숲속 요리 대회에 나가기로 마음먹어요. 자신만만한 친구들 사이에서 치로는 어떤 요리를 만들게 될까요? 알록달록 가을 숲에서 펼쳐지는 따뜻한 도전 이야기예요.",
+   "cover": "covers/bmy7sgp30qdcpd.jpg"
+  },
+  {
    "id": "bmy3tl09cik2qw",
    "title": "다섯째 무한이",
    "author": "임정혁",
