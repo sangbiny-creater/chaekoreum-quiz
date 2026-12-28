@@ -7204,6 +7204,61 @@
    "cover": "covers/bmx4rs063pdala.jpg"
   },
   {
+   "id": "bmy7rxhjyskuq6",
+   "title": "다람쥐 치로는 바다에 가고 싶어",
+   "author": "박소명 글, 신외근 그림",
+   "publisher": "하늘우물",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "매미가 우는 더운 날",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "바다가 잘 보이는 구름봉",
+     "label": "2",
+     "count": 1,
+     "pages": 6,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "위험한 도로",
+     "label": "3",
+     "count": 1,
+     "pages": 6,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "바다로 가는 방법",
+     "label": "4",
+     "count": 1,
+     "pages": 10,
+     "start": 26
+    },
+    {
+     "no": 5,
+     "title": "야, 바다다",
+     "label": "5",
+     "count": 1,
+     "pages": 5,
+     "start": 36
+    }
+   ],
+   "updatedAt": 1798492401644,
+   "createdAt": 1798492401644,
+   "intro": "무더운 여름날, 다람쥐 치로는 참새에게 시원한 바다 이야기를 듣고 가슴이 두근거려요. 멀고 위험하다는 바다에 치로와 친구들은 어떻게 갈 수 있을까요? 호기심쟁이 치로의 신나는 여름 모험 이야기예요.",
+   "cover": "covers/bmy7rxhjyskuq6.jpg"
+  },
+  {
    "id": "bmy3tl09cik2qw",
    "title": "다섯째 무한이",
    "author": "임정혁",
