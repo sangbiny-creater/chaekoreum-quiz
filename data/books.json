@@ -9172,6 +9172,93 @@
    "cover": "covers/bmxvtd82ijcw1.jpg"
   },
   {
+   "id": "bmy74ij43f93mv",
+   "title": "돌아와, 귀신고래야!",
+   "author": "신정민 글",
+   "publisher": "파란자전거",
+   "lang": "ko",
+   "tl": 4,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "바다의 괴물",
+     "label": "2",
+     "count": 2,
+     "pages": 14,
+     "start": 12
+    },
+    {
+     "no": 3,
+     "title": "만남",
+     "label": "3",
+     "count": 2,
+     "pages": 16,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "자라남",
+     "label": "4",
+     "count": 2,
+     "pages": 18,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "살아남기",
+     "label": "5",
+     "count": 3,
+     "pages": 18,
+     "start": 60
+    },
+    {
+     "no": 6,
+     "title": "홀로서기",
+     "label": "6",
+     "count": 2,
+     "pages": 18,
+     "start": 78
+    },
+    {
+     "no": 7,
+     "title": "전쟁, 그 후",
+     "label": "7",
+     "count": 2,
+     "pages": 16,
+     "start": 96
+    },
+    {
+     "no": 8,
+     "title": "다시, 만남",
+     "label": "8",
+     "count": 2,
+     "pages": 12,
+     "start": 112
+    },
+    {
+     "no": 9,
+     "title": "헤어짐",
+     "label": "9",
+     "count": 2,
+     "pages": 14,
+     "start": 124
+    },
+    {
+     "no": 10,
+     "title": "바다의 주인",
+     "label": "10",
+     "count": 1,
+     "pages": 8,
+     "start": 138
+    }
+   ],
+   "updatedAt": 1798453066065,
+   "createdAt": 1798453066065,
+   "intro": "바위처럼 커다란 귀신고래들이 해마다 찾아오던 울산 앞바다. 호기심 많은 아기 고래 삐딱이와 고래를 좋아하는 소년 장군이 저마다 바다에서 자라나요. 사람과 고래의 삶이 어떻게 이어지는지 따라가 보세요.",
+   "cover": "covers/bmy74ij43f93mv.jpg"
+  },
+  {
    "id": "bmy333ou203r9d",
    "title": "동생이 배송되었습니다",
    "author": "신은영 글, 박현주 그림",
