@@ -7267,6 +7267,61 @@
    "cover": "covers/bmy7the0ytsgyz.jpg"
   },
   {
+   "id": "bmy7u3idxl4o0h",
+   "title": "다람쥐 치로는 놀고 싶어",
+   "author": "박소명 글, 신외근 그림",
+   "publisher": "하늘우물",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "잠이 안 오는 겨울",
+     "label": "1",
+     "count": 1,
+     "pages": 10,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "무서운 담비 형제",
+     "label": "2",
+     "count": 1,
+     "pages": 8,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "구덩이에서 나온 친구들",
+     "label": "3",
+     "count": 1,
+     "pages": 6,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "담비 형제를 구해 줄까",
+     "label": "4",
+     "count": 2,
+     "pages": 6,
+     "start": 30
+    },
+    {
+     "no": 5,
+     "title": "함께 노는 눈밭",
+     "label": "5",
+     "count": 1,
+     "pages": 5,
+     "start": 36
+    }
+   ],
+   "updatedAt": 1798496055173,
+   "createdAt": 1798496055173,
+   "intro": "온 가족이 겨울잠에 드는 날, 다람쥐 치로는 말로만 듣던 하얀 눈이 궁금해 잠이 오지 않아요. 살금살금 밖으로 나간 치로 앞에 어떤 일이 기다릴까요? 눈 내리는 숲에서 펼쳐지는 신나는 겨울 이야기예요.",
+   "cover": "covers/bmy7u3idxl4o0h.jpg"
+  },
+  {
    "id": "bmy7rxhjyskuq6",
    "title": "다람쥐 치로는 바다에 가고 싶어",
    "author": "박소명 글, 신외근 그림",
