@@ -18225,6 +18225,101 @@
    "cover": "covers/bmy772hlxui4lh.jpg"
   },
   {
+   "id": "bmy77ckij269ye",
+   "title": "소능력자들 8: 쌍둥이의 복수",
+   "author": "김하연 지음 / 송효정 그림",
+   "publisher": "마술피리",
+   "lang": "ko",
+   "tl": 4,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 잔소리 대마왕과 괴상한 새 친구",
+     "label": "1",
+     "count": 1,
+     "pages": 13,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 위험한 음모의 시작",
+     "label": "2",
+     "count": 1,
+     "pages": 13,
+     "start": 22
+    },
+    {
+     "no": 3,
+     "title": "제3장 파랑아, 우리가 간다!",
+     "label": "3",
+     "count": 1,
+     "pages": 18,
+     "start": 35
+    },
+    {
+     "no": 4,
+     "title": "제4장 소능력자들은 어디에?",
+     "label": "4",
+     "count": 1,
+     "pages": 10,
+     "start": 53
+    },
+    {
+     "no": 5,
+     "title": "제5장 뜻밖의 박물관 체험",
+     "label": "5",
+     "count": 1,
+     "pages": 16,
+     "start": 63
+    },
+    {
+     "no": 6,
+     "title": "제6장 이렇게 반가울 수가!",
+     "label": "6",
+     "count": 1,
+     "pages": 11,
+     "start": 79
+    },
+    {
+     "no": 7,
+     "title": "제7장 돌아온 세븐",
+     "label": "7",
+     "count": 1,
+     "pages": 14,
+     "start": 90
+    },
+    {
+     "no": 8,
+     "title": "제8장 백수 요원의 정체",
+     "label": "8",
+     "count": 1,
+     "pages": 26,
+     "start": 104
+    },
+    {
+     "no": 9,
+     "title": "제9장 척희의 목소리",
+     "label": "9",
+     "count": 1,
+     "pages": 15,
+     "start": 130
+    },
+    {
+     "no": 10,
+     "title": "제10장 끝이지만 끝이 아니야",
+     "label": "10",
+     "count": 1,
+     "pages": 5,
+     "start": 145
+    }
+   ],
+   "updatedAt": 1798457828380,
+   "createdAt": 1798457828380,
+   "intro": "납치된 앵무새 파랑이를 되찾으러 박물관에 간 소능력자들 앞에 세븐의 쌍둥이 동생 나인이 나타나요. 새 친구 척희와 비밀을 숨긴 백수 요원이 힘을 보태는 마지막 이야기로, 곁을 지켜 주는 친구의 소중함을 느끼게 해요.",
+   "cover": "covers/bmy77ckij269ye.jpg"
+  },
+  {
    "id": "bmxynqj8b01uqv",
    "title": "소원빵집 위시위시 베이커리 1",
    "author": "안영은 글, 쏘울크리에이티브 그림",
