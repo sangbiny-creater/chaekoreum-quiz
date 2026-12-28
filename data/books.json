@@ -7204,6 +7204,69 @@
    "cover": "covers/bmx4rs063pdala.jpg"
   },
   {
+   "id": "bmy7the0ytsgyz",
+   "title": "다람쥐 치로는 노래하고 싶어",
+   "author": "박소명 글, 신외근 그림",
+   "publisher": "하늘우물",
+   "lang": "ko",
+   "tl": 2,
+   "count": 7,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "벚꽃 동산에서 노래하고 싶어",
+     "label": "1",
+     "count": 1,
+     "pages": 6,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "꽃샘추위 노래",
+     "label": "2",
+     "count": 2,
+     "pages": 8,
+     "start": 12
+    },
+    {
+     "no": 3,
+     "title": "산고양이 쿠카카",
+     "label": "3",
+     "count": 1,
+     "pages": 6,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "어쩌쥐의 걱정",
+     "label": "4",
+     "count": 1,
+     "pages": 6,
+     "start": 26
+    },
+    {
+     "no": 5,
+     "title": "쿠카카 작전",
+     "label": "5",
+     "count": 1,
+     "pages": 8,
+     "start": 32
+    },
+    {
+     "no": 6,
+     "title": "벚꽃 동산에 울린 노래",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 40
+    }
+   ],
+   "updatedAt": 1798495017362,
+   "createdAt": 1798495017362,
+   "intro": "봄이 오자 노래를 좋아하는 다람쥐 치로는 활짝 핀 벚꽃 아래에서 노래하고 싶어져요. 그런데 벚꽃 동산으로 가는 길에는 큰 걱정거리가 있어요. 숲속 친구들이 힘을 모으는 포근한 봄 이야기예요.",
+   "cover": "covers/bmy7the0ytsgyz.jpg"
+  },
+  {
    "id": "bmy7rxhjyskuq6",
    "title": "다람쥐 치로는 바다에 가고 싶어",
    "author": "박소명 글, 신외근 그림",
