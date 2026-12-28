@@ -17790,6 +17790,69 @@
    "cover": "covers/bmxynqj8b01yuz.jpg"
   },
   {
+   "id": "bmy6n9907om31g",
+   "title": "소원을 들어주는 가게",
+   "author": "하모 글, 김상인 그림",
+   "publisher": "우주나무",
+   "lang": "ko",
+   "tl": 3,
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "마법의 스포츠카",
+     "label": "1",
+     "count": 1,
+     "pages": 15,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "산딸기",
+     "label": "2",
+     "count": 2,
+     "pages": 25,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "해독약",
+     "label": "3",
+     "count": 2,
+     "pages": 21,
+     "start": 50
+    },
+    {
+     "no": 4,
+     "title": "모자",
+     "label": "4",
+     "count": 1,
+     "pages": 12,
+     "start": 71
+    },
+    {
+     "no": 5,
+     "title": "그 밖에 팔지 않는 것들",
+     "label": "5",
+     "count": 1,
+     "pages": 7,
+     "start": 83
+    },
+    {
+     "no": 6,
+     "title": "마지막 손님",
+     "label": "6",
+     "count": 1,
+     "pages": 5,
+     "start": 90
+    }
+   ],
+   "updatedAt": 1798424080083,
+   "createdAt": 1798424080083,
+   "intro": "길모퉁이에 간판도 이름도 없는 가게가 있어요. 주인은 목소리만 들리고 벽은 온통 거울이지요. 저마다 간절한 사연을 품고 찾아온 손님들과 신비한 가게 주인의 이야기예요.",
+   "cover": "covers/bmy6n9907om31g.jpg"
+  },
+  {
    "id": "bmy5l8f785c8s5",
    "title": "소중한 한 표, 누구를 뽑을까?",
    "author": "마키타 준 지음 / 오카야마 다카토시 그림",
