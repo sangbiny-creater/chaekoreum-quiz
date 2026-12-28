@@ -20050,6 +20050,101 @@
    "cover": "covers/bmy33b3dj03ucg.jpg"
   },
   {
+   "id": "bmy77laqh61c3b",
+   "title": "스파이더맨 지퍼",
+   "author": "김점선 글, 정은선 그림",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 지퍼를 쭉",
+     "label": "1",
+     "count": 1,
+     "pages": 8,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 반장, 아니 덕령이",
+     "label": "2",
+     "count": 1,
+     "pages": 8,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "제3장 낮도깨비",
+     "label": "3",
+     "count": 1,
+     "pages": 8,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "제4장 명나라의 거미 도령",
+     "label": "4",
+     "count": 1,
+     "pages": 8,
+     "start": 33
+    },
+    {
+     "no": 5,
+     "title": "제5장 훈장님을 꿀꺽",
+     "label": "5",
+     "count": 1,
+     "pages": 11,
+     "start": 41
+    },
+    {
+     "no": 6,
+     "title": "제6장 개암서당 씨름단",
+     "label": "6",
+     "count": 1,
+     "pages": 11,
+     "start": 52
+    },
+    {
+     "no": 7,
+     "title": "제7장 한 수 배워 볼까",
+     "label": "7",
+     "count": 1,
+     "pages": 10,
+     "start": 63
+    },
+    {
+     "no": 8,
+     "title": "제8장 으랏차차 들배지기",
+     "label": "8",
+     "count": 1,
+     "pages": 9,
+     "start": 73
+    },
+    {
+     "no": 9,
+     "title": "제9장 스파이더맨 지퍼",
+     "label": "9",
+     "count": 1,
+     "pages": 11,
+     "start": 82
+    },
+    {
+     "no": 10,
+     "title": "제10장 심장이 쿵쾅쿵쾅",
+     "label": "10",
+     "count": 1,
+     "pages": 5,
+     "start": 93
+    }
+   ],
+   "updatedAt": 1798458223769,
+   "createdAt": 1798458223769,
+   "intro": "하고 싶은 씨름을 엄마가 말려 늘 풀이 죽어 있던 무정이. 스파이더맨 후드티 지퍼를 머리끝까지 올렸다가 옛날로 가게 돼요. 그곳에서 만난 덕령이와 함께 도깨비들과 씨름 대회를 벌이는 신나는 모험 이야기예요.",
+   "cover": "covers/bmy77laqh61c3b.jpg"
+  },
+  {
    "id": "bmy76a7qg61p35",
    "title": "슬기롭게 고려를 세우다!",
    "author": "최옥임 글, 이창우 그림, 하일식 감수",
