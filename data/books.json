@@ -18035,6 +18035,101 @@
    "cover": "covers/bmy76hk38lot8w.jpg"
   },
   {
+   "id": "bmy76pq80bjdn8",
+   "title": "소능력자들 6: 사라진 소능력",
+   "author": "김하연 지음 / 송효정 그림",
+   "publisher": "마술피리",
+   "lang": "ko",
+   "tl": 4,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 2,
+     "title": "제1장 우리에게 무슨 일이?",
+     "label": "2",
+     "count": 1,
+     "pages": 13,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "제2장 새로운 소능력자, 연두",
+     "label": "3",
+     "count": 1,
+     "pages": 8,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "제3장 아니라고 말해 줘!",
+     "label": "4",
+     "count": 1,
+     "pages": 9,
+     "start": 36
+    },
+    {
+     "no": 5,
+     "title": "제4장 우리가 나설 시간",
+     "label": "5",
+     "count": 1,
+     "pages": 12,
+     "start": 45
+    },
+    {
+     "no": 6,
+     "title": "제5장 도대체 누구세요?",
+     "label": "6",
+     "count": 1,
+     "pages": 15,
+     "start": 57
+    },
+    {
+     "no": 7,
+     "title": "제6장 멍멍 팀, 나와라!",
+     "label": "7",
+     "count": 1,
+     "pages": 10,
+     "start": 72
+    },
+    {
+     "no": 8,
+     "title": "제7장 채워지지 않는 진실",
+     "label": "8",
+     "count": 1,
+     "pages": 12,
+     "start": 82
+    },
+    {
+     "no": 9,
+     "title": "제8장 그녀의 목적은",
+     "label": "9",
+     "count": 1,
+     "pages": 13,
+     "start": 94
+    },
+    {
+     "no": 10,
+     "title": "제9장 믿을 수 없는 이야기",
+     "label": "10",
+     "count": 1,
+     "pages": 20,
+     "start": 107
+    },
+    {
+     "no": 11,
+     "title": "제10장 준비된 이별",
+     "label": "11",
+     "count": 1,
+     "pages": 5,
+     "start": 127
+    }
+   ],
+   "updatedAt": 1798456750848,
+   "createdAt": 1798456750848,
+   "intro": "성북구 아이들의 소능력이 한꺼번에 사라지고 이상한 증상까지 생겨요. 모두가 믿었던 달수 아저씨가 의심받는 가운데, 식물을 자라게 하는 연두와 친구들이 숨겨진 비밀을 찾아 나서는 모험 이야기예요.",
+   "cover": "covers/bmy76pq80bjdn8.jpg"
+  },
+  {
    "id": "bmxynqj8b01uqv",
    "title": "소원빵집 위시위시 베이커리 1",
    "author": "안영은 글, 쏘울크리에이티브 그림",
