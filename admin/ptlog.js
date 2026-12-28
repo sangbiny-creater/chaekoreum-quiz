@@ -42,7 +42,8 @@ export function buildHistory(plays, ptsRaw) {
     // 사유: 새 기록은 저장된 ptd, 예전 기록은 같은 계산을 다시 돌려 짐작
     let d = pl.ptd, guess = false;
     const r = PT.applyPlay(sim, pl.bookId, pl.chs || {}, pl.at || 0);
-    if (!d) { guess = true; d = { l: r.lines.map((x) => [x.no, x.pct, x.tries, x.p]), b: r.bonus ? r.bonus.p : 0, bd: r.bonus ? r.bonus.days : 0, raw: r.raw, cap: r.capped, short: r.short, asked: r.asked }; }
+    if (d) d = { ...d, l: (d.l || []).map((x) => (Array.isArray(x) ? x : [x.no, x.pct, x.tries, x.p])) };   // 저장은 객체로 (Firestore 는 배열 안의 배열을 못 받음)
+    else { guess = true; d = { l: r.lines.map((x) => [x.no, x.pct, x.tries, x.p]), b: r.bonus ? r.bonus.p : 0, bd: r.bonus ? r.bonus.days : 0, raw: r.raw, cap: r.capped, short: r.short, asked: r.asked }; }
     const why = [];
     if (d.short) why.push(`${d.asked || pl.total}문제만 풀어서 포인트 계산 안 함 (${PT.POLICY.minQ}문제 이상)`);
     else {

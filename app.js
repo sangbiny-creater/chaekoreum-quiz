@@ -1148,6 +1148,7 @@ function saveProfile(patch){
   fs.updateDoc(profRef(A.cur.id), patch).catch(e=>toast(F.errText(e)));
 }
 // 한 판 끝: 푼 기록 1개 + 맞힌 문제 · 오답노트 · 통계 · 포인트. 돌려주는 값 = 포인트 결과 (틀린 문제 다시 풀기는 null)
+const ptLines = r => r.lines.map(x=>({no:x.no, pct:x.pct, tries:x.tries, p:x.p}));
 function saveResult(p){
   const cur = A.cur, bid = p.book.id;
   const sv = {...solved()}, have = new Set(sv[bid]||[]);
@@ -1168,8 +1169,9 @@ function saveResult(p){
     cur.pts = patch.pts = st;
     const rec = {bookId:bid, title:p.book.title, part:p.part, n:p.n, label:p.label, score:p.right, total:p.list.length, at, wrongIds:p.wrong.map(q=>q.id),
       qids:p.list.map(q=>q.id), chs, pt:pt.gained, ptTotal:st.total,
-      // 포인트 사유 (백오피스 '포인트 받은 이력'): 챕터별 [장, 정답률, 시도 차례, 계산 P], 꾸준함 보너스, 하루 한도
-      ptd:{l:pt.lines.map(x=>[x.no,x.pct,x.tries,x.p]), b:pt.bonus?pt.bonus.p:0, bd:pt.bonus?pt.bonus.days:0, raw:pt.raw||0, cap:!!pt.capped, short:!!pt.short, asked:p.list.length}};
+      // 포인트 사유 (백오피스 '포인트 받은 이력'): 챕터별 {no 장, pct 정답률, tries 시도 차례, p 계산 P}, 꾸준함 보너스, 하루 한도
+      //  ※ Firestore 는 배열 안의 배열을 못 받는다(저장 전체가 실패함) — 줄마다 꼭 객체로 넣을 것
+      ptd:{l:ptLines(pt), b:pt.bonus?pt.bonus.p:0, bd:pt.bonus?pt.bonus.days:0, raw:pt.raw||0, cap:!!pt.capped, short:!!pt.short, asked:p.list.length}};
     A.plays.push(rec);
     const stt = cur.stats || {plays:0,right:0,total:0};
     cur.stats = patch.stats = {plays:(stt.plays||0)+1, right:(stt.right||0)+rec.score, total:(stt.total||0)+rec.total};
@@ -1181,12 +1183,16 @@ function saveResult(p){
         const snap = await fs.getDoc(profRef(pid)), fp = snap.exists() && snap.data().pts;
         if (fp && JSON.stringify(PT.normPts(fp)) !== before){
           const st2 = PT.normPts(fp), pt2 = PT.applyPlay(st2, bid, chs, at);
-          Object.assign(rec, {pt:pt2.gained, ptTotal:st2.total, ptd:{...rec.ptd, l:pt2.lines.map(x=>[x.no,x.pct,x.tries,x.p]), b:pt2.bonus?pt2.bonus.p:0, bd:pt2.bonus?pt2.bonus.days:0, raw:pt2.raw||0, cap:!!pt2.capped}});
+          Object.assign(rec, {pt:pt2.gained, ptTotal:st2.total, ptd:{...rec.ptd, l:ptLines(pt2), b:pt2.bonus?pt2.bonus.p:0, bd:pt2.bonus?pt2.bonus.days:0, raw:pt2.raw||0, cap:!!pt2.capped}});
           patch.pts = st2; if (A.cur && A.cur.id===pid){ A.cur.pts = st2; renderHeader(S.nav||""); } if (pf) pf.pts = st2;
         }
       }catch(e){}
-      fs.addDoc(playCol(pid), rec).catch(e=>toast(F.errText(e)));
-      fs.updateDoc(profRef(pid), patch).catch(e=>toast(F.errText(e)));
+      // 푼 기록과 사용자 문서(포인트·맞힌 문제)를 한꺼번에 저장. 실패하면 조용히 넘어가지 않고 꼭 알린다
+      try{
+        const b = fs.writeBatch(F.db);
+        b.set(fs.doc(playCol(pid)), rec); b.update(profRef(pid), patch);
+        await b.commit();
+      }catch(e){ console.error("풀이 기록 저장 실패", e); toast("기록을 저장하지 못했어요. " + F.errText(e)); }
     })();
     renderHeader(S.nav||"");
     return pt;
