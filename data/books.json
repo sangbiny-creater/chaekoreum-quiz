@@ -18130,6 +18130,101 @@
    "cover": "covers/bmy76pq80bjdn8.jpg"
   },
   {
+   "id": "bmy772hlxui4lh",
+   "title": "소능력자들 7: 천사의 눈물",
+   "author": "김하연 지음 / 송효정 그림",
+   "publisher": "마술피리",
+   "lang": "ko",
+   "tl": 4,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 당신을 공개 수배합니다",
+     "label": "1",
+     "count": 1,
+     "pages": 13,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "제2장 천사의 눈물",
+     "label": "2",
+     "count": 1,
+     "pages": 7,
+     "start": 22
+    },
+    {
+     "no": 3,
+     "title": "제3장 파프리카 미스터리",
+     "label": "3",
+     "count": 1,
+     "pages": 15,
+     "start": 29
+    },
+    {
+     "no": 4,
+     "title": "제4장 세상에 이런 맛이!",
+     "label": "4",
+     "count": 1,
+     "pages": 10,
+     "start": 44
+    },
+    {
+     "no": 5,
+     "title": "제5장 뜻밖의 사고",
+     "label": "5",
+     "count": 1,
+     "pages": 16,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "제6장 인기 유튜버와의 여행",
+     "label": "6",
+     "count": 1,
+     "pages": 12,
+     "start": 70
+    },
+    {
+     "no": 7,
+     "title": "제7장 정말 보고 싶었어!",
+     "label": "7",
+     "count": 1,
+     "pages": 14,
+     "start": 82
+    },
+    {
+     "no": 8,
+     "title": "제8장 초능력자(?) M",
+     "label": "8",
+     "count": 1,
+     "pages": 16,
+     "start": 96
+    },
+    {
+     "no": 9,
+     "title": "제9장 그녀가 돌아왔다",
+     "label": "9",
+     "count": 1,
+     "pages": 21,
+     "start": 112
+    },
+    {
+     "no": 10,
+     "title": "제10장 세상에서 가장 어려운 일",
+     "label": "10",
+     "count": 1,
+     "pages": 14,
+     "start": 133
+    }
+   ],
+   "updatedAt": 1798457360285,
+   "createdAt": 1798457360285,
+   "intro": "악당 세븐이 온 나라에 무서운 비를 내리게 할 '천사의 눈물'을 쏘아 올려요. 달수 아저씨와 소능력자들은 두 번째 공을 막으러 가고, 가장 약한 능력을 가진 진우가 친구들을 위해 용기를 내는 이야기예요.",
+   "cover": "covers/bmy772hlxui4lh.jpg"
+  },
+  {
    "id": "bmxynqj8b01uqv",
    "title": "소원빵집 위시위시 베이커리 1",
    "author": "안영은 글, 쏘울크리에이티브 그림",
