@@ -2798,6 +2798,101 @@
    "cover": "covers/bmxynqj8b01627.jpg"
   },
   {
+   "id": "bmy7a8tk0oxcdz",
+   "title": "고백 타이밍",
+   "author": "주미경",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 4,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1부 제1장 우리 사이 뭐지?",
+     "label": "1",
+     "count": 1,
+     "pages": 21,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "1부 제2장 문어 고백 이행시",
+     "label": "2",
+     "count": 1,
+     "pages": 21,
+     "start": 30
+    },
+    {
+     "no": 3,
+     "title": "1부 제3장 커플 놀이는 유치해",
+     "label": "3",
+     "count": 1,
+     "pages": 16,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "1부 제4장 넌 고백하지 마",
+     "label": "4",
+     "count": 1,
+     "pages": 19,
+     "start": 67
+    },
+    {
+     "no": 5,
+     "title": "1부 제5장 남친의 눈길이 머무는 곳",
+     "label": "5",
+     "count": 1,
+     "pages": 15,
+     "start": 86
+    },
+    {
+     "no": 6,
+     "title": "2부 제1장 둘 다 좋은걸",
+     "label": "6",
+     "count": 1,
+     "pages": 21,
+     "start": 101
+    },
+    {
+     "no": 7,
+     "title": "2부 제2장 세상에는 짝사랑이 더 많아",
+     "label": "7",
+     "count": 1,
+     "pages": 15,
+     "start": 122
+    },
+    {
+     "no": 8,
+     "title": "2부 제3장 키스 더 레인",
+     "label": "8",
+     "count": 1,
+     "pages": 15,
+     "start": 137
+    },
+    {
+     "no": 9,
+     "title": "2부 제4장 못된 내가 왜 좋아?",
+     "label": "9",
+     "count": 1,
+     "pages": 18,
+     "start": 152
+    },
+    {
+     "no": 10,
+     "title": "2부 제5장 너희 사랑을 환영해",
+     "label": "10",
+     "count": 1,
+     "pages": 5,
+     "start": 170
+    }
+   ],
+   "updatedAt": 1798462693703,
+   "createdAt": 1798462693703,
+   "intro": "해근이는 단짝 보미를 좋아하지만 고백할 때를 놓쳐요. 보미는 5학년 태송이에게 마음을 전하고, 해근이는 반장 연두의 고백을 받지요. 엇갈린 마음속에서 다섯 아이가 저마다 자기 마음을 알아 가는 이야기예요.",
+   "cover": "covers/bmy7a8tk0oxcdz.jpg"
+  },
+  {
    "id": "bmy32rox103n59",
    "title": "고양이가 필요해",
    "author": "박상기 글, 이지오 그림",
