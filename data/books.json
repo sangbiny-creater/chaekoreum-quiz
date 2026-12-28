@@ -19285,6 +19285,85 @@
    "cover": "covers/bmy33b3dj03ucg.jpg"
   },
   {
+   "id": "bmy6ur1dk25e0m",
+   "title": "슬픈 노벨상",
+   "author": "정화진 글, 박지윤 그림",
+   "publisher": "파란자전거",
+   "lang": "ko",
+   "tl": 5,
+   "count": 15,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "풍운아 노벨의 위대한 결단",
+     "label": "1",
+     "count": 2,
+     "pages": 22,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "천사에서 죽음의 신으로: 살충제 DDT",
+     "label": "2",
+     "count": 2,
+     "pages": 22,
+     "start": 34
+    },
+    {
+     "no": 3,
+     "title": "만병통치약의 반격: 항생제",
+     "label": "3",
+     "count": 2,
+     "pages": 22,
+     "start": 56
+    },
+    {
+     "no": 4,
+     "title": "영혼을 잃은 과학자의 최후: 독가스",
+     "label": "4",
+     "count": 2,
+     "pages": 20,
+     "start": 78
+    },
+    {
+     "no": 5,
+     "title": "지구를 병들게 한 공기로 만든 빵: 화학 비료",
+     "label": "5",
+     "count": 2,
+     "pages": 24,
+     "start": 98
+    },
+    {
+     "no": 6,
+     "title": "찰나조차 삼키는 지옥의 불: 핵 발전",
+     "label": "6",
+     "count": 2,
+     "pages": 26,
+     "start": 122
+    },
+    {
+     "no": 7,
+     "title": "두 얼굴의 씨앗: 유전자변형작물(GMO)",
+     "label": "7",
+     "count": 2,
+     "pages": 30,
+     "start": 148
+    },
+    {
+     "no": 8,
+     "title": "너무 늦기 전에",
+     "label": "8",
+     "count": 1,
+     "pages": 5,
+     "start": 178
+    }
+   ],
+   "updatedAt": 1798436666993,
+   "createdAt": 1798436666993,
+   "intro": "인류를 구한 공으로 노벨상을 받은 과학 기술이 왜 재앙이 되었을까요? 살충제와 항생제, 화학 비료, 핵 발전까지, 영광 뒤에 숨은 이야기를 따라가며 과학을 어떻게 써야 할지 생각해 보는 책이에요.",
+   "cover": "covers/bmy6ur1dk25e0m.jpg"
+  },
+  {
    "id": "bmy5xta2bzrkfq",
    "title": "시간 고양이",
    "author": "박미연 지음 / 박냠 그림",
