@@ -30606,6 +30606,61 @@
    "cover": "covers/bmxywwx4m046os.jpg"
   },
   {
+   "id": "bmy78cxbp7nuup",
+   "title": "유난히 별나게 나타난 과학 쌤의 유별난 과학 시간 1",
+   "author": "페즐 글, 쓰보이 히로키 그림, 김윤정 옮김",
+   "publisher": "신나는원숭이",
+   "lang": "ko",
+   "tl": 4,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1교시 음식물이 여행하는 소화 기관",
+     "label": "1",
+     "count": 3,
+     "pages": 48,
+     "start": 20
+    },
+    {
+     "no": 2,
+     "title": "2교시 몸속에서 돌고 도는 피",
+     "label": "2",
+     "count": 3,
+     "pages": 41,
+     "start": 68
+    },
+    {
+     "no": 3,
+     "title": "3교시 느낌을 정보로 바꾸는 감각 기관",
+     "label": "3",
+     "count": 3,
+     "pages": 35,
+     "start": 109
+    },
+    {
+     "no": 4,
+     "title": "4교시 이리저리 움직이는 뼈와 근육",
+     "label": "4",
+     "count": 2,
+     "pages": 29,
+     "start": 144
+    },
+    {
+     "no": 5,
+     "title": "5교시 더 궁금한 사람!",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 173
+    }
+   ],
+   "updatedAt": 1798459512757,
+   "createdAt": 1798459512757,
+   "intro": "목젖은 왜 있을까요? 추우면 왜 몸이 덜덜 떨릴까요? 소화 기관과 피, 감각 기관, 뼈와 근육까지 우리 몸에 숨은 궁금증 예순 가지를 재미있는 그림과 짧은 설명으로 하나씩 풀어 주는 과학책이에요.",
+   "cover": "covers/bmy78cxbp7nuup.jpg"
+  },
+  {
    "id": "bmxvtd82razhi",
    "title": "유튜브 스타 금은동",
    "author": "임지형 글, 정용환 그림",
