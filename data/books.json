@@ -28240,6 +28240,77 @@
    "cover": "covers/bmy68jm7zu1usp.jpg"
   },
   {
+   "id": "bmy83ly6g3df6k",
+   "title": "오디션, 맑음",
+   "author": "정유리 글, 무디 그림",
+   "publisher": "노란돼지",
+   "lang": "ko",
+   "tl": 3,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "서른 번째 오디션",
+     "label": "1",
+     "count": 3,
+     "pages": 22,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "하츠프렌즈 결성!",
+     "label": "2",
+     "count": 3,
+     "pages": 26,
+     "start": 28
+    },
+    {
+     "no": 3,
+     "title": "성운 오빠의 꿈",
+     "label": "3",
+     "count": 3,
+     "pages": 18,
+     "start": 54
+    },
+    {
+     "no": 4,
+     "title": "연습실 소동",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 72
+    },
+    {
+     "no": 5,
+     "title": "막다른 길",
+     "label": "5",
+     "count": 3,
+     "pages": 22,
+     "start": 82
+    },
+    {
+     "no": 6,
+     "title": "마침내, 오디션",
+     "label": "6",
+     "count": 3,
+     "pages": 18,
+     "start": 104
+    },
+    {
+     "no": 7,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 1,
+     "pages": 5,
+     "start": 122
+    }
+   ],
+   "updatedAt": 1798512016441,
+   "createdAt": 1798512016441,
+   "intro": "아이돌을 꿈꾸는 열두 살 고운이는 오디션에 서른 번이나 도전했어요. 이번에는 혼자가 아니라 친구들과 팀을 만들어 보기로 하지요. 다섯 소녀가 함께 땀 흘리며 꿈을 향해 나아가는 이야기예요.",
+   "cover": "covers/bmy83ly6g3df6k.jpg"
+  },
+  {
    "id": "bmy2ypp8fdbxiv",
    "title": "오빠와 나",
    "author": "김양미 글, 김효은 그림",
