@@ -6237,6 +6237,85 @@
    "cover": "covers/bmy88e2kmo2gmv.jpg"
   },
   {
+   "id": "bmy8b25ih38mwc",
+   "title": "낭만 강아지 봉봉 6",
+   "author": "홍민정 글, 김무연 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "혼자가 된 봉봉",
+     "label": "1",
+     "count": 2,
+     "pages": 15,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "운명의 날",
+     "label": "2",
+     "count": 2,
+     "pages": 15,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "엇갈린 길",
+     "label": "3",
+     "count": 2,
+     "pages": 13,
+     "start": 40
+    },
+    {
+     "no": 4,
+     "title": "뜻밖의 만남",
+     "label": "4",
+     "count": 2,
+     "pages": 18,
+     "start": 53
+    },
+    {
+     "no": 5,
+     "title": "쫓고 쫓기는",
+     "label": "5",
+     "count": 2,
+     "pages": 10,
+     "start": 71
+    },
+    {
+     "no": 6,
+     "title": "숨 막히는 작전",
+     "label": "6",
+     "count": 2,
+     "pages": 11,
+     "start": 81
+    },
+    {
+     "no": 7,
+     "title": "드러난 진실",
+     "label": "7",
+     "count": 2,
+     "pages": 11,
+     "start": 92
+    },
+    {
+     "no": 8,
+     "title": "함께 맞는 새봄",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 103
+    }
+   ],
+   "updatedAt": 1798524534951,
+   "createdAt": 1798524534951,
+   "intro": "친구 볼트, 너트와 헤어진 봉봉은 낯선 동네에서 홀로 겨울을 보내요. 봄이 오자 친구들을 찾아 거리를 누비던 봉봉은 뜻밖의 일을 겪게 되지요. 혼자서도 씩씩하게 자라는 봉봉의 여섯 번째 이야기예요.",
+   "cover": "covers/bmy8b25ih38mwc.jpg"
+  },
+  {
    "id": "bmxywfmov02ygl",
    "title": "내 맘대로 엉뚱 구구단",
    "author": "송재환 글, 윤태규 그림",
