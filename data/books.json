@@ -6316,6 +6316,85 @@
    "cover": "covers/bmy8b25ih38mwc.jpg"
   },
   {
+   "id": "bmy8dk4q912qn3",
+   "title": "낭만 강아지 봉봉 7",
+   "author": "홍민정 글, 김무연 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "멍멍이 대축제",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "스타 강아지 릴리",
+     "label": "2",
+     "count": 2,
+     "pages": 13,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "나도 너처럼",
+     "label": "3",
+     "count": 2,
+     "pages": 14,
+     "start": 33
+    },
+    {
+     "no": 4,
+     "title": "너 때문이야",
+     "label": "4",
+     "count": 2,
+     "pages": 14,
+     "start": 47
+    },
+    {
+     "no": 5,
+     "title": "릴리가 사라졌다",
+     "label": "5",
+     "count": 2,
+     "pages": 13,
+     "start": 61
+    },
+    {
+     "no": 6,
+     "title": "서로 다른 마음",
+     "label": "6",
+     "count": 2,
+     "pages": 15,
+     "start": 74
+    },
+    {
+     "no": 7,
+     "title": "그냥 너니까",
+     "label": "7",
+     "count": 2,
+     "pages": 11,
+     "start": 89
+    },
+    {
+     "no": 8,
+     "title": "나답게 멋지게",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 100
+    }
+   ],
+   "updatedAt": 1798528724370,
+   "createdAt": 1798528724370,
+   "intro": "봉봉과 볼트, 너트가 반려동물 축제에 찾아가요. 맛있는 간식과 신기한 물건이 가득한 그곳에서 봉봉은 누구에게나 사랑받는 강아지 릴리를 만나지요. 봉봉이 축제에서 보낸 떠들썩한 하루 이야기예요.",
+   "cover": "covers/bmy8dk4q912qn3.jpg"
+  },
+  {
    "id": "bmxywfmov02ygl",
    "title": "내 맘대로 엉뚱 구구단",
    "author": "송재환 글, 윤태규 그림",
