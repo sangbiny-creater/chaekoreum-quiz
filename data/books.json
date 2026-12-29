@@ -6474,6 +6474,85 @@
    "cover": "covers/bmy8g0c9a3y833.jpg"
   },
   {
+   "id": "bmy8ifkmcnp7v3",
+   "title": "낭만 강아지 봉봉 9",
+   "author": "홍민정 글, 김무연 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "수상한 그림",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "기억 퍼즐 맞추기",
+     "label": "2",
+     "count": 2,
+     "pages": 12,
+     "start": 18
+    },
+    {
+     "no": 3,
+     "title": "같은 이별 다른 기억",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "반가워, 도현아!",
+     "label": "4",
+     "count": 2,
+     "pages": 16,
+     "start": 40
+    },
+    {
+     "no": 5,
+     "title": "그날의 이야기",
+     "label": "5",
+     "count": 2,
+     "pages": 12,
+     "start": 56
+    },
+    {
+     "no": 6,
+     "title": "두 번은 안 돼!",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 68
+    },
+    {
+     "no": 7,
+     "title": "작별 인사",
+     "label": "7",
+     "count": 2,
+     "pages": 17,
+     "start": 78
+    },
+    {
+     "no": 8,
+     "title": "의젓한 뒷모습",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 95
+    }
+   ],
+   "updatedAt": 1798536906764,
+   "createdAt": 1798536906764,
+   "intro": "봉봉은 미술 학원 벽에서 볼트와 너트를 쏙 빼닮은 고양이 그림을 발견해요. 그 그림을 따라가다 보니 두 고양이가 오래 감춰 둔 옛이야기가 조금씩 드러나지요. 봉봉과 친구들이 하트 배달부로 나서는 따뜻한 이야기예요.",
+   "cover": "covers/bmy8ifkmcnp7v3.jpg"
+  },
+  {
    "id": "bmxywfmov02ygl",
    "title": "내 맘대로 엉뚱 구구단",
    "author": "송재환 글, 윤태규 그림",
