@@ -6158,6 +6158,85 @@
    "cover": "covers/bmy2i3bv002j16.jpg"
   },
   {
+   "id": "bmy88e2kmo2gmv",
+   "title": "낭만 강아지 봉봉 5",
+   "author": "홍민정 글, 김무연 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "꼭꼭 숨어라",
+     "label": "1",
+     "count": 2,
+     "pages": 11,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "허풍선이 볼트",
+     "label": "2",
+     "count": 2,
+     "pages": 10,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "끝나지 않은 숨바꼭질",
+     "label": "3",
+     "count": 2,
+     "pages": 12,
+     "start": 31
+    },
+    {
+     "no": 4,
+     "title": "침입자의 정체",
+     "label": "4",
+     "count": 2,
+     "pages": 10,
+     "start": 43
+    },
+    {
+     "no": 5,
+     "title": "다시 만난 볼트",
+     "label": "5",
+     "count": 2,
+     "pages": 13,
+     "start": 53
+    },
+    {
+     "no": 6,
+     "title": "수상한 손님",
+     "label": "6",
+     "count": 2,
+     "pages": 13,
+     "start": 66
+    },
+    {
+     "no": 7,
+     "title": "너트의 복수",
+     "label": "7",
+     "count": 2,
+     "pages": 10,
+     "start": 79
+    },
+    {
+     "no": 8,
+     "title": "숨바꼭질은 그만",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 89
+    }
+   ],
+   "updatedAt": 1798520047747,
+   "createdAt": 1798520047747,
+   "intro": "겨울을 앞둔 공터에서 봉봉과 볼트, 너트는 숨바꼭질을 해요. 그런데 비가 그쳐도 볼트가 나타나지 않지요. 봉봉과 너트가 친구를 찾아 도시 거리를 누비며 여러 사람을 만나는 이야기예요.",
+   "cover": "covers/bmy88e2kmo2gmv.jpg"
+  },
+  {
    "id": "bmxywfmov02ygl",
    "title": "내 맘대로 엉뚱 구구단",
    "author": "송재환 글, 윤태규 그림",
