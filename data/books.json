@@ -18184,6 +18184,125 @@
    "cover": "covers/bmy985t1i3t8yt.jpg"
   },
   {
+   "id": "bmy9crip9vjj29",
+   "title": "설전도 수련관 2: 악플에 휘둘리지 않고 마음 지키기",
+   "author": "김경미 글, 센개 그림",
+   "publisher": "슈크림북",
+   "lang": "ko",
+   "tl": 4,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 1,
+     "pages": 5,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "1. 해나별나 다이어리",
+     "label": "1",
+     "count": 1,
+     "pages": 9,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "2. 영상에 달린 댓글 하나",
+     "label": "2",
+     "count": 1,
+     "pages": 10,
+     "start": 24
+    },
+    {
+     "no": 4,
+     "title": "3. 설전도 수련관",
+     "label": "3",
+     "count": 1,
+     "pages": 11,
+     "start": 34
+    },
+    {
+     "no": 5,
+     "title": "4. 첫 수련",
+     "label": "4",
+     "count": 1,
+     "pages": 11,
+     "start": 45
+    },
+    {
+     "no": 6,
+     "title": "5. 무시할 수 없어",
+     "label": "5",
+     "count": 1,
+     "pages": 10,
+     "start": 56
+    },
+    {
+     "no": 7,
+     "title": "6. 비겁한 겁쟁이",
+     "label": "6",
+     "count": 1,
+     "pages": 10,
+     "start": 66
+    },
+    {
+     "no": 8,
+     "title": "7. 몬스터를 찾아라",
+     "label": "7",
+     "count": 2,
+     "pages": 14,
+     "start": 76
+    },
+    {
+     "no": 9,
+     "title": "8. 비겁한 겁쟁이가 되다",
+     "label": "8",
+     "count": 2,
+     "pages": 13,
+     "start": 90
+    },
+    {
+     "no": 10,
+     "title": "9. 진짜 범인은",
+     "label": "9",
+     "count": 2,
+     "pages": 11,
+     "start": 103
+    },
+    {
+     "no": 11,
+     "title": "10. 악플을 물리칠 방법",
+     "label": "10",
+     "count": 1,
+     "pages": 7,
+     "start": 114
+    },
+    {
+     "no": 12,
+     "title": "11. 선플 풍선",
+     "label": "11",
+     "count": 1,
+     "pages": 9,
+     "start": 121
+    },
+    {
+     "no": 13,
+     "title": "12. 설전도 수련관은 계속 된다",
+     "label": "12",
+     "count": 1,
+     "pages": 5,
+     "start": 130
+    }
+   ],
+   "updatedAt": 1798587844461,
+   "createdAt": 1798587844461,
+   "intro": "학용품 영상을 올리는 브이로거 해별이는 자꾸 달리는 몬스터 707의 악플에 마음을 다쳐요. 우연히 찾아간 설전도 수련관에서 악플 대항 권법을 배우며 나쁜 말에 휘둘리지 않는 법과 친구를 믿는 마음을 알아 가요.",
+   "cover": "covers/bmy9crip9vjj29.jpg"
+  },
+  {
    "id": "bmy5l0t4767sw4",
    "title": "세계 친구들을 만나는 세계 지도 이불",
    "author": "정은주 지음 / 이은지 그림",
