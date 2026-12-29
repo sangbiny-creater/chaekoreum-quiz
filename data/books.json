@@ -6395,6 +6395,85 @@
    "cover": "covers/bmy8dk4q912qn3.jpg"
   },
   {
+   "id": "bmy8g0c9a3y833",
+   "title": "낭만 강아지 봉봉 8",
+   "author": "홍민정 글, 김무연 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "수상한 개",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "뜻밖의 만남",
+     "label": "2",
+     "count": 2,
+     "pages": 10,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "백구의 비밀",
+     "label": "3",
+     "count": 2,
+     "pages": 14,
+     "start": 30
+    },
+    {
+     "no": 4,
+     "title": "첫 번째 작전",
+     "label": "4",
+     "count": 2,
+     "pages": 12,
+     "start": 44
+    },
+    {
+     "no": 5,
+     "title": "두 번째 작전",
+     "label": "5",
+     "count": 2,
+     "pages": 10,
+     "start": 56
+    },
+    {
+     "no": 6,
+     "title": "마지막 작전",
+     "label": "6",
+     "count": 2,
+     "pages": 10,
+     "start": 66
+    },
+    {
+     "no": 7,
+     "title": "봄 여름 가을 겨울",
+     "label": "7",
+     "count": 2,
+     "pages": 16,
+     "start": 76
+    },
+    {
+     "no": 8,
+     "title": "우리가 태어난 이유",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 92
+    }
+   ],
+   "updatedAt": 1798532833451,
+   "createdAt": 1798532833451,
+   "intro": "봉봉과 볼트, 너트는 편의점 마당에서 쓰레기를 뒤지는 하얀 개를 만나요. 어딘가 수상한 그 개를 다시 찾아낸 곳은 깊은 산속이었지요. 오랜만에 돌아온 톱니까지 힘을 모아 특별하고 위대한 작전을 시작하는 이야기예요.",
+   "cover": "covers/bmy8g0c9a3y833.jpg"
+  },
+  {
    "id": "bmxywfmov02ygl",
    "title": "내 맘대로 엉뚱 구구단",
    "author": "송재환 글, 윤태규 그림",
