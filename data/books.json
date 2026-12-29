@@ -25497,6 +25497,101 @@
    "cover": "covers/bmxynqj8b01qmr.jpg"
   },
   {
+   "id": "bmy7zg3u07vof7",
+   "title": "언제나 다정 죽집",
+   "author": "우신영 글, 서영 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 4,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "OPEN",
+     "label": "1",
+     "count": 1,
+     "pages": 5,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "위기의 다정 죽집",
+     "label": "2",
+     "count": 2,
+     "pages": 16,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "팥냥이의 목걸이",
+     "label": "3",
+     "count": 2,
+     "pages": 16,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "꾹꾹이의 마법",
+     "label": "4",
+     "count": 2,
+     "pages": 16,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "겨울밤의 빵 요정",
+     "label": "5",
+     "count": 2,
+     "pages": 16,
+     "start": 58
+    },
+    {
+     "no": 6,
+     "title": "동짓날의 손님들",
+     "label": "6",
+     "count": 2,
+     "pages": 16,
+     "start": 74
+    },
+    {
+     "no": 7,
+     "title": "달콤한 계획",
+     "label": "7",
+     "count": 2,
+     "pages": 16,
+     "start": 90
+    },
+    {
+     "no": 8,
+     "title": "할머니의 편지",
+     "label": "8",
+     "count": 2,
+     "pages": 12,
+     "start": 106
+    },
+    {
+     "no": 9,
+     "title": "다정한 비밀",
+     "label": "9",
+     "count": 2,
+     "pages": 20,
+     "start": 118
+    },
+    {
+     "no": 10,
+     "title": "CLOSED",
+     "label": "10",
+     "count": 1,
+     "pages": 5,
+     "start": 138
+    }
+   ],
+   "updatedAt": 1798505010792,
+   "createdAt": 1798505010792,
+   "intro": "오래된 팥죽 가게 다정 죽집이 문을 닫을 위기에 놓였어요. 말하고 움직일 수 있게 된 가마솥과 주걱, 홍두깨, 사발, 인두는 할머니를 도울 수 있을까요? 황금도깨비상을 받은 따뜻한 이야기예요.",
+   "cover": "covers/bmy7zg3u07vof7.jpg"
+  },
+  {
    "id": "bmxywtewg03j15",
    "title": "엄마 미치지 마세요",
    "author": "박현숙 글, 윤유리 그림",
