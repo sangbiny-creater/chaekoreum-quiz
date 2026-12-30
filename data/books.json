@@ -64,6 +64,29 @@
    "cover": "covers/bmxvtd825vlvi.jpg"
   },
   {
+   "id": "bmya9clov9w8vz",
+   "title": "102층 괴물 아파트",
+   "author": "백명식 글·그림",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 5,
+     "start": 10
+    }
+   ],
+   "updatedAt": 1798642603649,
+   "createdAt": 1798642603649,
+   "intro": "봄날 아침, 고양이 냥이가 구멍 속으로 쏙 사라져요. 뒤따라 들어간 수기 앞에 괴물들이 득실거리는 아파트가 나타나지요. 수기는 냥이를 찾아 한 층 한 층 올라가며 온갖 괴물을 만나요.",
+   "cover": "covers/bmya9clov9w8vz.jpg"
+  },
+  {
    "id": "bmy5oef87p5i65",
    "title": "1982 야구 소년",
    "author": "김기정 지음 / 박정은 그림",
@@ -2978,6 +3001,29 @@
    "createdAt": 1798462693703,
    "intro": "해근이는 단짝 보미를 좋아하지만 고백할 때를 놓쳐요. 보미는 5학년 태송이에게 마음을 전하고, 해근이는 반장 연두의 고백을 받지요. 엇갈린 마음속에서 다섯 아이가 저마다 자기 마음을 알아 가는 이야기예요.",
    "cover": "covers/bmy7a8tk0oxcdz.jpg"
+  },
+  {
+   "id": "bmya9yyfda43ly",
+   "title": "고양이 빌라",
+   "author": "김이삭 글, 이효선 그림",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 6,
+     "pages": 5,
+     "start": 10
+    }
+   ],
+   "updatedAt": 1798643618761,
+   "createdAt": 1798643618761,
+   "intro": "길고양이를 아끼는 할머니의 부탁으로 할아버지가 튼튼한 고양이 집 네 채를 만들어요. 공원에 놓인 고양이 빌라에 하나둘 주인이 들어오지요. 그런데 한밤중에 공원에서 비명 소리가 들려와요.",
+   "cover": "covers/bmya9yyfda43ly.jpg"
   },
   {
    "id": "bmy32rox103n59",

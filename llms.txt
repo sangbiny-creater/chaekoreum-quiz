@@ -35,6 +35,7 @@
 
 ## 독서 퀴즈가 있는 책
 - [(괄호)의 비밀](https://book.brown-crab.com/books/bmxvtd825vlvi/) — 임화선 글, 노아 그림, 13문제
+- [102층 괴물 아파트](https://book.brown-crab.com/books/bmya9clov9w8vz/) — 백명식 글·그림, 4문제
 - [1982 야구 소년](https://book.brown-crab.com/books/bmy5oef87p5i65/) — 김기정 지음 / 박정은 그림, 10문제
 - [2학년 3반 오지랖 오지영](https://book.brown-crab.com/books/bmxjz3yr4i5jyz/) — 윤정 글, 서영 그림, 15문제
 - [4학년 4춘기](https://book.brown-crab.com/books/bmy333ou203sae/) — 양승현 글, 나오미양 그림, 19문제
@@ -71,6 +72,7 @@
 - [고래를 삼킨 바다 쓰레기](https://book.brown-crab.com/books/bmxu6adh5kv3oo/) — 유다정 글, 이광익 그림, 12문제
 - [고무신 어항](https://book.brown-crab.com/books/bmxynqj8b01627/) — 유순희 글, 이로우 그림, 24문제
 - [고백 타이밍](https://book.brown-crab.com/books/bmy7a8tk0oxcdz/) — 주미경, 10문제
+- [고양이 빌라](https://book.brown-crab.com/books/bmya9yyfda43ly/) — 김이삭 글, 이효선 그림, 6문제
 - [고양이가 필요해](https://book.brown-crab.com/books/bmy32rox103n59/) — 박상기 글, 이지오 그림, 34문제
 - [고양이털 호텔](https://book.brown-crab.com/books/bmy0ydlr502p7c/) — 차율이 글, 오승민 그림, 28문제
 - [과자 나라 수학 탐험대](https://book.brown-crab.com/books/bmy5faaskltnj2/) — 김승태 글, 김정진 그림, 12문제
