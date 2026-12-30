@@ -14053,6 +14053,29 @@
    "cover": "covers/bmy5o2oywjdyhb.jpg"
   },
   {
+   "id": "bmya8xyae69fnl",
+   "title": "바퀴 달린 수박",
+   "author": "김숙분 글, 박진아 그림",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 1,
+   "count": 4,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 4,
+     "pages": 5,
+     "start": 10
+    }
+   ],
+   "updatedAt": 1798641926250,
+   "createdAt": 1798641926250,
+   "intro": "커다란 수박 한 통을 얻은 토끼가 낑낑대며 산 위로 올라가요. 친구들이 나누어 먹자고 해도 못 들은 척하지요. 그런데 굴 앞에 잠깐 내려놓은 수박이 산 아래로 대굴대굴 굴러가기 시작해요.",
+   "cover": "covers/bmya8xyae69fnl.jpg"
+  },
+  {
    "id": "bmx9tz1ar6zxjb",
    "title": "반고흐",
    "author": "글 야마모토 마사미, 그림 오즈노 유미",
@@ -26112,6 +26135,29 @@
    "createdAt": 1798207916250,
    "intro": "자기만의 비밀을 지키고 싶은 알록이는 문구점에서 본 멋진 금고가 갖고 싶어요. 그래서 달록이와 달리 용돈을 쓰지 않고 차곡차곡 모으지요. 돈을 모으고 쓰는 법을 배우는 알록달록 쌍둥이의 이야기예요.",
    "cover": "covers/bmy32iuc303j15.jpg"
+  },
+  {
+   "id": "bmya8msvypydml",
+   "title": "알롱이의 기도",
+   "author": "양정숙 글, 이순희 그림",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 6,
+     "pages": 5,
+     "start": 10
+    }
+   ],
+   "updatedAt": 1798641372094,
+   "createdAt": 1798641372094,
+   "intro": "시골 장에서 혼자 떠돌던 강아지가 다리를 저는 할아버지를 졸졸 따라가요. 할아버지와 강아지는 텃밭에서 함께 일하며 정다운 나날을 보내요. 그런데 어느 날부터 강아지의 목이 아파 와요.",
+   "cover": "covers/bmya8msvypydml.jpg"
   },
   {
    "id": "bmx9x5pjapnfkx",
