@@ -22874,6 +22874,69 @@
    "cover": "covers/bmy5soj7ldipec.jpg"
   },
   {
+   "id": "bmy9pydazhknl1",
+   "title": "신기한 맛 도깨비 식당 4",
+   "author": "김용세, 김병섭 지음 / 센개 그림",
+   "publisher": "꿈터",
+   "lang": "ko",
+   "tl": 4,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 1,
+     "pages": 2,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "다리가 붕붕 나는 맛",
+     "label": "1",
+     "count": 4,
+     "pages": 42,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "사랑의 콩깍지가 씌는 맛",
+     "label": "2",
+     "count": 3,
+     "pages": 35,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "금손이 되는 맛",
+     "label": "3",
+     "count": 3,
+     "pages": 32,
+     "start": 90
+    },
+    {
+     "no": 5,
+     "title": "꿀잠 자는 맛",
+     "label": "4",
+     "count": 2,
+     "pages": 28,
+     "start": 122
+    },
+    {
+     "no": 6,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 1,
+     "pages": 5,
+     "start": 150
+    }
+   ],
+   "updatedAt": 1798610034255,
+   "createdAt": 1798610034255,
+   "intro": "괴롭힘에 시달리는 규진이, 여자 친구를 사귀고 싶은 혁수, 친구를 시샘하는 현아, 잠 못 드는 은숙 씨가 차례로 도깨비 식당을 찾아요. 도화랑의 특별한 요리를 맛본 이들에게 어떤 일이 벌어질까요?",
+   "cover": "covers/bmy9pydazhknl1.jpg"
+  },
+  {
    "id": "bmxywoh41039rw",
    "title": "신나는 텐트 치기",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
