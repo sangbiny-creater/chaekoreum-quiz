@@ -18414,6 +18414,125 @@
    "cover": "covers/bmy9h9a8a7wjyh.jpg"
   },
   {
+   "id": "bmy9lbfy9mfr26",
+   "title": "설전도 수련관 4: 나를 존중하고 사랑하는 말하기",
+   "author": "김경미 글, 센개 그림",
+   "publisher": "슈크림북",
+   "lang": "ko",
+   "tl": 3,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 1,
+     "pages": 5,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "설전도 수련관(다시, 검정 방에서)",
+     "label": "1",
+     "count": 1,
+     "pages": 4,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "1. 너만 보고 살아",
+     "label": "2",
+     "count": 1,
+     "pages": 8,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "2. 의사 선생님 아들",
+     "label": "3",
+     "count": 1,
+     "pages": 9,
+     "start": 27
+    },
+    {
+     "no": 5,
+     "title": "3. 나와 다른 아이들",
+     "label": "4",
+     "count": 1,
+     "pages": 11,
+     "start": 36
+    },
+    {
+     "no": 6,
+     "title": "4. 설전도 수련관",
+     "label": "5",
+     "count": 1,
+     "pages": 9,
+     "start": 47
+    },
+    {
+     "no": 7,
+     "title": "5. 첫 수련",
+     "label": "6",
+     "count": 2,
+     "pages": 15,
+     "start": 56
+    },
+    {
+     "no": 8,
+     "title": "6. 너만 잘되면 돼",
+     "label": "7",
+     "count": 1,
+     "pages": 6,
+     "start": 71
+    },
+    {
+     "no": 9,
+     "title": "7. 엄마의 아바타",
+     "label": "8",
+     "count": 1,
+     "pages": 6,
+     "start": 77
+    },
+    {
+     "no": 10,
+     "title": "8. 내 마음이 먼저",
+     "label": "9",
+     "count": 1,
+     "pages": 9,
+     "start": 83
+    },
+    {
+     "no": 11,
+     "title": "9. 내 마음을 물어봐 줘",
+     "label": "10",
+     "count": 2,
+     "pages": 14,
+     "start": 92
+    },
+    {
+     "no": 12,
+     "title": "10. 엄마 아빠 기대는 중요하지 않아",
+     "label": "11",
+     "count": 2,
+     "pages": 11,
+     "start": 106
+    },
+    {
+     "no": 13,
+     "title": "11. 힘이 되는 말",
+     "label": "12",
+     "count": 1,
+     "pages": 5,
+     "start": 117
+    }
+   ],
+   "updatedAt": 1798602228919,
+   "createdAt": 1798602228919,
+   "intro": "엄마가 바라는 대로만 살아온 의선이는 하고 싶은 말을 늘 꾹 참아요. 바람에 이끌려 들어간 설전도 수련관에서 따뜻해 보이는 노란 풍선이 빨갛게 변하는 것을 보게 되지요. 내 마음을 들여다보고 말하는 법을 배우는 이야기예요.",
+   "cover": "covers/bmy9lbfy9mfr26.jpg"
+  },
+  {
    "id": "bmy5l0t4767sw4",
    "title": "세계 친구들을 만나는 세계 지도 이불",
    "author": "정은주 지음 / 이은지 그림",
