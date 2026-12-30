@@ -7417,6 +7417,29 @@
    "cover": "covers/bmxdaxzlwxjrjs.jpg"
   },
   {
+   "id": "bmyaae9agcswgt",
+   "title": "노란 주전자",
+   "author": "최일순 글·그림",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 1,
+   "count": 5,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 5,
+     "pages": 5,
+     "start": 10
+    }
+   ],
+   "updatedAt": 1798644360985,
+   "createdAt": 1798644360985,
+   "intro": "숲속에 버려진 노란 주전자를 종달새 가족이 발견해요. 몰려든 동물들은 저마다 주전자를 어떻게 쓰면 좋을지 즐거운 상상에 빠지지요. 과연 노란 주전자는 누구의 것이 될까요?",
+   "cover": "covers/bmyaae9agcswgt.jpg"
+  },
+  {
    "id": "bmy5fgseuimn89",
    "title": "노랑 학년 노랑 반 노랑 선생님",
    "author": "정진랑 글, 하연 그림",
