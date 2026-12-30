@@ -2301,6 +2301,29 @@
    "cover": "covers/bmy30rqwr03gz3.jpg"
   },
   {
+   "id": "bmyabsogjhius1",
+   "title": "거인이 감기에 걸렸다고?",
+   "author": "이미현 글",
+   "publisher": "아람북스",
+   "lang": "ko",
+   "tl": 1,
+   "count": 5,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 5,
+     "pages": 5,
+     "start": 10
+    }
+   ],
+   "updatedAt": 1798646713390,
+   "createdAt": 1798646713390,
+   "intro": "큰큰 섬에 사는 거인이 재채기를 하자 이웃 튼튼 섬이 발칵 뒤집혀요. 건강한 박사는 열기구를 타고 거인을 진찰하러 떠나지요. 신기한 쌍안경으로 들여다본 거인의 몸속에서는 어떤 일이 벌어지고 있을까요?",
+   "cover": "covers/bmyabsogjhius1.jpg"
+  },
+  {
    "id": "bmy6k9ljscbfit",
    "title": "거짓말을 했어!",
    "author": "이성률 글, 김효은 그림",
