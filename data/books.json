@@ -22937,6 +22937,69 @@
    "cover": "covers/bmy9pydazhknl1.jpg"
   },
   {
+   "id": "bmy9uoes79zg71",
+   "title": "신기한 맛 도깨비 식당 5",
+   "author": "김용세, 김병섭 지음 / 센개 그림",
+   "publisher": "꿈터",
+   "lang": "ko",
+   "tl": 4,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 1,
+     "pages": 2,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "공부가 잘 되는 맛",
+     "label": "1",
+     "count": 3,
+     "pages": 34,
+     "start": 13
+    },
+    {
+     "no": 3,
+     "title": "슬픔을 녹이는 맛",
+     "label": "2",
+     "count": 3,
+     "pages": 35,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "일주일만 젊어지는 맛",
+     "label": "3",
+     "count": 3,
+     "pages": 34,
+     "start": 82
+    },
+    {
+     "no": 5,
+     "title": "진심을 느끼는 맛",
+     "label": "4",
+     "count": 3,
+     "pages": 36,
+     "start": 116
+    },
+    {
+     "no": 6,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 1,
+     "pages": 5,
+     "start": 152
+    }
+   ],
+   "updatedAt": 1798617940284,
+   "createdAt": 1798617940284,
+   "intro": "수학 점수가 늘 제자리인 지훈이, 강아지를 떠나보낸 수아, 손녀가 걱정인 할머니, 짝사랑에 빠진 서준이가 도깨비 식당을 찾아요. 도화랑의 신기한 요리는 네 사람의 하루를 어떻게 바꿀까요?",
+   "cover": "covers/bmy9uoes79zg71.jpg"
+  },
+  {
    "id": "bmxywoh41039rw",
    "title": "신나는 텐트 치기",
    "author": "스벤 누르드크비스트 글·그림, 김경연 옮김",
