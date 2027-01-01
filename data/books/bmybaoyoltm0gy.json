@@ -1,0 +1,1153 @@
+{
+ "id": "bmybaoyoltm0gy",
+ "title": "SPY PENGUINS - the spy who loved ice cream",
+ "author": "SAM HAY",
+ "publisher": "Square Fish",
+ "lang": "en",
+ "tl": 4,
+ "count": 64,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "1",
+   "label": "1",
+   "count": 4,
+   "pages": 14,
+   "start": 2
+  },
+  {
+   "no": 2,
+   "title": "2",
+   "label": "2",
+   "count": 3,
+   "pages": 13,
+   "start": 16
+  },
+  {
+   "no": 3,
+   "title": "3",
+   "label": "3",
+   "count": 2,
+   "pages": 9,
+   "start": 29
+  },
+  {
+   "no": 4,
+   "title": "4",
+   "label": "4",
+   "count": 2,
+   "pages": 6,
+   "start": 38
+  },
+  {
+   "no": 5,
+   "title": "5",
+   "label": "5",
+   "count": 3,
+   "pages": 11,
+   "start": 44
+  },
+  {
+   "no": 6,
+   "title": "6",
+   "label": "6",
+   "count": 2,
+   "pages": 6,
+   "start": 55
+  },
+  {
+   "no": 7,
+   "title": "7",
+   "label": "7",
+   "count": 3,
+   "pages": 10,
+   "start": 61
+  },
+  {
+   "no": 8,
+   "title": "8",
+   "label": "8",
+   "count": 2,
+   "pages": 9,
+   "start": 71
+  },
+  {
+   "no": 9,
+   "title": "9",
+   "label": "9",
+   "count": 3,
+   "pages": 11,
+   "start": 80
+  },
+  {
+   "no": 10,
+   "title": "10",
+   "label": "10",
+   "count": 4,
+   "pages": 16,
+   "start": 91
+  },
+  {
+   "no": 11,
+   "title": "11",
+   "label": "11",
+   "count": 4,
+   "pages": 14,
+   "start": 107
+  },
+  {
+   "no": 12,
+   "title": "12",
+   "label": "12",
+   "count": 2,
+   "pages": 7,
+   "start": 121
+  },
+  {
+   "no": 13,
+   "title": "13",
+   "label": "13",
+   "count": 2,
+   "pages": 8,
+   "start": 128
+  },
+  {
+   "no": 14,
+   "title": "14",
+   "label": "14",
+   "count": 4,
+   "pages": 14,
+   "start": 136
+  },
+  {
+   "no": 15,
+   "title": "15",
+   "label": "15",
+   "count": 2,
+   "pages": 5,
+   "start": 150
+  },
+  {
+   "no": 16,
+   "title": "16",
+   "label": "16",
+   "count": 3,
+   "pages": 11,
+   "start": 155
+  },
+  {
+   "no": 17,
+   "title": "17",
+   "label": "17",
+   "count": 2,
+   "pages": 7,
+   "start": 166
+  },
+  {
+   "no": 18,
+   "title": "18",
+   "label": "18",
+   "count": 4,
+   "pages": 14,
+   "start": 173
+  },
+  {
+   "no": 19,
+   "title": "19",
+   "label": "19",
+   "count": 3,
+   "pages": 11,
+   "start": 187
+  },
+  {
+   "no": 20,
+   "title": "20",
+   "label": "20",
+   "count": 3,
+   "pages": 12,
+   "start": 198
+  },
+  {
+   "no": 21,
+   "title": "21",
+   "label": "21",
+   "count": 3,
+   "pages": 14,
+   "start": 210
+  },
+  {
+   "no": 22,
+   "title": "ACKNOWLEDGMENTS",
+   "label": "22",
+   "count": 4,
+   "pages": 18,
+   "start": 224
+  }
+ ],
+ "updatedAt": 1798706071203,
+ "createdAt": 1798705298325,
+ "cover": "covers/bmybaoyoltm0gy.jpg",
+ "intro": "",
+ "questions": [
+  {
+   "id": "xmybb57q0wcwd4",
+   "chapter": 1,
+   "no": 1,
+   "question": "What was the strange cloud that Jackson noticed above Mrs. Hoppy-Floppy's yard?",
+   "choices": [
+    "A flock of gulls",
+    "A group of flying spy robots",
+    "A cloud of smoke from a sled",
+    "A cloud from a laboratory"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 4
+  },
+  {
+   "id": "xmybb57q2875y0",
+   "chapter": 1,
+   "no": 2,
+   "question": "Why did Jackson's mom make the boys clean their neighbors' decks?",
+   "choices": [
+    "They refused to finish homework",
+    "They damaged their school desks",
+    "They broke a neighbor's window",
+    "They got involved in FBI business"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 5
+  },
+  {
+   "id": "xmybb57q39ibwd",
+   "chapter": 1,
+   "no": 3,
+   "question": "Why did Jackson want to finish cleaning the deck quickly?",
+   "choices": [
+    "To visit the city aquarium",
+    "To finish his visitor's guide",
+    "To attend Uncle Bryn's party",
+    "To test his dad's new game room"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 7
+  },
+  {
+   "id": "xmybb57q8gwm6c",
+   "chapter": 1,
+   "no": 7,
+   "question": "Why did Jackson want to take Hoff's camera away?",
+   "choices": [
+    "To photograph Uncle Bryn's party",
+    "To keep his photo out of the guide",
+    "To show Quigley how it worked",
+    "To take pictures for his guide"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 15
+  },
+  {
+   "id": "xmybb57q95yg29",
+   "chapter": 2,
+   "no": 1,
+   "question": "What happened when Quigley switched Jackson's skates to turbo mode?",
+   "choices": [
+    "Jackson landed in the bushes",
+    "Jackson flew over the house",
+    "Jackson crashed into a fence",
+    "Jackson caught Hoff Rockface"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 18
+  },
+  {
+   "id": "xmybb57qbd9ajo",
+   "chapter": 2,
+   "no": 3,
+   "question": "How did Mrs. Hoppy-Floppy respond after the boys damaged her fence?",
+   "choices": [
+    "She made them fix the fence",
+    "She called Jackson's mom",
+    "She let them go home",
+    "She asked them to clean again"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 22
+  },
+  {
+   "id": "xmybb57qcb50tq",
+   "chapter": 2,
+   "no": 4,
+   "question": "What was strange about Uncle Bryn and his friends at Brain Freezers?",
+   "choices": [
+    "They asked the boys to leave",
+    "They ate without responding",
+    "They argued about the party",
+    "They refused to eat ice cream"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 26
+  },
+  {
+   "id": "xmybb57qfdfhq4",
+   "chapter": 3,
+   "no": 2,
+   "question": "What did Jackson first think might explain Uncle Bryn's strange behavior?",
+   "choices": [
+    "He was avoiding his FBI boss",
+    "He was planning a surprise party",
+    "He was testing a new dessert",
+    "He was on a secret mission"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 31
+  },
+  {
+   "id": "xmybb57qilk79m",
+   "chapter": 3,
+   "no": 5,
+   "question": "What shocking news did Jackson's family hear on television?",
+   "choices": [
+    "Uncle Bryn was a robbery suspect",
+    "Uncle Bryn had caught a robber",
+    "Uncle Bryn had disappeared at sea",
+    "Uncle Bryn had left the FBI"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 37
+  },
+  {
+   "id": "xmybb57qkx3g90",
+   "chapter": 4,
+   "no": 3,
+   "question": "What did the boys discover by listening to Uncle Bryn's FBI radio?",
+   "choices": [
+    "The FBI also suspected Bryn",
+    "The FBI had cleared Bryn",
+    "The FBI had caught his double",
+    "The FBI had canceled its search"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 42
+  },
+  {
+   "id": "xmybb57qk1indi",
+   "chapter": 4,
+   "no": 4,
+   "question": "What did Jackson decide to do after hearing the FBI announcement?",
+   "choices": [
+    "Go to the cafe to meet Bryn",
+    "Go to the bank to find money",
+    "Go to FBI HQ to defend Bryn",
+    "Go to the TV station to complain"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 43
+  },
+  {
+   "id": "xmybb57qmc8irt",
+   "chapter": 5,
+   "no": 2,
+   "question": "How did the boys get permission to leave Quigley's house?",
+   "choices": [
+    "They offered to buy snacks",
+    "They offered to test a robot",
+    "They offered to visit the garage",
+    "They offered to deliver a letter"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 49
+  },
+  {
+   "id": "xmybb57qn7nmuv",
+   "chapter": 5,
+   "no": 3,
+   "question": "Why did the boys head to the jewelry store after hearing the FBI radio?",
+   "choices": [
+    "To return some missing jewels",
+    "To buy a gift for Uncle Bryn",
+    "To photograph it for homework",
+    "To catch the real robbers"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 50
+  },
+  {
+   "id": "xmybb57qorrrv7",
+   "chapter": 5,
+   "no": 5,
+   "question": "What happened when Jackson tried to stop Uncle Bryn from leaving the jewelry store?",
+   "choices": [
+    "Bryn handed him the stolen bag",
+    "Bryn stopped and explained",
+    "Bryn pushed past him and escaped",
+    "Bryn asked him to call the FBI"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 54
+  },
+  {
+   "id": "xmybb57qq6i8k7",
+   "chapter": 6,
+   "no": 2,
+   "question": "Why did Frost-Flipper reject the idea that the robber was Bryn's double?",
+   "choices": [
+    "Bryn had called her from the bank",
+    "Jackson had identified the robber",
+    "The flipper prints matched Bryn",
+    "The robber had confessed to her"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 59
+  },
+  {
+   "id": "xmybb57qrby9l7",
+   "chapter": 6,
+   "no": 4,
+   "question": "What did Jackson decide after Frost-Flipper refused to investigate his clues?",
+   "choices": [
+    "To stop investigating the robbery",
+    "To tell Hoff about the robbery",
+    "To prove Bryn's innocence himself",
+    "To believe the FBI's explanation"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 60
+  },
+  {
+   "id": "xmybb57qtj0ymp",
+   "chapter": 7,
+   "no": 2,
+   "question": "What conclusion did Jackson reach after thinking about Bryn's behavior all night?",
+   "choices": [
+    "Bryn had planned the robberies",
+    "Bryn had been replaced by a spy",
+    "Bryn had forgotten his FBI job",
+    "Bryn had been hypnotized"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 63
+  },
+  {
+   "id": "xmybb57qu05c13",
+   "chapter": 7,
+   "no": 4,
+   "question": "What excuse did the boys use to hide their investigation from Quigley's mom?",
+   "choices": [
+    "They needed to repair the robot",
+    "They needed to collect pancakes",
+    "They needed to do homework",
+    "They needed to visit Uncle Bryn"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 68
+  },
+  {
+   "id": "xmybb57qvhl3jn",
+   "chapter": 7,
+   "no": 5,
+   "question": "What news from Quigley's dad gave Jackson a new clue about the robberies?",
+   "choices": [
+    "FBI sleds were being repaired",
+    "The jewelry store had new locks",
+    "Ice cream trucks got special gear",
+    "Ice cream machines were missing"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 69
+  },
+  {
+   "id": "xmybb57qwl9jji",
+   "chapter": 8,
+   "no": 2,
+   "question": "What was strange about Victor's explanation of the cafe's award ceremony?",
+   "choices": [
+    "Victor had already sold the cafe",
+    "The cafe had actually been open",
+    "Victor had stayed at the cafe",
+    "The cafe had lost the contest"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 74
+  },
+  {
+   "id": "xmybb57qxgns3i",
+   "chapter": 8,
+   "no": 4,
+   "question": "Why did the boys want to collect the glowing ice cream carton from the trash?",
+   "choices": [
+    "To test the remaining ice cream",
+    "To return the carton to Victor",
+    "To enter an ice cream contest",
+    "To decorate their school project"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 78
+  },
+  {
+   "id": "xmybb57r0z6vcp",
+   "chapter": 9,
+   "no": 3,
+   "question": "What important evidence did Jackson recover while Quigley worked on the lock?",
+   "choices": [
+    "A tub with glowing ice cream",
+    "A bag of missing jewels",
+    "A photograph of the robbers",
+    "A cap belonging to Uncle Bryn"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 83
+  },
+  {
+   "id": "xmybb57r149ij8",
+   "chapter": 9,
+   "no": 4,
+   "question": "How did the boys escape when the dumpster was about to be emptied?",
+   "choices": [
+    "They waited for the driver to stop",
+    "They climbed down using a chain",
+    "They flew down using their hats",
+    "They jumped onto a passing sled"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 85
+  },
+  {
+   "id": "xmybb57r2f6z88",
+   "chapter": 9,
+   "no": 6,
+   "question": "What did Jackson suspect was the real purpose of the cafe award ceremony?",
+   "choices": [
+    "To advertise the cafe's milkshakes",
+    "To help Victor open another cafe",
+    "To recruit Victor as an FBI agent",
+    "To get Victor and his staff away"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 89
+  },
+  {
+   "id": "xmybb57r4frgls",
+   "chapter": 10,
+   "no": 1,
+   "question": "How did Jackson plan to enter the Frosters factory without raising suspicion?",
+   "choices": [
+    "By joining a factory tour",
+    "By pretending to deliver supplies",
+    "By following the factory guards",
+    "By riding in a milk truck"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 94
+  },
+  {
+   "id": "xmybb57r75czdk",
+   "chapter": 10,
+   "no": 5,
+   "question": "Why did Jackson give Quigley a lab coat before entering the laboratory?",
+   "choices": [
+    "To carry more ice cream tubs",
+    "To blend in with the workers",
+    "To keep his backpack dry",
+    "To protect him from the gull"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 102
+  },
+  {
+   "id": "xmybb57r8wru9v",
+   "chapter": 10,
+   "no": 6,
+   "question": "What discovery connected the secret laboratory to Uncle Bryn's strange behavior?",
+   "choices": [
+    "It stored Uncle Bryn's FBI radio",
+    "It made the same glowing ice cream",
+    "It displayed photos of Uncle Bryn",
+    "It repaired Uncle Bryn's equipment"
+   ],
+   "answer": 1,
+   "d": 3,
+   "p": 103
+  },
+  {
+   "id": "xmybb57r8zcf4z",
+   "chapter": 10,
+   "no": 7,
+   "question": "What happened when Quigley used his silent gull whistle in the laboratory?",
+   "choices": [
+    "The workers tried to catch Fluffy",
+    "The gull fell asleep on a bench",
+    "The pirate penguin left the factory",
+    "The workers searched the corridor"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 105
+  },
+  {
+   "id": "xmybb57r9681sp",
+   "chapter": 11,
+   "no": 1,
+   "question": "How did Jackson try to avoid suspicion when the pirate penguin saw him?",
+   "choices": [
+    "He pretended to repair a machine",
+    "He acted like a laboratory worker",
+    "He acted like a lost visitor",
+    "He pretended to be a security guard"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 108
+  },
+  {
+   "id": "xmybb57rb6jtz4",
+   "chapter": 11,
+   "no": 3,
+   "question": "Why did Jackson want to reach the familiar truck when it arrived at Frosters?",
+   "choices": [
+    "To ask the driver about the tour",
+    "To break Bryn's hypnotism",
+    "To drive the truck to the FBI",
+    "To look for his missing homework"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 112
+  },
+  {
+   "id": "xmybb57rcez31e",
+   "chapter": 11,
+   "no": 4,
+   "question": "What did Jackson discover inside the freezer being unloaded from the truck?",
+   "choices": [
+    "A collection of stolen jewels",
+    "A collection of stolen FBI radios",
+    "A supply of glowing ice cream",
+    "A set of laboratory machines"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 114
+  },
+  {
+   "id": "xmybb57re2p0qq",
+   "chapter": 11,
+   "no": 7,
+   "question": "What did the discovery of the jewels confirm for the boys?",
+   "choices": [
+    "Sunny had stolen the jewelry",
+    "Victor had planned the robberies",
+    "Frosters was behind the robberies",
+    "Bryn owned the ice cream factory"
+   ],
+   "answer": 2,
+   "d": 3,
+   "p": 119
+  },
+  {
+   "id": "xmybb57rfpflwx",
+   "chapter": 12,
+   "no": 2,
+   "question": "How did Thelma surprise the boys after hearing their excuse?",
+   "choices": [
+    "She searched their backpacks",
+    "She forgave them",
+    "She reported them to the FBI",
+    "She removed them from the tour"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 122
+  },
+  {
+   "id": "xmybb57rgb6thl",
+   "chapter": 12,
+   "no": 4,
+   "question": "What happened when the factory workers reached the visitor center?",
+   "choices": [
+    "They handed out new factory caps",
+    "They canceled the ice cream contest",
+    "They identified the two boys",
+    "They arrested the tour guide"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 126
+  },
+  {
+   "id": "xmybb57rhwhs3v",
+   "chapter": 13,
+   "no": 3,
+   "question": "How did Lily stop Blow Frost from grabbing Jackson near the exit?",
+   "choices": [
+    "She locked the visitor center",
+    "She began filming him",
+    "She called the police",
+    "She offered him ice cream"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 132
+  },
+  {
+   "id": "xmybb57rihtlv0",
+   "chapter": 13,
+   "no": 5,
+   "question": "Why did Jackson agree to help Lily at the pottery party despite his worries?",
+   "choices": [
+    "She had found his uncle's cap",
+    "She wanted to join the FBI",
+    "She had helped them escape",
+    "She promised to finish his guide"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 135
+  },
+  {
+   "id": "xmybb57rkz5lqe",
+   "chapter": 14,
+   "no": 3,
+   "question": "What happened to Sunny after he tasted the glowing ice cream?",
+   "choices": [
+    "He became like a zombie",
+    "He forgot how to use his tools",
+    "He fell asleep on the platform",
+    "He became frightened of heights"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 142
+  },
+  {
+   "id": "xmybb57rl2zwxe",
+   "chapter": 14,
+   "no": 4,
+   "question": "What did Jackson discover when he gave the frozen Sunny simple instructions?",
+   "choices": [
+    "Sunny refused to move at all",
+    "Sunny obeyed his commands",
+    "Sunny repeated every question",
+    "Sunny became his usual self"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 143
+  },
+  {
+   "id": "xmybb57rmpt1gb",
+   "chapter": 14,
+   "no": 6,
+   "question": "Why was Quigley relieved after Jackson questioned Sunny about the caps?",
+   "choices": [
+    "Sunny knew nothing of the crimes",
+    "Sunny had never made Frosters caps",
+    "Sunny had already contacted the FBI",
+    "Sunny had stopped working for Blow Frost"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 147
+  },
+  {
+   "id": "xmybb57rmre0ez",
+   "chapter": 14,
+   "no": 7,
+   "question": "How could Blow Frost make other penguins commit crimes without leaving his factory?",
+   "choices": [
+    "By threatening their families",
+    "By following them in a disguise",
+    "By paying them with stolen jewels",
+    "By controlling them through caps"
+   ],
+   "answer": 3,
+   "d": 3,
+   "p": 147
+  },
+  {
+   "id": "xmybb57rom6wxk",
+   "chapter": 15,
+   "no": 2,
+   "question": "What happened to Hoff when the Water Snails ride became much faster?",
+   "choices": [
+    "He asked Sunny to speed it up",
+    "He turned off the ride himself",
+    "He jumped onto another ride",
+    "He became sick on the ride"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 153
+  },
+  {
+   "id": "xmybb57rofm0xf",
+   "chapter": 15,
+   "no": 3,
+   "question": "How did Jackson learn that the ice cream's effect on Sunny was ending?",
+   "choices": [
+    "Sunny's cap began glowing green",
+    "Sunny started repeating commands",
+    "Sunny stopped obeying commands",
+    "Sunny asked for more ice cream"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 154
+  },
+  {
+   "id": "xmybb57rqix2i8",
+   "chapter": 16,
+   "no": 2,
+   "question": "Why was Jackson especially worried about Uncle Bryn entering Waddles?",
+   "choices": [
+    "His mom worked as a detective",
+    "His teacher was buying ice cream",
+    "His dad was repairing the store",
+    "His sister owned the jewelry shop"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 157
+  },
+  {
+   "id": "xmybb57rq2awug",
+   "chapter": 16,
+   "no": 3,
+   "question": "What did Quigley realize after noticing an antenna on the truck?",
+   "choices": [
+    "The truck might carry more jewels",
+    "The truck might be out of fuel",
+    "The truck might belong to the FBI",
+    "The truck might control Bryn"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 159
+  },
+  {
+   "id": "xmybb57rrv63s5",
+   "chapter": 16,
+   "no": 6,
+   "question": "What was the boys' plan for Quigley's Barf Bubbles?",
+   "choices": [
+    "To hide the truck from view",
+    "To make the criminals fall asleep",
+    "To make the criminals leave",
+    "To wake Bryn from his trance"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 164
+  },
+  {
+   "id": "xmybb57rsgdser",
+   "chapter": 17,
+   "no": 1,
+   "question": "Why did Lily ask the hatchlings to sing beside the ice cream truck?",
+   "choices": [
+    "To invite the criminals to dance",
+    "To warn Bryn about the robbery",
+    "To attract the FBI agents",
+    "To make the criminals open up"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 166
+  },
+  {
+   "id": "xmybb57rtr68en",
+   "chapter": 17,
+   "no": 4,
+   "question": "What happened when Jackson spoke to Uncle Bryn from the control hub?",
+   "choices": [
+    "Bryn removed his cap",
+    "Bryn contacted his FBI boss",
+    "Bryn lost control of his actions",
+    "Bryn returned the stolen cash"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 170
+  },
+  {
+   "id": "xmybb57rumqfl8",
+   "chapter": 18,
+   "no": 2,
+   "question": "What did Jackson ask Uncle Bryn to do when the criminals attacked the boys?",
+   "choices": [
+    "Call the Frosters control room",
+    "Return to the department store",
+    "Drive the truck to the factory",
+    "Capture the Frosters criminals"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 174
+  },
+  {
+   "id": "xmybb57rvmle7w",
+   "chapter": 18,
+   "no": 4,
+   "question": "How did Quigley help Jackson get the truck moving?",
+   "choices": [
+    "He called Sunny for instructions",
+    "He asked Uncle Bryn to teach him",
+    "He found a driving video online",
+    "He used his remote to drive it"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 178
+  },
+  {
+   "id": "xmybb57rw5xz3b",
+   "chapter": 18,
+   "no": 6,
+   "question": "Why did Jackson change his escape plan after hearing Frosters on the radio?",
+   "choices": [
+    "To ask Sunny to repair the truck",
+    "To lead the FBI to Blow Frost",
+    "To hide the truck from the FBI",
+    "To collect more ice cream for Bryn"
+   ],
+   "answer": 1,
+   "d": 3,
+   "p": 182
+  },
+  {
+   "id": "xmybb57rxhjymq",
+   "chapter": 18,
+   "no": 7,
+   "question": "What solution did Quigley suggest when roadwork blocked their escape?",
+   "choices": [
+    "Leave the truck and run away",
+    "Hide behind the stopped vehicles",
+    "Try the truck's hopper gear",
+    "Wait for the roadwork to finish"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 185
+  },
+  {
+   "id": "xmybb57ry7hzs2",
+   "chapter": 19,
+   "no": 3,
+   "question": "What crime did Jackson accuse Blow Frost of at the loading dock?",
+   "choices": [
+    "Destroying the town's jewelry stores",
+    "Turning penguins into robbers",
+    "Stealing the FBI's secret radios",
+    "Selling stolen factory equipment"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 193
+  },
+  {
+   "id": "xmybb57rzuv9s9",
+   "chapter": 19,
+   "no": 4,
+   "question": "What was Blow Frost planning to do with the money from his robberies?",
+   "choices": [
+    "Buy all the shops in town",
+    "Purchase the city's museum",
+    "Build more ice cream factories",
+    "Hire more FBI agents"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 193
+  },
+  {
+   "id": "xmybb57s0qeidh",
+   "chapter": 19,
+   "no": 6,
+   "question": "How did Jackson's plan to bring the FBI to Frosters turn out at first?",
+   "choices": [
+    "The FBI rewarded the two boys",
+    "The FBI arrested Uncle Bryn",
+    "The FBI arrested Blow Frost",
+    "The FBI searched the secret lab"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 196
+  },
+  {
+   "id": "xmybb57s2zjnha",
+   "chapter": 20,
+   "no": 5,
+   "question": "What happened after Blow Frost actually ate the special ice cream?",
+   "choices": [
+    "He froze and obeyed Jackson",
+    "He ran away from the FBI",
+    "He became angry with his workers",
+    "He fell asleep in his office"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 205
+  },
+  {
+   "id": "xmybb57s2gz3yo",
+   "chapter": 20,
+   "no": 6,
+   "question": "What did Blow Frost reveal about the missing money and jewels?",
+   "choices": [
+    "They were hidden at Brain Freezers",
+    "They were hidden at the fairground",
+    "They were hidden in Bryn's house",
+    "They were hidden in his office"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 206
+  },
+  {
+   "id": "xmybb57s30ei05",
+   "chapter": 20,
+   "no": 7,
+   "question": "How did Frost-Flipper's attitude toward Jackson and Quigley change after the confession?",
+   "choices": [
+    "She admitted they were right",
+    "She refused to release Uncle Bryn",
+    "She blamed them for the robbery",
+    "She ordered them to leave town"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 207
+  },
+  {
+   "id": "xmybb57s5ai07q",
+   "chapter": 21,
+   "no": 4,
+   "question": "Why did Jackson and Quigley pay for the hatchlings' ice cream?",
+   "choices": [
+    "To finish their school project",
+    "To thank them for their help",
+    "To advertise Sunny's inventions",
+    "To enter Victor's dessert contest"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 213
+  },
+  {
+   "id": "xmybb57s63o5kg",
+   "chapter": 21,
+   "no": 6,
+   "question": "What problem did Jackson solve by giving instructions to the hypnotized Hoff?",
+   "choices": [
+    "Hoff paid for all the ice cream",
+    "Hoff deleted the boys' photos",
+    "Hoff repaired the boys' skates",
+    "Hoff completed the boys' homework"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 219
+  },
+  {
+   "id": "xmybb57s7xn8s4",
+   "chapter": 21,
+   "no": 8,
+   "question": "What did the boys still hope to achieve after solving the ice cream mystery?",
+   "choices": [
+    "Stop using secret-agent gadgets",
+    "Show the FBI it needed them",
+    "Take over the Frosters factory",
+    "Become professional ice cream makers"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 222
+  },
+  {
+   "id": "xmybb57s9erqp6",
+   "chapter": 22,
+   "no": 4,
+   "question": "What lesson about good writing did Sam Hay learn from her journalism teacher?",
+   "choices": [
+    "Fewer words can have more impact",
+    "Difficult words make stories clearer",
+    "Longer descriptions are better",
+    "Every story needs more characters"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 228
+  },
+  {
+   "id": "xmybb57sa7inop",
+   "chapter": 22,
+   "no": 5,
+   "question": "Why was Jackson nervous about helping Sunny with the museum exhibits in the next adventure?",
+   "choices": [
+    "Sunny's inventions often went wrong",
+    "Sunny disliked working with children",
+    "Sunny wanted Jackson to leave",
+    "Sunny had lost the museum keys"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 233
+  },
+  {
+   "id": "xmybb57sbo7i8n",
+   "chapter": 22,
+   "no": 6,
+   "question": "What happened when Quigley tried to make the mechanical mammoth quieter?",
+   "choices": [
+    "It stopped moving completely",
+    "It began playing music",
+    "It returned to its display stand",
+    "It began moving through the hall"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 234
+  },
+  {
+   "id": "xmybb57sdwyx71",
+   "chapter": 22,
+   "no": 9,
+   "question": "What new mission did Jackson and Quigley want to begin after hearing the FBI radio at the museum?",
+   "choices": [
+    "Find Uncle Bryn's missing radio",
+    "Find a stolen mammoth model",
+    "Find an escaped criminal",
+    "Find the missing Golden Egg"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 241
+  }
+ ]
+}

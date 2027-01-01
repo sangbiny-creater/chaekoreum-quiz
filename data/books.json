@@ -989,6 +989,372 @@
    "cover": "covers/bmx39xat7sgr1q.jpg"
   },
   {
+   "id": "bmybano20c7et6",
+   "title": "SPY PENGUINS",
+   "author": "SAM HAY",
+   "publisher": "Square Fish",
+   "lang": "en",
+   "tl": 4,
+   "count": 62,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1",
+     "label": "1",
+     "count": 3,
+     "pages": 14,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "2",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "3",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "4",
+     "label": "4",
+     "count": 3,
+     "pages": 10,
+     "start": 37
+    },
+    {
+     "no": 5,
+     "title": "5",
+     "label": "5",
+     "count": 3,
+     "pages": 13,
+     "start": 47
+    },
+    {
+     "no": 6,
+     "title": "6",
+     "label": "6",
+     "count": 4,
+     "pages": 13,
+     "start": 60
+    },
+    {
+     "no": 7,
+     "title": "7",
+     "label": "7",
+     "count": 2,
+     "pages": 8,
+     "start": 73
+    },
+    {
+     "no": 8,
+     "title": "8",
+     "label": "8",
+     "count": 3,
+     "pages": 11,
+     "start": 81
+    },
+    {
+     "no": 9,
+     "title": "9",
+     "label": "9",
+     "count": 4,
+     "pages": 15,
+     "start": 92
+    },
+    {
+     "no": 10,
+     "title": "10",
+     "label": "10",
+     "count": 4,
+     "pages": 12,
+     "start": 107
+    },
+    {
+     "no": 11,
+     "title": "11",
+     "label": "11",
+     "count": 3,
+     "pages": 11,
+     "start": 119
+    },
+    {
+     "no": 12,
+     "title": "12",
+     "label": "12",
+     "count": 4,
+     "pages": 18,
+     "start": 130
+    },
+    {
+     "no": 13,
+     "title": "13",
+     "label": "13",
+     "count": 4,
+     "pages": 14,
+     "start": 148
+    },
+    {
+     "no": 14,
+     "title": "14",
+     "label": "14",
+     "count": 3,
+     "pages": 11,
+     "start": 162
+    },
+    {
+     "no": 15,
+     "title": "15",
+     "label": "15",
+     "count": 2,
+     "pages": 8,
+     "start": 173
+    },
+    {
+     "no": 16,
+     "title": "16",
+     "label": "16",
+     "count": 2,
+     "pages": 9,
+     "start": 181
+    },
+    {
+     "no": 17,
+     "title": "17",
+     "label": "17",
+     "count": 2,
+     "pages": 8,
+     "start": 190
+    },
+    {
+     "no": 18,
+     "title": "18",
+     "label": "18",
+     "count": 4,
+     "pages": 15,
+     "start": 198
+    },
+    {
+     "no": 19,
+     "title": "19",
+     "label": "19",
+     "count": 3,
+     "pages": 12,
+     "start": 213
+    },
+    {
+     "no": 20,
+     "title": "acknowledgments",
+     "label": "20",
+     "count": 4,
+     "pages": 20,
+     "start": 225
+    }
+   ],
+   "updatedAt": 1798705862066,
+   "createdAt": 1798705237896,
+   "cover": "covers/bmybano20c7et6.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmybaoyoltm0gy",
+   "title": "SPY PENGUINS - the spy who loved ice cream",
+   "author": "SAM HAY",
+   "publisher": "Square Fish",
+   "lang": "en",
+   "tl": 4,
+   "count": 64,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1",
+     "label": "1",
+     "count": 4,
+     "pages": 14,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "2",
+     "label": "2",
+     "count": 3,
+     "pages": 13,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "3",
+     "label": "3",
+     "count": 2,
+     "pages": 9,
+     "start": 29
+    },
+    {
+     "no": 4,
+     "title": "4",
+     "label": "4",
+     "count": 2,
+     "pages": 6,
+     "start": 38
+    },
+    {
+     "no": 5,
+     "title": "5",
+     "label": "5",
+     "count": 3,
+     "pages": 11,
+     "start": 44
+    },
+    {
+     "no": 6,
+     "title": "6",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 55
+    },
+    {
+     "no": 7,
+     "title": "7",
+     "label": "7",
+     "count": 3,
+     "pages": 10,
+     "start": 61
+    },
+    {
+     "no": 8,
+     "title": "8",
+     "label": "8",
+     "count": 2,
+     "pages": 9,
+     "start": 71
+    },
+    {
+     "no": 9,
+     "title": "9",
+     "label": "9",
+     "count": 3,
+     "pages": 11,
+     "start": 80
+    },
+    {
+     "no": 10,
+     "title": "10",
+     "label": "10",
+     "count": 4,
+     "pages": 16,
+     "start": 91
+    },
+    {
+     "no": 11,
+     "title": "11",
+     "label": "11",
+     "count": 4,
+     "pages": 14,
+     "start": 107
+    },
+    {
+     "no": 12,
+     "title": "12",
+     "label": "12",
+     "count": 2,
+     "pages": 7,
+     "start": 121
+    },
+    {
+     "no": 13,
+     "title": "13",
+     "label": "13",
+     "count": 2,
+     "pages": 8,
+     "start": 128
+    },
+    {
+     "no": 14,
+     "title": "14",
+     "label": "14",
+     "count": 4,
+     "pages": 14,
+     "start": 136
+    },
+    {
+     "no": 15,
+     "title": "15",
+     "label": "15",
+     "count": 2,
+     "pages": 5,
+     "start": 150
+    },
+    {
+     "no": 16,
+     "title": "16",
+     "label": "16",
+     "count": 3,
+     "pages": 11,
+     "start": 155
+    },
+    {
+     "no": 17,
+     "title": "17",
+     "label": "17",
+     "count": 2,
+     "pages": 7,
+     "start": 166
+    },
+    {
+     "no": 18,
+     "title": "18",
+     "label": "18",
+     "count": 4,
+     "pages": 14,
+     "start": 173
+    },
+    {
+     "no": 19,
+     "title": "19",
+     "label": "19",
+     "count": 3,
+     "pages": 11,
+     "start": 187
+    },
+    {
+     "no": 20,
+     "title": "20",
+     "label": "20",
+     "count": 3,
+     "pages": 12,
+     "start": 198
+    },
+    {
+     "no": 21,
+     "title": "21",
+     "label": "21",
+     "count": 3,
+     "pages": 14,
+     "start": 210
+    },
+    {
+     "no": 22,
+     "title": "ACKNOWLEDGMENTS",
+     "label": "22",
+     "count": 4,
+     "pages": 18,
+     "start": 224
+    }
+   ],
+   "updatedAt": 1798706071203,
+   "createdAt": 1798705298325,
+   "cover": "covers/bmybaoyoltm0gy.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmx37erx2iq0p0",
    "title": "Soupy Saturdays with the Pain and the Great One",
    "author": "Judy Blume",
@@ -2936,7 +3302,7 @@
    "author": "주미경",
    "publisher": "키다리",
    "lang": "ko",
-   "tl": 4,
+   "tl": 1,
    "count": 10,
    "chapters": [
     {
@@ -3316,6 +3682,1986 @@
    "createdAt": 1798350222899,
    "intro": "수학 학원에 가기 싫던 민정이와 혜지가 새로 생긴 과자 가게에 들어갔다가 과자 나라에 갇혀요. 쿠키 집사가 내는 수학 미션을 풀어야 집에 갈 수 있지요. 두 친구가 과자로 수와 셈의 원리를 깨쳐 가는 이야기예요.",
    "cover": "covers/bmy5faaskltnj2.jpg"
+  },
+  {
+   "id": "bmyblmrc0t7ztq",
+   "title": "과학 뒤집기10 - 전통과학",
+   "author": "신현진 글, 마이신 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 35,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "한옥에 숨겨진 과학",
+     "label": "1",
+     "count": 8,
+     "pages": 22,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "역사 속 빛나는 과학",
+     "label": "2",
+     "count": 6,
+     "pages": 22,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "하늘을 알고 땅을 알고",
+     "label": "3",
+     "count": 6,
+     "pages": 24,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "농업에도 전쟁에도",
+     "label": "4",
+     "count": 7,
+     "pages": 26,
+     "start": 71
+    },
+    {
+     "no": 5,
+     "title": "옛 생활 속 과학",
+     "label": "5",
+     "count": 8,
+     "pages": 22,
+     "start": 97
+    }
+   ],
+   "updatedAt": 1798764546097,
+   "createdAt": 1798723671264,
+   "cover": "covers/bmyblmrc0t7ztq.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyblnf8cvokt6",
+   "title": "과학 뒤집기11 - 작은생물",
+   "author": "김경민, 박빛나 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 30,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "집 주위에 사는 작은 친구들",
+     "label": "1",
+     "count": 6,
+     "pages": 15,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "풀밭과 숲속의 친구들",
+     "label": "2",
+     "count": 6,
+     "pages": 26,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "물에 사는 작은 생물",
+     "label": "3",
+     "count": 6,
+     "pages": 26,
+     "start": 45
+    },
+    {
+     "no": 4,
+     "title": "갯벌에 사는 생물",
+     "label": "4",
+     "count": 5,
+     "pages": 26,
+     "start": 71
+    },
+    {
+     "no": 5,
+     "title": "가장 작은 생물",
+     "label": "5",
+     "count": 7,
+     "pages": 18,
+     "start": 97
+    }
+   ],
+   "updatedAt": 1798764824437,
+   "createdAt": 1798723702237,
+   "cover": "covers/bmyblnf8cvokt6.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyblo30l1i5uo",
+   "title": "과학 뒤집기12 - 연소와 소화",
+   "author": "박가영 글, 김린 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "불과 생활",
+     "label": "1",
+     "count": 2,
+     "pages": 8,
+     "start": 13
+    },
+    {
+     "no": 2,
+     "title": "연소의 조건",
+     "label": "2",
+     "count": 7,
+     "pages": 22,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "연소 후 생성물",
+     "label": "3",
+     "count": 6,
+     "pages": 20,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "우리 몸의 연소",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 63
+    },
+    {
+     "no": 5,
+     "title": "화재와 소화",
+     "label": "5",
+     "count": 6,
+     "pages": 20,
+     "start": 75
+    }
+   ],
+   "updatedAt": 1798765012492,
+   "createdAt": 1798723733061,
+   "cover": "covers/bmyblo30l1i5uo.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyblop55y3ra9",
+   "title": "과학 뒤집기13 - 자석",
+   "author": "이안 글, 박은혜 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "자석이 뭐예요?",
+     "label": "1",
+     "count": 7,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "자석과 자석",
+     "label": "2",
+     "count": 5,
+     "pages": 22,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "나침반과 지구 자기장",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "전자석의 원리",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "자석과 생활",
+     "label": "5",
+     "count": 4,
+     "pages": 20,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798775459548,
+   "createdAt": 1798723761737,
+   "cover": "covers/bmyblop55y3ra9.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyblp8gx6t5xn",
+   "title": "과학 뒤집기14 - 날씨",
+   "author": "신방실 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "변덕쟁이 날씨 예측",
+     "label": "1",
+     "count": 7,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "바람의 원리",
+     "label": "2",
+     "count": 7,
+     "pages": 24,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "거대한 물탱크, 하늘",
+     "label": "3",
+     "count": 6,
+     "pages": 24,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "무서운 태풍의 위력",
+     "label": "4",
+     "count": 7,
+     "pages": 24,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "미래 경쟁력, 날씨",
+     "label": "5",
+     "count": 5,
+     "pages": 24,
+     "start": 103
+    }
+   ],
+   "updatedAt": 1798775759073,
+   "createdAt": 1798723786785,
+   "cover": "covers/bmyblp8gx6t5xn.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycaa43oq2tpl",
+   "title": "과학 뒤집기15 - 요리 과학",
+   "author": "이안 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 31,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "맛있는 밥과 끓는점의 관계",
+     "label": "1",
+     "count": 7,
+     "pages": 24,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "발효 음식에 담긴 과학",
+     "label": "2",
+     "count": 6,
+     "pages": 26,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "산성 음식과 염기성 음식",
+     "label": "3",
+     "count": 7,
+     "pages": 22,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "물과 얼음이 만든 요리",
+     "label": "4",
+     "count": 6,
+     "pages": 24,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "우리 몸을 살리는 음식",
+     "label": "5",
+     "count": 5,
+     "pages": 24,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798777751520,
+   "createdAt": 1798765071684,
+   "cover": "covers/bmycaa43oq2tpl.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycgj3icso92t",
+   "title": "과학 뒤집기16 - 물에 사는 동물",
+   "author": "도엽 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 29,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "물속에 사는 동물",
+     "label": "1",
+     "count": 6,
+     "pages": 24,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "물에 사는 동물의 한살이",
+     "label": "2",
+     "count": 5,
+     "pages": 24,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "강과 호수에 사는 동물",
+     "label": "3",
+     "count": 7,
+     "pages": 30,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "바다에 사는 동물",
+     "label": "4",
+     "count": 6,
+     "pages": 32,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "신기한 물속 동물",
+     "label": "5",
+     "count": 5,
+     "pages": 26,
+     "start": 113
+    }
+   ],
+   "updatedAt": 1798776405820,
+   "createdAt": 1798775568516,
+   "cover": "covers/bmycgj3icso92t.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmych3v9l9ptb3",
+   "title": "과학 뒤집기17 - 산과 염기",
+   "author": "천지혜 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "산과 염기의 pH",
+     "label": "1",
+     "count": 6,
+     "pages": 20,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "천연 지시약 만들기",
+     "label": "2",
+     "count": 4,
+     "pages": 20,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "산성 물질의 종류와 특성",
+     "label": "3",
+     "count": 5,
+     "pages": 22,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "염기성 물질의 종류와 특성",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 65
+    },
+    {
+     "no": 5,
+     "title": "산과 염기의 중화 반응",
+     "label": "5",
+     "count": 5,
+     "pages": 22,
+     "start": 89
+    }
+   ],
+   "updatedAt": 1798777278133,
+   "createdAt": 1798776537609,
+   "cover": "covers/bmych3v9l9ptb3.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmych6t49vc4m1",
+   "title": "과학 뒤집기18 - 전기",
+   "author": "김이슬, 김나경 글, 이국현 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 29,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전기란 무엇일까?",
+     "label": "1",
+     "count": 5,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "전기와 에너지",
+     "label": "2",
+     "count": 6,
+     "pages": 26,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "직류와 교류의 원리",
+     "label": "3",
+     "count": 6,
+     "pages": 22,
+     "start": 57
+    },
+    {
+     "no": 4,
+     "title": "전기의 올바른 사용",
+     "label": "4",
+     "count": 7,
+     "pages": 20,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "직렬과 병렬의 차이",
+     "label": "5",
+     "count": 5,
+     "pages": 20,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798778056704,
+   "createdAt": 1798776674793,
+   "cover": "covers/bmych6t49vc4m1.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmychxj4krujj6",
+   "title": "과학 뒤집기19 - 암석",
+   "author": "백은영 글, 정주연 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 27,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "마그마가 변신한 화성암",
+     "label": "1",
+     "count": 5,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "쌓여서 만들어진 퇴적암",
+     "label": "2",
+     "count": 7,
+     "pages": 32,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "성질이 변해서 변성암",
+     "label": "3",
+     "count": 5,
+     "pages": 24,
+     "start": 61
+    },
+    {
+     "no": 4,
+     "title": "최고의 보석과 수은",
+     "label": "4",
+     "count": 5,
+     "pages": 25,
+     "start": 85
+    },
+    {
+     "no": 5,
+     "title": "생활 속 광물과 암석",
+     "label": "5",
+     "count": 5,
+     "pages": 21,
+     "start": 110
+    }
+   ],
+   "updatedAt": 1798778370730,
+   "createdAt": 1798777921556,
+   "cover": "covers/bmychxj4krujj6.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmybfqftz5yk3s",
+   "title": "과학 뒤집기2 - 혼합물",
+   "author": "천지혜 글, 송종근 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 35,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "혼합물이란?",
+     "label": "1",
+     "count": 8,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "액체 혼합물의 분리",
+     "label": "2",
+     "count": 7,
+     "pages": 20,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "섞이지 않는 액체의 분리",
+     "label": "3",
+     "count": 7,
+     "pages": 20,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "두부 속 혼합물의 비밀",
+     "label": "4",
+     "count": 6,
+     "pages": 20,
+     "start": 71
+    },
+    {
+     "no": 5,
+     "title": "생활 속 혼합물 이야기",
+     "label": "5",
+     "count": 7,
+     "pages": 20,
+     "start": 91
+    }
+   ],
+   "updatedAt": 1798723597297,
+   "createdAt": 1798713765287,
+   "cover": "covers/bmybfqftz5yk3s.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyci37q5o3lts",
+   "title": "과학 뒤집기20 - 로봇",
+   "author": "김수경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "사이보그는 인간일까?",
+     "label": "1",
+     "count": 5,
+     "pages": 24,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "로봇의 역사",
+     "label": "2",
+     "count": 5,
+     "pages": 22,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "여러 가지 로봇",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 49
+    },
+    {
+     "no": 4,
+     "title": "로봇 공학과 인공 지능",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 71
+    },
+    {
+     "no": 5,
+     "title": "로봇과 함께하는 미래",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 93
+    }
+   ],
+   "updatedAt": 1798778438118,
+   "createdAt": 1798778186717,
+   "cover": "covers/bmyci37q5o3lts.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycia6cyqw173",
+   "title": "과학 뒤집기21 - 땅에 사는 동물",
+   "author": "김정훈 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "동물의 분류",
+     "label": "1",
+     "count": 6,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "초식 동물과 육식 동물",
+     "label": "2",
+     "count": 5,
+     "pages": 24,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "동물들의 서식지",
+     "label": "3",
+     "count": 5,
+     "pages": 28,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "짝짓기와 아기 동물들",
+     "label": "4",
+     "count": 5,
+     "pages": 26,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "멸종과 보호",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798778869021,
+   "createdAt": 1798778511538,
+   "cover": "covers/bmycia6cyqw173.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycicz0yc3rjd",
+   "title": "과학 뒤집기23 - 중력",
+   "author": "김맑암 글, 심은지 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "지구의 중력",
+     "label": "1",
+     "count": 5,
+     "pages": 24,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "질량과 무게 중심",
+     "label": "2",
+     "count": 5,
+     "pages": 24,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "저중력 행성과 블랙홀",
+     "label": "3",
+     "count": 5,
+     "pages": 28,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "고중력 행성의 특징",
+     "label": "4",
+     "count": 5,
+     "pages": 24,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "무중력과 자유 낙하",
+     "label": "5",
+     "count": 5,
+     "pages": 20,
+     "start": 103
+    }
+   ],
+   "updatedAt": 1798779096380,
+   "createdAt": 1798778642002,
+   "cover": "covers/bmycicz0yc3rjd.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycij3sja6n05",
+   "title": "과학 뒤집기24 - 흙과 모래",
+   "author": "장문수 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "흙의 성질",
+     "label": "1",
+     "count": 5,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "지층의 변화",
+     "label": "2",
+     "count": 6,
+     "pages": 24,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "바닷가 지형",
+     "label": "3",
+     "count": 5,
+     "pages": 22,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "강가의 지형",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "바다 밑 지형",
+     "label": "5",
+     "count": 5,
+     "pages": 20,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798779496298,
+   "createdAt": 1798778928115,
+   "cover": "covers/bmycij3sja6n05.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyciqyd4stiiu",
+   "title": "과학 뒤집기25 - 통신",
+   "author": "송은영 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 23,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "통신이란 무엇일까?",
+     "label": "1",
+     "count": 5,
+     "pages": 24,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "전파를 이용한 통신",
+     "label": "2",
+     "count": 5,
+     "pages": 22,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "전자파의 영향",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 49
+    },
+    {
+     "no": 4,
+     "title": "생활 속 전자파",
+     "label": "4",
+     "count": 4,
+     "pages": 21,
+     "start": 69
+    },
+    {
+     "no": 5,
+     "title": "미래로 향하는 통신",
+     "label": "5",
+     "count": 5,
+     "pages": 21,
+     "start": 90
+    }
+   ],
+   "updatedAt": 1798779579579,
+   "createdAt": 1798779294328,
+   "cover": "covers/bmyciqyd4stiiu.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycko9myhrxkh",
+   "title": "과학 뒤집기26 - 곤충",
+   "author": "백은영 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "다양한 곤충의 세계",
+     "label": "1",
+     "count": 4,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "곤충의 몸 구조",
+     "label": "2",
+     "count": 4,
+     "pages": 28,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "곤충의 짝짓기와 탈바꿈",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "곤충이 살아가는 방법",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 83
+    },
+    {
+     "no": 5,
+     "title": "곤충의 먹이 사슬",
+     "label": "5",
+     "count": 4,
+     "pages": 30,
+     "start": 109
+    }
+   ],
+   "updatedAt": 1798782795341,
+   "createdAt": 1798782528202,
+   "cover": "covers/bmycko9myhrxkh.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyckriwph05p7",
+   "title": "과학 뒤집기27 - 용해와 용액",
+   "author": "김민경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "용액이란?",
+     "label": "1",
+     "count": 5,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "엄마의 루비 구두",
+     "label": "2",
+     "count": 5,
+     "pages": 16,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "설탕 도둑을 찾아라!",
+     "label": "3",
+     "count": 5,
+     "pages": 22,
+     "start": 45
+    },
+    {
+     "no": 4,
+     "title": "사라진 설탕, 되돌아오다",
+     "label": "4",
+     "count": 4,
+     "pages": 14,
+     "start": 67
+    },
+    {
+     "no": 5,
+     "title": "무지개를 만들어라",
+     "label": "5",
+     "count": 6,
+     "pages": 18,
+     "start": 81
+    }
+   ],
+   "updatedAt": 1798783019690,
+   "createdAt": 1798782680185,
+   "cover": "covers/bmyckriwph05p7.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyckva0upwont",
+   "title": "과학 뒤집기28 - 속력",
+   "author": "김종인, 김경희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 29,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "운동이란?",
+     "label": "1",
+     "count": 5,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "속력과 속도",
+     "label": "2",
+     "count": 7,
+     "pages": 28,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "관성과 가속도",
+     "label": "3",
+     "count": 6,
+     "pages": 22,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "여러 가지 힘",
+     "label": "4",
+     "count": 6,
+     "pages": 25,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "여러 교통수단의 속력",
+     "label": "5",
+     "count": 5,
+     "pages": 21,
+     "start": 106
+    }
+   ],
+   "updatedAt": 1798783252468,
+   "createdAt": 1798782855295,
+   "cover": "covers/bmyckva0upwont.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmybh650gbi3uf",
+   "title": "과학 뒤집기3 - 거울과 렌즈",
+   "author": "노지영 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "빛과 물체의 만남",
+     "label": "1",
+     "count": 6,
+     "pages": 24,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "빛과 렌즈의 세계",
+     "label": "2",
+     "count": 7,
+     "pages": 26,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "여러 가지 신기한 거울",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "각도와 반사의 비밀",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "렌즈와 거울의 활용",
+     "label": "5",
+     "count": 7,
+     "pages": 22,
+     "start": 97
+    }
+   ],
+   "updatedAt": 1798717226277,
+   "createdAt": 1798716177376,
+   "cover": "covers/bmybh650gbi3uf.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycl06glgbacp",
+   "title": "과학 뒤집기31 - 공룡",
+   "author": "박지은 글, 플러그 그림",
+   "publisher": "서우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "공룡의 분류",
+     "label": "1",
+     "count": 4,
+     "pages": 24,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "공룡들의 천국, 중생대",
+     "label": "2",
+     "count": 5,
+     "pages": 24,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "한반도 공룡들",
+     "label": "3",
+     "count": 5,
+     "pages": 28,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "백악기 공룡들",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "멸종된 공룡들",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 103
+    }
+   ],
+   "updatedAt": 1798783472879,
+   "createdAt": 1798783083957,
+   "cover": "covers/bmycl06glgbacp.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycl9fp5k4nxx",
+   "title": "과학 뒤집기32 -기체",
+   "author": "이영민 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 23,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "공기와 기체",
+     "label": "1",
+     "count": 6,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "기체의 성질",
+     "label": "2",
+     "count": 5,
+     "pages": 22,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "산소와 이산화탄소",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "우리 주변의 다양한 기체",
+     "label": "4",
+     "count": 4,
+     "pages": 18,
+     "start": 73
+    },
+    {
+     "no": 5,
+     "title": "지구의 대기 오염",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 91
+    }
+   ],
+   "updatedAt": 1798783811258,
+   "createdAt": 1798783515833,
+   "cover": "covers/bmycl9fp5k4nxx.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycn6whr070wq",
+   "title": "과학 뒤집기33 - 에너지",
+   "author": "전민희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "물체를 움직이는 힘",
+     "label": "1",
+     "count": 4,
+     "pages": 30,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "에너지란 무엇인가?",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 33
+    },
+    {
+     "no": 3,
+     "title": "생활 속 다양한 에너지",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 49
+    },
+    {
+     "no": 4,
+     "title": "에너지의 역사",
+     "label": "4",
+     "count": 4,
+     "pages": 16,
+     "start": 69
+    },
+    {
+     "no": 5,
+     "title": "미래의 에너지",
+     "label": "5",
+     "count": 4,
+     "pages": 26,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1798786990245,
+   "createdAt": 1798786756863,
+   "cover": "covers/bmycn6whr070wq.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycn9ry5911mn",
+   "title": "과학 뒤집기34 - 태양계",
+   "author": "박소영 글, 김세영 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "태양계란?",
+     "label": "1",
+     "count": 4,
+     "pages": 20,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "태양의 특징",
+     "label": "2",
+     "count": 4,
+     "pages": 14,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "태양계 행성의 특성",
+     "label": "3",
+     "count": 4,
+     "pages": 30,
+     "start": 37
+    },
+    {
+     "no": 4,
+     "title": "우주 탐사의 역사",
+     "label": "4",
+     "count": 4,
+     "pages": 18,
+     "start": 67
+    },
+    {
+     "no": 5,
+     "title": "우주인의 생활",
+     "label": "5",
+     "count": 4,
+     "pages": 14,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1798787181233,
+   "createdAt": 1798786890941,
+   "cover": "covers/bmycn9ry5911mn.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycnd4uax2o4t",
+   "title": "과학 뒤집기35-빛과 색",
+   "author": "우현승 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "색이 생기는 원리",
+     "label": "1",
+     "count": 4,
+     "pages": 16,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "빛의 신기한 성질",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "색을 만드는 빛",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 41
+    },
+    {
+     "no": 4,
+     "title": "동물들의 색",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 67
+    },
+    {
+     "no": 5,
+     "title": "빛을 내는 화학 반응",
+     "label": "5",
+     "count": 4,
+     "pages": 18,
+     "start": 93
+    }
+   ],
+   "updatedAt": 1798787341708,
+   "createdAt": 1798787047618,
+   "cover": "covers/bmycnd4uax2o4t.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycnhf8gvsblx",
+   "title": "과학 뒤집기36 - 환경과 생태계",
+   "author": "여우별 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "생물의 터전 생태계",
+     "label": "1",
+     "count": 4,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "살아 있는 숲",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "넓고 깊은 바다속에서",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "지구의 폐, 열대 우림",
+     "label": "4",
+     "count": 4,
+     "pages": 28,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "사막과 극지방의 생태계",
+     "label": "5",
+     "count": 4,
+     "pages": 32,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798787485615,
+   "createdAt": 1798787247712,
+   "cover": "covers/bmycnhf8gvsblx.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycnl0n6lmqzn",
+   "title": "과학 뒤집기37 - 열",
+   "author": "김맑음 글, 강준구 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "온도와 열의 관계",
+     "label": "1",
+     "count": 4,
+     "pages": 20,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "온도 측정하기",
+     "label": "2",
+     "count": 4,
+     "pages": 20,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "움직이는 열",
+     "label": "3",
+     "count": 4,
+     "pages": 18,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "마술을 부리는 열",
+     "label": "4",
+     "count": 4,
+     "pages": 20,
+     "start": 61
+    },
+    {
+     "no": 5,
+     "title": "열과 우리 생활",
+     "label": "5",
+     "count": 4,
+     "pages": 18,
+     "start": 81
+    }
+   ],
+   "updatedAt": 1798787833674,
+   "createdAt": 1798787415426,
+   "cover": "covers/bmycnl0n6lmqzn.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycnra837pgqw",
+   "title": "과학 뒤집기38 - 별과 우주",
+   "author": "김경희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "온도와 열의 관계",
+     "label": "1",
+     "count": 4,
+     "pages": 42,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "온도 측정하기",
+     "label": "2",
+     "count": 4,
+     "pages": 32,
+     "start": 45
+    },
+    {
+     "no": 3,
+     "title": "움직이는 열",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 77
+    },
+    {
+     "no": 4,
+     "title": "마술을 부리는 열",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 105
+    },
+    {
+     "no": 5,
+     "title": "열과 우리 생활",
+     "label": "5",
+     "count": 4,
+     "pages": 16,
+     "start": 127
+    }
+   ],
+   "updatedAt": 1798787964743,
+   "createdAt": 1798787707779,
+   "cover": "covers/bmycnra837pgqw.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycpcgizk5plv",
+   "title": "과학 뒤집기39 - 유전과 진화",
+   "author": "서지원 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "유전이란?",
+     "label": "1",
+     "count": 4,
+     "pages": 30,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "인간과 유전",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 33
+    },
+    {
+     "no": 3,
+     "title": "생명의 역사",
+     "label": "3",
+     "count": 4,
+     "pages": 32,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "다양한 진화",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 91
+    },
+    {
+     "no": 5,
+     "title": "진화의 증거",
+     "label": "5",
+     "count": 4,
+     "pages": 28,
+     "start": 115
+    }
+   ],
+   "updatedAt": 1798790942876,
+   "createdAt": 1798790375339,
+   "cover": "covers/bmycpcgizk5plv.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmybi9n0jxwftx",
+   "title": "과학 뒤집기4 - 화산과 지진",
+   "author": "김진욱 글, 이국현 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 28,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "화산은 왜 폭발할까?",
+     "label": "1",
+     "count": 6,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "화산 분화구에 들어가다",
+     "label": "2",
+     "count": 6,
+     "pages": 18,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "화산은 해롭기만 할까?",
+     "label": "3",
+     "count": 6,
+     "pages": 16,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "지진의 원인을 찾아라!",
+     "label": "4",
+     "count": 6,
+     "pages": 18,
+     "start": 63
+    },
+    {
+     "no": 5,
+     "title": "지진의 피해를 줄여라!",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 81
+    }
+   ],
+   "updatedAt": 1798723604691,
+   "createdAt": 1798718020291,
+   "cover": "covers/bmybi9n0jxwftx.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycpfi08iurm0",
+   "title": "과학 뒤집기40 - 발명",
+   "author": "김유정 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "인류의 중요한 발견",
+     "label": "1",
+     "count": 4,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "전기와 전자의 발명",
+     "label": "2",
+     "count": 4,
+     "pages": 28,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "탈것과 발명",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "건강과 의료의 발명",
+     "label": "4",
+     "count": 4,
+     "pages": 14,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "생활의 발명",
+     "label": "5",
+     "count": 3,
+     "pages": 12,
+     "start": 95
+    }
+   ],
+   "updatedAt": 1798791069552,
+   "createdAt": 1798790517224,
+   "cover": "covers/bmycpfi08iurm0.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmybidshaa7utg",
+   "title": "과학 뒤집기5 - 놀이터 과학",
+   "author": "최원준 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 26,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "위치를 이용한 놀이 기구",
+     "label": "1",
+     "count": 5,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "빙글빙글 도는 놀이 기구",
+     "label": "2",
+     "count": 5,
+     "pages": 22,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "놀이공원엔 롤러코스터!",
+     "label": "3",
+     "count": 5,
+     "pages": 22,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "놀이터 놀이 기구",
+     "label": "4",
+     "count": 5,
+     "pages": 26,
+     "start": 73
+    },
+    {
+     "no": 5,
+     "title": "변화하는 놀이 기구",
+     "label": "5",
+     "count": 6,
+     "pages": 16,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798723613526,
+   "createdAt": 1798718213998,
+   "cover": "covers/bmybidshaa7utg.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyblip092ycau",
+   "title": "과학 뒤집기6 - 식물",
+   "author": "김민경 글, 곰미 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 29,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "식물의 특징",
+     "label": "1",
+     "count": 6,
+     "pages": 22,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "식물이 하는 일",
+     "label": "2",
+     "count": 6,
+     "pages": 36,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "식물의 한살이",
+     "label": "3",
+     "count": 6,
+     "pages": 18,
+     "start": 63
+    },
+    {
+     "no": 4,
+     "title": "식물이 자라는 환경",
+     "label": "4",
+     "count": 6,
+     "pages": 18,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "우리 생활 속 식물",
+     "label": "5",
+     "count": 5,
+     "pages": 16,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798724235387,
+   "createdAt": 1798723481625,
+   "cover": "covers/bmyblip092ycau.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmybljfwnfczwe",
+   "title": "과학 뒤집기7 - 물질",
+   "author": "김수경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "물체를 이루는 물질",
+     "label": "1",
+     "count": 7,
+     "pages": 22,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "물질의 분류",
+     "label": "2",
+     "count": 5,
+     "pages": 16,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "물질의 성질",
+     "label": "3",
+     "count": 7,
+     "pages": 20,
+     "start": 41
+    },
+    {
+     "no": 4,
+     "title": "생활 속 물질의 쓰임새",
+     "label": "4",
+     "count": 6,
+     "pages": 16,
+     "start": 61
+    },
+    {
+     "no": 5,
+     "title": "물질의 상태",
+     "label": "5",
+     "count": 7,
+     "pages": 22,
+     "start": 77
+    }
+   ],
+   "updatedAt": 1798763758446,
+   "createdAt": 1798723516488,
+   "cover": "covers/bmybljfwnfczwe.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyblk6lwdhbyy",
+   "title": "과학 뒤집기8 - 소리",
+   "author": "서정아, 김경희 글, 장동현 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 33,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "소리는 어떻게 날까?",
+     "label": "1",
+     "count": 9,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "소리는 어떻게 전달될까?",
+     "label": "2",
+     "count": 6,
+     "pages": 26,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "소리와 파동",
+     "label": "3",
+     "count": 6,
+     "pages": 26,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "다양한 악기 소리",
+     "label": "4",
+     "count": 5,
+     "pages": 26,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "우리 주변의 소리",
+     "label": "5",
+     "count": 7,
+     "pages": 24,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798764022686,
+   "createdAt": 1798723551092,
+   "cover": "covers/bmyblk6lwdhbyy.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyblkqlldzc28",
+   "title": "과학 뒤집기9 - 계절의 변화",
+   "author": "방미정 글, 조봉현 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 30,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "사진 속 계절의 변화",
+     "label": "1",
+     "count": 6,
+     "pages": 26,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "태양의 고도 변화",
+     "label": "2",
+     "count": 7,
+     "pages": 30,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "밤낮의 길이와 사계절",
+     "label": "3",
+     "count": 6,
+     "pages": 22,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "지구와 별의 움직임",
+     "label": "4",
+     "count": 6,
+     "pages": 26,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "해시계와 24절기",
+     "label": "5",
+     "count": 5,
+     "pages": 20,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798764296617,
+   "createdAt": 1798723577001,
+   "cover": "covers/bmyblkqlldzc28.jpg",
+   "intro": ""
   },
   {
    "id": "bmy5x0z1f1tmfm",
@@ -4844,6 +7190,117 @@
    "createdAt": 1797769204790,
    "intro": "찬호네 반이 축구 천재가 있는 잣나무반과 시합을 하게 되었어요. 모두 공격수만 하겠다고 다투는데, 찬호는 뜻밖에도 억수를 수비수로 추천해요. 힘을 모으는 즐거움을 담은 이야기예요.",
    "cover": "covers/bmxvtd82ba0xi.jpg"
+  },
+  {
+   "id": "bmyayiqtzv237k",
+   "title": "꿀꺽 쓰레기통",
+   "author": "공수경 글, 김이조 그림",
+   "publisher": "보리",
+   "lang": "ko",
+   "tl": 4,
+   "count": 38,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "쓰읍! 꿀꺽",
+     "label": "1",
+     "count": 3,
+     "pages": 12,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "슈플스10 게임기",
+     "label": "2",
+     "count": 3,
+     "pages": 11,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "나만 보이는 털",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "비밀 거래",
+     "label": "4",
+     "count": 3,
+     "pages": 12,
+     "start": 37
+    },
+    {
+     "no": 5,
+     "title": "양심 고백",
+     "label": "5",
+     "count": 4,
+     "pages": 11,
+     "start": 49
+    },
+    {
+     "no": 6,
+     "title": "드러난 진실",
+     "label": "6",
+     "count": 3,
+     "pages": 12,
+     "start": 60
+    },
+    {
+     "no": 7,
+     "title": "양심에 털 난 녀석",
+     "label": "7",
+     "count": 3,
+     "pages": 10,
+     "start": 72
+    },
+    {
+     "no": 8,
+     "title": "오해? 배신!",
+     "label": "8",
+     "count": 3,
+     "pages": 12,
+     "start": 82
+    },
+    {
+     "no": 9,
+     "title": "일말의 양심",
+     "label": "9",
+     "count": 3,
+     "pages": 11,
+     "start": 94
+    },
+    {
+     "no": 10,
+     "title": "느껴진다, 진심",
+     "label": "10",
+     "count": 3,
+     "pages": 12,
+     "start": 105
+    },
+    {
+     "no": 11,
+     "title": "남은 비밀마저",
+     "label": "11",
+     "count": 4,
+     "pages": 11,
+     "start": 117
+    },
+    {
+     "no": 12,
+     "title": "고백과 고백",
+     "label": "12",
+     "count": 3,
+     "pages": 12,
+     "start": 128
+    }
+   ],
+   "updatedAt": 1798685631690,
+   "createdAt": 1798684852824,
+   "cover": "covers/bmyayiqtzv237k.jpg",
+   "intro": ""
   },
   {
    "id": "bmxbitw7xmayir",
@@ -12367,6 +14824,149 @@
    "cover": "covers/bmxu8lntmbg744.jpg"
   },
   {
+   "id": "bmyb61q35xseiz",
+   "title": "마이가디언5 - 단단한 마음",
+   "author": "이재문 글, 무디 그림",
+   "publisher": "이지북",
+   "lang": "ko",
+   "tl": 5,
+   "count": 54,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "거인의 발자국",
+     "label": "1",
+     "count": 3,
+     "pages": 12,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "토끼 스탠드",
+     "label": "2",
+     "count": 4,
+     "pages": 13,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "별처럼 빛나",
+     "label": "3",
+     "count": 4,
+     "pages": 14,
+     "start": 27
+    },
+    {
+     "no": 4,
+     "title": "나보다 나를 더",
+     "label": "4",
+     "count": 4,
+     "pages": 15,
+     "start": 41
+    },
+    {
+     "no": 5,
+     "title": "한번 쯤",
+     "label": "5",
+     "count": 4,
+     "pages": 12,
+     "start": 56
+    },
+    {
+     "no": 6,
+     "title": "첫 수업",
+     "label": "6",
+     "count": 4,
+     "pages": 16,
+     "start": 68
+    },
+    {
+     "no": 7,
+     "title": "처음으로 아무렇게나",
+     "label": "7",
+     "count": 4,
+     "pages": 18,
+     "start": 84
+    },
+    {
+     "no": 8,
+     "title": "소원",
+     "label": "8",
+     "count": 4,
+     "pages": 15,
+     "start": 102
+    },
+    {
+     "no": 9,
+     "title": "나는 너랑",
+     "label": "9",
+     "count": 3,
+     "pages": 11,
+     "start": 117
+    },
+    {
+     "no": 10,
+     "title": "감옥",
+     "label": "10",
+     "count": 3,
+     "pages": 14,
+     "start": 128
+    },
+    {
+     "no": 11,
+     "title": "작별 인사",
+     "label": "11",
+     "count": 3,
+     "pages": 11,
+     "start": 142
+    },
+    {
+     "no": 12,
+     "title": "알고 싶지 않아",
+     "label": "12",
+     "count": 4,
+     "pages": 18,
+     "start": 153
+    },
+    {
+     "no": 13,
+     "title": "친구들",
+     "label": "13",
+     "count": 3,
+     "pages": 11,
+     "start": 171
+    },
+    {
+     "no": 14,
+     "title": "화분",
+     "label": "14",
+     "count": 3,
+     "pages": 13,
+     "start": 182
+    },
+    {
+     "no": 15,
+     "title": "엄마는 엄마로, 나는 나로",
+     "label": "15",
+     "count": 2,
+     "pages": 7,
+     "start": 195
+    },
+    {
+     "no": 16,
+     "title": "자리고 있어",
+     "label": "16",
+     "count": 2,
+     "pages": 8,
+     "start": 202
+    }
+   ],
+   "updatedAt": 1798698118444,
+   "createdAt": 1798697495633,
+   "cover": "covers/bmyb61q35xseiz.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmy4yhnrrum9e4",
    "title": "마트 사장 구드래곤",
    "author": "박현숙 글, 이경석 그림",
@@ -17671,6 +20271,1358 @@
    "cover": "covers/bmxbb4j5v3g8pg.jpg"
   },
   {
+   "id": "bmycqd66wozmni",
+   "title": "사회 뒤집기1 - 지도와 우리고장",
+   "author": "김민경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "우리 고장의 위치",
+     "label": "1",
+     "count": 4,
+     "pages": 25,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "지도의 구성 요소",
+     "label": "2",
+     "count": 7,
+     "pages": 24,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "우리가 살아가는 곳",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "우리 고장의 중심지",
+     "label": "4",
+     "count": 5,
+     "pages": 20,
+     "start": 73
+    },
+    {
+     "no": 5,
+     "title": "우리 고장 사람들이 하는 일",
+     "label": "5",
+     "count": 5,
+     "pages": 24,
+     "start": 93
+    }
+   ],
+   "updatedAt": 1798792475567,
+   "createdAt": 1798792088216,
+   "cover": "covers/bmycqd66wozmni.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd1tc4vehcrm",
+   "title": "사회 뒤집기10 - 인구",
+   "author": "홍건국 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "인구의 개념과 인구 조사",
+     "label": "1",
+     "count": 6,
+     "pages": 25,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "인구의 변화와 그 원인",
+     "label": "2",
+     "count": 4,
+     "pages": 28,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "인구의 이동과 도시 집중",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "인구 문제와 인구 정책",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "인구 피라미드와 미래의 인구",
+     "label": "5",
+     "count": 4,
+     "pages": 26,
+     "start": 105
+    }
+   ],
+   "updatedAt": 1798813143133,
+   "createdAt": 1798811318191,
+   "cover": "covers/bmyd1tc4vehcrm.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd1z6s7d4ctl",
+   "title": "사회 뒤집기11 - 신문과 방송",
+   "author": "김영하 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "신문이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 29,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "신문은 어떻게 만들어질까?",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "방송이란 무엇일까?",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 57
+    },
+    {
+     "no": 4,
+     "title": "대중 매체란 무엇일까?",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 77
+    },
+    {
+     "no": 5,
+     "title": "미디어가 끼치는 영향은?",
+     "label": "5",
+     "count": 4,
+     "pages": 26,
+     "start": 103
+    }
+   ],
+   "updatedAt": 1798813314169,
+   "createdAt": 1798811591191,
+   "cover": "covers/bmyd1z6s7d4ctl.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd2xzlh9nx1o",
+   "title": "사회 뒤집기12 - 시장과 가격",
+   "author": "남현희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "경제 활동이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 25,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "한정된 자원과 현명한 선택",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "시장의 형성과 상품의 유통",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "수요와 공급의 법칙",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "가격은 어떻게 정해질까?",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 101
+    }
+   ],
+   "updatedAt": 1798813475980,
+   "createdAt": 1798813214837,
+   "cover": "covers/bmyd2xzlh9nx1o.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd31jtzd1fvm",
+   "title": "사회 뒤집기13 - 기업과 생산",
+   "author": "이시현 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "기업이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 27,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "자원의 이용과 특징",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "생산 활동이란 무엇일까?",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "직업이란 무엇일까?",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 81
+    },
+    {
+     "no": 5,
+     "title": "함꺼 일하는 사람들",
+     "label": "5",
+     "count": 4,
+     "pages": 18,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798814426438,
+   "createdAt": 1798813381031,
+   "cover": "covers/bmyd31jtzd1fvm.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd3lydg1q3wz",
+   "title": "사회 뒤집기14 - 가정 경제",
+   "author": "김민경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "소득이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 21,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "은행과 또 다른 금융기관",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "저축과 소비",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "현명한 소비 생활",
+     "label": "4",
+     "count": 4,
+     "pages": 18,
+     "start": 67
+    },
+    {
+     "no": 5,
+     "title": "소비자의 권리와 책임",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 85
+    }
+   ],
+   "updatedAt": 1798814574427,
+   "createdAt": 1798814332996,
+   "cover": "covers/bmyd3lydg1q3wz.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd3qs3twkjc4",
+   "title": "사회 뒤집기15 - 세금과 복지",
+   "author": "노지영 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "세금이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 29,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "다양한 세금의 종류",
+     "label": "2",
+     "count": 4,
+     "pages": 30,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "세금과 나라 살림",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 61
+    },
+    {
+     "no": 4,
+     "title": "복지란 무엇일까?",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 87
+    },
+    {
+     "no": 5,
+     "title": "함께 사는 행복한 사회",
+     "label": "5",
+     "count": 4,
+     "pages": 20,
+     "start": 109
+    }
+   ],
+   "updatedAt": 1798814802830,
+   "createdAt": 1798814558153,
+   "cover": "covers/bmyd3qs3twkjc4.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd3u6zmmlzk5",
+   "title": "사회 뒤집기16 - 무역과 우리 경제",
+   "author": "이시현 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "무역이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 27,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "국민 경제와 경제 성장",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "경제의 세계화와 세계 경제",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "우리나라의 무역",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "우리 경제의 특징",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 101
+    }
+   ],
+   "updatedAt": 1798814941896,
+   "createdAt": 1798814717410,
+   "cover": "covers/bmyd3u6zmmlzk5.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd3x15k0h9eu",
+   "title": "사회 뒤집기17 - 민주주의와 선거",
+   "author": "김민경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "민주주의란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 33,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "우리 생활과 민주정치",
+     "label": "2",
+     "count": 4,
+     "pages": 28,
+     "start": 35
+    },
+    {
+     "no": 3,
+     "title": "국민의 권리와 의무",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 63
+    },
+    {
+     "no": 4,
+     "title": "선거란 무엇일까?",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 89
+    },
+    {
+     "no": 5,
+     "title": "삼권 분립의 원칙",
+     "label": "5",
+     "count": 4,
+     "pages": 18,
+     "start": 113
+    }
+   ],
+   "updatedAt": 1798815150388,
+   "createdAt": 1798814849816,
+   "cover": "covers/bmyd3x15k0h9eu.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd41v53hxh46",
+   "title": "사회 뒤집기18 - 대통령과 행정",
+   "author": "박빛나 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 5,
+   "count": 25,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "대통령의 역할과 임무",
+     "label": "1",
+     "count": 4,
+     "pages": 39,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "행정부의 구성과 하는 일",
+     "label": "2",
+     "count": 6,
+     "pages": 24,
+     "start": 41
+    },
+    {
+     "no": 3,
+     "title": "행정부에서 일하는 사람들",
+     "label": "3",
+     "count": 5,
+     "pages": 30,
+     "start": 65
+    },
+    {
+     "no": 4,
+     "title": "행정부의 노력",
+     "label": "4",
+     "count": 5,
+     "pages": 24,
+     "start": 95
+    },
+    {
+     "no": 5,
+     "title": "대통령과 선거",
+     "label": "5",
+     "count": 5,
+     "pages": 32,
+     "start": 119
+    }
+   ],
+   "updatedAt": 1798815502474,
+   "createdAt": 1798815075303,
+   "cover": "covers/bmyd41v53hxh46.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd465ntkpl95",
+   "title": "사회 뒤집기19 - 국회와 입법",
+   "author": "남현희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "국민의 대표가 모인 국회",
+     "label": "1",
+     "count": 3,
+     "pages": 29,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "국민이 뽑은 대표, 국회의원",
+     "label": "2",
+     "count": 4,
+     "pages": 16,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "국회의원의 회의, 국회",
+     "label": "3",
+     "count": 5,
+     "pages": 28,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "법을 만들고 고치는 입법",
+     "label": "4",
+     "count": 3,
+     "pages": 30,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "국회의 다양한 기능",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 105
+    }
+   ],
+   "updatedAt": 1798815617750,
+   "createdAt": 1798815275561,
+   "cover": "covers/bmyd465ntkpl95.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycvwnfquay01",
+   "title": "사회 뒤집기2 - 촌락 생활",
+   "author": "김나경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "촌락의 위치와 특징",
+     "label": "1",
+     "count": 4,
+     "pages": 29,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "농촌의 자연환경과 생활 모습",
+     "label": "2",
+     "count": 4,
+     "pages": 32,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "어촌의 자연환경과 생활 모습",
+     "label": "3",
+     "count": 4,
+     "pages": 30,
+     "start": 63
+    },
+    {
+     "no": 4,
+     "title": "산지촌의 자연환경과 생활모습",
+     "label": "4",
+     "count": 4,
+     "pages": 32,
+     "start": 93
+    },
+    {
+     "no": 5,
+     "title": "촌락의 변화와 문제 해결",
+     "label": "5",
+     "count": 4,
+     "pages": 20,
+     "start": 125
+    }
+   ],
+   "updatedAt": 1798801907333,
+   "createdAt": 1798801395110,
+   "cover": "covers/bmycvwnfquay01.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd5fljrqu3c4",
+   "title": "사회 뒤집기20 - 법원과 사법",
+   "author": "박빛나 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 5,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "법이란 무엇인가?",
+     "label": "1",
+     "count": 4,
+     "pages": 29,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "법 중의 법, 헌법",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "법원과 소송",
+     "label": "3",
+     "count": 4,
+     "pages": 30,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "재판은 어떻게 할까?",
+     "label": "4",
+     "count": 4,
+     "pages": 30,
+     "start": 85
+    },
+    {
+     "no": 5,
+     "title": "꼭 필요한 우리의 법",
+     "label": "5",
+     "count": 4,
+     "pages": 36,
+     "start": 115
+    }
+   ],
+   "updatedAt": 1798817613274,
+   "createdAt": 1798817395671,
+   "cover": "covers/bmyd5fljrqu3c4.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd5ifc7j456f",
+   "title": "사회 뒤집기21 - 지방자치",
+   "author": "이미경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "지방 자치란 무엇인가?",
+     "label": "1",
+     "count": 4,
+     "pages": 29,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "지방 자치와 지방 의회",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "우리 지역의 문제 해결",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "지방 자치와 주민 참여",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "발전하는 지방 자치",
+     "label": "5",
+     "count": 4,
+     "pages": 26,
+     "start": 101
+    }
+   ],
+   "updatedAt": 1798817785419,
+   "createdAt": 1798817527591,
+   "cover": "covers/bmyd5ifc7j456f.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd5m0ymww3nc",
+   "title": "사회 뒤집기22 - 행복한 삶과 인권",
+   "author": "박혜숙 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "인권이란 무엇인가?",
+     "label": "1",
+     "count": 4,
+     "pages": 27,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "차별과 편견을 없애려면?",
+     "label": "2",
+     "count": 4,
+     "pages": 34,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "소수자도 함께 평등한 사회",
+     "label": "3",
+     "count": 4,
+     "pages": 30,
+     "start": 63
+    },
+    {
+     "no": 4,
+     "title": "어린이의 권리",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 93
+    },
+    {
+     "no": 5,
+     "title": "인권, 우리가 지켜요!",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 117
+    }
+   ],
+   "updatedAt": 1798817944934,
+   "createdAt": 1798817695582,
+   "cover": "covers/bmyd5m0ymww3nc.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyd5pcchstw3x",
+   "title": "사회 뒤집기23 - 평화와 통일",
+   "author": "김현숙 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "통일이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 33,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "남북의 공통점과 차이점",
+     "label": "2",
+     "count": 4,
+     "pages": 28,
+     "start": 35
+    },
+    {
+     "no": 3,
+     "title": "함께하는 남한과 북한",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 63
+    },
+    {
+     "no": 4,
+     "title": "통일에도 돈이 들어?",
+     "label": "4",
+     "count": 4,
+     "pages": 30,
+     "start": 89
+    },
+    {
+     "no": 5,
+     "title": "통일을 준비하려면",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 119
+    }
+   ],
+   "updatedAt": 1798818105062,
+   "createdAt": 1798817850305,
+   "cover": "covers/bmyd5pcchstw3x.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycw1wc854q5f",
+   "title": "사회 뒤집기3 - 도시 생활",
+   "author": "신성웅 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "도시는 어떻게 생겨났을까?",
+     "label": "1",
+     "count": 4,
+     "pages": 34,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "도시의 분포와 발달",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 37
+    },
+    {
+     "no": 3,
+     "title": "도시 사람들의 생활 모습",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "신도시의 개발",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 83
+    },
+    {
+     "no": 5,
+     "title": "도시의 문제와 해결",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798802178470,
+   "createdAt": 1798801639928,
+   "cover": "covers/bmycw1wc854q5f.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycwbpnb4nktc",
+   "title": "사회 뒤집기4 - 지형과 기후",
+   "author": "김경희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "우리 땅은 어떤 모습일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 31,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "우리나라의 지형",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 33
+    },
+    {
+     "no": 3,
+     "title": "우리나라의 기후",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "기후와 우리 생활",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 83
+    },
+    {
+     "no": 5,
+     "title": "변화하는 우리 국토",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798802403749,
+   "createdAt": 1798802097815,
+   "cover": "covers/bmycwbpnb4nktc.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycwh81iqqc2h",
+   "title": "사회 뒤집기5 - 지역과 특산물",
+   "author": "김나경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "우리 지역의 상징물과 자랑",
+     "label": "1",
+     "count": 4,
+     "pages": 31,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "행정 구역과 지명",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 33
+    },
+    {
+     "no": 3,
+     "title": "지역 축제와 특산물",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 57
+    },
+    {
+     "no": 4,
+     "title": "지역과 지역의 교류",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 85
+    },
+    {
+     "no": 5,
+     "title": "지역의 문제 해결",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798802629678,
+   "createdAt": 1798802354934,
+   "cover": "covers/bmycwh81iqqc2h.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycwmfurlq3eg",
+   "title": "사회 뒤집기6 - 가족과 이웃",
+   "author": "김영하 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "가장 소중한 인연, 가족",
+     "label": "1",
+     "count": 4,
+     "pages": 33,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "넓은 세상 다양한 가족",
+     "label": "2",
+     "count": 4,
+     "pages": 34,
+     "start": 35
+    },
+    {
+     "no": 3,
+     "title": "확대 가족과 핵가족",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 69
+    },
+    {
+     "no": 4,
+     "title": "정겨운 친구와 이웃들",
+     "label": "4",
+     "count": 4,
+     "pages": 28,
+     "start": 97
+    },
+    {
+     "no": 5,
+     "title": "서로 아끼고 도와주는 가족",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 125
+    }
+   ],
+   "updatedAt": 1798802943068,
+   "createdAt": 1798802598339,
+   "cover": "covers/bmycwmfurlq3eg.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycwr97r7ymqq",
+   "title": "사회 뒤집기7 - 의식주",
+   "author": "김경희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "옛날과 오늘날의 의생활",
+     "label": "1",
+     "count": 4,
+     "pages": 37,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "옛날과 오늘날의 식생활",
+     "label": "2",
+     "count": 4,
+     "pages": 31,
+     "start": 39
+    },
+    {
+     "no": 3,
+     "title": "옛날과 오늘날의 주생활",
+     "label": "3",
+     "count": 4,
+     "pages": 35,
+     "start": 70
+    },
+    {
+     "no": 4,
+     "title": "옛날과 오늘날 아이들의 놀이",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 105
+    },
+    {
+     "no": 5,
+     "title": "조상들의 얼과 슬기",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 129
+    }
+   ],
+   "updatedAt": 1798803123046,
+   "createdAt": 1798802823015,
+   "cover": "covers/bmycwr97r7ymqq.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycwy7uqp0cor",
+   "title": "사회 뒤집기8 - 이동수단",
+   "author": "노지영 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이동수단의 발달과 영향",
+     "label": "1",
+     "count": 4,
+     "pages": 36,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "이동수단의 발달과정",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 37
+    },
+    {
+     "no": 3,
+     "title": "환경에 따라 달라지는 이동수단",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 63
+    },
+    {
+     "no": 4,
+     "title": "이동수단의 발달로 인한 변화",
+     "label": "4",
+     "count": 4,
+     "pages": 24,
+     "start": 91
+    },
+    {
+     "no": 5,
+     "title": "이동수단의 문제점과 미래의 탈것",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 115
+    }
+   ],
+   "updatedAt": 1798803413990,
+   "createdAt": 1798803147842,
+   "cover": "covers/bmycwy7uqp0cor.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmycx31b2q6frx",
+   "title": "사회 뒤집기9 - 의사소통 수단",
+   "author": "고승현 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 5,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "의사소통 수단의 의미와 종류",
+     "label": "1",
+     "count": 4,
+     "pages": 37,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "옛날과 오늘날의 의사소통 수단",
+     "label": "2",
+     "count": 4,
+     "pages": 28,
+     "start": 39
+    },
+    {
+     "no": 3,
+     "title": "정보 통신 수단의 발달",
+     "label": "3",
+     "count": 4,
+     "pages": 40,
+     "start": 67
+    },
+    {
+     "no": 4,
+     "title": "의사소통 수단과 대중 매체",
+     "label": "4",
+     "count": 4,
+     "pages": 34,
+     "start": 107
+    },
+    {
+     "no": 5,
+     "title": "의사소통 수단의 올바른 사용법",
+     "label": "5",
+     "count": 4,
+     "pages": 18,
+     "start": 141
+    }
+   ],
+   "updatedAt": 1798811427545,
+   "createdAt": 1798803372638,
+   "cover": "covers/bmycx31b2q6frx.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmyb6dqu6k248p",
+   "title": "산타 스카우트 - 크리스마스 대작전",
+   "author": "조현아 원작, 김영리 글",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 5,
+   "count": 34,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "굴뚝으로 들어온 손님",
+     "label": "1",
+     "count": 4,
+     "pages": 25,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "첫 번째 선물",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "두 번째 선물",
+     "label": "3",
+     "count": 4,
+     "pages": 25,
+     "start": 49
+    },
+    {
+     "no": 4,
+     "title": "세 번째 선물",
+     "label": "4",
+     "count": 4,
+     "pages": 40,
+     "start": 74
+    },
+    {
+     "no": 5,
+     "title": "네 번째 선물",
+     "label": "5",
+     "count": 3,
+     "pages": 11,
+     "start": 114
+    },
+    {
+     "no": 6,
+     "title": "눈사람 이야기",
+     "label": "6",
+     "count": 4,
+     "pages": 24,
+     "start": 125
+    },
+    {
+     "no": 7,
+     "title": "크리스마스이브의 유령",
+     "label": "7",
+     "count": 4,
+     "pages": 19,
+     "start": 149
+    },
+    {
+     "no": 8,
+     "title": "마지막 선물",
+     "label": "8",
+     "count": 4,
+     "pages": 15,
+     "start": 168
+    },
+    {
+     "no": 9,
+     "title": "메리 크리스마스, 이브",
+     "label": "9",
+     "count": 3,
+     "pages": 10,
+     "start": 183
+    }
+   ],
+   "updatedAt": 1798698526740,
+   "createdAt": 1798698056478,
+   "cover": "covers/bmyb6dqu6k248p.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmy32iuc303k26",
    "title": "산타 판사 1",
    "author": "나은 글, 슷카이 그림",
@@ -19856,6 +23808,29 @@
    "cover": "covers/bmy77ckij269ye.jpg"
   },
   {
+   "id": "bmyb6gn9ylm3mv",
+   "title": "소원떡집",
+   "author": "김리리 글, 이승현 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 12,
+     "pages": 59,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798698878114,
+   "createdAt": 1798698191830,
+   "cover": "covers/bmyb6gn9ylm3mv.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxynqj8b01uqv",
    "title": "소원빵집 위시위시 베이커리 1",
    "author": "안영은 글, 쏘울크리에이티브 그림",
@@ -21298,6 +25273,117 @@
    "createdAt": 1797956397232,
    "intro": "늘 함께 놀아 주던 언니가 6학년이 되더니 달라졌어요. 1학년 동생은 언니가 도깨비로 변했다고 생각하지요. 서운함 속에서도 서로를 아끼는 자매의 마음을 담은 그림책이에요.",
    "cover": "covers/bmxywtewg03n59.jpg"
+  },
+  {
+   "id": "bmyb6hukdya1m7",
+   "title": "쉿, 마음이 자라고 있어",
+   "author": "무라나카 리에 동화, 이시카와 에리코 그림, 윤수정 옮김",
+   "publisher": "큰곰 자리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "어쩌다 밭농사",
+     "label": "1",
+     "count": 2,
+     "pages": 15,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "애벌레랑 정면 승부!",
+     "label": "2",
+     "count": 2,
+     "pages": 15,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "당했을 때가 기회!",
+     "label": "3",
+     "count": 2,
+     "pages": 14,
+     "start": 32
+    },
+    {
+     "no": 4,
+     "title": "냄새 마법",
+     "label": "4",
+     "count": 2,
+     "pages": 12,
+     "start": 46
+    },
+    {
+     "no": 5,
+     "title": "지나가는 건 지나가는 대로",
+     "label": "5",
+     "count": 2,
+     "pages": 14,
+     "start": 58
+    },
+    {
+     "no": 6,
+     "title": "가시 속에 숨어",
+     "label": "6",
+     "count": 2,
+     "pages": 15,
+     "start": 72
+    },
+    {
+     "no": 7,
+     "title": "봄아, 올 테면 와 봐!",
+     "label": "7",
+     "count": 2,
+     "pages": 15,
+     "start": 87
+    },
+    {
+     "no": 8,
+     "title": "지렁이처럼 빙글빙글",
+     "label": "8",
+     "count": 2,
+     "pages": 15,
+     "start": 102
+    },
+    {
+     "no": 9,
+     "title": "바람에 올라타라!",
+     "label": "9",
+     "count": 2,
+     "pages": 12,
+     "start": 117
+    },
+    {
+     "no": 10,
+     "title": "잡초에게 기대야 할 때도 있다",
+     "label": "10",
+     "count": 2,
+     "pages": 14,
+     "start": 129
+    },
+    {
+     "no": 11,
+     "title": "약한 마음이 데굴데굴",
+     "label": "11",
+     "count": 2,
+     "pages": 14,
+     "start": 143
+    },
+    {
+     "no": 12,
+     "title": "한 발짝 앞으로",
+     "label": "12",
+     "count": 2,
+     "pages": 15,
+     "start": 157
+    }
+   ],
+   "updatedAt": 1798699090014,
+   "createdAt": 1798698247933,
+   "cover": "covers/bmyb6hukdya1m7.jpg",
+   "intro": ""
   },
   {
    "id": "bmx8mlsiju4xug",
@@ -22969,7 +27055,7 @@
    "author": "김용세, 김병섭 지음 / 센개 그림",
    "publisher": "꿈터",
    "lang": "ko",
-   "tl": 4,
+   "tl": 1,
    "count": 10,
    "chapters": [
     {
@@ -26438,6 +30524,29 @@
    "createdAt": 1796445316486,
    "intro": "알프스 산속 할아버지에게 맡겨진 하이디가 페터, 염소들과 자연 속에서 지내요. 이후 도시 프랑크푸르트로 가며 이야기가 이어지는 명작이에요.",
    "cover": "covers/bmx9x5pjapnfkx.jpg"
+  },
+  {
+   "id": "bmyb6jgcp4jyje",
+   "title": "양순이네 떡집",
+   "author": "김리리 글, 김이랑 그림",
+   "publisher": "비룡소",
+   "lang": "ko",
+   "tl": 2,
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전체 이야기",
+     "label": "1",
+     "count": 13,
+     "pages": 63,
+     "start": 1
+    }
+   ],
+   "updatedAt": 1798704779426,
+   "createdAt": 1798698322825,
+   "cover": "covers/bmyb6jgcp4jyje.jpg",
+   "intro": ""
   },
   {
    "id": "bmxynqj8b01okp",
@@ -31954,6 +36063,93 @@
    "cover": "covers/bmy5ncl6rg5s0g.jpg"
   },
   {
+   "id": "bmyb6kh1fzd6zz",
+   "title": "우리 동네 줍기 철학자",
+   "author": "이빛 창작동화 이내 그림",
+   "publisher": "사계절 출판사",
+   "lang": "ko",
+   "tl": 4,
+   "count": 26,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "오늘도 발견",
+     "label": "1",
+     "count": 4,
+     "pages": 14,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "번호판을 찾아서",
+     "label": "2",
+     "count": 3,
+     "pages": 10,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "나의 장래 희망은",
+     "label": "3",
+     "count": 3,
+     "pages": 12,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "돌다 보면 찾게 돼",
+     "label": "4",
+     "count": 3,
+     "pages": 15,
+     "start": 38
+    },
+    {
+     "no": 5,
+     "title": "혼자보다는 둘",
+     "label": "5",
+     "count": 4,
+     "pages": 17,
+     "start": 53
+    },
+    {
+     "no": 6,
+     "title": "줍기 철학자의 자존심",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 70
+    },
+    {
+     "no": 7,
+     "title": "종이비행기의 비밀",
+     "label": "7",
+     "count": 3,
+     "pages": 14,
+     "start": 78
+    },
+    {
+     "no": 8,
+     "title": "내 마음 줍기",
+     "label": "8",
+     "count": 2,
+     "pages": 8,
+     "start": 92
+    },
+    {
+     "no": 9,
+     "title": "손을 내밀면",
+     "label": "9",
+     "count": 2,
+     "pages": 7,
+     "start": 100
+    }
+   ],
+   "updatedAt": 1798705000170,
+   "createdAt": 1798698370371,
+   "cover": "covers/bmyb6kh1fzd6zz.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmxdb44ga8xdkz",
    "title": "우리 반 나쁜 말 하는 애",
    "author": "임수경 글, 이주희 그림",
@@ -36231,6 +40427,77 @@
    "cover": "covers/bmxach6zsuz7tg.jpg"
   },
   {
+   "id": "bmyb6btrpumkrj",
+   "title": "장화 신은 개구리 보짱2 - 수박먹기대회",
+   "author": "최은옥 글, 김유대 그림",
+   "publisher": "주니어 김영사",
+   "lang": "ko",
+   "tl": 3,
+   "count": 17,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "여름에는 수박",
+     "label": "1",
+     "count": 2,
+     "pages": 11,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "장화 숫자의 비밀 찾기",
+     "label": "2",
+     "count": 2,
+     "pages": 12,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "태양이와 똥파리",
+     "label": "3",
+     "count": 2,
+     "pages": 14,
+     "start": 29
+    },
+    {
+     "no": 4,
+     "title": "수호의 소원",
+     "label": "4",
+     "count": 2,
+     "pages": 11,
+     "start": 43
+    },
+    {
+     "no": 5,
+     "title": "수박씨 뱉기가 뭐라고",
+     "label": "5",
+     "count": 2,
+     "pages": 12,
+     "start": 54
+    },
+    {
+     "no": 6,
+     "title": "수박 먹기 대회",
+     "label": "6",
+     "count": 3,
+     "pages": 18,
+     "start": 66
+    },
+    {
+     "no": 7,
+     "title": "모범 시민상",
+     "label": "7",
+     "count": 4,
+     "pages": 18,
+     "start": 84
+    }
+   ],
+   "updatedAt": 1798698271960,
+   "createdAt": 1798697966965,
+   "cover": "covers/bmyb6btrpumkrj.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmy30e2vi039rw",
    "title": "재까닥 캠프",
    "author": "김점선 글, 국민지 그림",
@@ -39940,6 +44207,53 @@
    "createdAt": 1797956397232,
    "intro": "칭찬하면 스티커를 준다는 말에 다들 칭찬을 쏟아 내요. 다율이는 그런 칭찬이 거짓말 같아 싫기만 하지요. 마음에서 우러난 칭찬이 얼마나 힘이 있는지 알려 주는 생활 동화예요.",
    "cover": "covers/bmxywtewg03ucg.jpg"
+  },
+  {
+   "id": "bmyb6m58h3sp45",
+   "title": "코인노래방3 - 착각은 자유+복수는 선택",
+   "author": "류미정 글, 오묘 그림",
+   "publisher": "노란돼지",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 2,
+     "start": 1
+    },
+    {
+     "no": 2,
+     "title": "질풍가도",
+     "label": "1",
+     "count": 4,
+     "pages": 40,
+     "start": 3
+    },
+    {
+     "no": 3,
+     "title": "흔들린우정",
+     "label": "2",
+     "count": 4,
+     "pages": 43,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 3,
+     "start": 86
+    }
+   ],
+   "updatedAt": 1798705118622,
+   "createdAt": 1798698448385,
+   "cover": "covers/bmyb6m58h3sp45.jpg",
+   "intro": ""
   },
   {
    "id": "bmy2xlxpx02zhm",

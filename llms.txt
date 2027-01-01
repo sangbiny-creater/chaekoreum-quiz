@@ -7,7 +7,7 @@
 - [독서 안내](https://book.brown-crab.com/guide/)
 
 ## 시리즈·주제
-- [떡집 시리즈](https://book.brown-crab.com/series/tteokjip/): 6권
+- [떡집 시리즈](https://book.brown-crab.com/series/tteokjip/): 8권
 - [엽기과학자 프래니 시리즈](https://book.brown-crab.com/series/franny/): 10권
 - [개냥이 수사대 시리즈](https://book.brown-crab.com/series/gaenyang/): 3권
 - [무민 시리즈](https://book.brown-crab.com/series/moomin/): 6권
@@ -46,6 +46,8 @@
 - [Frindle](https://book.brown-crab.com/books/bmy2i7xhv02n5a/) — Andrew Clements, Brian Selznick, 36문제
 - [Inspector Flytrap](https://book.brown-crab.com/books/bmxyxyfds04fy1/) — Tom Angleberger, Cece Bell, 12문제
 - [Lions at Lunchtime](https://book.brown-crab.com/books/bmx39xat7sgr1q/) — Mary Pope Osborne, 19문제
+- [SPY PENGUINS](https://book.brown-crab.com/books/bmybano20c7et6/) — SAM HAY, 62문제
+- [SPY PENGUINS - the spy who loved ice cream](https://book.brown-crab.com/books/bmybaoyoltm0gy/) — SAM HAY, 64문제
 - [Soupy Saturdays with the Pain and the Great One](https://book.brown-crab.com/books/bmx37erx2iq0p0/) — Judy Blume, 35문제
 - [The Ellie McDoodle Diaries: New Kid in School](https://book.brown-crab.com/books/bmxyxyfds04gz2/) — Ruth McNally Barshaw, 30문제
 - [가방에 뭐 있어?](https://book.brown-crab.com/books/bmy5ysbqjzxlgv/) — 정해영 글·그림, 6문제
@@ -77,6 +79,42 @@
 - [고양이가 필요해](https://book.brown-crab.com/books/bmy32rox103n59/) — 박상기 글, 이지오 그림, 34문제
 - [고양이털 호텔](https://book.brown-crab.com/books/bmy0ydlr502p7c/) — 차율이 글, 오승민 그림, 28문제
 - [과자 나라 수학 탐험대](https://book.brown-crab.com/books/bmy5faaskltnj2/) — 김승태 글, 김정진 그림, 12문제
+- [과학 뒤집기10 - 전통과학](https://book.brown-crab.com/books/bmyblmrc0t7ztq/) — 신현진 글, 마이신 그림, 35문제
+- [과학 뒤집기11 - 작은생물](https://book.brown-crab.com/books/bmyblnf8cvokt6/) — 김경민, 박빛나 글, 플러그 그림, 30문제
+- [과학 뒤집기12 - 연소와 소화](https://book.brown-crab.com/books/bmyblo30l1i5uo/) — 박가영 글, 김린 그림, 24문제
+- [과학 뒤집기13 - 자석](https://book.brown-crab.com/books/bmyblop55y3ra9/) — 이안 글, 박은혜 그림, 24문제
+- [과학 뒤집기14 - 날씨](https://book.brown-crab.com/books/bmyblp8gx6t5xn/) — 신방실 글, 플러그 그림, 32문제
+- [과학 뒤집기15 - 요리 과학](https://book.brown-crab.com/books/bmycaa43oq2tpl/) — 이안 글, 플러그 그림, 31문제
+- [과학 뒤집기16 - 물에 사는 동물](https://book.brown-crab.com/books/bmycgj3icso92t/) — 도엽 글, 플러그 그림, 29문제
+- [과학 뒤집기17 - 산과 염기](https://book.brown-crab.com/books/bmych3v9l9ptb3/) — 천지혜 글, 플러그 그림, 24문제
+- [과학 뒤집기18 - 전기](https://book.brown-crab.com/books/bmych6t49vc4m1/) — 김이슬, 김나경 글, 이국현 그림, 29문제
+- [과학 뒤집기19 - 암석](https://book.brown-crab.com/books/bmychxj4krujj6/) — 백은영 글, 정주연 그림, 27문제
+- [과학 뒤집기2 - 혼합물](https://book.brown-crab.com/books/bmybfqftz5yk3s/) — 천지혜 글, 송종근 그림, 35문제
+- [과학 뒤집기20 - 로봇](https://book.brown-crab.com/books/bmyci37q5o3lts/) — 김수경 글, 플러그 그림, 22문제
+- [과학 뒤집기21 - 땅에 사는 동물](https://book.brown-crab.com/books/bmycia6cyqw173/) — 김정훈 글, 플러그 그림, 25문제
+- [과학 뒤집기23 - 중력](https://book.brown-crab.com/books/bmycicz0yc3rjd/) — 김맑암 글, 심은지 그림, 25문제
+- [과학 뒤집기24 - 흙과 모래](https://book.brown-crab.com/books/bmycij3sja6n05/) — 장문수 글, 플러그 그림, 25문제
+- [과학 뒤집기25 - 통신](https://book.brown-crab.com/books/bmyciqyd4stiiu/) — 송은영 글, 플러그 그림, 23문제
+- [과학 뒤집기26 - 곤충](https://book.brown-crab.com/books/bmycko9myhrxkh/) — 백은영 글, 플러그 그림, 20문제
+- [과학 뒤집기27 - 용해와 용액](https://book.brown-crab.com/books/bmyckriwph05p7/) — 김민경 글, 플러그 그림, 25문제
+- [과학 뒤집기28 - 속력](https://book.brown-crab.com/books/bmyckva0upwont/) — 김종인, 김경희 글, 플러그 그림, 29문제
+- [과학 뒤집기3 - 거울과 렌즈](https://book.brown-crab.com/books/bmybh650gbi3uf/) — 노지영 글, 플러그 그림, 28문제
+- [과학 뒤집기31 - 공룡](https://book.brown-crab.com/books/bmycl06glgbacp/) — 박지은 글, 플러그 그림, 22문제
+- [과학 뒤집기32 -기체](https://book.brown-crab.com/books/bmycl9fp5k4nxx/) — 이영민 글, 플러그 그림, 23문제
+- [과학 뒤집기33 - 에너지](https://book.brown-crab.com/books/bmycn6whr070wq/) — 전민희 글, 플러그 그림, 20문제
+- [과학 뒤집기34 - 태양계](https://book.brown-crab.com/books/bmycn9ry5911mn/) — 박소영 글, 김세영 그림, 20문제
+- [과학 뒤집기35-빛과 색](https://book.brown-crab.com/books/bmycnd4uax2o4t/) — 우현승 글, 플러그 그림, 20문제
+- [과학 뒤집기36 - 환경과 생태계](https://book.brown-crab.com/books/bmycnhf8gvsblx/) — 여우별 글, 플러그 그림, 20문제
+- [과학 뒤집기37 - 열](https://book.brown-crab.com/books/bmycnl0n6lmqzn/) — 김맑음 글, 강준구 그림, 20문제
+- [과학 뒤집기38 - 별과 우주](https://book.brown-crab.com/books/bmycnra837pgqw/) — 김경희 글, 플러그 그림, 20문제
+- [과학 뒤집기39 - 유전과 진화](https://book.brown-crab.com/books/bmycpcgizk5plv/) — 서지원 글, 플러그 그림, 20문제
+- [과학 뒤집기4 - 화산과 지진](https://book.brown-crab.com/books/bmybi9n0jxwftx/) — 김진욱 글, 이국현 그림, 28문제
+- [과학 뒤집기40 - 발명](https://book.brown-crab.com/books/bmycpfi08iurm0/) — 김유정 글, 플러그 그림, 19문제
+- [과학 뒤집기5 - 놀이터 과학](https://book.brown-crab.com/books/bmybidshaa7utg/) — 최원준 글, 플러그 그림, 26문제
+- [과학 뒤집기6 - 식물](https://book.brown-crab.com/books/bmyblip092ycau/) — 김민경 글, 곰미 그림, 29문제
+- [과학 뒤집기7 - 물질](https://book.brown-crab.com/books/bmybljfwnfczwe/) — 김수경 글, 플러그 그림, 32문제
+- [과학 뒤집기8 - 소리](https://book.brown-crab.com/books/bmyblk6lwdhbyy/) — 서정아, 김경희 글, 장동현 그림, 33문제
+- [과학 뒤집기9 - 계절의 변화](https://book.brown-crab.com/books/bmyblkqlldzc28/) — 방미정 글, 조봉현 그림, 30문제
 - [괴담특공대 1](https://book.brown-crab.com/books/bmy5x0z1f1tmfm/) — 차율이 지음 / 양은봉 그림, 12문제
 - [괴담특공대 2](https://book.brown-crab.com/books/bmy5xcgli54vs3/) — 차율이 지음 / 양은봉 그림, 14문제
 - [괴롭히려고 한 건 아니야!](https://book.brown-crab.com/books/bmxywtewg042ko/) — 김영숙 글, 정경아 그림, 24문제
@@ -101,6 +139,7 @@
 - [꺼벙이 억수와 방울 소리](https://book.brown-crab.com/books/bmxvtd829n0z0/) — 윤수천 글, 원유미 그림, 12문제
 - [꺼벙이 억수와 아나바다](https://book.brown-crab.com/books/bmxvtd82abao9/) — 윤수천 글, 원유미 그림, 16문제
 - [꺼벙이 억수와 축구왕](https://book.brown-crab.com/books/bmxvtd82ba0xi/) — 윤수천 글, 원유미 그림, 14문제
+- [꿀꺽 쓰레기통](https://book.brown-crab.com/books/bmyayiqtzv237k/) — 공수경 글, 김이조 그림, 38문제
 - [꿈이 사라진 날](https://book.brown-crab.com/books/bmxbitw7xmayir/) — 류원정 글, 하꿈고 그림, 18문제
 - [나, 꾀병 아니라고요](https://book.brown-crab.com/books/bmxu80csy5chs6/) — 김민정 글, 김다정 그림, 17문제
 - [나는 빵점!](https://book.brown-crab.com/books/bmxu89am1ztad8/) — 한라경 글, 정인하 그림, 10문제
@@ -220,6 +259,7 @@
 - [마음 얼굴 병원](https://book.brown-crab.com/books/bmy32spl403o6a/) — 김경미 글, 이창희 그림, 28문제
 - [마음 일기장](https://book.brown-crab.com/books/bmy33b3dj03wei/) — 김현정 글, 장덕현 그림, 19문제
 - [마음이 그랬어](https://book.brown-crab.com/books/bmxu8lntmbg744/) — 글·그림 박진아, 10문제
+- [마이가디언5 - 단단한 마음](https://book.brown-crab.com/books/bmyb61q35xseiz/) — 이재문 글, 무디 그림, 54문제
 - [마트 사장 구드래곤](https://book.brown-crab.com/books/bmy4yhnrrum9e4/) — 박현숙 글, 이경석 그림, 14문제
 - [만나서 말 좀 하자](https://book.brown-crab.com/books/bmxu5zu4yj8og2/) — 김경옥 글, 주성희 그림, 16문제
 - [만복이네 떡집](https://book.brown-crab.com/books/bmy0y9i7602n5a/) — 김리리 글, 이승현 그림, 15문제
@@ -308,6 +348,30 @@
 - [사라진 축구공](https://book.brown-crab.com/books/bmxywl9h9036ot/) — 최은옥 글, 유설화 그림, 22문제
 - [사랑해 언니 사랑해 동생](https://book.brown-crab.com/books/bmy3n32p4bu4t6/) — 김수영 글, 김이조 그림, 21문제
 - [사씨남정기](https://book.brown-crab.com/books/bmxbb4j5v3g8pg/) — 양태석 글, 조성경 그림 (원작 김만중), 24문제
+- [사회 뒤집기1 - 지도와 우리고장](https://book.brown-crab.com/books/bmycqd66wozmni/) — 김민경 글, 플러그 그림, 25문제
+- [사회 뒤집기10 - 인구](https://book.brown-crab.com/books/bmyd1tc4vehcrm/) — 홍건국 글, 플러그 그림, 22문제
+- [사회 뒤집기11 - 신문과 방송](https://book.brown-crab.com/books/bmyd1z6s7d4ctl/) — 김영하 글, 플러그 그림, 20문제
+- [사회 뒤집기12 - 시장과 가격](https://book.brown-crab.com/books/bmyd2xzlh9nx1o/) — 남현희 글, 플러그 그림, 20문제
+- [사회 뒤집기13 - 기업과 생산](https://book.brown-crab.com/books/bmyd31jtzd1fvm/) — 이시현 글, 플러그 그림, 20문제
+- [사회 뒤집기14 - 가정 경제](https://book.brown-crab.com/books/bmyd3lydg1q3wz/) — 김민경 글, 플러그 그림, 20문제
+- [사회 뒤집기15 - 세금과 복지](https://book.brown-crab.com/books/bmyd3qs3twkjc4/) — 노지영 글, 플러그 그림, 20문제
+- [사회 뒤집기16 - 무역과 우리 경제](https://book.brown-crab.com/books/bmyd3u6zmmlzk5/) — 이시현 글, 플러그 그림, 20문제
+- [사회 뒤집기17 - 민주주의와 선거](https://book.brown-crab.com/books/bmyd3x15k0h9eu/) — 김민경 글, 플러그 그림, 20문제
+- [사회 뒤집기18 - 대통령과 행정](https://book.brown-crab.com/books/bmyd41v53hxh46/) — 박빛나 글, 플러그 그림, 25문제
+- [사회 뒤집기19 - 국회와 입법](https://book.brown-crab.com/books/bmyd465ntkpl95/) — 남현희 글, 플러그 그림, 19문제
+- [사회 뒤집기2 - 촌락 생활](https://book.brown-crab.com/books/bmycvwnfquay01/) — 김나경 글, 플러그 그림, 20문제
+- [사회 뒤집기20 - 법원과 사법](https://book.brown-crab.com/books/bmyd5fljrqu3c4/) — 박빛나 글, 플러그 그림, 20문제
+- [사회 뒤집기21 - 지방자치](https://book.brown-crab.com/books/bmyd5ifc7j456f/) — 이미경 글, 플러그 그림, 20문제
+- [사회 뒤집기22 - 행복한 삶과 인권](https://book.brown-crab.com/books/bmyd5m0ymww3nc/) — 박혜숙 글, 플러그 그림, 20문제
+- [사회 뒤집기23 - 평화와 통일](https://book.brown-crab.com/books/bmyd5pcchstw3x/) — 김현숙 글, 플러그 그림, 20문제
+- [사회 뒤집기3 - 도시 생활](https://book.brown-crab.com/books/bmycw1wc854q5f/) — 신성웅 글, 플러그 그림, 20문제
+- [사회 뒤집기4 - 지형과 기후](https://book.brown-crab.com/books/bmycwbpnb4nktc/) — 김경희 글, 플러그 그림, 20문제
+- [사회 뒤집기5 - 지역과 특산물](https://book.brown-crab.com/books/bmycwh81iqqc2h/) — 김나경 글, 플러그 그림, 20문제
+- [사회 뒤집기6 - 가족과 이웃](https://book.brown-crab.com/books/bmycwmfurlq3eg/) — 김영하 글, 플러그 그림, 20문제
+- [사회 뒤집기7 - 의식주](https://book.brown-crab.com/books/bmycwr97r7ymqq/) — 김경희 글, 플러그 그림, 20문제
+- [사회 뒤집기8 - 이동수단](https://book.brown-crab.com/books/bmycwy7uqp0cor/) — 노지영 글, 플러그 그림, 20문제
+- [사회 뒤집기9 - 의사소통 수단](https://book.brown-crab.com/books/bmycx31b2q6frx/) — 고승현 글, 플러그 그림, 20문제
+- [산타 스카우트 - 크리스마스 대작전](https://book.brown-crab.com/books/bmyb6dqu6k248p/) — 조현아 원작, 김영리 글, 34문제
 - [산타 판사 1](https://book.brown-crab.com/books/bmy32iuc303k26/) — 나은 글, 슷카이 그림, 15문제
 - [삼총사](https://book.brown-crab.com/books/bmy2v8y7r02o6b/) — 알렉상드르 뒤마 원작, 오카다 요시에 편역, 양수현 번역, 30문제
 - [상담 교사 추락 사건](https://book.brown-crab.com/books/bmy33iu8m03xfj/) — 정율리 글, 36문제
@@ -331,6 +395,7 @@
 - [소능력자들 6: 사라진 소능력](https://book.brown-crab.com/books/bmy76pq80bjdn8/) — 김하연 지음 / 송효정 그림, 10문제
 - [소능력자들 7: 천사의 눈물](https://book.brown-crab.com/books/bmy772hlxui4lh/) — 김하연 지음 / 송효정 그림, 10문제
 - [소능력자들 8: 쌍둥이의 복수](https://book.brown-crab.com/books/bmy77ckij269ye/) — 김하연 지음 / 송효정 그림, 10문제
+- [소원떡집](https://book.brown-crab.com/books/bmyb6gn9ylm3mv/) — 김리리 글, 이승현 그림, 12문제
 - [소원빵집 위시위시 베이커리 1](https://book.brown-crab.com/books/bmxynqj8b01uqv/) — 안영은 글, 쏘울크리에이티브 그림, 30문제
 - [소원빵집 위시위시 베이커리 2](https://book.brown-crab.com/books/bmxynqj8b01vrw/) — 안영은 글, 쏘울크리에이티브 그림, 11문제
 - [소원빵집 위시위시 베이커리 3](https://book.brown-crab.com/books/bmxynqj8b01wsx/) — 안영은 글, 쏘울크리에이티브 그림, 11문제
@@ -351,6 +416,7 @@
 - [숲속 세탁소 시라기쿠 할머니1 마음의 얼룩을 지워 드립니다](https://book.brown-crab.com/books/bmy0yf44s02q8d/) — 다카모리 미유키 글, 쟈쟈 그림, 이구름 옮김, 12문제
 - [숲의 아이, 스완](https://book.brown-crab.com/books/bmy30bntt038qv/) — 신은영 글, 최도은 그림, 26문제
 - [쉿! 언니는 도깨비](https://book.brown-crab.com/books/bmxywtewg03n59/) — 미혜 글·그림, 12문제
+- [쉿, 마음이 자라고 있어](https://book.brown-crab.com/books/bmyb6hukdya1m7/) — 무라나카 리에 동화, 이시카와 에리코 그림, 윤수정 옮김, 24문제
 - [슈퍼 토끼의 결심](https://book.brown-crab.com/books/bmx8mlsiju4xug/) — 프란치스카 비어만 글, 그림, 43문제
 - [슝뚜루뚱까라의 핫한 음식점](https://book.brown-crab.com/books/bmy32oipz03m48/) — 박주혜 글, 나인완 그림, 21문제
 - [슝뚜루뚱까라의 핫한 패션숍](https://book.brown-crab.com/books/bmy33b3dj03ucg/) — 박주혜 글, 나인완 그림, 25문제
@@ -427,6 +493,7 @@
 - [알록달록 쌍둥이 2](https://book.brown-crab.com/books/bmy32iuc303j15/) — 소휘 글, 이주희 그림, 26문제
 - [알롱이의 기도](https://book.brown-crab.com/books/bmya8msvypydml/) — 양정숙 글, 이순희 그림, 6문제
 - [알프스 소녀 하이디](https://book.brown-crab.com/books/bmx9x5pjapnfkx/) — 요한나 슈피리 원작, 39문제
+- [양순이네 떡집](https://book.brown-crab.com/books/bmyb6jgcp4jyje/) — 김리리 글, 김이랑 그림, 13문제
 - [어느 날 목욕탕에서](https://book.brown-crab.com/books/bmxynqj8b01okp/) — 박현숙 글, 심윤정 그림, 20문제
 - [어린 엄마](https://book.brown-crab.com/books/bmxynqj8b01plq/) — 김주경 글·그림, 12문제
 - [어린 왕자](https://book.brown-crab.com/books/bmx65wpanj57in/) — 양태석 글, 김혜연 그림, 37문제
@@ -497,6 +564,7 @@
 - [용돈은 항상 부족해!](https://book.brown-crab.com/books/bmxvtd82q597v/) — 이현주 글, 선영란 그림, 14문제
 - [우렁도령 오늘도 숙제완료](https://book.brown-crab.com/books/bmxbvow5njw635/) — 강유진 글, 달상 그림, 19문제
 - [우리 동네 만화방](https://book.brown-crab.com/books/bmy5ncl6rg5s0g/) — 송언 지음 / 강화경 그림, 10문제
+- [우리 동네 줍기 철학자](https://book.brown-crab.com/books/bmyb6kh1fzd6zz/) — 이빛 창작동화 이내 그림, 26문제
 - [우리 반 나쁜 말 하는 애](https://book.brown-crab.com/books/bmxdb44ga8xdkz/) — 임수경 글, 이주희 그림, 19문제
 - [우리 반 목소리 작은 애](https://book.brown-crab.com/books/bmxynqj8b01tpu/) — 김수현 글, 소복이 그림, 16문제
 - [우리 선생님도 똥 쌌대](https://book.brown-crab.com/books/bmxdmhuqylzr6s/) — 이지현 글, 조원형 그림, 31문제
@@ -564,6 +632,7 @@
 - [작은 아씨들](https://book.brown-crab.com/books/bmx63p2ko5plto/) — 루이자 메이 올컷 원작, 고따츠바라 히로코 글, 박은미 그림, 26문제
 - [잔소리카락을 뽑아라](https://book.brown-crab.com/books/bmxud2i97d0dbp/) — 김경미 글, 이주희 그림, 15문제
 - [장돌이네 떡집](https://book.brown-crab.com/books/bmxach6zsuz7tg/) — 김리리 글, 김이랑 그림, 31문제
+- [장화 신은 개구리 보짱2 - 수박먹기대회](https://book.brown-crab.com/books/bmyb6btrpumkrj/) — 최은옥 글, 김유대 그림, 17문제
 - [재까닥 캠프](https://book.brown-crab.com/books/bmy30e2vi039rw/) — 김점선 글, 국민지 그림, 20문제
 - [재주꾼 오 형제](https://book.brown-crab.com/books/bmy3ccqmepzf2c/) — 이미애 글, 이형진 그림, 16문제
 - [전설의 딱지](https://book.brown-crab.com/books/bmxywwx4m047pt/) — 이혜령 글, 김재희 그림, 20문제
@@ -605,6 +674,7 @@
 - [친구란 어떤 사람일까?](https://book.brown-crab.com/books/bmxjvtawi8fvey/) — 채인선 글, 한지선 그림, 12문제
 - [친구에게 들려주는 씩씩한 말](https://book.brown-crab.com/books/bmy5yh2zujx8ra/) — 김종원 글, 나래 그림, 24문제
 - [칭찬하는 게 어렵다고?](https://book.brown-crab.com/books/bmxywtewg03ucg/) — 신현정 글, 찌아 그림, 30문제
+- [코인노래방3 - 착각은 자유+복수는 선택](https://book.brown-crab.com/books/bmyb6m58h3sp45/) — 류미정 글, 오묘 그림, 12문제
 - [코코 샤넬](https://book.brown-crab.com/books/bmy2xlxpx02zhm/) — 카나지 나오미 글, 토모 그림, 김태길 번역, 31문제
 - [콩가면 선생님이 또 웃었다?](https://book.brown-crab.com/books/bmxvtd82wfe3s/) — 윤여림 글, 김유대 그림, 26문제
 - [콩가면 선생님이 웃었다](https://book.brown-crab.com/books/bmxvtd82xnj2c/) — 윤여림 글, 김유대 그림, 23문제

@@ -1,0 +1,1107 @@
+{
+ "id": "bmybano20c7et6",
+ "title": "SPY PENGUINS",
+ "author": "SAM HAY",
+ "publisher": "Square Fish",
+ "lang": "en",
+ "tl": 4,
+ "count": 62,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "1",
+   "label": "1",
+   "count": 3,
+   "pages": 14,
+   "start": 2
+  },
+  {
+   "no": 2,
+   "title": "2",
+   "label": "2",
+   "count": 2,
+   "pages": 9,
+   "start": 16
+  },
+  {
+   "no": 3,
+   "title": "3",
+   "label": "3",
+   "count": 3,
+   "pages": 12,
+   "start": 25
+  },
+  {
+   "no": 4,
+   "title": "4",
+   "label": "4",
+   "count": 3,
+   "pages": 10,
+   "start": 37
+  },
+  {
+   "no": 5,
+   "title": "5",
+   "label": "5",
+   "count": 3,
+   "pages": 13,
+   "start": 47
+  },
+  {
+   "no": 6,
+   "title": "6",
+   "label": "6",
+   "count": 4,
+   "pages": 13,
+   "start": 60
+  },
+  {
+   "no": 7,
+   "title": "7",
+   "label": "7",
+   "count": 2,
+   "pages": 8,
+   "start": 73
+  },
+  {
+   "no": 8,
+   "title": "8",
+   "label": "8",
+   "count": 3,
+   "pages": 11,
+   "start": 81
+  },
+  {
+   "no": 9,
+   "title": "9",
+   "label": "9",
+   "count": 4,
+   "pages": 15,
+   "start": 92
+  },
+  {
+   "no": 10,
+   "title": "10",
+   "label": "10",
+   "count": 4,
+   "pages": 12,
+   "start": 107
+  },
+  {
+   "no": 11,
+   "title": "11",
+   "label": "11",
+   "count": 3,
+   "pages": 11,
+   "start": 119
+  },
+  {
+   "no": 12,
+   "title": "12",
+   "label": "12",
+   "count": 4,
+   "pages": 18,
+   "start": 130
+  },
+  {
+   "no": 13,
+   "title": "13",
+   "label": "13",
+   "count": 4,
+   "pages": 14,
+   "start": 148
+  },
+  {
+   "no": 14,
+   "title": "14",
+   "label": "14",
+   "count": 3,
+   "pages": 11,
+   "start": 162
+  },
+  {
+   "no": 15,
+   "title": "15",
+   "label": "15",
+   "count": 2,
+   "pages": 8,
+   "start": 173
+  },
+  {
+   "no": 16,
+   "title": "16",
+   "label": "16",
+   "count": 2,
+   "pages": 9,
+   "start": 181
+  },
+  {
+   "no": 17,
+   "title": "17",
+   "label": "17",
+   "count": 2,
+   "pages": 8,
+   "start": 190
+  },
+  {
+   "no": 18,
+   "title": "18",
+   "label": "18",
+   "count": 4,
+   "pages": 15,
+   "start": 198
+  },
+  {
+   "no": 19,
+   "title": "19",
+   "label": "19",
+   "count": 3,
+   "pages": 12,
+   "start": 213
+  },
+  {
+   "no": 20,
+   "title": "acknowledgments",
+   "label": "20",
+   "count": 4,
+   "pages": 20,
+   "start": 225
+  }
+ ],
+ "updatedAt": 1798705862066,
+ "createdAt": 1798705237896,
+ "cover": "covers/bmybano20c7et6.jpg",
+ "intro": "",
+ "questions": [
+  {
+   "id": "xmybb0wvh5x9aw",
+   "chapter": 1,
+   "no": 1,
+   "question": "Why are Jackson and Quigley making a video on Frostbite Ridge?",
+   "choices": [
+    "To enter a sled race",
+    "To become FBI agents",
+    "To entertain their classmates",
+    "To advertise their sled"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 4
+  },
+  {
+   "id": "xmybb0wvl0b5x5",
+   "chapter": 1,
+   "no": 4,
+   "question": "What happens after Jackson uses the emergency button near the cliff?",
+   "choices": [
+    "Rockets slow the sled",
+    "Balloons lift the sled",
+    "A parachute lowers the sled",
+    "Wings unfold from the sled"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 11
+  },
+  {
+   "id": "xmybb0wvnfaq1i",
+   "chapter": 1,
+   "no": 6,
+   "question": "What unexpected trouble does Jackson face after landing in the water?",
+   "choices": [
+    "Penguins aim ice lasers at him",
+    "The sled traps him underwater",
+    "An albatross attacks him again",
+    "A giant fish chases him"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 15
+  },
+  {
+   "id": "xmybb0wvqvb9qf",
+   "chapter": 2,
+   "no": 3,
+   "question": "Why does the FBI boss stop the operation at the aquarium?",
+   "choices": [
+    "The target may not appear",
+    "The aquarium has closed early",
+    "The agents have caught a fish",
+    "The target has been arrested"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 19
+  },
+  {
+   "id": "xmybb0wvts9h98",
+   "chapter": 2,
+   "no": 5,
+   "question": "How does Jackson decide to help Uncle Bryn keep his job?",
+   "choices": [
+    "Repair his broken spy equipment",
+    "Make another audition video",
+    "Solve the case for him",
+    "Find him a different job"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 24
+  },
+  {
+   "id": "xmybb0wvvl1wai",
+   "chapter": 3,
+   "no": 2,
+   "question": "Why does Jackson stop Quigley from opening Uncle Bryn's radio?",
+   "choices": [
+    "To keep Uncle Bryn out of trouble",
+    "To hide it from Lily's father",
+    "To use its parts in the sled",
+    "To give it to the FBI boss"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 27
+  },
+  {
+   "id": "xmybb0wvwg3pnz",
+   "chapter": 3,
+   "no": 3,
+   "question": "What secret does Lily reveal about the aquarium?",
+   "choices": [
+    "Someone is stealing fish food",
+    "Someone is stealing rare fish",
+    "Someone is breaking the tanks",
+    "Someone is selling fake fish"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 31
+  },
+  {
+   "id": "xmybb0wvy4e0ve",
+   "chapter": 3,
+   "no": 6,
+   "question": "What makes Jackson rush toward Windy Tail Pier?",
+   "choices": [
+    "A radio report about a suspect",
+    "A message from Lily's father",
+    "A video showing a missing fish",
+    "A call from Quigley's cousin"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 34
+  },
+  {
+   "id": "xmybb0wvz4pqzc",
+   "chapter": 4,
+   "no": 1,
+   "question": "What does the FBI discover about the suspected fish thief at the funfair?",
+   "choices": [
+    "The penguin won a toy fish",
+    "The penguin sold a giant fish",
+    "The penguin stole a rare fish",
+    "The penguin found a dead fish"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 38
+  },
+  {
+   "id": "xmybb0ww2z6svp",
+   "chapter": 4,
+   "no": 4,
+   "question": "What does Jackson hope will happen if he and Quigley catch the fish thief?",
+   "choices": [
+    "The aquarium will hire them",
+    "Sunny will reward them",
+    "Their school will excuse them",
+    "The FBI will accept them"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 41
+  },
+  {
+   "id": "xmybb0ww4p1eb5",
+   "chapter": 4,
+   "no": 6,
+   "question": "What news makes Jackson impatient to leave the funfair?",
+   "choices": [
+    "The FBI has found the fish",
+    "The fish thief has escaped",
+    "More aquarium fish are missing",
+    "Lily's father has left town"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 46
+  },
+  {
+   "id": "xmybb0ww51ssel",
+   "chapter": 5,
+   "no": 2,
+   "question": "What does Quigley discover by activating the workbench?",
+   "choices": [
+    "A collection of stolen fish",
+    "A hidden control center",
+    "A secret sled garage",
+    "An underground amusement ride"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 49
+  },
+  {
+   "id": "xmybb0ww8xmm66",
+   "chapter": 5,
+   "no": 5,
+   "question": "How does Jackson's attempt to cross the laser beams end?",
+   "choices": [
+    "He gets trapped between beams",
+    "He gets through but loses feathers",
+    "He destroys the control desk",
+    "He returns without crossing"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 56
+  },
+  {
+   "id": "xmybb0ww99o93n",
+   "chapter": 5,
+   "no": 6,
+   "question": "What important clue does Jackson find on Sunny's workshop table?",
+   "choices": [
+    "Drawings of a robot chef",
+    "Plans for an aquarium alarm",
+    "Pictures of the missing fish",
+    "Drawings of a fish-grabber claw"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 58
+  },
+  {
+   "id": "xmybb0wwdl2c18",
+   "chapter": 6,
+   "no": 4,
+   "question": "What makes Jackson speak up against Coldfinger in the parking lot?",
+   "choices": [
+    "She throws away a birthday gift",
+    "She damages Quigley's sled",
+    "She locks the truck driver out",
+    "She breaks Jackson's sunglasses"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 66
+  },
+  {
+   "id": "xmybb0wwdklu8j",
+   "chapter": 6,
+   "no": 5,
+   "question": "What connection makes Jackson suspect Coldfinger is involved in the thefts?",
+   "choices": [
+    "Her claw and nearby aquarium",
+    "Her truck and the amusement park",
+    "Her chefs and Lily's father",
+    "Her jewelry and Sunny's workshop"
+   ],
+   "answer": 0,
+   "d": 3,
+   "p": 67
+  },
+  {
+   "id": "xmybb0wwftrzko",
+   "chapter": 6,
+   "no": 7,
+   "question": "What is the truck driver keeping secret from Jackson?",
+   "choices": [
+    "A new invention for Sunny",
+    "A birthday party for Lily",
+    "A surprise for dinner guests",
+    "A delivery for the aquarium"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 70
+  },
+  {
+   "id": "xmybb0wwge18pj",
+   "chapter": 6,
+   "no": 8,
+   "question": "What does Jackson conclude after talking to the truck driver?",
+   "choices": [
+    "Coldfinger plans to study the fish",
+    "Coldfinger plans to breed the fish",
+    "Coldfinger plans to cook the fish",
+    "Coldfinger plans to free the fish"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 71
+  },
+  {
+   "id": "xmybb0wwhrqj1g",
+   "chapter": 7,
+   "no": 1,
+   "question": "What do the boys discover inside Coldfinger's refrigerated truck?",
+   "choices": [
+    "Frozen fish for dinner",
+    "Robots for the restaurant",
+    "Penguins trapped by Coldfinger",
+    "Ice sculptures for decoration"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 73
+  },
+  {
+   "id": "xmybb0wwih3mmx",
+   "chapter": 7,
+   "no": 4,
+   "question": "What is Jackson's new plan after finding no stolen fish in the truck?",
+   "choices": [
+    "Follow the truck to its depot",
+    "Question the restaurant chefs",
+    "Watch the aquarium for thieves",
+    "Search Sunny's workshop again"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 79
+  },
+  {
+   "id": "xmybb0wwjnz98b",
+   "chapter": 8,
+   "no": 2,
+   "question": "Why does Lily's father's boss suspect him of helping the thieves?",
+   "choices": [
+    "He sells food at the funfair",
+    "He stays at work after hours",
+    "He works for Coldfinger",
+    "He removes the security cameras"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 83
+  },
+  {
+   "id": "xmybb0wwlq2m6c",
+   "chapter": 8,
+   "no": 4,
+   "question": "What does Jackson discover while searching behind the rocks?",
+   "choices": [
+    "A lobster and a suspicious hatch",
+    "A squid and a broken camera",
+    "A fish and a secret key",
+    "A thief and a fishing net"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 89
+  },
+  {
+   "id": "xmybb0wwm9va37",
+   "chapter": 8,
+   "no": 6,
+   "question": "What happens when Jackson tries to swim back up?",
+   "choices": [
+    "The tank water drains away",
+    "A lobster follows him upward",
+    "His goggles float to the top",
+    "Something pulls him toward a hatch"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 91
+  },
+  {
+   "id": "xmybb0wwnc221z",
+   "chapter": 9,
+   "no": 2,
+   "question": "What new theory does Jackson form after learning about the drainage tunnels?",
+   "choices": [
+    "Lily's father hides fish in them",
+    "A claw steals fish through them",
+    "The squid blocks all of them",
+    "The fish escape through them"
+   ],
+   "answer": 1,
+   "d": 3,
+   "p": 95
+  },
+  {
+   "id": "xmybb0wwpda04l",
+   "chapter": 9,
+   "no": 4,
+   "question": "Why does Lily say a squid did not grab Jackson?",
+   "choices": [
+    "Its tentacles are too short",
+    "Its tentacles are green",
+    "Its tentacles are yellow",
+    "Its tentacles cannot move"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 97
+  },
+  {
+   "id": "xmybb0wwp0j01x",
+   "chapter": 9,
+   "no": 5,
+   "question": "What important connection does the aquarium map reveal?",
+   "choices": [
+    "The funfair owns the fish tanks",
+    "Sunny owns the aquarium roof",
+    "The FBI owns the drainage system",
+    "The restaurant owns the old wing"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 101
+  },
+  {
+   "id": "xmybb0wws0vh17",
+   "chapter": 9,
+   "no": 8,
+   "question": "What does Jackson decide to do after the FBI refuses his help?",
+   "choices": [
+    "Wait outside the FBI base",
+    "Find proof at the restaurant",
+    "Report Lily's father again",
+    "Search the funfair for clues"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 105
+  },
+  {
+   "id": "xmybb0wwummc8s",
+   "chapter": 10,
+   "no": 3,
+   "question": "Why is Jackson so determined to hide the day's adventures from his mother?",
+   "choices": [
+    "He wants to enter a contest",
+    "He wants to rescue the fish",
+    "He wants to ride the sled",
+    "He wants to visit the funfair"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 110
+  },
+  {
+   "id": "xmybb0wwvtiyz7",
+   "chapter": 10,
+   "no": 5,
+   "question": "What finally distracts Jackson's mother from questioning him?",
+   "choices": [
+    "Quigley's new invention",
+    "Finola's music studio",
+    "Uncle Bryn's secret mission",
+    "Dad's new observatory"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 114
+  },
+  {
+   "id": "xmybb0wwwo036c",
+   "chapter": 10,
+   "no": 6,
+   "question": "Why does Jackson sneak upstairs to the new observatory?",
+   "choices": [
+    "To repair the new telescope",
+    "To watch Jupiter with Dad",
+    "To hide his damaged crest",
+    "To look for an escape route"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 117
+  },
+  {
+   "id": "xmybb0wwxsrutj",
+   "chapter": 10,
+   "no": 7,
+   "question": "What does Jackson see through the telescope that reminds him of his urgent mission?",
+   "choices": [
+    "The shark on Coldfinger's roof",
+    "The fish in the aquarium",
+    "The rides at Windy Tail Pier",
+    "The sled on Frostbite Ridge"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 118
+  },
+  {
+   "id": "xmybb0wwytat7i",
+   "chapter": 11,
+   "no": 2,
+   "question": "What is Jackson's real reason for inviting Quigley to sleep over?",
+   "choices": [
+    "To play flipper ball indoors",
+    "To build an egg holder",
+    "To return to Coldfinger's place",
+    "To repair Finola's drumsticks"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 122
+  },
+  {
+   "id": "xmybb0wwynfeoj",
+   "chapter": 11,
+   "no": 3,
+   "question": "How does Jackson become the family hero during dinner?",
+   "choices": [
+    "He saves the rolling egg",
+    "He repairs the dinner table",
+    "He finishes Dad's playpen",
+    "He stops Finola's drumstick"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 124
+  },
+  {
+   "id": "xmybb0wwz4monj",
+   "chapter": 11,
+   "no": 5,
+   "question": "What does Jackson decide to use for his new plan to distract Mom?",
+   "choices": [
+    "The egg to interrupt dinner",
+    "Finola's drums to make noise",
+    "Dad's telescope to send signals",
+    "Her phone to send messages"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 129
+  },
+  {
+   "id": "xmybb0wx1yu9h3",
+   "chapter": 12,
+   "no": 3,
+   "question": "How does Jackson arrange to keep his mother busy that evening?",
+   "choices": [
+    "He arranges a family movie",
+    "He plans a concert for Finola",
+    "He invites her friends to a party",
+    "He asks Dad to build a room"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 137
+  },
+  {
+   "id": "xmybb0wx2ya3wx",
+   "chapter": 12,
+   "no": 4,
+   "question": "Why do the boys set up the Inflata-Buddies in Jackson's bedroom?",
+   "choices": [
+    "To pretend they are still home",
+    "To carry the missing fish",
+    "To entertain the party guests",
+    "To practice rescuing penguins"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 139
+  },
+  {
+   "id": "xmybb0wx4bwtot",
+   "chapter": 12,
+   "no": 6,
+   "question": "How do the boys get outside without using the main door?",
+   "choices": [
+    "They use the secret closet exit",
+    "They climb through Dad's garage",
+    "They slide down the observatory",
+    "They follow the party guests"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 142
+  },
+  {
+   "id": "xmybb0wx5h4n9t",
+   "chapter": 12,
+   "no": 8,
+   "question": "What does Jackson decide when the egg follows them outside?",
+   "choices": [
+    "Hide it beside the garage",
+    "Leave it with Quigley's parents",
+    "Take it along on the mission",
+    "Return it to his mother"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 146
+  },
+  {
+   "id": "xmybb0wx6br92f",
+   "chapter": 13,
+   "no": 2,
+   "question": "What does Quigley suggest instead of pretending to be restaurant workers?",
+   "choices": [
+    "Wearing stolen FBI uniforms",
+    "Disguising themselves as drivers",
+    "Wearing invisibility suits",
+    "Hiding inside food boxes"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 152
+  },
+  {
+   "id": "xmybb0wx7rczh3",
+   "chapter": 13,
+   "no": 3,
+   "question": "Why does the overheard conversation about the dinner worry Jackson?",
+   "choices": [
+    "The guests may cancel the dinner",
+    "The FBI may close the restaurant",
+    "The truck may leave with Sunny",
+    "Stolen fish may be revealed soon"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 153
+  },
+  {
+   "id": "xmybb0wx8phjv4",
+   "chapter": 13,
+   "no": 5,
+   "question": "How does the invisibility plan finally fail?",
+   "choices": [
+    "The boys get locked outside",
+    "Coldfinger spots the boys",
+    "Their suits turn into ice",
+    "Sunny recognizes their voices"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 158
+  },
+  {
+   "id": "xmybb0wx9qwixj",
+   "chapter": 13,
+   "no": 7,
+   "question": "What useful clue does Jackson manage to take before being thrown out?",
+   "choices": [
+    "The aquarium's building map",
+    "The restaurant's guest list",
+    "The restaurant's dinner menu",
+    "The fish-grabber control box"
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 161
+  },
+  {
+   "id": "xmybb0wxaz7d3i",
+   "chapter": 14,
+   "no": 2,
+   "question": "What makes Lily believe that the restaurant has stolen the aquarium fish?",
+   "choices": [
+    "Rare fish are on the menu",
+    "The chefs wear aquarium uniforms",
+    "The guests carry fishing nets",
+    "Her father is in the kitchen"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 163
+  },
+  {
+   "id": "xmybb0wxbkzdg9",
+   "chapter": 14,
+   "no": 4,
+   "question": "Why do Jackson and Quigley think the menu alone is not enough proof?",
+   "choices": [
+    "The menu is written by Lily",
+    "The guests have changed the menu",
+    "The names could be jokes",
+    "The menu belongs to another cafe"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 169
+  },
+  {
+   "id": "xmybb0wxconacg",
+   "chapter": 14,
+   "no": 6,
+   "question": "What new disguise does Jackson think of after Lily comments on their snowy suits?",
+   "choices": [
+    "Pretending to be famous singers",
+    "Pretending to be ice sculptures",
+    "Pretending to be giant fish",
+    "Pretending to be kitchen robots"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 171
+  },
+  {
+   "id": "xmybb0wxd0qnvh",
+   "chapter": 15,
+   "no": 2,
+   "question": "What is Lily supposed to do if the boys fail to return?",
+   "choices": [
+    "Enter the restaurant herself",
+    "Follow the refrigerated truck",
+    "Use the radio to call the FBI",
+    "Ask Sunny to repair the claw"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 175
+  },
+  {
+   "id": "xmybb0wxesb92m",
+   "chapter": 15,
+   "no": 4,
+   "question": "How does the boys' second plan to enter the restaurant succeed?",
+   "choices": [
+    "Waiters carry them inside",
+    "Lily distracts the kitchen staff",
+    "Sunny opens a secret entrance",
+    "The driver gives them uniforms"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 179
+  },
+  {
+   "id": "xmybb0wxfvw94m",
+   "chapter": 16,
+   "no": 3,
+   "question": "Why does Jackson regret bringing the egg on the mission?",
+   "choices": [
+    "Its movements threaten his disguise",
+    "It makes his goggles stop working",
+    "It frightens the sharks",
+    "It makes the guests leave"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 188
+  },
+  {
+   "id": "xmybb0wxf3phfp",
+   "chapter": 16,
+   "no": 4,
+   "question": "What is Coldfinger's big surprise for her dinner guests?",
+   "choices": [
+    "A tank full of stolen fish",
+    "A collection of robotic chefs",
+    "A display of rare ice sculptures",
+    "A show featuring trained sharks"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 188
+  },
+  {
+   "id": "xmybb0wxg374kt",
+   "chapter": 17,
+   "no": 1,
+   "question": "What does Jackson do after Quigley's disguise fails?",
+   "choices": [
+    "He pretends to be a waiter",
+    "He tries to arrest Coldfinger",
+    "He offers to repair the statue",
+    "He hides behind the guests"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 190
+  },
+  {
+   "id": "xmybb0wxhuwukj",
+   "chapter": 17,
+   "no": 5,
+   "question": "What unexpected danger do the boys find after escaping upstairs?",
+   "choices": [
+    "Sunny has locked the door",
+    "The FBI has mistaken them for thieves",
+    "Hoff has blocked the exit",
+    "Coldfinger is waiting for them"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 197
+  },
+  {
+   "id": "xmybb0wxie0o00",
+   "chapter": 18,
+   "no": 2,
+   "question": "How does Coldfinger try to force Jackson to hand over the goggles?",
+   "choices": [
+    "She threatens to destroy his sled",
+    "She threatens to fire Uncle Bryn",
+    "She threatens to close his school",
+    "She threatens his sibling's egg"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 202
+  },
+  {
+   "id": "xmybb0wxjx4vrh",
+   "chapter": 18,
+   "no": 4,
+   "question": "How do Quigley's borrowed frost-wasp bots help rescue the egg?",
+   "choices": [
+    "They make the guards run away",
+    "They carry the egg outside",
+    "They freeze Coldfinger's claw",
+    "They bring Uncle Bryn upstairs"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 206
+  },
+  {
+   "id": "xmybb0wxkuhayg",
+   "chapter": 18,
+   "no": 6,
+   "question": "How does Jackson stop Coldfinger from escaping when the FBI arrives?",
+   "choices": [
+    "He traps her inside the fish tank",
+    "He catches her with his sled",
+    "He blocks her with ice sculptures",
+    "He catches her with her claw"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 208
+  },
+  {
+   "id": "xmybb0wxl1efvq",
+   "chapter": 18,
+   "no": 8,
+   "question": "How has the FBI boss's opinion of Jackson and Quigley changed?",
+   "choices": [
+    "She sees them as possible agents",
+    "She sees them as dangerous thieves",
+    "She sees them as careless visitors",
+    "She sees them as aquarium workers"
+   ],
+   "answer": 0,
+   "d": 3,
+   "p": 211
+  },
+  {
+   "id": "xmybb0wxl4xq4f",
+   "chapter": 19,
+   "no": 1,
+   "question": "How has the situation changed for Lily's father after the restaurant raid?",
+   "choices": [
+    "His fish have escaped into the sea",
+    "His fish are safe again",
+    "His fish have been sold",
+    "His aquarium has been destroyed"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 214
+  },
+  {
+   "id": "xmybb0wxmu3e15",
+   "chapter": 19,
+   "no": 4,
+   "question": "How does Jackson's secret party plan come back to cause trouble for him?",
+   "choices": [
+    "He must repair the observatory",
+    "He must deliver gifts to guests",
+    "He must clean neighbors' decks",
+    "He must pay for another party"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 220
+  },
+  {
+   "id": "xmybb0wxnwj7rd",
+   "chapter": 19,
+   "no": 6,
+   "question": "What does Jackson decide after hearing a new alert on Uncle Bryn's radio?",
+   "choices": [
+    "Investigate a possible bank robbery",
+    "Give up his secret-agent dream",
+    "Help Sunny repair the sled",
+    "Return to guard the aquarium"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 222
+  },
+  {
+   "id": "xmybb0wxn8k03z",
+   "chapter": 20,
+   "no": 1,
+   "question": "What does the author compare making a book to in the acknowledgments?",
+   "choices": [
+    "Detectives hiding their identities",
+    "Inventors testing gadgets alone",
+    "Agents working together on cases",
+    "Penguins competing in a race"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 225
+  },
+  {
+   "id": "xmybb0wxq9dsdf",
+   "chapter": 20,
+   "no": 4,
+   "question": "What inspired the author when creating the world of Spy Penguins?",
+   "choices": [
+    "Ice sports and school adventures",
+    "Ocean monsters and pirate stories",
+    "Penguin communities and spy stories",
+    "Space travel and robot inventions"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 228
+  },
+  {
+   "id": "xmybb0wxqif3bu",
+   "chapter": 20,
+   "no": 5,
+   "question": "What important lesson did the author learn from her journalism teacher?",
+   "choices": [
+    "Fewer words can have more impact",
+    "Difficult words make stories better",
+    "Every story needs a surprise ending",
+    "Long descriptions improve every story"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 229
+  },
+  {
+   "id": "xmybb0wxs0nj1a",
+   "chapter": 20,
+   "no": 8,
+   "question": "What makes Jackson suspect something is wrong at Uncle Bryn's birthday gathering?",
+   "choices": [
+    "The agents silently eat ice cream",
+    "The agents refuse to eat dessert",
+    "The agents argue over presents",
+    "The agents play flipper ball"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 242
+  }
+ ]
+}
