@@ -203,9 +203,12 @@ async function route(){
   const parts = path.split("/").map(decodeURIComponent);
   const qs = new URLSearchParams(query||"");
   if (S.books == null || S.loadErr || Date.now() - (S.booksAt||0) > BOOKS_TTL) await loadBooks();
+  if (parts[0]==="play" && location.hash.replace(/^#\/?/,"")!==raw) return; // 목록을 받는 사이 다른 화면으로 옮겼으면 문제를 내지 않는다
   window.scrollTo(0,0);
   const nav = parts[0]==="books"||parts[0]==="book" ? "books" : parts[0]==="shelf" ? "shelf" : parts[0]==="room" ? "room" : parts[0]==="log"||parts[0]==="diary" ? "log" : parts[0]==="play"||parts[0]==="account"||parts[0]==="terms"||parts[0]==="privacy" ? "" : "home";
   S.nav = nav; renderHeader(nav);
+  // 푸는 중에 로그인하는 등 같은 화면을 다시 그릴 때는 고른 답을 그대로 두고 이어서 푼다
+  if (playing() && location.hash===S.play.hash) return playView();
   document.body.classList.toggle("is-home", nav==="home");
   document.body.classList.toggle("is-room", nav==="room");
   if (parts[0]==="account") return accountView();
@@ -242,16 +245,25 @@ function userMenu(p){
   const item = (label, fn) => h("button",{type:"button",role:"menuitem",onclick:()=>{ setOpen(false); fn(); }}, label);
   // 이 계정의 사용자 목록(아바타 + 이름) — 누르면 그 사용자로 바뀜
   const users = A.profiles.map(x=>h("button",{type:"button",role:"menuitemradio","aria-checked":String(x.id===p.id),class:"um-user"+(x.id===p.id?" on":""),
-      onclick:()=>{ setOpen(false); if (x.id!==p.id) selectProfile(x.id); }},
+      onclick:async ()=>{ setOpen(false); if (x.id===p.id) return;
+        // 푸는 중이었으면 그만두고 책 화면으로 (다른 사용자의 기록으로 들어가지 않게)
+        const back = playing() ? `#book/${encodeURIComponent(S.play.book.id)}` : null;
+        if (!await askLeave()) return;
+        if (back) location.hash = back;
+        selectProfile(x.id); }},
     avatarEl(x,"sm"), h("span",{class:"um-un"}, x.name), x.id===p.id ? h("span",{class:"um-now"},"지금") : null));
   const menu = h("div",{class:"um-menu",role:"menu",hidden:true},
     h("div",{class:"um-who"}, h("small",null, A.user && A.user.email)),
     h("div",{class:"um-users"}, users),
-    A.profiles.length < MAX_PROFILES ? h("button",{type:"button",role:"menuitem",class:"um-add",onclick:()=>{ setOpen(false); openProfileForm(null); }},
+    A.profiles.length < MAX_PROFILES ? h("button",{type:"button",role:"menuitem",class:"um-add",onclick:async ()=>{ setOpen(false);
+        const back = playing() ? `#book/${encodeURIComponent(S.play.book.id)}` : null;
+        if (!await askLeave()) return;
+        if (back) location.hash = back;
+        openProfileForm(null); }},
       h("span",{class:"um-plus","aria-hidden":"true"},"+"), h("span",null,"사용자 추가하기")) : null,
     h("div",{class:"um-sep"}),
     item("도서 신청", ()=>openBookRequest()),
-    item("계정 설정 · 사용자 관리", ()=>location.hash="account"),
+    item("계정 설정 · 사용자 관리", async ()=>{ if (await askLeave()) location.hash="account"; }),
     item("로그아웃", doLogout));
   const setOpen = on => { menu.hidden = !on; btn.setAttribute("aria-expanded", String(on)); wrap.classList.toggle("open", on); };
   btn.onclick = e => { e.stopPropagation(); setOpen(menu.hidden); };
@@ -361,13 +373,30 @@ function sortBooks(books, sort){
   }
   return list;
 }
-window.addEventListener("hashchange", route);
+window.addEventListener("hashchange", ()=>{
+  // 푸는 중에 뒤로 가기 등으로 주소가 바뀌면 풀던 주소로 되돌려 놓고 먼저 물어본다
+  if (playing() && location.hash!==S.play.hash){
+    history.pushState(null, "", S.play.hash || location.pathname);
+    if (!leaveDlg) askLeave().then(ok=>{ if (ok) history.back(); });
+    return;
+  }
+  route();
+});
 // 다른 앱에 다녀오면 책 목록을 다시 확인하고, 홈·도서목록·내 책장을 보고 있으면 바로 다시 그린다
 document.addEventListener("visibilitychange", async ()=>{
   if (document.visibilityState !== "visible" || Date.now() - (S.booksAt||0) < BOOKS_TTL) return;
   const changed = await loadBooks();
   if (changed && ["home","books","shelf"].includes(S.nav) && !document.querySelector("dialog[open]")) route();
 });
+// 푸는 중에 사이트 안 링크(로고·메뉴·포인트·표지·아래쪽 약관 등)를 누르면 나갈지 먼저 물어본다
+document.addEventListener("click", e=>{
+  if (!playing() || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest && e.target.closest("a[href]");
+  if (!a || a.target==="_blank" || !/^https?:$/.test(a.protocol)) return;
+  e.preventDefault(); e.stopPropagation();
+  const href = a.getAttribute("href");
+  askLeave().then(ok=>{ if (!ok) return; if (href===location.hash) route(); else location.href = a.href; });
+}, true);
 // 주소가 지금과 같으면 hashchange가 일어나지 않으므로 직접 다시 연다 (예: 같은 설정으로 다시 풀기)
 document.addEventListener("click", e=>{
   const a = e.target.closest && e.target.closest('a[href^="#"]');
@@ -667,8 +696,32 @@ function drawQuestions(b, pool, n){
 }
 
 /* ---------- 문제 풀기 ---------- */
+// 푸는 중 = 문제를 내고 아직 '결과 보기'를 누르지 않은 동안
+const playing = () => !!(S.play && !S.play.done);
+// 푸는 중이면 나갈지 물어본다. 나가도 되면(또는 푸는 중이 아니면) true
+let leaveDlg = null;
+function askLeave(){
+  if (!playing()) return Promise.resolve(true);
+  if (leaveDlg) return Promise.resolve(false);
+  return new Promise(res=>{
+    // 브라우저의 close 알림은 늦게 올 수 있어서 누른 즉시 정리한다
+    const end = ok => { if (leaveDlg!==dlg) return; leaveDlg = null; dlg.close(); dlg.remove(); if (ok) S.play = null; res(ok); };
+    const dlg = leaveDlg = h("dialog",{class:"login acc leave","aria-labelledby":"leaveT"},
+      h("div",{class:"login-in"},
+        h("h2",{id:"leaveT"},"문제 풀기를 그만할까요?"),
+        h("p",{class:"muted"},"지금 나가면 지금까지 고른 답이 모두 사라져요."),
+        h("div",{class:"set-btns"},
+          h("button",{type:"button",class:"btn",onclick:()=>end(true)},"나가기"),
+          h("button",{type:"button",class:"btn primary",autofocus:true,onclick:()=>end(false)},"계속 풀기"))));
+    dlg.addEventListener("click", e=>{ if (e.target===dlg) end(false); });
+    dlg.addEventListener("close", ()=>end(false));
+    document.body.append(dlg); dlg.showModal();
+  });
+}
 async function startPlay(id, part, n, onlyIds){
+  const at = location.hash;
   let b; try{ b = await loadBook(id); }catch{ return show(h("p",{class:"empty"},"이 책을 찾을 수 없어요.")); }
+  if (location.hash!==at) return; // 책을 불러오는 사이 다른 화면으로 갔으면 그만둔다
   const chs = partChapters(b, part);
   const pool = b.questions.filter(q=>chs.includes(q.chapter));
   if (!pool.length) return bookView(id);
@@ -679,7 +732,7 @@ async function startPlay(id, part, n, onlyIds){
   const label = key==="all" ? "전체" : chs.length===1 ? chText(b, chs[0]) : `목차 ${chs.length}개`;
   S.sel = {bookId:b.id, chs:new Set(chs), want:(S.sel&&S.sel.bookId===b.id&&S.sel.want)||count};
   S.play = {
-    book:b, part:key, n:count, label, retry: !!onlyIds,
+    hash:at, done:false, book:b, part:key, n:count, label, retry: !!onlyIds,
     list: qs.map(q=>({...q, order:shuffle([0,1,2,3])})),
     i:0, answers:qs.map(()=>null), right:0, wrong:[],
   };
@@ -716,7 +769,7 @@ function move(d){
 // 채점: 끝까지 푼 뒤 한 번에
 function grade(){
   const p = S.play;
-  p.right = 0; p.wrong = [];
+  p.done = true; p.right = 0; p.wrong = [];
   p.list.forEach((q,i)=>{ if (p.answers[i]===q.answer) p.right++; else p.wrong.push(q); });
 }
 document.addEventListener("keydown", e=>{
@@ -1139,8 +1192,9 @@ async function selectProfile(pid, opt){
   route();
 }
 async function doLogout(){
-  if (!confirm("로그아웃할까요?")) return;
-  await F.logout(); resetAccount(); toast("로그아웃했어요"); location.hash = ""; route();
+  if (playing() ? !await askLeave() : !confirm("로그아웃할까요?")) return;
+  location.hash = ""; // 먼저 홈으로 옮긴다 (로그아웃 알림이 풀기 화면을 다시 열지 않게)
+  await F.logout(); resetAccount(); toast("로그아웃했어요"); route();
 }
 // 사용자 문서 일부 고치기 (즐겨찾기 등)
 function saveProfile(patch){

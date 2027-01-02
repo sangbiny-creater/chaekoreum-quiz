@@ -867,3 +867,7 @@ dialog.acc > *{overflow-x:hidden;max-width:100%}
 .rm-ch-add:disabled{opacity:.5;cursor:default}
 .rm-av{cursor:pointer}
 .rm-av.on{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 4px #4cb782)}
+/* 푸는 중에 나갈지 묻는 팝업 */
+dialog.leave .login-in{text-align:center}
+dialog.leave h2{margin:4px 0 8px;font-size:22px}
+dialog.leave p{margin:0;word-break:keep-all}
