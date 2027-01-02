@@ -211,6 +211,7 @@ async function route(){
   if (playing() && location.hash===S.play.hash) return playView();
   document.body.classList.toggle("is-home", nav==="home");
   document.body.classList.toggle("is-room", nav==="room");
+  if (!playing() && await resumePlay()) return; // 푸는 중에 새로고침했으면 풀던 문제를 되살리고 그만둘지 물어본다
   if (parts[0]==="account") return accountView();
   if (parts[0]==="terms" || parts[0]==="privacy") return legalView(parts[0]);
   if (parts[0]==="book" && parts[1]) return bookView(parts[1]);
@@ -705,7 +706,7 @@ function askLeave(){
   if (leaveDlg) return Promise.resolve(false);
   return new Promise(res=>{
     // 브라우저의 close 알림은 늦게 올 수 있어서 누른 즉시 정리한다
-    const end = ok => { if (leaveDlg!==dlg) return; leaveDlg = null; dlg.close(); dlg.remove(); if (ok) S.play = null; res(ok); };
+    const end = ok => { if (leaveDlg!==dlg) return; leaveDlg = null; dlg.close(); dlg.remove(); if (ok){ S.play = null; dropPlay(); } res(ok); };
     const dlg = leaveDlg = h("dialog",{class:"login acc leave","aria-labelledby":"leaveT"},
       h("div",{class:"login-in"},
         h("h2",{id:"leaveT"},"문제 풀기를 그만할까요?"),
@@ -717,6 +718,28 @@ function askLeave(){
     dlg.addEventListener("close", ()=>end(false));
     document.body.append(dlg); dlg.showModal();
   });
+}
+// 새로고침은 우리 팝업으로 막을 수 없어서, 풀던 문제와 고른 답을 이 탭에 적어 두었다가 다시 열리면 되살리고 물어본다
+const PLAY_KEEP = "playing";
+function keepPlay(){
+  const p = S.play;
+  try{ sessionStorage.setItem(PLAY_KEEP, JSON.stringify({hash:p.hash, id:p.book.id, part:p.part, n:p.n, label:p.label, retry:p.retry, i:p.i, answers:p.answers, sel:[...S.sel.chs], want:S.sel.want, list:p.list.map(q=>[q.id, q.order])})); }catch{}
+}
+function dropPlay(){ try{ sessionStorage.removeItem(PLAY_KEEP); }catch{} }
+let resuming = null;
+function resumePlay(){ return resuming || (resuming = restorePlay().finally(()=>{ resuming = null; })); }
+async function restorePlay(){
+  let k = null; try{ k = JSON.parse(sessionStorage.getItem(PLAY_KEEP)); }catch{}
+  if (!k) return false;
+  const b = k.hash===location.hash ? await loadBook(k.id).catch(()=>null) : null;
+  const list = b && k.list.map(([id, order])=>{ const q = b.questions.find(x=>x.id===id); return q && {...q, order}; });
+  // 다른 화면으로 옮겼거나 그사이 문제가 없어졌으면 되살리지 않는다
+  if (!list || !list.length || list.some(q=>!q) || k.hash!==location.hash){ dropPlay(); return false; }
+  S.sel = {bookId:b.id, chs:new Set(k.sel), want:k.want};
+  S.play = {hash:k.hash, done:false, book:b, part:k.part, n:k.n, label:k.label, retry:k.retry, list, i:k.i, answers:k.answers, right:0, wrong:[]};
+  playView();
+  askLeave().then(ok=>{ if (!ok) return; if (location.hash.startsWith("#play/")) location.replace(`#book/${encodeURIComponent(b.id)}`); else route(); });
+  return true;
 }
 async function startPlay(id, part, n, onlyIds){
   const at = location.hash;
@@ -739,6 +762,7 @@ async function startPlay(id, part, n, onlyIds){
   playView();
 }
 function playView(){
+  keepPlay();
   const p = S.play, q = p.list[p.i], total = p.list.length;
   const mine = p.answers[p.i];
   const done = p.answers.filter(x=>x!=null).length;
@@ -769,6 +793,7 @@ function move(d){
 // 채점: 끝까지 푼 뒤 한 번에
 function grade(){
   const p = S.play;
+  dropPlay();
   p.done = true; p.right = 0; p.wrong = [];
   p.list.forEach((q,i)=>{ if (p.answers[i]===q.answer) p.right++; else p.wrong.push(q); });
 }
