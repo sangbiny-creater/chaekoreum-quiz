@@ -1489,6 +1489,77 @@
    "cover": "covers/bmxyxyfds04gz2.jpg"
   },
   {
+   "id": "bmye1kxpqf79ef",
+   "title": "The Hundred Dresses",
+   "author": "Eleanor Estes",
+   "publisher": "Clarion Books",
+   "lang": "en",
+   "tl": 3,
+   "count": 49,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "Wanda",
+     "label": "1",
+     "count": 4,
+     "pages": 6,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "The Dresses Game",
+     "label": "2",
+     "count": 7,
+     "pages": 10,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "A Bright Blue Day",
+     "label": "3",
+     "count": 9,
+     "pages": 13,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "The Contest",
+     "label": "4",
+     "count": 4,
+     "pages": 5,
+     "start": 31
+    },
+    {
+     "no": 5,
+     "title": "The Hundred Dresses",
+     "label": "5",
+     "count": 7,
+     "pages": 9,
+     "start": 36
+    },
+    {
+     "no": 6,
+     "title": "Up on Boggins Heights",
+     "label": "6",
+     "count": 9,
+     "pages": 12,
+     "start": 45
+    },
+    {
+     "no": 7,
+     "title": "The Letter to Room 13",
+     "label": "7",
+     "count": 9,
+     "pages": 14,
+     "start": 57
+    }
+   ],
+   "updatedAt": 1798871696821,
+   "createdAt": 1798871392431,
+   "cover": "covers/bmye1kxpqf79ef.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmy5ysbqjzxlgv",
    "title": "가방에 뭐 있어?",
    "author": "정해영 글·그림",
@@ -3392,6 +3463,355 @@
    "cover": "covers/bmy7a8tk0oxcdz.jpg"
   },
   {
+   "id": "bmydxlzpyf8ss3",
+   "title": "고스트 프렌드",
+   "author": "최상아",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 수상한 앱",
+     "label": "1",
+     "count": 2,
+     "pages": 19,
+     "start": 13
+    },
+    {
+     "no": 2,
+     "title": "2. 남자친구 만들기",
+     "label": "2",
+     "count": 2,
+     "pages": 12,
+     "start": 32
+    },
+    {
+     "no": 3,
+     "title": "3. 달라진 생활",
+     "label": "3",
+     "count": 2,
+     "pages": 11,
+     "start": 44
+    },
+    {
+     "no": 4,
+     "title": "4. 의심",
+     "label": "4",
+     "count": 2,
+     "pages": 16,
+     "start": 55
+    },
+    {
+     "no": 5,
+     "title": "5. 남자친구의 탄생",
+     "label": "5",
+     "count": 2,
+     "pages": 16,
+     "start": 71
+    },
+    {
+     "no": 6,
+     "title": "6. 수호천사",
+     "label": "6",
+     "count": 2,
+     "pages": 17,
+     "start": 87
+    },
+    {
+     "no": 7,
+     "title": "7. 또 다른 세계",
+     "label": "7",
+     "count": 2,
+     "pages": 23,
+     "start": 104
+    },
+    {
+     "no": 8,
+     "title": "8. 민지가 원한 일",
+     "label": "8",
+     "count": 2,
+     "pages": 20,
+     "start": 127
+    },
+    {
+     "no": 9,
+     "title": "9. '완벽한 친구' 앱의 정체",
+     "label": "9",
+     "count": 2,
+     "pages": 17,
+     "start": 147
+    },
+    {
+     "no": 10,
+     "title": "10. 인공 정령의 반격",
+     "label": "10",
+     "count": 2,
+     "pages": 15,
+     "start": 164
+    },
+    {
+     "no": 11,
+     "title": "11. 작별 인사",
+     "label": "11",
+     "count": 2,
+     "pages": 5,
+     "start": 179
+    }
+   ],
+   "updatedAt": 1798878793385,
+   "createdAt": 1798864723222,
+   "intro": "남자친구가 있다고 거짓말한 민지는 수상한 앱으로 상상 속 남자친구 은석을 만들어요. 모두의 부러움을 사지만 은석은 점점 제멋대로 움직이기 시작해요. 진짜 친구란 무엇인지 생각하게 하는 오싹한 이야기예요.",
+   "cover": "covers/bmydxlzpyf8ss3.jpg"
+  },
+  {
+   "id": "bmydxzxj3vf9is",
+   "title": "고스트슛 게임",
+   "author": "최상아",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 32,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 벽장 속 휴대폰",
+     "label": "1",
+     "count": 2,
+     "pages": 14,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "2. 좀비",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 26
+    },
+    {
+     "no": 3,
+     "title": "3. 추파카브라",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 35
+    },
+    {
+     "no": 4,
+     "title": "4. 이웃집 친구",
+     "label": "4",
+     "count": 2,
+     "pages": 12,
+     "start": 45
+    },
+    {
+     "no": 5,
+     "title": "5. 한밤중 다락방에서",
+     "label": "5",
+     "count": 2,
+     "pages": 9,
+     "start": 57
+    },
+    {
+     "no": 6,
+     "title": "6. 뱀파이어",
+     "label": "6",
+     "count": 2,
+     "pages": 16,
+     "start": 66
+    },
+    {
+     "no": 7,
+     "title": "7. 수상한 일들",
+     "label": "7",
+     "count": 2,
+     "pages": 13,
+     "start": 82
+    },
+    {
+     "no": 8,
+     "title": "8. 라영이네 집",
+     "label": "8",
+     "count": 2,
+     "pages": 13,
+     "start": 95
+    },
+    {
+     "no": 9,
+     "title": "9. 비밀",
+     "label": "9",
+     "count": 2,
+     "pages": 8,
+     "start": 108
+    },
+    {
+     "no": 10,
+     "title": "10. 세이렌을 찾아서",
+     "label": "10",
+     "count": 2,
+     "pages": 12,
+     "start": 116
+    },
+    {
+     "no": 11,
+     "title": "11. 휴대폰의 주인",
+     "label": "11",
+     "count": 2,
+     "pages": 10,
+     "start": 128
+    },
+    {
+     "no": 12,
+     "title": "12. 다시 다락방에서",
+     "label": "12",
+     "count": 2,
+     "pages": 14,
+     "start": 138
+    },
+    {
+     "no": 13,
+     "title": "13. 그림자는 누구일까",
+     "label": "13",
+     "count": 2,
+     "pages": 13,
+     "start": 152
+    },
+    {
+     "no": 14,
+     "title": "14. 유리가 사라지다",
+     "label": "14",
+     "count": 2,
+     "pages": 11,
+     "start": 165
+    },
+    {
+     "no": 15,
+     "title": "15. 혜리의 용기",
+     "label": "15",
+     "count": 2,
+     "pages": 17,
+     "start": 176
+    },
+    {
+     "no": 16,
+     "title": "16. 마지막 인사",
+     "label": "16",
+     "count": 2,
+     "pages": 5,
+     "start": 193
+    }
+   ],
+   "updatedAt": 1798878936468,
+   "createdAt": 1798865378375,
+   "intro": "시골로 이사 온 혜리와 동생 유리는 벽장에서 분홍 휴대폰을 찾아요. 휴대폰 속 게임을 시작한 뒤로 유리는 보이지 않는 친구와 이야기하고 점점 낯설어져요. 혜리는 집에 숨은 비밀을 밝히고 동생을 지킬 수 있을까요?",
+   "cover": "covers/bmydxzxj3vf9is.jpg"
+  },
+  {
+   "id": "bmye55zxcmwzz4",
+   "title": "고양이 로하의 집사 만들기 작전",
+   "author": "조소정",
+   "publisher": "도서출판 하늘우물",
+   "lang": "ko",
+   "tl": 3,
+   "count": 11,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "새로운 집으로",
+     "label": "1",
+     "count": 1,
+     "pages": 8,
+     "start": 13
+    },
+    {
+     "no": 2,
+     "title": "또다시 입양된 이유",
+     "label": "2",
+     "count": 1,
+     "pages": 13,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "나에겐 집사가 필요해",
+     "label": "3",
+     "count": 1,
+     "pages": 10,
+     "start": 34
+    },
+    {
+     "no": 4,
+     "title": "첫 번째 작전, 애교가 철철 넘치게",
+     "label": "4",
+     "count": 1,
+     "pages": 8,
+     "start": 44
+    },
+    {
+     "no": 5,
+     "title": "두 번째 작전, 게임 못하게 방해하기",
+     "label": "5",
+     "count": 1,
+     "pages": 7,
+     "start": 52
+    },
+    {
+     "no": 6,
+     "title": "세 번째 작전, 아픈 척하기",
+     "label": "6",
+     "count": 1,
+     "pages": 6,
+     "start": 59
+    },
+    {
+     "no": 7,
+     "title": "네 번째 작전, 질투도 필요해",
+     "label": "7",
+     "count": 1,
+     "pages": 9,
+     "start": 65
+    },
+    {
+     "no": 8,
+     "title": "집 밖으로 나간 날",
+     "label": "8",
+     "count": 1,
+     "pages": 7,
+     "start": 74
+    },
+    {
+     "no": 9,
+     "title": "검은 고양이와의 만남",
+     "label": "9",
+     "count": 1,
+     "pages": 6,
+     "start": 81
+    },
+    {
+     "no": 10,
+     "title": "동수는 집사가 될 수 있을까?",
+     "label": "10",
+     "count": 1,
+     "pages": 7,
+     "start": 87
+    },
+    {
+     "no": 11,
+     "title": "초보 집사 길들이기",
+     "label": "11",
+     "count": 1,
+     "pages": 5,
+     "start": 94
+    }
+   ],
+   "updatedAt": 1798878349478,
+   "createdAt": 1798877413920,
+   "intro": "새집으로 입양된 얼룩 고양이 로하는 게임에 푹 빠진 동수를 자기 집사로 만들기로 마음먹어요. 애교 부리기부터 아픈 척하기까지, 로하의 엉뚱한 작전 속에서 둘이 조금씩 가까워져요.",
+   "cover": "covers/bmye55zxcmwzz4.jpg"
+  },
+  {
    "id": "bmya9yyfda43ly",
    "title": "고양이 빌라",
    "author": "김이삭 글, 이효선 그림",
@@ -3635,6 +4055,61 @@
    "createdAt": 1798080145440,
    "intro": "털이 많이 빠진다는 까닭으로 집에서 키울 수 없게 된 길고양이 세세가 라미네 가족을 특별한 호텔로 데려가요. 고양이털로 가득한 신기한 가게들을 하나씩 둘러보는 상상 가득한 이야기예요.",
    "cover": "covers/bmy0ydlr502p7c.jpg"
+  },
+  {
+   "id": "bmydyfm0yhmykw",
+   "title": "공포 탐정 이동찬과 괴담 클럽",
+   "author": "정명섭",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 괴담 클럽",
+     "label": "1",
+     "count": 3,
+     "pages": 42,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "2. 공모자",
+     "label": "2",
+     "count": 3,
+     "pages": 40,
+     "start": 54
+    },
+    {
+     "no": 3,
+     "title": "3. 검은 연기 혹은 그슨대",
+     "label": "3",
+     "count": 3,
+     "pages": 51,
+     "start": 94
+    },
+    {
+     "no": 4,
+     "title": "4. 어둠 속으로",
+     "label": "4",
+     "count": 3,
+     "pages": 49,
+     "start": 145
+    },
+    {
+     "no": 5,
+     "title": "5. 깊은 어둠",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 194
+    }
+   ],
+   "updatedAt": 1798879033693,
+   "createdAt": 1798866105154,
+   "intro": "학교에서 놀림받던 괴담 클럽 아이들은 산속 신당에서 검은 연기를 보고, 공포를 잃어버린 유튜버 이동찬에게 도움을 청해요. 사라진 친구를 찾아 학교 지하로 내려간 아이들이 두려움을 이겨 내는 이야기예요.",
+   "cover": "covers/bmydyfm0yhmykw.jpg"
   },
   {
    "id": "bmy5faaskltnj2",
@@ -5836,6 +6311,69 @@
    "cover": "covers/bmxywtewg03ygk.jpg"
   },
   {
+   "id": "bmydva1cp2oneo",
+   "title": "교실에서 찾은 법 이야기",
+   "author": "하영희 글·히쩌미 그림",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 4,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 헌법에 의거한 공정한 선거",
+     "label": "1",
+     "count": 2,
+     "pages": 37,
+     "start": 15
+    },
+    {
+     "no": 2,
+     "title": "제2장 헌법에 보장된 국민의 권리, 기본권",
+     "label": "2",
+     "count": 2,
+     "pages": 36,
+     "start": 52
+    },
+    {
+     "no": 3,
+     "title": "제3장 범죄와 벌을 정하는 형법",
+     "label": "3",
+     "count": 2,
+     "pages": 35,
+     "start": 88
+    },
+    {
+     "no": 4,
+     "title": "제4장 형법에 따른 형사 처벌",
+     "label": "4",
+     "count": 2,
+     "pages": 36,
+     "start": 123
+    },
+    {
+     "no": 5,
+     "title": "제5장 사적 관계를 규정해 놓은 민법",
+     "label": "5",
+     "count": 2,
+     "pages": 36,
+     "start": 159
+    },
+    {
+     "no": 6,
+     "title": "제6장 신의성실의 원칙을 규정한 민법",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 195
+    }
+   ],
+   "updatedAt": 1798877871975,
+   "createdAt": 1798860806233,
+   "intro": "친구와 다투고, 돈을 빌리고, 주운 돈 앞에서 망설이는 교실 속 이야기로 법을 만나요. 헌법과 형법, 민법이 우리 생활과 어떻게 이어져 있는지, 왜 서로의 권리와 믿음을 지켜야 하는지 쉽게 알려 주는 책이에요.",
+   "cover": "covers/bmydva1cp2oneo.jpg"
+  },
+  {
    "id": "bmxu6n2968b9je",
    "title": "구미호 탐정 사무소",
    "author": "하은경 글, 이감규 그림",
@@ -6150,6 +6688,77 @@
    "createdAt": 1798255670690,
    "intro": "가슴과 배에 북두칠성 같은 점 일곱 개를 지니고 태어난 응칠이는 활쏘기를 좋아하는 개구쟁이였어요. 나라가 위태로워지자 학교를 세우고 의병을 이끌며 온몸으로 나라를 지키려 한 안중근의 삶을 따라가요.",
    "cover": "covers/bmy3uwy4x045nr.jpg"
+  },
+  {
+   "id": "bmydrmt9plyve3",
+   "title": "귀신도 반한 숲속 라면 가게 1",
+   "author": "이서영 글, 송효정 그림",
+   "publisher": "크레용하우스",
+   "lang": "ko",
+   "tl": 3,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "귀신 붙은 자리",
+     "label": "1",
+     "count": 2,
+     "pages": 13,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "도둑 손님",
+     "label": "2",
+     "count": 4,
+     "pages": 21,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "돌아온 도둑",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 42
+    },
+    {
+     "no": 4,
+     "title": "아이 손님",
+     "label": "4",
+     "count": 3,
+     "pages": 16,
+     "start": 52
+    },
+    {
+     "no": 5,
+     "title": "돌아온 아이",
+     "label": "5",
+     "count": 2,
+     "pages": 9,
+     "start": 68
+    },
+    {
+     "no": 6,
+     "title": "티티",
+     "label": "6",
+     "count": 4,
+     "pages": 21,
+     "start": 77
+    },
+    {
+     "no": 7,
+     "title": "환생",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 98
+    }
+   ],
+   "updatedAt": 1798877300172,
+   "createdAt": 1798854683821,
+   "intro": "깊은 산속 오두막에 복술 씨가 라면 가게를 열었어요. 그런데 이곳에는 티격태격하는 할머니 할아버지 귀신이 살고 있대요. 정성껏 끓인 라면 한 그릇을 먹은 손님들에게는 어떤 일이 생길까요?",
+   "cover": "covers/bmydrmt9plyve3.jpg"
   },
   {
    "id": "bmxynqj8b01738",
@@ -6877,6 +7486,85 @@
    "cover": "covers/bmxu6ze2ovrfdi.jpg"
   },
   {
+   "id": "bmydvlbjkoqe0z",
+   "title": "깡통 바이러스",
+   "author": "키키유 글·정진희 그림",
+   "publisher": "고래가숨쉬는도서관",
+   "lang": "ko",
+   "tl": 4,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "되돌릴 수 없는 거짓말",
+     "label": "1",
+     "count": 2,
+     "pages": 12,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "폭탄 발언",
+     "label": "2",
+     "count": 2,
+     "pages": 25,
+     "start": 20
+    },
+    {
+     "no": 3,
+     "title": "나의 깡통 로봇",
+     "label": "3",
+     "count": 2,
+     "pages": 19,
+     "start": 45
+    },
+    {
+     "no": 4,
+     "title": "로봇 학교에 가다",
+     "label": "4",
+     "count": 2,
+     "pages": 16,
+     "start": 64
+    },
+    {
+     "no": 5,
+     "title": "아이언 슈트",
+     "label": "5",
+     "count": 2,
+     "pages": 16,
+     "start": 80
+    },
+    {
+     "no": 6,
+     "title": "로봇이 된 나",
+     "label": "6",
+     "count": 2,
+     "pages": 22,
+     "start": 96
+    },
+    {
+     "no": 7,
+     "title": "나 지금 들킨 거야?",
+     "label": "7",
+     "count": 2,
+     "pages": 19,
+     "start": 118
+    },
+    {
+     "no": 8,
+     "title": "로봇 빼고 학교",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 137
+    }
+   ],
+   "updatedAt": 1798878010295,
+   "createdAt": 1798861332656,
+   "intro": "바이러스 때문에 아이들 대신 로봇이 학교에 다니는 세상, 두기는 고물 깡통 로봇이 고장 나자 로봇 옷을 입고 직접 학교에 가기로 해요. 들킬까 조마조마한 학교생활 속에서 우정과 놀라운 비밀을 만나는 이야기예요.",
+   "cover": "covers/bmydvlbjkoqe0z.jpg"
+  },
+  {
    "id": "bmxvtd827aeiw",
    "title": "꺼벙이 억수",
    "author": "윤수천 글, 원유미 그림",
@@ -7561,6 +8249,157 @@
    "createdAt": 1798256609231,
    "intro": "동생이 태어난 뒤로 엄마 아빠의 사랑을 빼앗겼다고 느끼는 기훈이. 오줌과 똥만 싸는 동생을 싸기 대장이라 부르던 기훈이가 집을 나섰다가, 가족의 사랑을 깨닫고 의젓한 형님이 되어 가는 이야기예요.",
    "cover": "covers/bmy3vjtq8m6pq0.jpg"
+  },
+  {
+   "id": "bmye627p8hij33",
+   "title": "나는 앨버트로스다",
+   "author": "조소정",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 4,
+   "count": 17,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "사라의 탄생",
+     "label": "1",
+     "count": 1,
+     "pages": 6,
+     "start": 13
+    },
+    {
+     "no": 2,
+     "title": "악몽 같은 밤",
+     "label": "2",
+     "count": 1,
+     "pages": 12,
+     "start": 19
+    },
+    {
+     "no": 3,
+     "title": "하루아침에 영웅이 된 타오",
+     "label": "3",
+     "count": 1,
+     "pages": 13,
+     "start": 31
+    },
+    {
+     "no": 4,
+     "title": "대탈출",
+     "label": "4",
+     "count": 1,
+     "pages": 9,
+     "start": 44
+    },
+    {
+     "no": 5,
+     "title": "태어나 처음 해보는 일",
+     "label": "5",
+     "count": 1,
+     "pages": 12,
+     "start": 53
+    },
+    {
+     "no": 6,
+     "title": "사라, 드디어 날아오르다",
+     "label": "6",
+     "count": 1,
+     "pages": 13,
+     "start": 65
+    },
+    {
+     "no": 7,
+     "title": "바다에서 살아남기",
+     "label": "7",
+     "count": 1,
+     "pages": 12,
+     "start": 78
+    },
+    {
+     "no": 8,
+     "title": "너무나 쉬운 먹이 구하기",
+     "label": "8",
+     "count": 1,
+     "pages": 7,
+     "start": 90
+    },
+    {
+     "no": 9,
+     "title": "검어진 가리온과 친구들",
+     "label": "9",
+     "count": 1,
+     "pages": 13,
+     "start": 97
+    },
+    {
+     "no": 10,
+     "title": "자유롭게 날기 위해",
+     "label": "10",
+     "count": 1,
+     "pages": 8,
+     "start": 110
+    },
+    {
+     "no": 11,
+     "title": "그리운 고향으로",
+     "label": "11",
+     "count": 1,
+     "pages": 11,
+     "start": 118
+    },
+    {
+     "no": 12,
+     "title": "부모가 된다는 것",
+     "label": "12",
+     "count": 1,
+     "pages": 9,
+     "start": 129
+    },
+    {
+     "no": 13,
+     "title": "휘파람과 아기 바다거북",
+     "label": "13",
+     "count": 1,
+     "pages": 9,
+     "start": 138
+    },
+    {
+     "no": 14,
+     "title": "죽음의 수프",
+     "label": "14",
+     "count": 1,
+     "pages": 9,
+     "start": 147
+    },
+    {
+     "no": 15,
+     "title": "함께 외치기",
+     "label": "15",
+     "count": 1,
+     "pages": 8,
+     "start": 156
+    },
+    {
+     "no": 16,
+     "title": "절대로 먹으면 안 돼!",
+     "label": "16",
+     "count": 1,
+     "pages": 10,
+     "start": 164
+    },
+    {
+     "no": 17,
+     "title": "나는 앨버트로스다",
+     "label": "17",
+     "count": 1,
+     "pages": 5,
+     "start": 174
+    }
+   ],
+   "updatedAt": 1798883708100,
+   "createdAt": 1798878916988,
+   "intro": "몸이 약하게 태어난 아기 앨버트로스 사라는 외딴 둥지에서 무서운 밤들을 견뎌 내요. 용감한 조상 타오의 이야기를 들으며 자란 사라는 과연 넓은 바다 위를 멋지게 날 수 있을까요?",
+   "cover": "covers/bmye627p8hij33.jpg"
   },
   {
    "id": "bmxywtewg03p7b",
@@ -9808,6 +10647,315 @@
    "createdAt": 1797956560822,
    "intro": "밥보다 젤리와 간식이 좋은 윤아는 엄마에게 거짓말을 하고 편의점에 가요. 그러던 어느 날 간식으로 가득한 새로운 세상을 만나게 되지요. 먹는 습관을 돌아보게 하는 신기한 이야기예요.",
    "cover": "covers/bmxywwx4m04btx.jpg"
+  },
+  {
+   "id": "bmydlh0vl1tlwt",
+   "title": "냥라대왕 ⓵ 거미 괴물을 잡아라!",
+   "author": "신은영 지음, 국민지 그림",
+   "publisher": "데이스타",
+   "lang": "ko",
+   "tl": 2,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 3,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "제1장 용서해 주세요!",
+     "label": "1",
+     "count": 2,
+     "pages": 13,
+     "start": 15
+    },
+    {
+     "no": 3,
+     "title": "제2장 멀리 가면 안 돼",
+     "label": "2",
+     "count": 2,
+     "pages": 14,
+     "start": 28
+    },
+    {
+     "no": 4,
+     "title": "제3장 거미 괴물이 나타났어!",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 42
+    },
+    {
+     "no": 5,
+     "title": "제4장 공 속의 공",
+     "label": "4",
+     "count": 2,
+     "pages": 12,
+     "start": 52
+    },
+    {
+     "no": 6,
+     "title": "제5장 공을 내놔",
+     "label": "5",
+     "count": 2,
+     "pages": 12,
+     "start": 64
+    },
+    {
+     "no": 7,
+     "title": "제6장 잘 들어 봐",
+     "label": "6",
+     "count": 2,
+     "pages": 7,
+     "start": 76
+    },
+    {
+     "no": 8,
+     "title": "제7장 어쩜 그럴 수가 있어",
+     "label": "7",
+     "count": 2,
+     "pages": 9,
+     "start": 83
+    },
+    {
+     "no": 9,
+     "title": "제8장 축생의 시간",
+     "label": "8",
+     "count": 2,
+     "pages": 6,
+     "start": 92
+    },
+    {
+     "no": 10,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 5,
+     "start": 98
+    }
+   ],
+   "updatedAt": 1798874262466,
+   "createdAt": 1798844336049,
+   "intro": "일을 미루고 놀러만 다니던 동물 염라국의 냥라대왕이 벌을 받아 아기 고양이가 돼요. 동물 나라로 넘어온 하루, 소라 남매와 함께 거미 괴물을 쫓다가, 괴물이 작은 공을 그토록 지키려 한 까닭을 알게 되는 이야기예요.",
+   "cover": "covers/bmydlh0vl1tlwt.jpg"
+  },
+  {
+   "id": "bmydlptaa1zdc6",
+   "title": "냥라대왕 ⓶ 동물 나라의 평화를 지켜라!",
+   "author": "신은영 지음, 국민지 그림",
+   "publisher": "데이스타",
+   "lang": "ko",
+   "tl": 3,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 3,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "제1장 부릉이와 코코",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "제2장 부릉이 구출 작전",
+     "label": "2",
+     "count": 2,
+     "pages": 10,
+     "start": 19
+    },
+    {
+     "no": 4,
+     "title": "제3장 범인을 찾습니다",
+     "label": "3",
+     "count": 2,
+     "pages": 9,
+     "start": 29
+    },
+    {
+     "no": 5,
+     "title": "제4장 최고의 피리 연주",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 38
+    },
+    {
+     "no": 6,
+     "title": "제5장 높아지는 벽",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 46
+    },
+    {
+     "no": 7,
+     "title": "제6장 부메랑 던지기 대회",
+     "label": "6",
+     "count": 2,
+     "pages": 11,
+     "start": 54
+    },
+    {
+     "no": 8,
+     "title": "제7장 스컹크 괴물이 나타났다",
+     "label": "7",
+     "count": 2,
+     "pages": 9,
+     "start": 65
+    },
+    {
+     "no": 9,
+     "title": "제8장 괴물들의 전쟁",
+     "label": "8",
+     "count": 2,
+     "pages": 8,
+     "start": 74
+    },
+    {
+     "no": 10,
+     "title": "제9장 판결의 시간",
+     "label": "9",
+     "count": 2,
+     "pages": 12,
+     "start": 82
+    },
+    {
+     "no": 11,
+     "title": "제10장 집 두 채",
+     "label": "10",
+     "count": 2,
+     "pages": 7,
+     "start": 94
+    },
+    {
+     "no": 12,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 5,
+     "start": 101
+    }
+   ],
+   "updatedAt": 1798875412963,
+   "createdAt": 1798844746114,
+   "intro": "동물 나라의 스컹크 마을과 코브라 마을 사이에 높은 벽이 쌓여요. 친구였던 부릉이와 코코도 마음껏 놀지 못하지요. 냥라대왕은 하루, 소라와 함께 두 마을에 나타난 괴물을 막고 미움을 풀 수 있을까요?",
+   "cover": "covers/bmydlptaa1zdc6.jpg"
+  },
+  {
+   "id": "bmydlwk85rxfly",
+   "title": "냥라대왕 ⓷ 왕따 화살을 쏜 범인을 찾아라!",
+   "author": "신은영 지음, 국민지 그림",
+   "publisher": "데이스타",
+   "lang": "ko",
+   "tl": 3,
+   "count": 22,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 3,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "제1장 꽃 언덕",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "제2장 숨바꼭질",
+     "label": "2",
+     "count": 2,
+     "pages": 11,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "제3장 여우 마을의 화살",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 29
+    },
+    {
+     "no": 5,
+     "title": "제4장 뾰족이가 사라졌어!",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 39
+    },
+    {
+     "no": 6,
+     "title": "제5장 왕따 화살과 가짜 화살",
+     "label": "5",
+     "count": 2,
+     "pages": 12,
+     "start": 48
+    },
+    {
+     "no": 7,
+     "title": "제6장 범인의 정체",
+     "label": "6",
+     "count": 2,
+     "pages": 8,
+     "start": 60
+    },
+    {
+     "no": 8,
+     "title": "제7장 거대한 고슴도치 공",
+     "label": "7",
+     "count": 2,
+     "pages": 11,
+     "start": 68
+    },
+    {
+     "no": 9,
+     "title": "제8장 예쁜 꽃 경연 대회",
+     "label": "8",
+     "count": 2,
+     "pages": 14,
+     "start": 79
+    },
+    {
+     "no": 10,
+     "title": "제9장 왕따 없는 동물 나라",
+     "label": "9",
+     "count": 2,
+     "pages": 6,
+     "start": 93
+    },
+    {
+     "no": 11,
+     "title": "에필로그",
+     "label": "에필로그",
+     "count": 2,
+     "pages": 5,
+     "start": 99
+    }
+   ],
+   "updatedAt": 1798875547259,
+   "createdAt": 1798845060965,
+   "intro": "동물 나라 마을마다 커다란 '왕따 화살'이 날아와요. 냥라대왕은 하루, 소라와 함께 화살 주인을 찾아 나서지요. 친구들에게 따돌림당하는 고슴도치 뾰족이는 이 일과 어떤 관계가 있을까요?",
+   "cover": "covers/bmydlwk85rxfly.jpg"
   },
   {
    "id": "bmxynqj8b01a6b",
@@ -12445,6 +13593,61 @@
    "cover": "covers/bmxvtd82g6sjq.jpg"
   },
   {
+   "id": "bmydvy8gii7zo1",
+   "title": "도전! 초등 지식왕 시사 상식을 파고파고",
+   "author": "문연정 글·이정화 그림",
+   "publisher": "엠앤키즈",
+   "lang": "ko",
+   "tl": 3,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "경제",
+     "label": "1",
+     "count": 2,
+     "pages": 12,
+     "start": 9
+    },
+    {
+     "no": 2,
+     "title": "사회",
+     "label": "2",
+     "count": 2,
+     "pages": 36,
+     "start": 21
+    },
+    {
+     "no": 3,
+     "title": "문화",
+     "label": "3",
+     "count": 2,
+     "pages": 18,
+     "start": 57
+    },
+    {
+     "no": 4,
+     "title": "과학",
+     "label": "4",
+     "count": 2,
+     "pages": 28,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "환경",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 103
+    }
+   ],
+   "updatedAt": 1798878257351,
+   "createdAt": 1798861935186,
+   "intro": "뉴스에 자주 나오지만 뜻을 잘 모르는 말들을 경제, 사회, 문화, 과학, 환경으로 나누어 쉽게 풀어 줘요. 낱말의 뜻뿐 아니라 왜 생겼는지, 무엇이 문제인지까지 알려 주어 세상일을 스스로 생각해 보게 하는 책이에요.",
+   "cover": "covers/bmydvy8gii7zo1.jpg"
+  },
+  {
    "id": "bmxywtewg03k26",
    "title": "도토리 쫑이의 봄 여름 가을 겨울",
    "author": "장영복 글, 주리 그림",
@@ -12466,6 +13669,180 @@
    "createdAt": 1797956397232,
    "intro": "도토리 쫑이는 엄마나무에게서 떨어지는 게 싫어요. 하지만 다람쥐를 만나고 추운 겨울을 지나며 몸속에서 무언가 꼬물거리기 시작하지요. 작은 도토리의 사계절을 담은 그림책이에요.",
    "cover": "covers/bmxywtewg03k26.jpg"
+  },
+  {
+   "id": "bmydoaq6pva9ib",
+   "title": "독립군이 된 류타",
+   "author": "유행두 글·박철민 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 4,
+   "count": 24,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "류타의 생일",
+     "label": "1",
+     "count": 2,
+     "pages": 21,
+     "start": 19
+    },
+    {
+     "no": 2,
+     "title": "석민이가 맞는데",
+     "label": "2",
+     "count": 2,
+     "pages": 19,
+     "start": 40
+    },
+    {
+     "no": 3,
+     "title": "경성 생활",
+     "label": "3",
+     "count": 2,
+     "pages": 16,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "류타라고",
+     "label": "4",
+     "count": 2,
+     "pages": 14,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "생일 선물",
+     "label": "5",
+     "count": 2,
+     "pages": 14,
+     "start": 89
+    },
+    {
+     "no": 6,
+     "title": "아버지, 나카우치",
+     "label": "6",
+     "count": 2,
+     "pages": 17,
+     "start": 103
+    },
+    {
+     "no": 7,
+     "title": "그 날",
+     "label": "7",
+     "count": 2,
+     "pages": 20,
+     "start": 120
+    },
+    {
+     "no": 8,
+     "title": "대문 밖",
+     "label": "8",
+     "count": 2,
+     "pages": 16,
+     "start": 140
+    },
+    {
+     "no": 9,
+     "title": "총소리",
+     "label": "9",
+     "count": 2,
+     "pages": 17,
+     "start": 156
+    },
+    {
+     "no": 10,
+     "title": "비밀 통로",
+     "label": "10",
+     "count": 2,
+     "pages": 16,
+     "start": 173
+    },
+    {
+     "no": 11,
+     "title": "아직은 밤",
+     "label": "11",
+     "count": 2,
+     "pages": 18,
+     "start": 189
+    },
+    {
+     "no": 12,
+     "title": "만주, 독립군 학교로",
+     "label": "12",
+     "count": 2,
+     "pages": 5,
+     "start": 207
+    }
+   ],
+   "updatedAt": 1798876947363,
+   "createdAt": 1798849081105,
+   "intro": "일제강점기 경성, 백정의 아들 석민이는 신분을 숨기고 일본 이름 류타로 살아가요. 생일날 옛 친구 정팔이와 마주친 석민이가 진짜 자기 이름과 나아갈 길을 찾아가는 역사 동화예요.",
+   "cover": "covers/bmydoaq6pva9ib.jpg"
+  },
+  {
+   "id": "bmyduihvnb3u35",
+   "title": "독수리 식당을 아시나요?",
+   "author": "박경화 글·이장미 그림",
+   "publisher": "나무의말",
+   "lang": "ko",
+   "tl": 2,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "독수리 식당을 아시나요?",
+     "label": "1",
+     "count": 2,
+     "pages": 14,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "우리는 두꺼비 순찰대",
+     "label": "2",
+     "count": 2,
+     "pages": 12,
+     "start": 22
+    },
+    {
+     "no": 3,
+     "title": "백령도엔 점박이물범이 살아요!",
+     "label": "3",
+     "count": 2,
+     "pages": 16,
+     "start": 34
+    },
+    {
+     "no": 4,
+     "title": "설악산은 산양의 집!",
+     "label": "4",
+     "count": 2,
+     "pages": 12,
+     "start": 50
+    },
+    {
+     "no": 5,
+     "title": "수달과 사랑에 빠졌어요!",
+     "label": "5",
+     "count": 2,
+     "pages": 12,
+     "start": 62
+    },
+    {
+     "no": 6,
+     "title": "저어새를 만나는 시간",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 74
+    }
+   ],
+   "updatedAt": 1798877648379,
+   "createdAt": 1798859554110,
+   "intro": "독수리, 두꺼비, 점박이물범, 산양, 수달, 저어새처럼 사라져 가는 동물을 곁에서 지키는 사람들의 이야기예요. 평범한 이웃이 동물에게 마음을 빼앗겨 펼치는 다정한 활동을 여섯 가지로 들려줘요.",
+   "cover": "covers/bmyduihvnb3u35.jpg"
   },
   {
    "id": "bmxdazilnrq5w2",
@@ -15094,6 +16471,132 @@
    "cover": "covers/bmy4yhnrrum9e4.jpg"
   },
   {
+   "id": "bmydnkoay2vcuy",
+   "title": "막동아, 금강산 가자스라!",
+   "author": "박수현 글·그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "금강산 이름을 못 외운 막동이",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "단발령을 넘어 장안사로",
+     "label": "2",
+     "count": 2,
+     "pages": 6,
+     "start": 8
+    },
+    {
+     "no": 3,
+     "title": "마의태자와 신선 이야기",
+     "label": "3",
+     "count": 2,
+     "pages": 3,
+     "start": 14
+    },
+    {
+     "no": 4,
+     "title": "보덕암과 혈망봉",
+     "label": "4",
+     "count": 2,
+     "pages": 8,
+     "start": 17
+    },
+    {
+     "no": 5,
+     "title": "고양이 밭과 비로봉",
+     "label": "5",
+     "count": 2,
+     "pages": 4,
+     "start": 25
+    },
+    {
+     "no": 6,
+     "title": "구룡폭포와 불정대",
+     "label": "6",
+     "count": 2,
+     "pages": 6,
+     "start": 29
+    },
+    {
+     "no": 7,
+     "title": "해금강을 지나 집으로",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 35
+    }
+   ],
+   "updatedAt": 1798876502572,
+   "createdAt": 1798847865610,
+   "intro": "금강산의 계절 이름을 외우지 못해 훈장님께 혼난 막동이가 화가 정선을 따라 금강산으로 그림 여행을 떠나요. 봉우리와 폭포마다 얽힌 옛이야기를 들으며 우리 산의 아름다움을 만나는 그림책이에요.",
+   "cover": "covers/bmydnkoay2vcuy.jpg"
+  },
+  {
+   "id": "bmydnmnqpgvjoh",
+   "title": "막동아, 한강에 배 띄워라",
+   "author": "박수현 글·그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "그림 속으로 들어간 배",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "송파나루와 광나루",
+     "label": "2",
+     "count": 2,
+     "pages": 2,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "압구정에서 절두산까지",
+     "label": "3",
+     "count": 2,
+     "pages": 3,
+     "start": 11
+    },
+    {
+     "no": 4,
+     "title": "선유봉과 양천 관아",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 14
+    },
+    {
+     "no": 5,
+     "title": "다시 오늘의 한강으로",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 18
+    }
+   ],
+   "updatedAt": 1798876594436,
+   "createdAt": 1798847958193,
+   "intro": "한강에서 유람선을 탄 막동이와 친구들이 선장 아저씨의 그림 속으로 들어가 조선 시대 한강에 도착해요. 화가 정선과 배를 타고 나루와 정자를 돌아보며 옛 한강의 모습을 만나는 그림책이에요.",
+   "cover": "covers/bmydnmnqpgvjoh.jpg"
+  },
+  {
    "id": "bmxu5zu4yj8og2",
    "title": "만나서 말 좀 하자",
    "author": "김경옥 글, 주성희 그림",
@@ -16261,6 +17764,61 @@
    "createdAt": 1797769204680,
    "intro": "할망은 날마다 바다에 들어가 용왕님이 주신 만큼만 거두어 와요. 손녀는 할망이 물개가 되어 돌아오지 않을까 봐 조마조마하지요. 해녀 할머니와 손녀의 깊은 사랑을 담은 그림책이에요.",
    "cover": "covers/bmxvtd82m8iun.jpg"
+  },
+  {
+   "id": "bmydnymnq2r348",
+   "title": "물차 오는 날",
+   "author": "박혜숙 글·허구 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "산동네로 이사 온 날",
+     "label": "1",
+     "count": 2,
+     "pages": 6,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "대장 노릇 하는 언니",
+     "label": "2",
+     "count": 2,
+     "pages": 6,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "물이 귀한 동네",
+     "label": "3",
+     "count": 2,
+     "pages": 5,
+     "start": 20
+    },
+    {
+     "no": 4,
+     "title": "물차가 왔다!",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 25
+    },
+    {
+     "no": 5,
+     "title": "물맛이 더 좋은 저녁",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 34
+    }
+   ],
+   "updatedAt": 1798876794626,
+   "createdAt": 1798848516662,
+   "intro": "딸 많은 집 둘째 이순이가 높은 산동네로 이사했어요. 수도가 귀한 이 동네에는 일주일에 두 번 물차가 와요. 물을 받으려는 소동 속에서, 늘 대장처럼 굴던 언니와 이순이가 한편이 되는 이야기예요.",
+   "cover": "covers/bmydnymnq2r348.jpg"
   },
   {
    "id": "bmxyw8hb602tbg",
@@ -20129,6 +21687,101 @@
    "cover": "covers/bmxywl9h9036ot.jpg"
   },
   {
+   "id": "bmye5pcwpb7vra",
+   "title": "사람들의 생명을 위협하는 전염병 이야기",
+   "author": "신현배",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 5,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 ‘어린이 전염병 교실’이 열리다",
+     "label": "1",
+     "count": 1,
+     "pages": 28,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "제2장 옛날 사람들은 전염병의 신이 있다고 믿었다?",
+     "label": "2",
+     "count": 1,
+     "pages": 38,
+     "start": 40
+    },
+    {
+     "no": 3,
+     "title": "제3장 말라리아가 로마 제국을 무너뜨렸다?",
+     "label": "3",
+     "count": 1,
+     "pages": 30,
+     "start": 78
+    },
+    {
+     "no": 4,
+     "title": "제4장 페스트, 중세 유럽을 삼키다",
+     "label": "4",
+     "count": 1,
+     "pages": 28,
+     "start": 108
+    },
+    {
+     "no": 5,
+     "title": "제5장 아즈텍과 잉카 문명을 멸망시킨 천연두",
+     "label": "5",
+     "count": 1,
+     "pages": 41,
+     "start": 136
+    },
+    {
+     "no": 6,
+     "title": "제6장 러시아 원정 때 나폴레옹 군대는 발진티푸스에 무너졌다?",
+     "label": "6",
+     "count": 1,
+     "pages": 23,
+     "start": 177
+    },
+    {
+     "no": 7,
+     "title": "제7장 펌프 손잡이를 떼어 내자 콜레라 유행이 끝나다",
+     "label": "7",
+     "count": 1,
+     "pages": 22,
+     "start": 200
+    },
+    {
+     "no": 8,
+     "title": "제8장 황열병이 흑인 노예들의 아이티 독립을 도왔다?",
+     "label": "8",
+     "count": 1,
+     "pages": 36,
+     "start": 222
+    },
+    {
+     "no": 9,
+     "title": "제9장 인류를 공포에 떨게 한 현대의 전염병들",
+     "label": "9",
+     "count": 1,
+     "pages": 37,
+     "start": 258
+    },
+    {
+     "no": 10,
+     "title": "제10장 전염병을 예방하려면 어떻게 해야 할까?",
+     "label": "10",
+     "count": 1,
+     "pages": 5,
+     "start": 295
+    }
+   ],
+   "updatedAt": 1798878333638,
+   "createdAt": 1798878317209,
+   "intro": "창희와 세라 남매가 도서관 ‘어린이 전염병 교실’에서 홍길동 박사를 만나요. 페스트와 천연두, 콜레라 같은 전염병이 역사를 어떻게 바꾸었는지, 사람들이 어떻게 맞서 싸웠는지 들려줘요.",
+   "cover": "covers/bmye5pcwpb7vra.jpg"
+  },
+  {
    "id": "bmy3n32p4bu4t6",
    "title": "사랑해 언니 사랑해 동생",
    "author": "김수영 글, 김이조 그림",
@@ -21646,6 +23299,391 @@
    "intro": ""
   },
   {
+   "id": "bmye1ppj5ldz2u",
+   "title": "사회 뒤집기32 - 민속과 풍습",
+   "author": "문정욱 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "민속이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 27,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "우리 민족의 세시 풍속",
+     "label": "2",
+     "count": 4,
+     "pages": 34,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "우리 민족의 민속신앙",
+     "label": "3",
+     "count": 4,
+     "pages": 30,
+     "start": 63
+    },
+    {
+     "no": 4,
+     "title": "통과의례와 관혼상제",
+     "label": "4",
+     "count": 4,
+     "pages": 28,
+     "start": 93
+    },
+    {
+     "no": 5,
+     "title": "변화하는 민속문화",
+     "label": "5",
+     "count": 4,
+     "pages": 20,
+     "start": 121
+    }
+   ],
+   "updatedAt": 1798872781711,
+   "createdAt": 1798871615105,
+   "cover": "covers/bmye1ppj5ldz2u.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmye1zkrf2fy15",
+   "title": "사회 뒤집기33 - 문화유산",
+   "author": "김나경 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "문화유산이란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 29,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "유형 문화유산",
+     "label": "2",
+     "count": 4,
+     "pages": 42,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "무형 문화유산",
+     "label": "3",
+     "count": 4,
+     "pages": 25,
+     "start": 73
+    },
+    {
+     "no": 4,
+     "title": "기록 문화유산",
+     "label": "4",
+     "count": 4,
+     "pages": 23,
+     "start": 98
+    },
+    {
+     "no": 5,
+     "title": "문화유산을 지키기 위한 노력",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 121
+    }
+   ],
+   "updatedAt": 1798872929566,
+   "createdAt": 1798872075483,
+   "cover": "covers/bmye1zkrf2fy15.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmye225kgo1xad",
+   "title": "사회 뒤집기34 - 전통생활",
+   "author": "문정옥 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "우리 조상들은 어떻게 살았을까?",
+     "label": "1",
+     "count": 4,
+     "pages": 33,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "신분에 따른 전통 생활",
+     "label": "2",
+     "count": 4,
+     "pages": 32,
+     "start": 35
+    },
+    {
+     "no": 3,
+     "title": "조상들의 지혜와 풍자",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 67
+    },
+    {
+     "no": 4,
+     "title": "집안 잔치와 전통 도구",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 93
+    },
+    {
+     "no": 5,
+     "title": "협동하는 전통 생활",
+     "label": "5",
+     "count": 4,
+     "pages": 18,
+     "start": 119
+    }
+   ],
+   "updatedAt": 1798873144560,
+   "createdAt": 1798872195760,
+   "cover": "covers/bmye225kgo1xad.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmye24i6olnoi9",
+   "title": "사회 뒤집기35 - 세계의 자연과 지리",
+   "author": "김경희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "지구본으로 본 세계",
+     "label": "1",
+     "count": 4,
+     "pages": 27,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "5대양 6대륙과 세계 여러나라",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "세계 여러 나라의 지형",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 53
+    },
+    {
+     "no": 4,
+     "title": "세계 여러 나라의 기후",
+     "label": "4",
+     "count": 4,
+     "pages": 30,
+     "start": 79
+    },
+    {
+     "no": 5,
+     "title": "다양한 인종과 언어",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 109
+    }
+   ],
+   "updatedAt": 1798873300561,
+   "createdAt": 1798872305424,
+   "cover": "covers/bmye24i6olnoi9.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmye27d2n63ucp",
+   "title": "사회 뒤집기36 - 세계의문화1",
+   "author": "이안 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "문화란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 32,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "다른 환경, 다른 문화",
+     "label": "2",
+     "count": 4,
+     "pages": 31,
+     "start": 34
+    },
+    {
+     "no": 3,
+     "title": "문화의 전파와 확산",
+     "label": "3",
+     "count": 4,
+     "pages": 28,
+     "start": 65
+    },
+    {
+     "no": 4,
+     "title": "다양하고 재미난 문화",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 93
+    },
+    {
+     "no": 5,
+     "title": "문화의 보존과 발전",
+     "label": "5",
+     "count": 4,
+     "pages": 22,
+     "start": 119
+    }
+   ],
+   "updatedAt": 1798873453038,
+   "createdAt": 1798872438767,
+   "cover": "covers/bmye27d2n63ucp.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmye2e9c2vla8p",
+   "title": "사회 뒤집기37 - 세계의문화2",
+   "author": "안미란 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "이웃나라의 문화",
+     "label": "1",
+     "count": 4,
+     "pages": 31,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "서남아시아의 종교와 문화",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 33
+    },
+    {
+     "no": 3,
+     "title": "아프리카의 예술과 생활",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 59
+    },
+    {
+     "no": 4,
+     "title": "오세아니아의 환경과 생활",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 85
+    },
+    {
+     "no": 5,
+     "title": "달라서 좋아요, 인류의 문화",
+     "label": "5",
+     "count": 4,
+     "pages": 26,
+     "start": 111
+    }
+   ],
+   "updatedAt": 1798873621935,
+   "createdAt": 1798872760514,
+   "cover": "covers/bmye2e9c2vla8p.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmye2hh0bwc4wb",
+   "title": "사회 뒤집기38 - 세계화와 우리",
+   "author": "김경희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "세계화란 무엇일까?",
+     "label": "1",
+     "count": 4,
+     "pages": 33,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "나라 간의 다양한 교류",
+     "label": "2",
+     "count": 4,
+     "pages": 32,
+     "start": 35
+    },
+    {
+     "no": 3,
+     "title": "지구촌의 다양한 문제",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 67
+    },
+    {
+     "no": 4,
+     "title": "국제기구가 하는 일",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 91
+    },
+    {
+     "no": 5,
+     "title": "하나가 되기 위한 노력",
+     "label": "5",
+     "count": 3,
+     "pages": 10,
+     "start": 113
+    }
+   ],
+   "updatedAt": 1798873865640,
+   "createdAt": 1798872910428,
+   "cover": "covers/bmye2hh0bwc4wb.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmycwbpnb4nktc",
    "title": "사회 뒤집기4 - 지형과 기후",
    "author": "김경희 글, 플러그 그림",
@@ -23148,6 +25186,61 @@
    "cover": "covers/bmy5l0t4767sw4.jpg"
   },
   {
+   "id": "bmydw7s4zkdwfq",
+   "title": "세계의 랜드마크를 파고파고",
+   "author": "김가람",
+   "publisher": "엠앤키즈",
+   "lang": "ko",
+   "tl": 3,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "아시아",
+     "label": "1",
+     "count": 3,
+     "pages": 36,
+     "start": 16
+    },
+    {
+     "no": 2,
+     "title": "유럽",
+     "label": "2",
+     "count": 3,
+     "pages": 38,
+     "start": 52
+    },
+    {
+     "no": 3,
+     "title": "아프리카",
+     "label": "3",
+     "count": 2,
+     "pages": 10,
+     "start": 90
+    },
+    {
+     "no": 4,
+     "title": "아메리카",
+     "label": "4",
+     "count": 2,
+     "pages": 20,
+     "start": 100
+    },
+    {
+     "no": 5,
+     "title": "오세아니아",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 120
+    }
+   ],
+   "updatedAt": 1798878399824,
+   "createdAt": 1798862380595,
+   "intro": "아시아, 유럽, 아프리카, 아메리카, 오세아니아의 50개 나라를 돌며 이름난 랜드마크를 만나는 책이에요. 누가 왜 지었는지, 어떤 전설이 얽혀 있는지 사진과 함께 쉽게 들려주어 세계 여행을 떠난 기분이 들어요.",
+   "cover": "covers/bmydw7s4zkdwfq.jpg"
+  },
+  {
    "id": "bmy3tah4t1wtpu",
    "title": "세상에 둘도 없는 반짝이 신발",
    "author": "제인 고드윈 글, 안나 워커 그림, 신수진 옮김",
@@ -23192,6 +25285,69 @@
    "createdAt": 1797769204540,
    "intro": "피오는 집보다도 커다란 아이예요. 사람들이 등 뒤에서 수군거려 외로운 피오가 노나를 만나 마음을 전하려고 하지요. 있는 그대로 바라봐 주는 따뜻함을 느끼게 하는 그림책이에요.",
    "cover": "covers/bmxvtd83054q4.jpg"
+  },
+  {
+   "id": "bmydn8pwyrbs8f",
+   "title": "세상을 깨운 새로운 아침",
+   "author": "박수현 글·그림",
+   "publisher": "국민서관",
+   "lang": "ko",
+   "tl": 1,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "사라진 해돋이 그림",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "비웃음을 산 첫 전시회",
+     "label": "2",
+     "count": 2,
+     "pages": 5,
+     "start": 10
+    },
+    {
+     "no": 3,
+     "title": "어떻게 그릴까",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 15
+    },
+    {
+     "no": 4,
+     "title": "눈에 보이는 것과 마음에 느낀 것",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 23
+    },
+    {
+     "no": 5,
+     "title": "나의 해돋이",
+     "label": "5",
+     "count": 2,
+     "pages": 4,
+     "start": 28
+    },
+    {
+     "no": 6,
+     "title": "돌아온 그림",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 32
+    }
+   ],
+   "updatedAt": 1798876091421,
+   "createdAt": 1798847307826,
+   "intro": "파리의 미술관에서 모네의 해돋이 그림이 감쪽같이 사라졌어요. 온 나라가 슬퍼한 이 그림은 백 년 전만 해도 놀림거리였지요. 모네가 자기만의 해돋이를 그리기까지의 고민과 용기를 따라가 봐요.",
+   "cover": "covers/bmydn8pwyrbs8f.jpg"
   },
   {
    "id": "bmx52dxhpyc0k4",
@@ -24783,6 +26939,61 @@
    "cover": "covers/bmy2y6a7e031jo.jpg"
   },
   {
+   "id": "bmydwvy6ywys4u",
+   "title": "손톱을 오도독! 변신 대장 뿅이",
+   "author": "한수언",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 3,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 새로운 이웃",
+     "label": "1",
+     "count": 2,
+     "pages": 19,
+     "start": 4
+    },
+    {
+     "no": 2,
+     "title": "2. 학교는 두근두근",
+     "label": "2",
+     "count": 2,
+     "pages": 20,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "3. 보석 선생님",
+     "label": "3",
+     "count": 2,
+     "pages": 16,
+     "start": 43
+    },
+    {
+     "no": 4,
+     "title": "4. 달콤한 거짓말",
+     "label": "4",
+     "count": 2,
+     "pages": 16,
+     "start": 59
+    },
+    {
+     "no": 5,
+     "title": "5. 모두 함께",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 75
+    }
+   ],
+   "updatedAt": 1798878592386,
+   "createdAt": 1798863508186,
+   "intro": "할머니가 살던 집으로 이사 온 송이는 손톱을 먹으면 그 주인으로 변신하는 꼬마 쥐 뿅이를 만나요. 발표가 무서운 영지, 줄넘기가 힘든 가람이를 위해 뿅이가 몰래 변신해 도와주는 따뜻한 이야기예요.",
+   "cover": "covers/bmydwvy6ywys4u.jpg"
+  },
+  {
    "id": "bmy30984v036ot",
    "title": "숏폼 지옥",
    "author": "신은영 글, 시은경 그림",
@@ -24941,6 +27152,293 @@
    "cover": "covers/bmxywhldu031jo.jpg"
   },
   {
+   "id": "bmyduvfec4ry96",
+   "title": "수상한 여행 친구",
+   "author": "소중애 글·정지혜 그림",
+   "publisher": "거북이북스",
+   "lang": "ko",
+   "tl": 4,
+   "count": 34,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "호루라기 소리",
+     "label": "1",
+     "count": 1,
+     "pages": 4,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "잠 속에서",
+     "label": "2",
+     "count": 1,
+     "pages": 3,
+     "start": 12
+    },
+    {
+     "no": 3,
+     "title": "태양의 기",
+     "label": "3",
+     "count": 1,
+     "pages": 5,
+     "start": 15
+    },
+    {
+     "no": 4,
+     "title": "비명 소리",
+     "label": "4",
+     "count": 1,
+     "pages": 3,
+     "start": 20
+    },
+    {
+     "no": 5,
+     "title": "랑이의 슬픔",
+     "label": "5",
+     "count": 1,
+     "pages": 4,
+     "start": 23
+    },
+    {
+     "no": 6,
+     "title": "생각을 읽는 아이",
+     "label": "6",
+     "count": 1,
+     "pages": 3,
+     "start": 27
+    },
+    {
+     "no": 7,
+     "title": "아름다운 상상력",
+     "label": "7",
+     "count": 1,
+     "pages": 4,
+     "start": 30
+    },
+    {
+     "no": 8,
+     "title": "볼라도레 공연",
+     "label": "8",
+     "count": 1,
+     "pages": 4,
+     "start": 34
+    },
+    {
+     "no": 9,
+     "title": "다시 만난 꺽다리 청년",
+     "label": "9",
+     "count": 1,
+     "pages": 3,
+     "start": 38
+    },
+    {
+     "no": 10,
+     "title": "춤추는 오악사카",
+     "label": "10",
+     "count": 1,
+     "pages": 4,
+     "start": 41
+    },
+    {
+     "no": 11,
+     "title": "나무가 부르는 노래",
+     "label": "11",
+     "count": 1,
+     "pages": 4,
+     "start": 45
+    },
+    {
+     "no": 12,
+     "title": "외팔이 도둑",
+     "label": "12",
+     "count": 1,
+     "pages": 6,
+     "start": 49
+    },
+    {
+     "no": 13,
+     "title": "이상한 그림",
+     "label": "13",
+     "count": 1,
+     "pages": 4,
+     "start": 55
+    },
+    {
+     "no": 14,
+     "title": "빨간 이구아나",
+     "label": "14",
+     "count": 1,
+     "pages": 5,
+     "start": 59
+    },
+    {
+     "no": 15,
+     "title": "들을수록 이상한 이야기",
+     "label": "15",
+     "count": 1,
+     "pages": 2,
+     "start": 64
+    },
+    {
+     "no": 16,
+     "title": "출근하는 악어들",
+     "label": "16",
+     "count": 1,
+     "pages": 4,
+     "start": 66
+    },
+    {
+     "no": 17,
+     "title": "국경에서 만난 가족",
+     "label": "17",
+     "count": 1,
+     "pages": 7,
+     "start": 70
+    },
+    {
+     "no": 18,
+     "title": "수줍은 다니엘",
+     "label": "18",
+     "count": 1,
+     "pages": 2,
+     "start": 77
+    },
+    {
+     "no": 19,
+     "title": "가난한 농부 이야기",
+     "label": "19",
+     "count": 1,
+     "pages": 3,
+     "start": 79
+    },
+    {
+     "no": 20,
+     "title": "강 선생님의 슬픔",
+     "label": "20",
+     "count": 1,
+     "pages": 4,
+     "start": 82
+    },
+    {
+     "no": 21,
+     "title": "방귀 뀌는 화산",
+     "label": "21",
+     "count": 1,
+     "pages": 4,
+     "start": 86
+    },
+    {
+     "no": 22,
+     "title": "누구나 좋아하는 달걀찜",
+     "label": "22",
+     "count": 1,
+     "pages": 4,
+     "start": 90
+    },
+    {
+     "no": 23,
+     "title": "웃음소리 가득한 밤",
+     "label": "23",
+     "count": 1,
+     "pages": 2,
+     "start": 94
+    },
+    {
+     "no": 24,
+     "title": "쿠바를 사랑한 사람들",
+     "label": "24",
+     "count": 1,
+     "pages": 6,
+     "start": 96
+    },
+    {
+     "no": 26,
+     "title": "헤밍웨이의 기운",
+     "label": "26",
+     "count": 1,
+     "pages": 3,
+     "start": 104
+    },
+    {
+     "no": 27,
+     "title": "살사! 오, 살사!",
+     "label": "27",
+     "count": 1,
+     "pages": 3,
+     "start": 107
+    },
+    {
+     "no": 28,
+     "title": "비 내리는 카리브 바다",
+     "label": "28",
+     "count": 1,
+     "pages": 5,
+     "start": 110
+    },
+    {
+     "no": 29,
+     "title": "짐 수색",
+     "label": "29",
+     "count": 1,
+     "pages": 2,
+     "start": 115
+    },
+    {
+     "no": 30,
+     "title": "마야의 보물을 찾다",
+     "label": "30",
+     "count": 1,
+     "pages": 5,
+     "start": 117
+    },
+    {
+     "no": 32,
+     "title": "피 냄새",
+     "label": "32",
+     "count": 1,
+     "pages": 6,
+     "start": 125
+    },
+    {
+     "no": 33,
+     "title": "나쁜 이구아나",
+     "label": "33",
+     "count": 1,
+     "pages": 3,
+     "start": 131
+    },
+    {
+     "no": 34,
+     "title": "여인의 섬",
+     "label": "34",
+     "count": 1,
+     "pages": 3,
+     "start": 134
+    },
+    {
+     "no": 35,
+     "title": "붉고 큰 구름",
+     "label": "35",
+     "count": 1,
+     "pages": 4,
+     "start": 137
+    },
+    {
+     "no": 36,
+     "title": "약속",
+     "label": "36",
+     "count": 1,
+     "pages": 5,
+     "start": 141
+    }
+   ],
+   "updatedAt": 1798878119443,
+   "createdAt": 1798860124596,
+   "intro": "상상력을 잃은 동화 작가 강 선생님과 남의 생각을 읽는 아이 랑이가 함께 중앙아메리카로 떠나요. 기억을 잃은 빨간 이구아나 랑구아나까지 만난 두 사람은 여행에서 무엇을 찾게 될까요?",
+   "cover": "covers/bmyduvfec4ry96.jpg"
+  },
+  {
    "id": "bmy5rzhn3pmusl",
    "title": "수상한 이웃집 시노다 1",
    "author": "도미야스 요코 지음 / 오바 켄야 그림 / 송지현 옮김",
@@ -25034,6 +27532,165 @@
    "createdAt": 1798371557049,
    "intro": "엄마는 여우, 아빠는 사람인 시노다 가족에게는 남모를 비밀이 있어요. 어느 여름밤 욕실에 새끼 용이 날아들고, 말썽꾼 여우 친척들까지 찾아오면서 집 안은 날마다 소동이에요. 힘을 모아 재난을 넘는 삼 남매의 이야기예요.",
    "cover": "covers/bmy5rzhn3pmusl.jpg"
+  },
+  {
+   "id": "bmye59w0qx0b1y",
+   "title": "수상한 이웃집 시노다 2",
+   "author": "도미야스 요코 지음 / 오바 켄야 그림 / 송지현 옮김",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 5,
+   "count": 18,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "서랍이 열리다",
+     "label": "1",
+     "count": 1,
+     "pages": 15,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "황금 도토리가 도르르",
+     "label": "2",
+     "count": 1,
+     "pages": 18,
+     "start": 27
+    },
+    {
+     "no": 3,
+     "title": "안개 계곡의 다쿠미",
+     "label": "3",
+     "count": 1,
+     "pages": 16,
+     "start": 45
+    },
+    {
+     "no": 4,
+     "title": "나무가 전하는 말",
+     "label": "4",
+     "count": 1,
+     "pages": 18,
+     "start": 61
+    },
+    {
+     "no": 5,
+     "title": "동굴을 막은 이상한 돌",
+     "label": "5",
+     "count": 1,
+     "pages": 13,
+     "start": 79
+    },
+    {
+     "no": 6,
+     "title": "다쿠미와 다쿠미",
+     "label": "6",
+     "count": 1,
+     "pages": 14,
+     "start": 92
+    },
+    {
+     "no": 7,
+     "title": "녹색 눈을 맞닥뜨리다",
+     "label": "7",
+     "count": 1,
+     "pages": 18,
+     "start": 106
+    },
+    {
+     "no": 8,
+     "title": "수상한 영주님",
+     "label": "8",
+     "count": 1,
+     "pages": 14,
+     "start": 124
+    },
+    {
+     "no": 9,
+     "title": "이무기와 석영의 비밀",
+     "label": "9",
+     "count": 1,
+     "pages": 16,
+     "start": 138
+    },
+    {
+     "no": 10,
+     "title": "뒤바뀐 운명",
+     "label": "10",
+     "count": 1,
+     "pages": 18,
+     "start": 154
+    },
+    {
+     "no": 11,
+     "title": "같이 도망치자",
+     "label": "11",
+     "count": 1,
+     "pages": 15,
+     "start": 172
+    },
+    {
+     "no": 12,
+     "title": "드디어 밝혀진 비밀",
+     "label": "12",
+     "count": 1,
+     "pages": 21,
+     "start": 187
+    },
+    {
+     "no": 13,
+     "title": "이무기의 추격",
+     "label": "13",
+     "count": 1,
+     "pages": 17,
+     "start": 208
+    },
+    {
+     "no": 14,
+     "title": "먼 옛날의 약속",
+     "label": "14",
+     "count": 1,
+     "pages": 18,
+     "start": 225
+    },
+    {
+     "no": 15,
+     "title": "이무기와의 맞대결",
+     "label": "15",
+     "count": 1,
+     "pages": 13,
+     "start": 243
+    },
+    {
+     "no": 16,
+     "title": "끝나지 않은 재앙",
+     "label": "16",
+     "count": 1,
+     "pages": 16,
+     "start": 256
+    },
+    {
+     "no": 17,
+     "title": "서랍이 닫히다",
+     "label": "17",
+     "count": 1,
+     "pages": 21,
+     "start": 272
+    },
+    {
+     "no": 18,
+     "title": "끝의 시작",
+     "label": "18",
+     "count": 1,
+     "pages": 5,
+     "start": 293
+    }
+   ],
+   "updatedAt": 1798883703612,
+   "createdAt": 1798877595482,
+   "intro": "부모님이 집을 비운 토요일, 낡은 서랍이 저절로 열리면서 유이네 삼 남매와 친구가 낯선 세계로 빨려 들어가요. 안개 낀 계곡에는 무서운 이무기가 산다는데, 아이들은 무사히 집으로 돌아올 수 있을까요?",
+   "cover": "covers/bmye59w0qx0b1y.jpg"
   },
   {
    "id": "bmy791rw0qug8p",
@@ -31313,6 +33970,133 @@
    "cover": "covers/bmy79hte6ne7k9.jpg"
   },
   {
+   "id": "bmye6jrf0d7ab9",
+   "title": "어린이를 위한 우리 땅, 독도 이야기",
+   "author": "신현배",
+   "publisher": "가문비어린이",
+   "lang": "ko",
+   "tl": 5,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "강치 사냥꾼 나카이의 끔찍한 독도 강치 살육전",
+     "label": "1",
+     "count": 1,
+     "pages": 22,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "독도는 환상의 섬?",
+     "label": "2",
+     "count": 1,
+     "pages": 23,
+     "start": 32
+    },
+    {
+     "no": 3,
+     "title": "신라 장군 이사부, 우산국을 정벌하다",
+     "label": "3",
+     "count": 1,
+     "pages": 19,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "잊혀진 나라, 우산국",
+     "label": "4",
+     "count": 1,
+     "pages": 14,
+     "start": 74
+    },
+    {
+     "no": 5,
+     "title": "조선의 공도 정책과 안무사 김인우",
+     "label": "5",
+     "count": 1,
+     "pages": 21,
+     "start": 88
+    },
+    {
+     "no": 6,
+     "title": "울릉도와 독도를 지킨 조선 어부 안용복",
+     "label": "6",
+     "count": 1,
+     "pages": 18,
+     "start": 109
+    },
+    {
+     "no": 7,
+     "title": "울릉도를 탐사한 검찰사 이규원",
+     "label": "7",
+     "count": 1,
+     "pages": 20,
+     "start": 127
+    },
+    {
+     "no": 8,
+     "title": "울릉도·독도 개척과 배상삼 이야기",
+     "label": "8",
+     "count": 1,
+     "pages": 30,
+     "start": 147
+    },
+    {
+     "no": 9,
+     "title": "울릉도와 독도에 망루를 설치하여 러일전쟁을 승리로 이끈 일본",
+     "label": "9",
+     "count": 1,
+     "pages": 20,
+     "start": 177
+    },
+    {
+     "no": 10,
+     "title": "150여 명이 떼죽음을 당한 미군의 독도 폭격 사건",
+     "label": "10",
+     "count": 1,
+     "pages": 16,
+     "start": 197
+    },
+    {
+     "no": 11,
+     "title": "홍순칠과 독도 의용 수비대",
+     "label": "11",
+     "count": 1,
+     "pages": 20,
+     "start": 213
+    },
+    {
+     "no": 12,
+     "title": "독도는 어떤 섬인가? _ 독도의 자연환경 이야기",
+     "label": "12",
+     "count": 1,
+     "pages": 24,
+     "start": 233
+    },
+    {
+     "no": 13,
+     "title": "독도를 지킨 사람들",
+     "label": "13",
+     "count": 1,
+     "pages": 13,
+     "start": 257
+    },
+    {
+     "no": 14,
+     "title": "독도는 대한민국 땅이다",
+     "label": "14",
+     "count": 1,
+     "pages": 5,
+     "start": 270
+    }
+   ],
+   "updatedAt": 1798883713089,
+   "createdAt": 1798879735692,
+   "intro": "쿠릴 열도에 사는 강치 할아버지가 손자 독도와 친구 초롱이에게 고향 섬 독도의 이야기를 들려주어요. 강치가 사라진 까닭부터 독도를 지킨 사람들까지, 독도의 역사를 차근차근 만나요.",
+   "cover": "covers/bmye6jrf0d7ab9.jpg"
+  },
+  {
    "id": "bmxynqj8b01qmr",
    "title": "어제가 돌아왔다",
    "author": "김울림 글, 여서윤 그림",
@@ -31942,6 +34726,45 @@
    "createdAt": 1797680963559,
    "intro": "아토피가 심한 동생 도원이 때문에 엄마는 늘 바쁘고 지쳐 있어요. 의젓하게 돕던 예원이도 사실은 엄마가 필요하지요. 아픈 동생을 둔 아이의 서운함과 사랑을 헤아려 주는 동화예요.",
    "cover": "covers/bmxuctwx3hauuh.jpg"
+  },
+  {
+   "id": "bmydn0iss6emw2",
+   "title": "엄마의 자리",
+   "author": "리사 세테르달 글, 프리다 함마르 그림, 손화수 옮김",
+   "publisher": "책빛",
+   "lang": "ko",
+   "tl": 1,
+   "count": 6,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "집에 들어올 수 없는 엄마",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "천장을 뚫은 엄마와 윗집 아이",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 16
+    },
+    {
+     "no": 3,
+     "title": "다시 곁에 온 엄마",
+     "label": "3",
+     "count": 2,
+     "pages": 5,
+     "start": 25
+    }
+   ],
+   "updatedAt": 1798875942364,
+   "createdAt": 1798846925356,
+   "intro": "어느 날 엄마가 집보다 커져서 안으로 들어올 수 없게 되었어요. 아이는 엄마가 하던 일을 혼자 해 보다가, 아빠가 작아져 버린 윗집 아이를 만나요. 달라진 가족이 서로를 돌보는 따뜻한 그림책이에요.",
+   "cover": "covers/bmydn0iss6emw2.jpg"
   },
   {
    "id": "bmy2iyahinylhd",
@@ -32589,6 +35412,53 @@
    "cover": "covers/bmxynqj8b01rns.jpg"
   },
   {
+   "id": "bmydnuk04p5fh1",
+   "title": "연탄집",
+   "author": "임정진 글·지경애 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "탄광촌의 아빠",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "서울에서 연 연탄 가게",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "아빠와 함께 간 배달",
+     "label": "3",
+     "count": 2,
+     "pages": 5,
+     "start": 26
+    },
+    {
+     "no": 4,
+     "title": "연탄이 밝힌 산동네",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 31
+    }
+   ],
+   "updatedAt": 1798876732902,
+   "createdAt": 1798848326596,
+   "intro": "탄광촌에 살던 영순이네는 아빠가 사고로 다친 뒤 서울로 와서 연탄 가게를 열어요. 힘들어도 서로 돕는 가족과 연탄 한 장의 온기를 나누는 산동네 이웃들의 겨울 이야기를 담은 그림책이에요.",
+   "cover": "covers/bmydnuk04p5fh1.jpg"
+  },
+  {
    "id": "bmxywfmov02zhm",
    "title": "연필 도둑 한명필",
    "author": "송재환 글, 조윤주 그림",
@@ -32697,6 +35567,61 @@
    "createdAt": 1798173488831,
    "intro": "3학년이 된 하다네 학교에는 하얀 닭 삐약이가 살아요. 하다와 예원이, 재천이는 삐약이를 고양이에게서 지키려다 약한 동물과 강한 동물, 친구와 자연에 대해 새로운 것을 알아 가지요.",
    "cover": "covers/bmy2i2fun02i05.jpg"
+  },
+  {
+   "id": "bmydl9to6jbk7h",
+   "title": "열 살, 한비자를 만나다",
+   "author": "홍종의",
+   "publisher": "어린이나무생각",
+   "lang": "ko",
+   "tl": 4,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 심장이 다섯 개",
+     "label": "1",
+     "count": 2,
+     "pages": 18,
+     "start": 11
+    },
+    {
+     "no": 2,
+     "title": "제2장 엉망진창 가족",
+     "label": "2",
+     "count": 2,
+     "pages": 28,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "제3장 귀신 붙은 책",
+     "label": "3",
+     "count": 2,
+     "pages": 26,
+     "start": 57
+    },
+    {
+     "no": 4,
+     "title": "제4장 높은 자리",
+     "label": "4",
+     "count": 2,
+     "pages": 24,
+     "start": 83
+    },
+    {
+     "no": 5,
+     "title": "제5장 힘이 센 국가",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 107
+    }
+   ],
+   "updatedAt": 1798874031362,
+   "createdAt": 1798844000118,
+   "intro": "다섯 남매 가운데 넷째인 한비는 오빠들과 막냇동생 때문에 하루도 편할 날이 없어요. 새로 온 학교 보안관 할아버지에게 《한비자》를 선물받고, 모두에게 필요한 규칙이 무엇인지 생각해 가는 이야기예요.",
+   "cover": "covers/bmydl9to6jbk7h.jpg"
   },
   {
    "id": "bmxbv675abf944",
@@ -34877,6 +37802,117 @@
    "cover": "covers/bmya87vpkcd3gm.jpg"
   },
   {
+   "id": "bmydoo8akq5ael",
+   "title": "온 더 볼 3",
+   "author": "성완 글, 돌만 그림",
+   "publisher": "다산어린이",
+   "lang": "ko",
+   "tl": 4,
+   "count": 29,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "프롤로그",
+     "label": "프롤로그",
+     "count": 2,
+     "pages": 6,
+     "start": 6
+    },
+    {
+     "no": 2,
+     "title": "만반의 준비",
+     "label": "1",
+     "count": 2,
+     "pages": 10,
+     "start": 12
+    },
+    {
+     "no": 3,
+     "title": "아람초 vs 대풍초",
+     "label": "2",
+     "count": 3,
+     "pages": 16,
+     "start": 22
+    },
+    {
+     "no": 4,
+     "title": "의혹",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 38
+    },
+    {
+     "no": 5,
+     "title": "삐거덕삐거덕",
+     "label": "4",
+     "count": 2,
+     "pages": 12,
+     "start": 46
+    },
+    {
+     "no": 6,
+     "title": "대풍초 vs 샛별초",
+     "label": "5",
+     "count": 3,
+     "pages": 10,
+     "start": 58
+    },
+    {
+     "no": 7,
+     "title": "백호초 에이스 삼인방",
+     "label": "6",
+     "count": 2,
+     "pages": 7,
+     "start": 68
+    },
+    {
+     "no": 8,
+     "title": "자존심",
+     "label": "7",
+     "count": 2,
+     "pages": 9,
+     "start": 75
+    },
+    {
+     "no": 9,
+     "title": "행동 개시",
+     "label": "8",
+     "count": 2,
+     "pages": 11,
+     "start": 84
+    },
+    {
+     "no": 10,
+     "title": "3 대 7 패스 훈련",
+     "label": "9",
+     "count": 4,
+     "pages": 19,
+     "start": 95
+    },
+    {
+     "no": 11,
+     "title": "대풍초 vs 도림초",
+     "label": "10",
+     "count": 2,
+     "pages": 12,
+     "start": 114
+    },
+    {
+     "no": 12,
+     "title": "비장의 무기",
+     "label": "11",
+     "count": 3,
+     "pages": 5,
+     "start": 126
+    }
+   ],
+   "updatedAt": 1798877173718,
+   "createdAt": 1798849711100,
+   "intro": "대풍초 축구부가 드디어 무강 축구 대회 첫 경기를 앞두고 있어요. 한 번은 꼭 이겨야 축구부를 만들 수 있는데, 주장 준혁이를 둘러싼 소문으로 팀이 흔들려요. 아이들은 다시 한마음이 될 수 있을까요?",
+   "cover": "covers/bmydoo8akq5ael.jpg"
+  },
+  {
    "id": "bmxywtewg044mq",
    "title": "올해의 선생님, 라일라 그리어",
    "author": "안드레아 비티 글, 데이비드 로버츠 그림, 김혜진 옮김",
@@ -35108,6 +38144,237 @@
    "createdAt": 1797072221359,
    "intro": "떡집 일을 돕는 꼬랑지와 겨울잠에서 깨어나 기억을 잃은 왕구리의 이야기예요. 기억과 소원, 왕구리가 떡집에 오게 된 사연이 펼쳐지는 떡집 시리즈예요.",
    "cover": "covers/bmxkaegfjvus98.jpg"
+  },
+  {
+   "id": "bmydmb3h2bgcws",
+   "title": "왕이 들려주는 조선왕조실록",
+   "author": "조아라 지음, 수아 그림",
+   "publisher": "대림아이",
+   "lang": "ko",
+   "tl": 2,
+   "count": 54,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1대 태조",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 10
+    },
+    {
+     "no": 2,
+     "title": "2대 정종",
+     "label": "2",
+     "count": 2,
+     "pages": 4,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "3대 태종",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 18
+    },
+    {
+     "no": 4,
+     "title": "4대 세종",
+     "label": "4",
+     "count": 2,
+     "pages": 4,
+     "start": 22
+    },
+    {
+     "no": 5,
+     "title": "5대 문종",
+     "label": "5",
+     "count": 2,
+     "pages": 4,
+     "start": 26
+    },
+    {
+     "no": 6,
+     "title": "6대 단종",
+     "label": "6",
+     "count": 2,
+     "pages": 4,
+     "start": 30
+    },
+    {
+     "no": 7,
+     "title": "7대 세조",
+     "label": "7",
+     "count": 2,
+     "pages": 4,
+     "start": 34
+    },
+    {
+     "no": 8,
+     "title": "8대 예종",
+     "label": "8",
+     "count": 2,
+     "pages": 4,
+     "start": 38
+    },
+    {
+     "no": 9,
+     "title": "9대 성종",
+     "label": "9",
+     "count": 2,
+     "pages": 4,
+     "start": 42
+    },
+    {
+     "no": 10,
+     "title": "10대 연산군",
+     "label": "10",
+     "count": 2,
+     "pages": 4,
+     "start": 46
+    },
+    {
+     "no": 11,
+     "title": "11대 중종",
+     "label": "11",
+     "count": 2,
+     "pages": 4,
+     "start": 50
+    },
+    {
+     "no": 12,
+     "title": "12대 인종",
+     "label": "12",
+     "count": 2,
+     "pages": 4,
+     "start": 54
+    },
+    {
+     "no": 13,
+     "title": "13대 명종",
+     "label": "13",
+     "count": 2,
+     "pages": 4,
+     "start": 58
+    },
+    {
+     "no": 14,
+     "title": "14대 선조",
+     "label": "14",
+     "count": 2,
+     "pages": 4,
+     "start": 62
+    },
+    {
+     "no": 15,
+     "title": "15대 광해군",
+     "label": "15",
+     "count": 2,
+     "pages": 4,
+     "start": 66
+    },
+    {
+     "no": 16,
+     "title": "16대 인조",
+     "label": "16",
+     "count": 2,
+     "pages": 4,
+     "start": 70
+    },
+    {
+     "no": 17,
+     "title": "17대 효종",
+     "label": "17",
+     "count": 2,
+     "pages": 4,
+     "start": 74
+    },
+    {
+     "no": 18,
+     "title": "18대 현종",
+     "label": "18",
+     "count": 2,
+     "pages": 4,
+     "start": 78
+    },
+    {
+     "no": 19,
+     "title": "19대 숙종",
+     "label": "19",
+     "count": 2,
+     "pages": 4,
+     "start": 82
+    },
+    {
+     "no": 20,
+     "title": "20대 경종",
+     "label": "20",
+     "count": 2,
+     "pages": 4,
+     "start": 86
+    },
+    {
+     "no": 21,
+     "title": "21대 영조",
+     "label": "21",
+     "count": 2,
+     "pages": 4,
+     "start": 90
+    },
+    {
+     "no": 22,
+     "title": "22대 정조",
+     "label": "22",
+     "count": 2,
+     "pages": 4,
+     "start": 94
+    },
+    {
+     "no": 23,
+     "title": "23대 순조",
+     "label": "23",
+     "count": 2,
+     "pages": 4,
+     "start": 98
+    },
+    {
+     "no": 24,
+     "title": "24대 헌종",
+     "label": "24",
+     "count": 2,
+     "pages": 4,
+     "start": 102
+    },
+    {
+     "no": 25,
+     "title": "25대 철종",
+     "label": "25",
+     "count": 2,
+     "pages": 4,
+     "start": 106
+    },
+    {
+     "no": 26,
+     "title": "26대 고종",
+     "label": "26",
+     "count": 2,
+     "pages": 4,
+     "start": 110
+    },
+    {
+     "no": 27,
+     "title": "27대 순종",
+     "label": "27",
+     "count": 2,
+     "pages": 5,
+     "start": 114
+    }
+   ],
+   "updatedAt": 1798875744291,
+   "createdAt": 1798845739094,
+   "intro": "태조부터 순종까지 조선의 왕 스물일곱 명이 차례로 나와 자기 이야기를 직접 들려줘요. 왕이 된 사연과 잘한 일, 억울했던 일과 후회를 듣다 보면 조선 500년 역사의 흐름이 한눈에 보여요.",
+   "cover": "covers/bmydmb3h2bgcws.jpg"
   },
   {
    "id": "bmxbayejwp5uii",
@@ -35353,6 +38620,85 @@
    "createdAt": 1798200594827,
    "intro": "게임을 좋아하는 혜성은 배달을 시키려다 외계인 알파와 라우렐의 편의점에서 알바를 하게 돼요. 우주선 버튼을 잘못 눌러 우주로 날아간 셋은 악당 헬크랩을 이기고 지구로 돌아올 수 있을까요?",
    "cover": "covers/bmy2y7eyz034mr.jpg"
+  },
+  {
+   "id": "bmydua6xz9pqob",
+   "title": "외규장각 이야기",
+   "author": "최지혜 글·신소담 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "불타 버린 왕실 도서관",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "강화도에 도서관을 지은 까닭",
+     "label": "2",
+     "count": 2,
+     "pages": 3,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "가장 귀한 보물, 의궤",
+     "label": "3",
+     "count": 2,
+     "pages": 4,
+     "start": 12
+    },
+    {
+     "no": 4,
+     "title": "프랑스군이 쳐들어온 날",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 16
+    },
+    {
+     "no": 5,
+     "title": "의궤를 찾아낸 박병선",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 21
+    },
+    {
+     "no": 6,
+     "title": "다시 세워진 외규장각",
+     "label": "6",
+     "count": 2,
+     "pages": 4,
+     "start": 26
+    },
+    {
+     "no": 7,
+     "title": "145년 만에 돌아온 의궤",
+     "label": "7",
+     "count": 2,
+     "pages": 2,
+     "start": 30
+    },
+    {
+     "no": 8,
+     "title": "과거와 미래를 잇는 보물 창고",
+     "label": "8",
+     "count": 2,
+     "pages": 5,
+     "start": 32
+    }
+   ],
+   "updatedAt": 1798877432560,
+   "createdAt": 1798859133863,
+   "intro": "강화도에 있던 왕실 도서관 외규장각이 자기 이야기를 직접 들려줘요. 불타 사라진 건물과 프랑스로 빼앗긴 의궤가 여러 사람의 노력으로 다시 제자리를 찾아오는 과정을 담은 역사 그림책이에요.",
+   "cover": "covers/bmydua6xz9pqob.jpg"
   },
   {
    "id": "bmx8n84gha602d",
@@ -36446,6 +39792,69 @@
    "createdAt": 1796563784651,
    "intro": "숙제와 청소를 대신 해 주는 우렁 요정 짱이가 시아 앞에 나타나요. 진짜 숙제와 우정에 대해 생각해 보게 하는 유쾌한 동화예요.",
    "cover": "covers/bmxbvow5njw635.jpg"
+  },
+  {
+   "id": "bmydwp7c864g66",
+   "title": "우리 가족에서 찾은 노동 인권 이야기",
+   "author": "오은숙",
+   "publisher": "리틀씨앤톡",
+   "lang": "ko",
+   "tl": 4,
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1장 적정한 임금을 보장받을 권리",
+     "label": "1",
+     "count": 2,
+     "pages": 38,
+     "start": 15
+    },
+    {
+     "no": 2,
+     "title": "제2장 일하고 충분히 쉴 권리",
+     "label": "2",
+     "count": 2,
+     "pages": 34,
+     "start": 53
+    },
+    {
+     "no": 3,
+     "title": "제3장 건강하고 안전한 일터에서 일할 권리",
+     "label": "3",
+     "count": 2,
+     "pages": 35,
+     "start": 87
+    },
+    {
+     "no": 4,
+     "title": "제4장 모이고 뭉쳐 행동할 권리",
+     "label": "4",
+     "count": 2,
+     "pages": 36,
+     "start": 122
+    },
+    {
+     "no": 5,
+     "title": "제5장 존중받으며 일할 권리",
+     "label": "5",
+     "count": 2,
+     "pages": 33,
+     "start": 158
+    },
+    {
+     "no": 6,
+     "title": "제6장 보호받아야 할 청소년 노동",
+     "label": "6",
+     "count": 2,
+     "pages": 5,
+     "start": 191
+    }
+   ],
+   "updatedAt": 1798878516321,
+   "createdAt": 1798863193448,
+   "intro": "슬기네 가족은 편의점, 광고 회사, 급식실, 게임 회사, 병원에서 저마다 일하다 억울하고 힘든 일을 겪어요. 가족의 이야기를 따라가며 임금과 쉼, 안전, 존중처럼 일하는 사람이 누려야 할 권리를 알아 가는 책이에요.",
+   "cover": "covers/bmydwp7c864g66.jpg"
   },
   {
    "id": "bmy5ncl6rg5s0g",
@@ -41380,6 +44789,116 @@
    "cover": "covers/bmxbdtlkzt7lhl.jpg"
   },
   {
+   "id": "bmydnf88di6g7g",
+   "title": "조선 시대 양반들은 어떻게 살았을까?",
+   "author": "박수현 글·그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 14,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "그림 속으로 들어간 막동이",
+     "label": "1",
+     "count": 2,
+     "pages": 4,
+     "start": 5
+    },
+    {
+     "no": 2,
+     "title": "돌잔치와 글공부",
+     "label": "2",
+     "count": 2,
+     "pages": 4,
+     "start": 9
+    },
+    {
+     "no": 3,
+     "title": "시험과 혼인",
+     "label": "3",
+     "count": 2,
+     "pages": 7,
+     "start": 13
+    },
+    {
+     "no": 4,
+     "title": "벼슬길에 오른 홍이상",
+     "label": "4",
+     "count": 2,
+     "pages": 9,
+     "start": 20
+    },
+    {
+     "no": 5,
+     "title": "오래 산 기쁨과 완성된 평생도",
+     "label": "5",
+     "count": 2,
+     "pages": 8,
+     "start": 29
+    },
+    {
+     "no": 6,
+     "title": "한 사람의 일생이 담긴 평생도",
+     "label": "6",
+     "count": 2,
+     "pages": 15,
+     "start": 37
+    },
+    {
+     "no": 7,
+     "title": "조선 시대 사람들의 생활 모습",
+     "label": "7",
+     "count": 2,
+     "pages": 5,
+     "start": 52
+    }
+   ],
+   "updatedAt": 1798876192837,
+   "createdAt": 1798847629313,
+   "intro": "박물관에 간 막동이가 그림 속에서 나온 화가 아저씨를 따라 평생도 여행을 떠나요. 돌잔치부터 과거 시험, 혼례, 벼슬살이, 회혼식까지 홍이상의 일생을 함께 보며 조선 시대 양반들의 삶과 바람을 알아봐요.",
+   "cover": "covers/bmydnf88di6g7g.jpg"
+  },
+  {
+   "id": "bmydxa0xsiaoz7",
+   "title": "종말의 아이들",
+   "author": "전건우, 정명섭, 최영희",
+   "publisher": "소원나무",
+   "lang": "ko",
+   "tl": 4,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "1. 지구에서의 마지막 밤",
+     "label": "1",
+     "count": 2,
+     "pages": 49,
+     "start": 12
+    },
+    {
+     "no": 2,
+     "title": "2. 정크봇",
+     "label": "2",
+     "count": 4,
+     "pages": 71,
+     "start": 61
+    },
+    {
+     "no": 3,
+     "title": "3. 불을 지피는 악마들",
+     "label": "3",
+     "count": 4,
+     "pages": 5,
+     "start": 132
+    }
+   ],
+   "updatedAt": 1798878682133,
+   "createdAt": 1798864164928,
+   "intro": "지구의 마지막 날, 괴물 나무가 덮친 세상, 메뚜기 떼가 들판을 삼키는 미래. 모든 것이 무너진 곳에서도 서로를 믿고 손을 내미는 아이들의 이야기 세 편을 담은 공상 과학 동화집이에요.",
+   "cover": "covers/bmydxa0xsiaoz7.jpg"
+  },
+  {
    "id": "bmy6vamx2gs74o",
    "title": "주황 조끼",
    "author": "신소담 글·그림",
@@ -45876,6 +49395,101 @@
    "cover": "covers/bmy7565kx14jdr.jpg"
   },
   {
+   "id": "bmydmv0hpqk1xn",
+   "title": "투명한 아이",
+   "author": "안미란 글, 김정은 그림",
+   "publisher": "나무생각",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "방 있슴",
+     "label": "1",
+     "count": 2,
+     "pages": 27,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "하늘이 내린 벌",
+     "label": "2",
+     "count": 2,
+     "pages": 19,
+     "start": 35
+    },
+    {
+     "no": 3,
+     "title": "웃겨, 정말",
+     "label": "3",
+     "count": 2,
+     "pages": 33,
+     "start": 54
+    },
+    {
+     "no": 4,
+     "title": "투명한 아이",
+     "label": "4",
+     "count": 2,
+     "pages": 32,
+     "start": 87
+    },
+    {
+     "no": 5,
+     "title": "두뇌 교환",
+     "label": "5",
+     "count": 2,
+     "pages": 22,
+     "start": 119
+    },
+    {
+     "no": 6,
+     "title": "용기와 희망",
+     "label": "6",
+     "count": 2,
+     "pages": 35,
+     "start": 141
+    },
+    {
+     "no": 7,
+     "title": "얼음 바닥 아래 물고기",
+     "label": "7",
+     "count": 2,
+     "pages": 18,
+     "start": 176
+    },
+    {
+     "no": 8,
+     "title": "엄마는 아무나 하나",
+     "label": "8",
+     "count": 2,
+     "pages": 12,
+     "start": 194
+    },
+    {
+     "no": 9,
+     "title": "아버지의 나라",
+     "label": "9",
+     "count": 2,
+     "pages": 32,
+     "start": 206
+    },
+    {
+     "no": 10,
+     "title": "우주 시민증",
+     "label": "10",
+     "count": 2,
+     "pages": 5,
+     "start": 238
+    }
+   ],
+   "updatedAt": 1798875865577,
+   "createdAt": 1798846709978,
+   "intro": "열 살 건이네 2층 구석방에는 태어났다는 기록이 없는 네 살 눈이 살아요. 며칠째 돌아오지 않는 엄마를 기다리는 눈을 이웃들이 함께 돌보면서, 건이는 누구나 누려야 할 권리가 무엇인지 배워 가요.",
+   "cover": "covers/bmydmv0hpqk1xn.jpg"
+  },
+  {
    "id": "bmxaf1nkmo7hef",
    "title": "트러블여행사2 전설의 마법 동물 돌보기",
    "author": "히로시마 레이코 글, 고마쓰 신야 그림, 김정화 옮김",
@@ -46719,6 +50333,61 @@
    "cover": "covers/bmy2gcng0jbeir.jpg"
   },
   {
+   "id": "bmydnr7dsrr60l",
+   "title": "편지 할머니",
+   "author": "이상배 글·김도아 그림",
+   "publisher": "키다리",
+   "lang": "ko",
+   "tl": 1,
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "큰오빠에게 쓰는 편지",
+     "label": "1",
+     "count": 2,
+     "pages": 9,
+     "start": 8
+    },
+    {
+     "no": 2,
+     "title": "기다리던 편지",
+     "label": "2",
+     "count": 2,
+     "pages": 8,
+     "start": 17
+    },
+    {
+     "no": 3,
+     "title": "기쁜 소식과 슬픈 소식",
+     "label": "3",
+     "count": 2,
+     "pages": 5,
+     "start": 25
+    },
+    {
+     "no": 4,
+     "title": "위문편지와 새 우표",
+     "label": "4",
+     "count": 2,
+     "pages": 7,
+     "start": 30
+    },
+    {
+     "no": 5,
+     "title": "지금도 편지를 쓰는 할머니",
+     "label": "5",
+     "count": 2,
+     "pages": 5,
+     "start": 37
+    }
+   ],
+   "updatedAt": 1798876670395,
+   "createdAt": 1798848187491,
+   "intro": "편지 쓰기를 좋아하는 이동순 할머니의 어린 시절로 돌아가요. 군대 간 큰오빠와 편지를 주고받고, 우체부 아저씨를 손꼽아 기다리던 그때의 정다운 풍경과 마음을 따뜻하게 담은 그림책이에요.",
+   "cover": "covers/bmydnr7dsrr60l.jpg"
+  },
+  {
    "id": "bmx9rx2n71x90j",
    "title": "폭풍의 언덕",
    "author": "원작 에밀리 브론테, 양태석 글, 조성경 그림",
@@ -47411,6 +51080,53 @@
    "createdAt": 1797728076965,
    "intro": "친구의 손을 잡을 때도, 물건을 빌릴 때도 먼저 물어보아야 해요. 대답이 없거나 마음이 바뀌면 어떻게 해야 할까요? 나와 친구를 함께 지키는 동의를 쉽게 알려 주는 책이에요.",
    "cover": "covers/bmxv4vput4ir2h.jpg"
+  },
+  {
+   "id": "bmydn3g91xgry4",
+   "title": "하이퍼마켓",
+   "author": "질 바슐레 글·그림, 나선희 옮김",
+   "publisher": "책빛",
+   "lang": "ko",
+   "tl": 1,
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "탐험을 떠나기 전 장보기",
+     "label": "1",
+     "count": 2,
+     "pages": 7,
+     "start": 7
+    },
+    {
+     "no": 2,
+     "title": "무기와 탈것, 그리고 용",
+     "label": "2",
+     "count": 2,
+     "pages": 9,
+     "start": 14
+    },
+    {
+     "no": 3,
+     "title": "마법 음료와 번개 세일",
+     "label": "3",
+     "count": 2,
+     "pages": 8,
+     "start": 23
+    },
+    {
+     "no": 4,
+     "title": "집으로 돌아온 엘리엇",
+     "label": "4",
+     "count": 2,
+     "pages": 5,
+     "start": 31
+    }
+   ],
+   "updatedAt": 1798876012771,
+   "createdAt": 1798847062021,
+   "intro": "탐험을 떠나려는 토끼 엘리엇이 먼저 하이퍼마켓에 들러요. 칼과 갑옷, 탈것과 용까지 파는 신기한 가게에서 장을 보다 보니 어느새 진짜 모험이 펼쳐져요. 그림 속 숨은 재미를 찾는 그림책이에요.",
+   "cover": "covers/bmydn3g91xgry4.jpg"
   },
   {
    "id": "bmxkaewav6cwd6",

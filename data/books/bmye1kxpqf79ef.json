@@ -1,0 +1,808 @@
+{
+ "id": "bmye1kxpqf79ef",
+ "title": "The Hundred Dresses",
+ "author": "Eleanor Estes",
+ "publisher": "Clarion Books",
+ "lang": "en",
+ "tl": 3,
+ "count": 49,
+ "chapters": [
+  {
+   "no": 1,
+   "title": "Wanda",
+   "label": "1",
+   "count": 4,
+   "pages": 6,
+   "start": 2
+  },
+  {
+   "no": 2,
+   "title": "The Dresses Game",
+   "label": "2",
+   "count": 7,
+   "pages": 10,
+   "start": 8
+  },
+  {
+   "no": 3,
+   "title": "A Bright Blue Day",
+   "label": "3",
+   "count": 9,
+   "pages": 13,
+   "start": 18
+  },
+  {
+   "no": 4,
+   "title": "The Contest",
+   "label": "4",
+   "count": 4,
+   "pages": 5,
+   "start": 31
+  },
+  {
+   "no": 5,
+   "title": "The Hundred Dresses",
+   "label": "5",
+   "count": 7,
+   "pages": 9,
+   "start": 36
+  },
+  {
+   "no": 6,
+   "title": "Up on Boggins Heights",
+   "label": "6",
+   "count": 9,
+   "pages": 12,
+   "start": 45
+  },
+  {
+   "no": 7,
+   "title": "The Letter to Room 13",
+   "label": "7",
+   "count": 9,
+   "pages": 14,
+   "start": 57
+  }
+ ],
+ "updatedAt": 1798871696821,
+ "createdAt": 1798871392431,
+ "cover": "covers/bmye1kxpqf79ef.jpg",
+ "intro": "",
+ "questions": [
+  {
+   "id": "xmye1q2mgkua3o",
+   "chapter": 1,
+   "no": 1,
+   "question": "How was Wanda different from the boys sitting near her in the classroom?",
+   "choices": [
+    "She liked making noisy jokes.",
+    "She often talked during class.",
+    "She often laughed loudly.",
+    "She was quiet and rarely spoke."
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 3
+  },
+  {
+   "id": "xmye1q2mh3vqyj",
+   "chapter": 1,
+   "no": 2,
+   "question": "Why might Wanda have been given a seat at the back of the classroom?",
+   "choices": [
+    "Her friends all sat there.",
+    "Her voice was often too loud.",
+    "Her eyes could see better there.",
+    "Her shoes were often muddy."
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 3
+  },
+  {
+   "id": "xmye1q2mit2qwf",
+   "chapter": 1,
+   "no": 3,
+   "question": "When did the other children usually pay attention to Wanda?",
+   "choices": [
+    "During classroom discussions",
+    "During classroom group work",
+    "Outside school hours",
+    "During difficult reading lessons"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 4
+  },
+  {
+   "id": "xmye1q2mj7p8tw",
+   "chapter": 1,
+   "no": 4,
+   "question": "Why were Peggy and Maddie late for school on Wednesday?",
+   "choices": [
+    "They walked Wanda back home.",
+    "They helped Wanda find her way.",
+    "They waited to tease Wanda.",
+    "They stopped to visit Wanda."
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 6
+  },
+  {
+   "id": "xmye1q2mkbf16v",
+   "chapter": 2,
+   "no": 1,
+   "question": "What was Wanda's daily school life like before the girls started talking to her?",
+   "choices": [
+    "She played with Peggy.",
+    "She walked with many friends.",
+    "She belonged to Maddie's group.",
+    "She had no friends."
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 10
+  },
+  {
+   "id": "xmye1q2mk3hg9d",
+   "chapter": 2,
+   "no": 2,
+   "question": "Why did the girls laugh when Wanda talked about her hundred dresses?",
+   "choices": [
+    "They thought she had one dress.",
+    "They thought she borrowed them.",
+    "They thought she disliked them.",
+    "They thought her dresses matched."
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 12
+  },
+  {
+   "id": "xmye1q2mlre5fj",
+   "chapter": 2,
+   "no": 3,
+   "question": "How did the girls change the dresses game over time?",
+   "choices": [
+    "They asked about school subjects.",
+    "They began sharing their clothes.",
+    "They asked about other clothes.",
+    "They began drawing new dresses."
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 14
+  },
+  {
+   "id": "xmye1q2mmc415t",
+   "chapter": 2,
+   "no": 4,
+   "question": "How did Wanda usually finish her walk to school after the dresses game?",
+   "choices": [
+    "She walked beside Peggy.",
+    "She continued walking alone.",
+    "She joined Maddie's friends.",
+    "She walked home with Jake."
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 15
+  },
+  {
+   "id": "xmye1q2mn2j5em",
+   "chapter": 2,
+   "no": 5,
+   "question": "How did Peggy explain her own behavior toward Wanda to herself?",
+   "choices": [
+    "She thought Wanda needed clothes.",
+    "She thought Wanda was angry.",
+    "She thought Wanda wanted help.",
+    "She thought Wanda was lying."
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 15
+  },
+  {
+   "id": "xmye1q2mos5dfl",
+   "chapter": 2,
+   "no": 6,
+   "question": "What did Maddie sometimes do while Peggy was questioning Wanda?",
+   "choices": [
+    "She told Peggy to leave Wanda.",
+    "She played with her marbles.",
+    "She asked about Wanda's dresses.",
+    "She answered Wanda's questions."
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 16
+  },
+  {
+   "id": "xmye1q2mpmciad",
+   "chapter": 2,
+   "no": 7,
+   "question": "What was Maddie's personal fear about the dresses game?",
+   "choices": [
+    "Being teased for being poor",
+    "Being sent to another classroom",
+    "Being asked to buy new dresses",
+    "Being blamed for Wanda's lies"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 17
+  },
+  {
+   "id": "xmye1q2mqsiz2w",
+   "chapter": 3,
+   "no": 1,
+   "question": "What did Wanda's empty desk make Maddie remember during class?",
+   "choices": [
+    "How Peggy learned to draw",
+    "How Wanda learned to read",
+    "How she first met Miss Mason",
+    "How the dresses game began"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 19
+  },
+  {
+   "id": "xmye1q2mrbtsu4",
+   "chapter": 3,
+   "no": 2,
+   "question": "What brought the girls together on the bright autumn morning?",
+   "choices": [
+    "Choosing dresses for a contest",
+    "Planning a school celebration",
+    "Watching Cecile practice dancing",
+    "Admiring Cecile's new dress"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 21
+  },
+  {
+   "id": "xmye1q2msas0bc",
+   "chapter": 3,
+   "no": 3,
+   "question": "Why did Jake usually go to school earlier than Wanda?",
+   "choices": [
+    "To prepare for a drawing contest",
+    "To meet his friends outside",
+    "To help the school janitor",
+    "To practice reading in class"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 22
+  },
+  {
+   "id": "xmye1q2mt3h8j0",
+   "chapter": 3,
+   "no": 4,
+   "question": "What did Wanda decide to do when Jake hurried toward school?",
+   "choices": [
+    "Wait beside the school doors",
+    "Follow Jake into the school",
+    "Return to her house alone",
+    "Stay with the group of girls"
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 23
+  },
+  {
+   "id": "xmye1q2muj4cy1",
+   "chapter": 3,
+   "no": 5,
+   "question": "According to Maddie, why might Wanda have wanted to talk about dresses that morning?",
+   "choices": [
+    "To make Cecile feel jealous",
+    "To sell dresses to the girls",
+    "To practice for her reading lesson",
+    "To become part of the group"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 25
+  },
+  {
+   "id": "xmye1q2mvbpduq",
+   "chapter": 3,
+   "no": 6,
+   "question": "How did the group's attention change after Wanda spoke about her dresses?",
+   "choices": [
+    "It shifted from Cecile to Wanda.",
+    "It shifted from Cecile to Jake.",
+    "It shifted from Peggy to Maddie.",
+    "It shifted from Wanda to Jake."
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 27
+  },
+  {
+   "id": "xmye1q2mwfmvkr",
+   "chapter": 3,
+   "no": 7,
+   "question": "How did the girls react when Peggy joked about Wanda keeping her dresses clean?",
+   "choices": [
+    "They defended Wanda's answer.",
+    "They laughed at Wanda.",
+    "They believed Wanda's story.",
+    "They asked to borrow dresses."
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 28
+  },
+  {
+   "id": "xmye1q2mx111yf",
+   "chapter": 3,
+   "no": 8,
+   "question": "Why did Peggy keep playing the dresses game on later mornings?",
+   "choices": [
+    "To learn about dressmaking",
+    "To prepare for the school contest",
+    "To make the other girls laugh",
+    "To help Wanda make friends"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 29
+  },
+  {
+   "id": "xmye1q2my2s0hs",
+   "chapter": 3,
+   "no": 9,
+   "question": "Why did Maddie feel unable to stop the game when it first began?",
+   "choices": [
+    "Miss Mason supported the game.",
+    "Everyone joined in so quickly.",
+    "Peggy refused to let her leave.",
+    "Wanda asked her to continue."
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 30
+  },
+  {
+   "id": "xmye1q2mz54cj8",
+   "chapter": 4,
+   "no": 1,
+   "question": "What did Maddie want to achieve by writing a note to Peggy?",
+   "choices": [
+    "Get Peggy to enter the contest",
+    "Get Peggy to stop teasing Wanda",
+    "Get Peggy to visit Wanda's home",
+    "Get Peggy to give Wanda clothes"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 32
+  },
+  {
+   "id": "xmye1q2n0xu4ta",
+   "chapter": 4,
+   "no": 2,
+   "question": "Why did Maddie give up her plan to send Peggy the note?",
+   "choices": [
+    "She feared upsetting Wanda.",
+    "She feared missing her lesson.",
+    "She feared becoming a target.",
+    "She feared losing the contest."
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 32
+  },
+  {
+   "id": "xmye1q2n0zlqla",
+   "chapter": 4,
+   "no": 3,
+   "question": "How did Wanda's behavior during reading lessons differ from her behavior during the dresses game?",
+   "choices": [
+    "She read faster than her friends.",
+    "She often made the class laugh.",
+    "She sometimes could not speak.",
+    "She told long, exciting stories."
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 33
+  },
+  {
+   "id": "xmye1q2n1hoiin",
+   "chapter": 4,
+   "no": 4,
+   "question": "Why was Maddie so sure that Peggy would win the drawing contest?",
+   "choices": [
+    "Peggy was known for drawing well.",
+    "Peggy had seen the winning design.",
+    "Peggy had drawn the most dresses.",
+    "Peggy had won the prize before."
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 34
+  },
+  {
+   "id": "xmye1q2n11ehc2",
+   "chapter": 5,
+   "no": 1,
+   "question": "Why were Peggy and Maddie eager to arrive at school on the rainy morning?",
+   "choices": [
+    "To welcome Wanda back to school",
+    "To finish their contest drawings",
+    "To hear the contest results",
+    "To prepare a classroom display"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 37
+  },
+  {
+   "id": "xmye1q2n2gbc6i",
+   "chapter": 5,
+   "no": 2,
+   "question": "What made Wanda's work in the drawing contest so special?",
+   "choices": [
+    "A collection of real silk dresses",
+    "A hundred different designs",
+    "A hundred copies of one dress",
+    "A design made with other girls"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 38
+  },
+  {
+   "id": "xmye1q2n31bxt9",
+   "chapter": 5,
+   "no": 3,
+   "question": "What did Peggy and Maddie discover while looking at Wanda's contest drawings?",
+   "choices": [
+    "Dresses Cecile had worn",
+    "Dresses Maddie had borrowed",
+    "Dresses Peggy had designed",
+    "Dresses Wanda had described"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 39
+  },
+  {
+   "id": "xmye1q2n3gzrn1",
+   "chapter": 5,
+   "no": 4,
+   "question": "Why did Wanda's father decide to move his family to a big city?",
+   "choices": [
+    "To live closer to Wanda's friends",
+    "To escape teasing about names",
+    "To find a better dancing school",
+    "To enter more drawing contests"
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 41
+  },
+  {
+   "id": "xmye1q2n4xk7au",
+   "chapter": 5,
+   "no": 5,
+   "question": "What did Miss Mason want the children to do after hearing Wanda's father's letter?",
+   "choices": [
+    "Write letters to the judges",
+    "Choose a new contest winner",
+    "Practice saying Wanda's name",
+    "Think about their hurtful words"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 42
+  },
+  {
+   "id": "xmye1q2n53eyb8",
+   "chapter": 5,
+   "no": 6,
+   "question": "What did Maddie realize about her silence during the dresses game?",
+   "choices": [
+    "Her silence had stopped the game.",
+    "Her silence also hurt Wanda.",
+    "Her silence had protected Wanda.",
+    "Her silence had pleased Wanda."
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 43
+  },
+  {
+   "id": "xmye1q2n5pa0s3",
+   "chapter": 5,
+   "no": 7,
+   "question": "What did Peggy and Maddie decide to do after school that day?",
+   "choices": [
+    "Ask to keep Wanda's drawings",
+    "Find out if Wanda had left",
+    "Visit the drawing contest judges",
+    "Write to Wanda's new teacher"
+   ],
+   "answer": 1,
+   "d": 1,
+   "p": 44
+  },
+  {
+   "id": "xmye1q2n6qp215",
+   "chapter": 6,
+   "no": 1,
+   "question": "What did Peggy admit she had misunderstood about Wanda?",
+   "choices": [
+    "Wanda had learned art from Peggy.",
+    "Wanda wanted to play the game.",
+    "Wanda enjoyed hearing the jokes.",
+    "Wanda could understand the teasing."
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 46
+  },
+  {
+   "id": "xmye1q2n74kspk",
+   "chapter": 6,
+   "no": 2,
+   "question": "What did Maddie hope to do if they found Wanda at home?",
+   "choices": [
+    "Ask her to show her real dresses",
+    "Invite her to another contest",
+    "Ask her to draw more dresses",
+    "Apologize and ask her to stay"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 46
+  },
+  {
+   "id": "xmye1q2n721fx2",
+   "chapter": 6,
+   "no": 3,
+   "question": "Why did Peggy and Maddie hurry up the hill before dark?",
+   "choices": [
+    "To catch the last school bus",
+    "To visit Svenson's house",
+    "To find Wanda's house",
+    "To collect flowers for Wanda"
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 47
+  },
+  {
+   "id": "xmye1q2n8zj2g4",
+   "chapter": 6,
+   "no": 4,
+   "question": "What reminded Maddie of Wanda's faded blue dress when they reached her house?",
+   "choices": [
+    "The house had colorful curtains.",
+    "The house was shabby but clean.",
+    "The house was painted blue.",
+    "The house looked new and bright."
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 49
+  },
+  {
+   "id": "xmye1q2n9yvwcm",
+   "chapter": 6,
+   "no": 5,
+   "question": "What did the girls discover when they opened the door of Wanda's house?",
+   "choices": [
+    "The family had moved out.",
+    "The family was getting ready.",
+    "The family had left their clothes.",
+    "The family was hiding inside."
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 50
+  },
+  {
+   "id": "xmye1q2nahbzwb",
+   "chapter": 6,
+   "no": 6,
+   "question": "What possible way of reaching Wanda did the girls think of after finding her house empty?",
+   "choices": [
+    "Sending a letter by post",
+    "Sending a message through Cecile",
+    "Calling Wanda on the telephone",
+    "Visiting Wanda's new classroom"
+   ],
+   "answer": 0,
+   "d": 2,
+   "p": 51
+  },
+  {
+   "id": "xmye1q2nac2ppu",
+   "chapter": 6,
+   "no": 7,
+   "question": "What happened when Peggy asked Mr. Svenson about Wanda's family?",
+   "choices": [
+    "They received a letter from Wanda.",
+    "They learned Wanda was returning.",
+    "They could not understand him.",
+    "They learned Wanda's new address."
+   ],
+   "answer": 2,
+   "d": 1,
+   "p": 53
+  },
+  {
+   "id": "xmye1q2nbmv3va",
+   "chapter": 6,
+   "no": 8,
+   "question": "How did Peggy try to make herself and Maddie feel better about the dresses game?",
+   "choices": [
+    "It helped Wanda improve her reading.",
+    "It gave Wanda clothes for school.",
+    "It gave Wanda drawing ideas.",
+    "It helped Wanda make new friends."
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 55
+  },
+  {
+   "id": "xmye1q2nchpyo2",
+   "chapter": 6,
+   "no": 9,
+   "question": "What important promise did Maddie make to herself that night?",
+   "choices": [
+    "Avoid anyone who is being teased",
+    "Keep her worries to herself",
+    "Speak up when others are teased",
+    "Let Peggy decide what is right"
+   ],
+   "answer": 2,
+   "d": 3,
+   "p": 56
+  },
+  {
+   "id": "xmye1q2ndhuat8",
+   "chapter": 7,
+   "no": 1,
+   "question": "How did Peggy and Maddie's letter to Wanda turn out differently from their original plan?",
+   "choices": [
+    "They wrote a letter of complaint.",
+    "They wrote a friendly letter.",
+    "They wrote an invitation to visit.",
+    "They wrote a formal apology."
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 58
+  },
+  {
+   "id": "xmye1q2ner189x",
+   "chapter": 7,
+   "no": 2,
+   "question": "Why did the girls ask the post office to forward their letter?",
+   "choices": [
+    "They wanted her father to read it.",
+    "They did not know her address.",
+    "They wanted to send her medal.",
+    "They had forgotten her last name."
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 58
+  },
+  {
+   "id": "xmye1q2negmhi7",
+   "chapter": 7,
+   "no": 3,
+   "question": "What did Maddie begin to understand about Wanda's dress while waiting for a reply?",
+   "choices": [
+    "Wanda borrowed it from Jake.",
+    "Wanda wore it for the contest.",
+    "Wanda disliked keeping it clean.",
+    "Wanda cared for it herself."
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 59
+  },
+  {
+   "id": "xmye1q2nf44kam",
+   "chapter": 7,
+   "no": 4,
+   "question": "What did Maddie imagine herself doing when she thought about Wanda at night?",
+   "choices": [
+    "Helping Wanda design dresses",
+    "Visiting Wanda's new classroom",
+    "Teaching Wanda to read aloud",
+    "Defending Wanda from teasing"
+   ],
+   "answer": 3,
+   "d": 2,
+   "p": 60
+  },
+  {
+   "id": "xmye1q2nf5837p",
+   "chapter": 7,
+   "no": 5,
+   "question": "What could Miss Mason finally do after receiving Wanda's Christmas letter?",
+   "choices": [
+    "Send Wanda her contest medal",
+    "Bring Wanda back to Room 13",
+    "Return all of Wanda's drawings",
+    "Enter Wanda in another contest"
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 62
+  },
+  {
+   "id": "xmye1q2ngkvxm0",
+   "chapter": 7,
+   "no": 6,
+   "question": "How did Wanda show kindness to Peggy and Maddie in her Christmas letter?",
+   "choices": [
+    "She sent them new silk dresses.",
+    "She invited them to her new home.",
+    "She shared her medal with them.",
+    "She gave them dress drawings."
+   ],
+   "answer": 3,
+   "d": 1,
+   "p": 63
+  },
+  {
+   "id": "xmye1q2nh2ve47",
+   "chapter": 7,
+   "no": 7,
+   "question": "Why did Maddie still feel sad even after receiving Wanda's Christmas gift?",
+   "choices": [
+    "She wanted Peggy's drawing.",
+    "She thought Wanda disliked art.",
+    "She could not make things right.",
+    "She wanted to win the contest."
+   ],
+   "answer": 2,
+   "d": 2,
+   "p": 65
+  },
+  {
+   "id": "xmye1q2nh4b7tc",
+   "chapter": 7,
+   "no": 8,
+   "question": "What surprising discovery did Maddie make while looking closely at her gift at home?",
+   "choices": [
+    "Wanda had drawn Maddie's face.",
+    "Wanda had drawn Peggy's face.",
+    "Wanda had drawn Cecile's face.",
+    "Wanda had drawn her own face."
+   ],
+   "answer": 0,
+   "d": 1,
+   "p": 67
+  },
+  {
+   "id": "xmye1q2ni5ob1o",
+   "chapter": 7,
+   "no": 9,
+   "question": "What did Peggy and Maddie finally understand after comparing their special drawings?",
+   "choices": [
+    "Wanda wanted to win another prize.",
+    "Wanda had liked them anyway.",
+    "Wanda had forgotten who they were.",
+    "Wanda wanted to make them jealous."
+   ],
+   "answer": 1,
+   "d": 2,
+   "p": 69
+  }
+ ]
+}
