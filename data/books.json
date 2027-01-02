@@ -3302,7 +3302,7 @@
    "author": "주미경",
    "publisher": "키다리",
    "lang": "ko",
-   "tl": 1,
+   "tl": 4,
    "count": 10,
    "chapters": [
     {
@@ -21151,6 +21151,336 @@
    "intro": ""
   },
   {
+   "id": "bmydtnf9t3pikc",
+   "title": "사회 뒤집기24 - 선사시대와 고조선",
+   "author": "김미애 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "우리 역사의 시작",
+     "label": "1",
+     "count": 4,
+     "pages": 21,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "돌을 떼어 쓴 구석기 시대",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 23
+    },
+    {
+     "no": 3,
+     "title": "돌을 갈아 쓴 신석기 시대",
+     "label": "3",
+     "count": 4,
+     "pages": 22,
+     "start": 45
+    },
+    {
+     "no": 4,
+     "title": "금속을 쓰기 시작한 청동기 시대",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 67
+    },
+    {
+     "no": 5,
+     "title": "우나나라 최초의 국가 고조선",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 89
+    }
+   ],
+   "updatedAt": 1798858492043,
+   "createdAt": 1798858071569,
+   "cover": "covers/bmydtnf9t3pikc.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmydttammigqh8",
+   "title": "사회 뒤집기25 - 삼국시대",
+   "author": "김복희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 21,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "삼국의 건국신화",
+     "label": "1",
+     "count": 5,
+     "pages": 31,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "삼국의 제도와 불교",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 33
+    },
+    {
+     "no": 3,
+     "title": "삼국의 발전과정",
+     "label": "3",
+     "count": 4,
+     "pages": 20,
+     "start": 55
+    },
+    {
+     "no": 4,
+     "title": "삼국의 생활 모습",
+     "label": "4",
+     "count": 4,
+     "pages": 16,
+     "start": 75
+    },
+    {
+     "no": 5,
+     "title": "삼국의 화려한 문화",
+     "label": "5",
+     "count": 4,
+     "pages": 26,
+     "start": 91
+    }
+   ],
+   "updatedAt": 1798858824887,
+   "createdAt": 1798858345486,
+   "cover": "covers/bmydttammigqh8.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmydtufeki7hxl",
+   "title": "사회 뒤집기26 - 통일신라와 발해",
+   "author": "홍건국 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "삼국을 통일한 신라",
+     "label": "1",
+     "count": 4,
+     "pages": 43,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "발해의 건국과 발전",
+     "label": "2",
+     "count": 4,
+     "pages": 34,
+     "start": 45
+    },
+    {
+     "no": 3,
+     "title": "발해와 통일 신라 사람들의 생활",
+     "label": "3",
+     "count": 4,
+     "pages": 34,
+     "start": 79
+    },
+    {
+     "no": 4,
+     "title": "통일 신라의 문화와 무역활동",
+     "label": "4",
+     "count": 4,
+     "pages": 30,
+     "start": 113
+    },
+    {
+     "no": 5,
+     "title": "후삼국의 등장과 발해의 멸명",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 143
+    }
+   ],
+   "updatedAt": 1798859053150,
+   "createdAt": 1798858398332,
+   "cover": "covers/bmydtufeki7hxl.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmydtuybe5atho",
+   "title": "사회 뒤집기27 - 고려",
+   "author": "김복희 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "고려의 후삼국 통일",
+     "label": "1",
+     "count": 4,
+     "pages": 27,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "세계와 교류한 고려",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 29
+    },
+    {
+     "no": 3,
+     "title": "북방 민족의 침입과 극복",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 51
+    },
+    {
+     "no": 4,
+     "title": "고려 문화의 발전",
+     "label": "4",
+     "count": 4,
+     "pages": 38,
+     "start": 77
+    },
+    {
+     "no": 5,
+     "title": "역사 속으로 사라진 고려",
+     "label": "5",
+     "count": 4,
+     "pages": 24,
+     "start": 115
+    }
+   ],
+   "updatedAt": 1798859207496,
+   "createdAt": 1798858422842,
+   "cover": "covers/bmydtuybe5atho.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmydtvhn6obn6i",
+   "title": "사회 뒤집기28 - 조선1",
+   "author": "김진욱 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 19,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "조선의 건국과정",
+     "label": "1",
+     "count": 3,
+     "pages": 1,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "과학 기술과 한글 창제",
+     "label": "2",
+     "count": 4,
+     "pages": 36,
+     "start": 3
+    },
+    {
+     "no": 3,
+     "title": "조선 초의 외교와 문화",
+     "label": "3",
+     "count": 4,
+     "pages": 56,
+     "start": 39
+    },
+    {
+     "no": 4,
+     "title": "유교의 전통과 조선시대 사람들의 생활",
+     "label": "4",
+     "count": 4,
+     "pages": 34,
+     "start": 95
+    },
+    {
+     "no": 5,
+     "title": "임진왜란과 병자호란",
+     "label": "5",
+     "count": 4,
+     "pages": 36,
+     "start": 129
+    }
+   ],
+   "updatedAt": 1798859353960,
+   "createdAt": 1798858447890,
+   "cover": "covers/bmydtvhn6obn6i.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmydtvzq8cc5m0",
+   "title": "사회 뒤집기29 - 조선2",
+   "author": "김진욱 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "전란의 극복과 국토를 지키기 위한 노력",
+     "label": "1",
+     "count": 4,
+     "pages": 28,
+     "start": 3
+    },
+    {
+     "no": 2,
+     "title": "새로운 문물을 받아들인 조선",
+     "label": "2",
+     "count": 4,
+     "pages": 26,
+     "start": 31
+    },
+    {
+     "no": 3,
+     "title": "서민 문화의 발달",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 57
+    },
+    {
+     "no": 4,
+     "title": "조선시대 여성의 삶",
+     "label": "4",
+     "count": 4,
+     "pages": 26,
+     "start": 83
+    },
+    {
+     "no": 5,
+     "title": "조선을 뒤덮은 농민의 함성",
+     "label": "5",
+     "count": 4,
+     "pages": 36,
+     "start": 109
+    }
+   ],
+   "updatedAt": 1798859895783,
+   "createdAt": 1798858471328,
+   "cover": "covers/bmydtvzq8cc5m0.jpg",
+   "intro": ""
+  },
+  {
    "id": "bmycw1wc854q5f",
    "title": "사회 뒤집기3 - 도시 생활",
    "author": "신성웅 글, 플러그 그림",
@@ -21203,6 +21533,116 @@
    "updatedAt": 1798802178470,
    "createdAt": 1798801639928,
    "cover": "covers/bmycw1wc854q5f.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmydui7kouj0ds",
+   "title": "사회 뒤집기30 - 근대 국가 수립",
+   "author": "박재광 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "조선의 개항과 시련의 시작",
+     "label": "1",
+     "count": 4,
+     "pages": 41,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "자주독립국가의 선포",
+     "label": "2",
+     "count": 4,
+     "pages": 24,
+     "start": 43
+    },
+    {
+     "no": 3,
+     "title": "나라를 지키기 위한 노력",
+     "label": "3",
+     "count": 4,
+     "pages": 24,
+     "start": 67
+    },
+    {
+     "no": 4,
+     "title": "나라를 빼앗긴 고통",
+     "label": "4",
+     "count": 4,
+     "pages": 18,
+     "start": 91
+    },
+    {
+     "no": 5,
+     "title": "나라를 되찾기 위한 노력",
+     "label": "5",
+     "count": 4,
+     "pages": 28,
+     "start": 109
+    }
+   ],
+   "updatedAt": 1798860035343,
+   "createdAt": 1798859507928,
+   "cover": "covers/bmydui7kouj0ds.jpg",
+   "intro": ""
+  },
+  {
+   "id": "bmydvllt8e97sh",
+   "title": "사회 뒤집기31 - 대한민국 수립",
+   "author": "박재광 글, 플러그 그림",
+   "publisher": "성우",
+   "lang": "ko",
+   "tl": 4,
+   "count": 20,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "광복과 정부의 수립",
+     "label": "1",
+     "count": 4,
+     "pages": 23,
+     "start": 2
+    },
+    {
+     "no": 2,
+     "title": "민족의 아품, 6.35전쟁",
+     "label": "2",
+     "count": 4,
+     "pages": 22,
+     "start": 25
+    },
+    {
+     "no": 3,
+     "title": "자유 민주주의의 시련과 발전",
+     "label": "3",
+     "count": 4,
+     "pages": 26,
+     "start": 47
+    },
+    {
+     "no": 4,
+     "title": "대한민국의 주인은 국민",
+     "label": "4",
+     "count": 4,
+     "pages": 22,
+     "start": 73
+    },
+    {
+     "no": 5,
+     "title": "세계 속의 대한민국",
+     "label": "5",
+     "count": 4,
+     "pages": 28,
+     "start": 95
+    }
+   ],
+   "updatedAt": 1798861713584,
+   "createdAt": 1798861345964,
+   "cover": "covers/bmydvllt8e97sh.jpg",
    "intro": ""
   },
   {
@@ -27055,7 +27495,7 @@
    "author": "김용세, 김병섭 지음 / 센개 그림",
    "publisher": "꿈터",
    "lang": "ko",
-   "tl": 1,
+   "tl": 4,
    "count": 10,
    "chapters": [
     {
@@ -34528,7 +34968,7 @@
    "author": "조주희 지음 / 쏘울크리에이티브 그림",
    "publisher": "킨더랜드",
    "lang": "ko",
-   "tl": 1,
+   "tl": 2,
    "count": 14,
    "chapters": [
     {
@@ -44768,6 +45208,173 @@
    "createdAt": 1796669312147,
    "intro": "착하다는 이유로 무시당하던 늑대 울이 무서워지는 법을 배우러 길을 떠나요. 진짜 강함이 무엇인지 생각해 보게 하는 동화예요.",
    "cover": "covers/bmxdmipoz7vu6o.jpg"
+  },
+  {
+   "id": "bmydkymxhlbvkp",
+   "title": "큰별쌤 최태성의 한국사신문 1: 선사~통일 신라와 발해",
+   "author": "최태성, 김우람",
+   "publisher": "아이스크림북스",
+   "lang": "ko",
+   "tl": 5,
+   "count": 38,
+   "chapters": [
+    {
+     "no": 1,
+     "title": "제1호 만주와 한반도에서 선사 문화가 피어나다",
+     "label": "1",
+     "count": 2,
+     "pages": 23,
+     "start": 20
+    },
+    {
+     "no": 2,
+     "title": "제2호 우리 역사 최초의 국가, 고조선이 세워지다",
+     "label": "2",
+     "count": 2,
+     "pages": 19,
+     "start": 43
+    },
+    {
+     "no": 3,
+     "title": "제3호 고구려, 나라를 세우고 체제를 정비하다",
+     "label": "3",
+     "count": 2,
+     "pages": 20,
+     "start": 62
+    },
+    {
+     "no": 4,
+     "title": "제4호 고구려, 시련을 이기고 새로운 질서를 세우다",
+     "label": "4",
+     "count": 2,
+     "pages": 15,
+     "start": 82
+    },
+    {
+     "no": 5,
+     "title": "제5호 광개토 태왕과 장수왕, 고구려의 황금기를 이끌다",
+     "label": "5",
+     "count": 2,
+     "pages": 18,
+     "start": 97
+    },
+    {
+     "no": 6,
+     "title": "제6호 고구려, 수와 당의 침입을 물리치다",
+     "label": "6",
+     "count": 2,
+     "pages": 30,
+     "start": 115
+    },
+    {
+     "no": 7,
+     "title": "제7호 한강 유역에서 백제가 성장하다",
+     "label": "7",
+     "count": 2,
+     "pages": 19,
+     "start": 145
+    },
+    {
+     "no": 8,
+     "title": "제8호 무령왕, 백제를 다시 일으키다",
+     "label": "8",
+     "count": 2,
+     "pages": 16,
+     "start": 164
+    },
+    {
+     "no": 9,
+     "title": "제9호 성왕과 무왕, 강한 백제를 꿈꾸다",
+     "label": "9",
+     "count": 2,
+     "pages": 21,
+     "start": 180
+    },
+    {
+     "no": 10,
+     "title": "제10호 백제, 멸망의 길을 걷다",
+     "label": "10",
+     "count": 2,
+     "pages": 21,
+     "start": 201
+    },
+    {
+     "no": 11,
+     "title": "제11호 6개 촌락이 연합해 사로국이 탄생하다",
+     "label": "11",
+     "count": 2,
+     "pages": 10,
+     "start": 222
+    },
+    {
+     "no": 12,
+     "title": "제12호 지증왕과 법흥왕, 신라의 기틀을 세우다",
+     "label": "12",
+     "count": 2,
+     "pages": 31,
+     "start": 232
+    },
+    {
+     "no": 13,
+     "title": "제13호 진흥왕, 삼국 통일의 기반을 마련하다",
+     "label": "13",
+     "count": 2,
+     "pages": 20,
+     "start": 263
+    },
+    {
+     "no": 14,
+     "title": "제14호 선덕여왕, 삼국 통일의 미래를 그리다",
+     "label": "14",
+     "count": 2,
+     "pages": 20,
+     "start": 283
+    },
+    {
+     "no": 15,
+     "title": "제15호 가야 연맹, 철기 문화를 발전시키다",
+     "label": "15",
+     "count": 2,
+     "pages": 20,
+     "start": 303
+    },
+    {
+     "no": 16,
+     "title": "제16호 신라, 삼국 통일의 주인공이 되다",
+     "label": "16",
+     "count": 2,
+     "pages": 23,
+     "start": 323
+    },
+    {
+     "no": 17,
+     "title": "제17호 신라, 번영을 이루다",
+     "label": "17",
+     "count": 2,
+     "pages": 22,
+     "start": 346
+    },
+    {
+     "no": 18,
+     "title": "제18호 신라 천년 역사가 저물다",
+     "label": "18",
+     "count": 2,
+     "pages": 19,
+     "start": 368
+    },
+    {
+     "no": 19,
+     "title": "제19호 발해! 해동성국을 이루다",
+     "label": "19",
+     "count": 2,
+     "pages": 5,
+     "start": 387
+    }
+   ],
+   "updatedAt": 1798844238682,
+   "createdAt": 1798843478165,
+   "intro": "큰별 기자가 선사 시대부터 통일 신라와 발해까지 시간을 넘나들며 취재해요. 불을 피우는 구석기인, 나라를 세운 왕, 위기에 맞선 장군을 기사와 인터뷰로 만나며 우리 역사의 흐름을 알아 가요.",
+   "cover": "covers/bmydkymxhlbvkp.jpg"
   },
   {
    "id": "bmxb9nw4nelye6",

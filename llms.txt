@@ -364,7 +364,15 @@
 - [사회 뒤집기21 - 지방자치](https://book.brown-crab.com/books/bmyd5ifc7j456f/) — 이미경 글, 플러그 그림, 20문제
 - [사회 뒤집기22 - 행복한 삶과 인권](https://book.brown-crab.com/books/bmyd5m0ymww3nc/) — 박혜숙 글, 플러그 그림, 20문제
 - [사회 뒤집기23 - 평화와 통일](https://book.brown-crab.com/books/bmyd5pcchstw3x/) — 김현숙 글, 플러그 그림, 20문제
+- [사회 뒤집기24 - 선사시대와 고조선](https://book.brown-crab.com/books/bmydtnf9t3pikc/) — 김미애 글, 플러그 그림, 20문제
+- [사회 뒤집기25 - 삼국시대](https://book.brown-crab.com/books/bmydttammigqh8/) — 김복희 글, 플러그 그림, 21문제
+- [사회 뒤집기26 - 통일신라와 발해](https://book.brown-crab.com/books/bmydtufeki7hxl/) — 홍건국 글, 플러그 그림, 20문제
+- [사회 뒤집기27 - 고려](https://book.brown-crab.com/books/bmydtuybe5atho/) — 김복희 글, 플러그 그림, 20문제
+- [사회 뒤집기28 - 조선1](https://book.brown-crab.com/books/bmydtvhn6obn6i/) — 김진욱 글, 플러그 그림, 19문제
+- [사회 뒤집기29 - 조선2](https://book.brown-crab.com/books/bmydtvzq8cc5m0/) — 김진욱 글, 플러그 그림, 20문제
 - [사회 뒤집기3 - 도시 생활](https://book.brown-crab.com/books/bmycw1wc854q5f/) — 신성웅 글, 플러그 그림, 20문제
+- [사회 뒤집기30 - 근대 국가 수립](https://book.brown-crab.com/books/bmydui7kouj0ds/) — 박재광 글, 플러그 그림, 20문제
+- [사회 뒤집기31 - 대한민국 수립](https://book.brown-crab.com/books/bmydvllt8e97sh/) — 박재광 글, 플러그 그림, 20문제
 - [사회 뒤집기4 - 지형과 기후](https://book.brown-crab.com/books/bmycwbpnb4nktc/) — 김경희 글, 플러그 그림, 20문제
 - [사회 뒤집기5 - 지역과 특산물](https://book.brown-crab.com/books/bmycwh81iqqc2h/) — 김나경 글, 플러그 그림, 20문제
 - [사회 뒤집기6 - 가족과 이웃](https://book.brown-crab.com/books/bmycwmfurlq3eg/) — 김영하 글, 플러그 그림, 20문제
@@ -681,6 +689,7 @@
 - [콩알 아이](https://book.brown-crab.com/books/bmxywh6pa030in/) — 윤여림 글, 김고은 그림, 24문제
 - [크리스마스 돌아오다](https://book.brown-crab.com/books/bmxdmib5m48ei3/) — 박선화 글, 국민지 그림, 18문제
 - [크아앙 나도 무서워질 거야!](https://book.brown-crab.com/books/bmxdmipoz7vu6o/) — 전이슬 글, 김현정 그림, 20문제
+- [큰별쌤 최태성의 한국사신문 1: 선사~통일 신라와 발해](https://book.brown-crab.com/books/bmydkymxhlbvkp/) — 최태성, 김우람, 38문제
 - [키다리 아저씨](https://book.brown-crab.com/books/bmxb9nw4nelye6/) — 원작 진 웹스터, 편역 고마츠바라 히로코, 번역 양수현, 37문제
 - [탄소 중립으로 회사를 살린 아이들](https://book.brown-crab.com/books/bmy33b3dj03tbf/) — 다온샘·용용샘·몽몽샘 글, 30문제
 - [터널: 시간이 멈춘 곳](https://book.brown-crab.com/books/bmxvtd82yurf6/) — 이귤희 글, 송진욱 그림, 42문제
